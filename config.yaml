@@ -4,10 +4,10 @@
 #  Zeilen mit # sind Kommentare und werden ignoriert.
 # ============================================================
 
-stadt_name: "Kartenhausen"
+stadt_name: "Botzingen"
 
 # ---------- Finanzen ----------
-startbudget_eur: 500
+startbudget_eur: 250
 
 # ---------- Was als Deal gilt ----------
 preis_min_eur: 1          # Einkaufspreis (inkl. Versand) mindestens
@@ -222,7 +222,7 @@ studio:
     ideen_alle_tage: 7      # so oft entwickelt der Regisseur eigene Format-Ideen
     pilotfolgen: true       # jede eigene Idee läuft einmal als Pilotfolge – danach entscheidest du
   kasse_zeigen: false       # Kassenstand im Reel zeigen? (Privatsache – standardmäßig aus)
-  handle: ""                # z. B. "@kartenhausen" für den Abspann
+  handle: "@botzingen"                # z. B. "@kartenhausen" für den Abspann
   autor_modell: "claude-sonnet-5-5"  # schreibt Hook, Story und Call to Action
   modell: "claude-haiku-5-5"         # schreibt die Bildunterschrift
   stimme:
