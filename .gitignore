@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+docs/reel.mp4
+docs/reel_discord.mp4
+studio/*.mp4
+modelle/
