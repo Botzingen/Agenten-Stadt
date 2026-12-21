@@ -226,7 +226,7 @@ studio:
   autor_modell: "claude-sonnet-5-5"  # schreibt Hook, Story und Call to Action
   modell: "claude-haiku-5-5"         # schreibt die Bildunterschrift
   stimme:
-    art: piper              # piper (Thorsten, kostenlos) · espeak (robotisch) · aus (nur Untertitel)
+    art: openai              # piper (Thorsten, kostenlos) · espeak (robotisch) · aus (nur Untertitel)
     tempo: 1.08             # 1.0 = normal, höher = schneller
   musik: "studio/musik.mp3" # optional: eigene, lizenzfreie Musik hier ablegen – sonst ohne Musik
   musik_lautstaerke: 0.12
