@@ -104,10 +104,15 @@ def senden(cfg, deals, finanzen, bericht, dashboard_url, lernrunde=None, werksta
             cm = d.get("cardmarket") or {}
             verkauft = " · ".join(f"{n} {cm[k]:.2f} €" for k, n in (("avg1", "Ø1T"), ("avg7", "Ø7T"), ("avg30", "Ø30T"), ("trend", "Trend")) if cm.get(k))
             vk = d.get("vk_rechnung") or {}
-            text_preis = (f"Einkauf **{d['gesamt']:.2f} €** = {d.get('preis', d['gesamt']):.2f} € + {d.get('versand', 0):.2f} € Versand"
+            erkannt = (f"🃏 Erkannt als: **{d['karte']}**"
+                       + (" · Set im Titel ✅" if d.get("set_bestaetigt") else " · Set NICHT im Titel ⚠️")
+                       + (f" · [Referenzkarte]({d['bild_referenz']})" if d.get("bild_referenz") else "") + "\n")
+            beispiele = [t[:70] for t in (d.get("vergleichstitel") or [])[:3]]
+            text_preis = (erkannt + f"Einkauf **{d['gesamt']:.2f} €** = {d.get('preis', d['gesamt']):.2f} € + {d.get('versand', 0):.2f} € Versand"
                           + (" (Versand geschätzt)" if d.get("versand_unbekannt") else "") + "\n"
                           f"Zuletzt verkauft (Cardmarket): {verkauft or 'keine Daten'}\n"
-                          + (f"eBay-Vergleichsangebote: {d['vergleich_ebay']:.2f} €\n" if d.get("vergleich_ebay") else "")
+                          + (f"eBay-Vergleichsangebote (ohne Slabs/Ausreißer): {d['vergleich_ebay']:.2f} €\n" if d.get("vergleich_ebay") else "")
+                          + ("Verglichen mit: " + " | ".join(beispiele) + "\n" if beispiele else "")
                           + f"➡️ Einstellen für **{d['einstellen_fuer']:.2f} €** (nicht unter {d['nicht_unter']:.2f} €)\n"
                           + (f"Verkauf: {vk['preis']:.2f} € + {vk['versand_kaeufer']:.2f} € Versand Käufer − {vk['gebuehren']:.2f} € Gebühren − {vk['porto']:.2f} € Porto = **{vk['netto']:.2f} €**\n" if vk else "")
                           + f"Gewinn sicher **{d['gewinn_sicher']:.2f} €** · beim Einstellpreis {d['gewinn_bei_einstellpreis']:.2f} € · Risiko {d.get('risiko', '?')}/5"

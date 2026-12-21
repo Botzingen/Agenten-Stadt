@@ -20,6 +20,16 @@ import requests
 TCGDEX = "https://api.tcgdex.net/v2"
 NUMMER = re.compile(r"\b([A-Z]{0,3}\d{1,3})\s?/\s?([A-Z]{0,3}\d{1,3})\b", re.I)
 
+# Wörter, die auf Nachdrucke, Jubiläums- oder Sondersets hindeuten. Solche Karten tragen oft dieselbe Nummer
+# wie das Original (z. B. Bisaflor 15/102 aus Celebrations = Nummer aus dem Base Set) – Preise wären komplett falsch.
+SONDERSET_WOERTER = [
+    "celebration", "celebrations", "celebracion", "célébration", "jubiläum", "jubilaeum", "anniversary",
+    "25th", "30th", "25 jahre", "30 jahre", "25 years", "30 years", "classic collection", "classic",
+    "reprint", "nachdruck", "promo", "black star", "mcdonald", "mc donald", "happy meal", "trick or trade",
+    "first partner", "jumbo", "oversize", "world championship", "wcd", "pokemon go", "pokémon go",
+    "shiny vault", "trainer gallery", "galarian gallery", "radiant collection", "legendary collection",
+]
+
 
 class Preise:
     """Merkt sich Sets, erkannte Karten und Tagespreise in data/tcgdex_cache.json."""
@@ -50,48 +60,106 @@ class Preise:
         return r.json() if r.ok else None
 
     # ---------- Sets ----------
+    def _setliste(self, sprache):
+        """[[id, offizielle Anzahl, Name], ...] – einmal im Monat frisch."""
+        monat = date.today().isoformat()[:7]
+        liste = self.cache["sets"].get(sprache)
+        if not liste or len(liste[0]) < 3 or self.cache.get("sets_tag", {}).get(sprache) != monat:
+            roh = self._get(f"{sprache}/sets") or []
+            liste = [[s["id"], (s.get("cardCount") or {}).get("official"), s.get("name") or ""]
+                     for s in roh if isinstance(s, dict)]
+            if liste:
+                self.cache["sets"][sprache] = liste
+                tage = self.cache.get("sets_tag")
+                self.cache["sets_tag"] = {**(tage if isinstance(tage, dict) else {}), sprache: monat}
+        return self.cache["sets"].get(sprache) or []
+
     def _sets_mit_anzahl(self, anzahl, sprache):
-        schluessel = f"{sprache}"
-        if schluessel not in self.cache["sets"] or self.cache.get("sets_tag") != date.today().isoformat()[:7]:
-            liste = self._get(f"{sprache}/sets") or []
-            self.cache["sets"][schluessel] = [
-                [s["id"], (s.get("cardCount") or {}).get("official")] for s in liste if isinstance(s, dict)
-            ]
-            self.cache["sets_tag"] = date.today().isoformat()[:7]
-        return [sid for sid, off in self.cache["sets"][schluessel] if str(off) == str(anzahl)]
+        return [sid for sid, off, *_ in self._setliste(sprache) if str(off) == str(anzahl)]
+
+    def set_namen(self, set_id):
+        """Alle bekannten Namen eines Sets (deutsch und englisch), klein geschrieben."""
+        namen = {set_id.lower()}
+        for sp in ("de", "en"):
+            for sid, _off, name, *_ in self._setliste(sp):
+                if sid == set_id and name:
+                    namen.add(name.lower())
+        return namen
+
+    def alle_setnamen(self):
+        namen = {}
+        for sp in ("de", "en"):
+            for sid, _off, name, *_ in self._setliste(sp):
+                if name and len(name) >= 6:
+                    namen.setdefault(name.lower(), set()).add(sid)
+        return namen
 
     # ---------- Karte erkennen ----------
     def karte_aus_titel(self, titel, sprache="de"):
-        """Gibt {"id","name","set","nummer"} oder None zurück."""
+        """Gibt {"id","name","set","nummer","set_bestaetigt","bild"} oder None zurück.
+        None auch dann, wenn die Zuordnung nicht eindeutig ist – lieber keine Karte als die falsche.
+        Den Grund findest du danach in self.letzter_grund."""
+        self.letzter_grund = ""
         m = NUMMER.search(titel)
         if not m:
+            self.letzter_grund = "keine Nummer"
             return None
         nr, gesamt = m.group(1).upper(), m.group(2).upper()
         gesamt_zahl = re.sub(r"\D", "", gesamt).lstrip("0")
-        schluessel = f"{sprache}|{nr}/{gesamt}|{_woerter(titel)}"
+        schluessel = f"v2|{sprache}|{nr}/{gesamt}|{_woerter(titel)}"
         if schluessel in self.cache["titel"]:
-            return self.cache["titel"][schluessel]
+            karte = self.cache["titel"][schluessel]
+            if karte is None:
+                self.letzter_grund = self.cache.get("gruende", {}).get(schluessel, "nicht erkannt")
+            return karte
+        t = f" {titel.lower()} "
+        sonder = [w for w in SONDERSET_WOERTER if re.search(rf"(?<![\w]){re.escape(w)}(?![\w])", t)]
         if self.demo:
             name = re.sub(r"(?i)^pokemon\s+", "", titel[:m.start()]).strip() or "Karte"
-            karte = {"id": f"demo-{nr}", "name": name, "set": "Testset", "nummer": f"{nr}/{gesamt}"}
-            self.cache["titel"][schluessel] = karte
-            return karte
+            karte = None if sonder else {"id": f"demo-{nr}", "name": name, "set": "Testset", "nummer": f"{nr}/{gesamt}",
+                                         "set_bestaetigt": False, "bild": None}
+            return self._merken(schluessel, karte, f"Sonderset/Nachdruck im Titel ({sonder[0]})" if sonder else "")
         local_id = nr if re.match(r"[A-Z]", nr) else nr.lstrip("0") or "0"
-        treffer = None
-        for sid in self._sets_mit_anzahl(gesamt_zahl, sprache)[:6]:
+        kandidaten = []
+        for sid in self._sets_mit_anzahl(gesamt_zahl, sprache)[:8]:
             for lid in {local_id, nr, nr.zfill(3)}:
                 k = self._get(f"{sprache}/cards/{sid}-{lid}")
                 if k and _name_passt(k.get("name", ""), titel):
-                    treffer = k
+                    kandidaten.append(k)
                     break
-            if treffer:
-                break
-        karte = None
-        if treffer:
-            karte = {"id": treffer["id"], "name": treffer.get("name"), "set": (treffer.get("set") or {}).get("name"),
-                     "nummer": f"{nr}/{gesamt}"}
-            self.cache["preise"][treffer["id"]] = _cm(treffer)
+        if not kandidaten:
+            return self._merken(schluessel, None, "Karte nicht gefunden")
+
+        def im_titel(k):
+            return any(n in t for n in self.set_namen((k.get("set") or {}).get("id", "")) if len(n) >= 4)
+
+        bestaetigt = [k for k in kandidaten if im_titel(k)]
+        if len(kandidaten) > 1 and len(bestaetigt) != 1:
+            return self._merken(schluessel, None, "mehrdeutig – Nummer gibt es in mehreren Sets, Set steht nicht im Titel")
+        treffer = bestaetigt[0] if bestaetigt else kandidaten[0]
+        set_id = (treffer.get("set") or {}).get("id", "")
+        eigene = self.set_namen(set_id)
+        # Sonderset-Wort im Titel, das nicht zum erkannten Set gehört -> wahrscheinlich Nachdruck mit gleicher Nummer
+        fremd_sonder = [w for w in sonder if not any(w in n for n in eigene)]
+        if fremd_sonder:
+            return self._merken(schluessel, None, f"Sonderset/Nachdruck im Titel ({fremd_sonder[0]}) passt nicht zu {treffer.get('set', {}).get('name', set_id)}")
+        # Ein anderes Set wird im Titel genannt
+        for name, ids in self.alle_setnamen().items():
+            if set_id not in ids and re.search(rf"(?<![\w]){re.escape(name)}(?![\w])", t) and not any(name in n or n in name for n in eigene):
+                return self._merken(schluessel, None, f"anderes Set im Titel ({name})")
+        bild = treffer.get("image")
+        karte = {"id": treffer["id"], "name": treffer.get("name"), "set": (treffer.get("set") or {}).get("name"),
+                 "nummer": f"{nr}/{gesamt}", "set_bestaetigt": treffer in bestaetigt,
+                 "bild": f"{bild}/high.webp" if bild else None}
+        self.cache["preise"][treffer["id"]] = _cm(treffer)
+        return self._merken(schluessel, karte, "")
+
+    def _merken(self, schluessel, karte, grund):
         self.cache["titel"][schluessel] = karte
+        if grund:
+            self.cache.setdefault("gruende", {})[schluessel] = grund
+            self.cache["gruende"] = dict(list(self.cache["gruende"].items())[-5000:])
+        self.letzter_grund = grund
         return karte
 
     # ---------- Preise ----------
@@ -147,13 +215,17 @@ def _name_passt(name, titel):
     return bool(teile) and teile[0] in t
 
 
+OHNE_GRADING = " -psa -bgs -cgc -sgc -pca -gsg -graded -gegradet -lot -konvolut"
+
+
 def suchlinks(suchbegriff, max_preis):
     q = quote_plus(suchbegriff)
+    q_ebay = quote_plus(suchbegriff + OHNE_GRADING)
     slug = quote(re.sub(r"[^\w\s/-]", "", suchbegriff.lower()).replace("/", " ").strip().replace(" ", "-"))
     return {
-        "eBay verkauft": f"https://www.ebay.de/sch/i.html?_nkw={q}&LH_Sold=1&LH_Complete=1",
+        "eBay verkauft": f"https://www.ebay.de/sch/i.html?_nkw={q_ebay}&LH_Sold=1&LH_Complete=1",
         "Cardmarket": f"https://www.cardmarket.com/de/Pokemon/Products/Search?searchString={q}",
         "Kleinanzeigen": f"https://www.kleinanzeigen.de/s-{slug}/k0",
         "Vinted": f"https://www.vinted.de/catalog?search_text={q}&price_to={max_preis}",
-        "eBay": f"https://www.ebay.de/sch/i.html?_nkw={q}&LH_BIN=1&_udhi={max_preis}",
+        "eBay": f"https://www.ebay.de/sch/i.html?_nkw={q_ebay}&LH_BIN=1&_udhi={max_preis}",
     }

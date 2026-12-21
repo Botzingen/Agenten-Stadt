@@ -15,6 +15,14 @@ Bewerte jeden Deal mit:
 Achte auf: Fälschungen/Proxys, falsche Sprache, falsche Karte (Nummer/Set), Schäden,
 schwache Verkäufer, verdächtig niedrige Preise, unrealistische Vergleichspreise.
 
+Set-Prüfung (sehr wichtig): Vergleiche den Angebotstitel mit "erkannt_als" (Name, Set, Nummer).
+- Nachdrucke und Jubiläums-Sets (z. B. Celebrations / Classic Collection, 25th/30th Anniversary, Promos) tragen oft
+  dieselbe Nummer wie das Original, kosten aber nur einen Bruchteil. Deutet der Titel auf so ein Set hin und das
+  erkannte Set ist ein anderes -> NOGO.
+- Prüfe die beispiele_vergleichsangebote: Gehören sie zu einem anderen Set, sind gegradet (PSA, BGS, CGC …) oder
+  ein Konvolut, dann stimmt der Vergleichspreis nicht -> NOGO.
+- set_im_titel_bestaetigt = false: höchstens "PRÜFEN", nie "GO".
+
 Wichtig: Der Besitzer will nur Deals, bei denen der Flip SICHER Gewinn macht. "GO" nur, wenn auch der
 sichere Verkaufspreis noch Gewinn bringt und nichts auf eine falsche Karte, Sprache oder Schäden hindeutet.
 
@@ -29,12 +37,15 @@ def pruefen(deals, cfg, regeln_text):
     if not (cfg.get("kritiker_aktiv") and claude.verfuegbar()):
         for d in deals:
             d.update(_regel_pruefung(d))
+            _set_regel(d)
         return deals, {"status": "nur Regelprüfung (kein Claude-Schlüssel)"}
 
     eingabe = [
         {
             "id": d["id"],
             "karte": d["karte"],
+            "erkannt_als": {"name": d.get("karte"), "set": d.get("set"), "karten_id": d.get("karten_id")},
+            "set_im_titel_bestaetigt": d.get("set_bestaetigt"),
             "titel": d["titel"],
             "preis_inkl_versand": d["gesamt"],
             "sicherer_verkaufspreis": d.get("verkauf_sicher"),
@@ -58,16 +69,22 @@ def pruefen(deals, cfg, regeln_text):
         if mit_bild:
             inhalt = [{"type": "text", "text": text + "\n\nBILDER: Zu den folgenden Deals siehst du das erste Angebotsbild. "
                        "Prüfe: richtige Karte? Sprache? sichtbare Schäden (Knicke, Kratzer, Weißstellen)? Fälschungsmerkmale? "
-                       "Stockfoto statt echtem Foto? Schreibe das Ergebnis in 'bild_befund'."}]
+                       "Stockfoto statt echtem Foto? Wenn eine REFERENZKARTE mitkommt: Stimmen Set-Symbol, Nummer und Artwork "
+                       "mit dem Angebot überein? Abweichung (z. B. Jubiläums-Stempel, anderes Set-Symbol) -> NOGO. "
+                       "Schreibe das Ergebnis in 'bild_befund'."}]
             for d in mit_bild:
-                inhalt.append({"type": "text", "text": f"Bild zu Deal {d['id']}:"})
+                inhalt.append({"type": "text", "text": f"Angebotsbild zu Deal {d['id']}:"})
                 inhalt.append({"type": "image", "source": {"type": "url", "url": d["bild"]}})
+                if (d.get("bild_referenz") or "").startswith("https://"):
+                    inhalt.append({"type": "text", "text": f"Referenzkarte (erkannte Karte) zu Deal {d['id']}:"})
+                    inhalt.append({"type": "image", "source": {"type": "url", "url": d["bild_referenz"]}})
     try:
         antwort, nutzung = claude.frage(cfg["kritiker_modell"], SYSTEM, inhalt)
         urteile = {u["id"]: u for u in claude.json_aus(antwort)}
     except Exception as e:
         for d in deals:
             d.update(_regel_pruefung(d))
+            _set_regel(d)
         return deals, {"status": f"Claude-Fehler, nur Regelprüfung: {e}"}
 
     for d in deals:
@@ -76,7 +93,15 @@ def pruefen(deals, cfg, regeln_text):
         d["risiko"] = int(u.get("risiko", 3))
         d["begruendung"] = u.get("begruendung", "")
         d["bild_befund"] = u.get("bild_befund", "")
+        _set_regel(d)
     return deals, {"status": "Claude hat geprüft", "tokens": nutzung}
+
+
+def _set_regel(d):
+    """Ohne bestätigtes Set nie GO – nur PRÜFEN (Bild mit Referenzkarte vergleichen)."""
+    if d.get("urteil") == "GO" and d.get("set_bestaetigt") is False:
+        d["urteil"] = "PRÜFEN"
+        d["begruendung"] = (d.get("begruendung", "") + " Set nicht im Titel bestätigt – Bild mit Referenz vergleichen.").strip()
 
 
 def _regel_pruefung(d):

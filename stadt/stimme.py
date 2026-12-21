@@ -1,31 +1,59 @@
 """Sprecherstimme für das Reel.
 
-Standard: Piper mit der deutschen Stimme "Thorsten" – kostenlos, läuft offline, Stimme unter CC0-Lizenz.
+Standard: OpenAI (lebendig, steuerbarer Ton, spricht englische Begriffe richtig) – braucht OPENAI_API_KEY.
+  Über die Realtime-Schnittstelle (gpt-realtime-2.1-mini); Ersatz bis 06.01.2027: /v1/audio/speech (gpt-4o-mini-tts).
+  OpenAI verlangt, dass Zuschauer erfahren, dass die Stimme KI ist -> das Reel zeigt dezent "KI-Stimme".
+Ohne Schlüssel: Piper mit der deutschen Stimme "Thorsten" – kostenlos, offline, CC0-Lizenz.
 Beim ersten Lauf wird das Stimmmodell (~110 MB) einmal heruntergeladen und danach wiederverwendet.
 Ersatz: espeak-ng (klingt robotisch) oder "aus" (nur Untertitel).
 """
 import array
+import base64
+import difflib
+import json
 import math
+import os
+import re
 import shutil
 import subprocess
 import wave
 from pathlib import Path
 
 RATE = 22050
+OPENAI_RATE = 24000
+ANWEISUNG = ("Du bist der Sprecher einer täglichen TikTok-Serie über eine kleine Stadt aus KI-Agenten. "
+             "Sprich Deutsch – energiegeladen, warm und neugierig, mit einem Lächeln in der Stimme, wie ein begeisterter Creator, "
+             "nicht wie ein Nachrichtensprecher. Zügiges Tempo, kleine Pausen vor Pointen, Zahlen und Überraschungen betonen. "
+             "Englische Begriffe wie Deal, Researcher, Sealed, Flipping, Reel, Pokémon und Booster englisch bzw. wie im Deutschen üblich aussprechen. "
+             "Lies den Text des Nutzers EXAKT so vor, wie er dasteht: nichts hinzufügen, nichts weglassen, nichts kommentieren, nicht antworten.")
+# Nur für Piper: so spricht es englische Wörter halbwegs richtig aus
+AUSSPRACHE = {"Deal": "Diel", "Deals": "Diels", "Researcher": "Riesörtscher", "Sealed": "Siehld", "Flipping": "Flipping",
+              "Reel": "Riel", "Reels": "Riels", "Booster": "Buhster", "Display": "Disspleh", "Trend": "Trend",
+              "Update": "App-deht", "Tagesupdate": "Tages-app-deht", "Pokémon": "Pokemon", "Cardmarket": "Kahrd-markett",
+              "eBay": "Ih-bäi", "Discord": "Diskord", "Story": "Stori", "Hook": "Huck", "Shop": "Schopp"}
 PIPER_URL = "https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/de/de_DE/thorsten/high/de_DE-thorsten-high.onnx"
 
 
 class Stimme:
     def __init__(self, cfg, modell_ordner):
         self.cfg = cfg.get("studio", {}).get("stimme", {}) or {}
-        self.art = self.cfg.get("art", "piper")
+        self.art = self.cfg.get("art", "openai")
         self.ordner = Path(modell_ordner)
         self.piper = None
         self.status = ""
+        self.transkript = {}
+        self.ki = False   # True = KI-Stimme -> Hinweis im Video
+        if self.art == "openai":
+            if os.environ.get("OPENAI_API_KEY"):
+                self.status = f"OpenAI ({self.cfg.get('stimme_openai', 'marin')})"
+                self.ki = True
+            else:
+                self.status = "kein OPENAI_API_KEY – "
+                self.art = "piper"
         if self.art == "piper":
             try:
                 self.piper = self._piper_laden()
-                self.status = "Piper (Thorsten)"
+                self.status += "Piper (Thorsten)"
             except Exception as e:
                 self.status = f"Piper nicht verfügbar ({e.__class__.__name__}) – "
                 self.art = "espeak" if shutil.which("espeak-ng") else "aus"
@@ -57,8 +85,20 @@ class Stimme:
     def sprechen(self, text, ziel: Path):
         """Schreibt eine WAV-Datei (mono, 16 bit) und gibt die Dauer in Sekunden zurück."""
         ziel = Path(ziel)
-        if self.art == "piper":
-            self._piper(text, ziel)
+        if self.art == "openai":
+            try:
+                self.transkript[str(ziel)] = self._openai(text, ziel)
+            except Exception as e:
+                # einmalig auf Piper/espeak ausweichen, damit das Reel trotzdem entsteht
+                self.status += f" – Fehler ({e.__class__.__name__}: {str(e)[:80]}), Ersatzstimme"
+                self.art, self.ki = "piper", False
+                try:
+                    self.piper = self._piper_laden()
+                except Exception:
+                    self.art = "espeak" if shutil.which("espeak-ng") else "aus"
+                return self.sprechen(text, ziel)
+        elif self.art == "piper":
+            self._piper(_aussprache(text), ziel)
         elif self.art == "espeak":
             subprocess.run(["espeak-ng", "-v", "de", "-s", "165", "-w", str(ziel), text], check=True, capture_output=True)
         elif self.art == "test":
@@ -67,6 +107,34 @@ class Stimme:
             return len(text.split()) / 2.5
         with wave.open(str(ziel)) as w:
             return w.getnframes() / w.getframerate()
+
+    # ------------------------------------------------------------------ OpenAI
+    def _openai(self, text, ziel):
+        """Gibt das Transkript des tatsächlich Gesprochenen zurück (für exakte Untertitel)."""
+        anweisung = self.cfg.get("anweisung") or ANWEISUNG
+        stimme = self.cfg.get("stimme_openai", "marin")
+        fehler = None
+        if self.cfg.get("openai_weg", "realtime") == "realtime":
+            for _ in range(2):   # bei starker Abweichung vom Text einmal neu
+                try:
+                    pcm, transkript = _realtime(text, anweisung, stimme, self.cfg.get("openai_modell", "gpt-realtime-2.1-mini"))
+                except Exception as e:
+                    fehler = e
+                    break
+                if _aehnlich(text, transkript) >= 0.8 or not transkript:
+                    _wav_schreiben(ziel, pcm, OPENAI_RATE)
+                    return transkript or text
+                fehler = ValueError("Stimme ist vom Text abgewichen")
+        # Ersatz: klassische Speech-Schnittstelle (läuft laut OpenAI bis 06.01.2027)
+        import requests
+        r = requests.post("https://api.openai.com/v1/audio/speech",
+                          headers={"Authorization": f"Bearer {os.environ['OPENAI_API_KEY']}"},
+                          json={"model": "gpt-4o-mini-tts", "voice": stimme, "input": text, "instructions": anweisung,
+                                "response_format": "pcm"}, timeout=120)
+        if r.status_code >= 400:
+            raise RuntimeError(f"OpenAI {r.status_code}: {r.text[:120]}" + (f" (vorher: {fehler})" if fehler else ""))
+        _wav_schreiben(ziel, r.content, OPENAI_RATE)
+        return text
 
     def _piper(self, text, ziel):
         tempo = float(self.cfg.get("tempo", 1.0))
@@ -93,6 +161,62 @@ class Stimme:
             w.setsampwidth(2)
             w.setframerate(RATE)
             w.writeframes(daten.tobytes())
+
+
+def _aussprache(text):
+    for wort, ersatz in AUSSPRACHE.items():
+        text = re.sub(rf"\b{re.escape(wort)}\b", ersatz, text)
+    return text
+
+
+def _norm(t):
+    return re.sub(r"[^a-zäöüß0-9 ]", "", (t or "").lower())
+
+
+def _aehnlich(a, b):
+    return difflib.SequenceMatcher(None, _norm(a), _norm(b)).ratio()
+
+
+def _wav_schreiben(ziel, pcm, rate):
+    with wave.open(str(ziel), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(rate)
+        w.writeframes(pcm)
+
+
+def _realtime(text, anweisung, stimme, modell):
+    """Spricht einen Text über die OpenAI-Realtime-Schnittstelle. Gibt (pcm16_24khz, transkript) zurück."""
+    import websocket  # pip install websocket-client
+    ws = websocket.create_connection(f"wss://api.openai.com/v1/realtime?model={modell}",
+                                     header=[f"Authorization: Bearer {os.environ['OPENAI_API_KEY']}"], timeout=60)
+    try:
+        ws.send(json.dumps({"type": "session.update", "session": {
+            "type": "realtime", "instructions": anweisung, "output_modalities": ["audio"],
+            "audio": {"output": {"format": {"type": "audio/pcm", "rate": OPENAI_RATE}, "voice": stimme}}}}))
+        ws.send(json.dumps({"type": "conversation.item.create", "item": {
+            "type": "message", "role": "user", "content": [{"type": "input_text", "text": "Lies genau diesen Text vor:\n\n" + text}]}}))
+        ws.send(json.dumps({"type": "response.create", "response": {"output_modalities": ["audio"]}}))
+        pcm, transkript = bytearray(), []
+        while True:
+            ev = json.loads(ws.recv())
+            typ = ev.get("type", "")
+            if typ in ("response.output_audio.delta", "response.audio.delta"):
+                pcm += base64.b64decode(ev.get("delta", ""))
+            elif typ in ("response.output_audio_transcript.delta", "response.audio_transcript.delta"):
+                transkript.append(ev.get("delta", ""))
+            elif typ == "error":
+                raise RuntimeError(str(ev.get("error", {}).get("message", ev))[:200])
+            elif typ == "response.done":
+                status = (ev.get("response") or {}).get("status")
+                if status not in (None, "completed"):
+                    raise RuntimeError(f"Antwort {status}")
+                break
+        if not pcm:
+            raise RuntimeError("keine Audiodaten")
+        return bytes(pcm), "".join(transkript).strip()
+    finally:
+        ws.close()
 
 
 def tonspur_bauen(teile, ziel: Path):

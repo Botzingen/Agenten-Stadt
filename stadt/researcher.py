@@ -21,7 +21,11 @@ SPRACH_WOERTER = {
     "en": ["englisch", "english", " eng ", " en ", "(en)", "[en]"],
     "jp": ["japan", "japanisch", "japanese", " jp ", "(jp)", "[jp]", " jpn "],
 }
-GRADED = re.compile(r"\b(psa|bgs|cgc|beckett|tag\s?\d|graded|gegradet|ace\s?\d+)\b", re.I)
+# Gegradete Karten (Slabs) haben ganz andere Preise – raus aus Einkauf UND Vergleich
+GRADED = re.compile(
+    r"\b(psa|bgs|cgc|sgc|pca|gsg|ags|beckett|grad(ed|ing|iert)?|gegrad\w*|slab|"
+    r"(tag|ace|ap|mnt|gma)\s?-?\s?\d{1,2}(\.5)?|gem\s?mint\s?\d{1,2}|mint\s?(9|10)|(9\.5|10)\s?/\s?10)\b",
+    re.I)
 
 
 
@@ -117,18 +121,49 @@ def bewerten(einkauf, cm, ebay_ref, cfg):
     }
 
 
-def _deal(a, karte_name, karte, cm, ebay_ref, cfg, quelle, vergleichstitel):
+def vergleich_bereinigt(preise_liste):
+    """Ausreißer raus (z. B. falsche Version, Konvolut, Slab): nur Preise zwischen 50 % und 200 % des Medians."""
+    if len(preise_liste) < 3:
+        return list(preise_liste)
+    m = statistics.median(preise_liste)
+    return [p for p in preise_liste if 0.5 * m <= p <= 2.0 * m]
+
+
+def plausibel(einkauf, cm, ebay_ref, cfg):
+    """Zu gut, um wahr zu sein? Dann ist es fast immer die falsche Karte, ein Nachdruck oder eine Fälschung."""
+    anteil = cfg.get("plausibel_min_anteil", 0.4)
+    ref = [v for v in ((cm or {}).get("avg30"), (cm or {}).get("trend"), ebay_ref) if v]
+    if ref and einkauf < anteil * min(ref):
+        return f"Preis nur {einkauf / min(ref) * 100:.0f} % vom Marktpreis – zu gut, um wahr zu sein (falsche Version/Nachdruck?)"
+    if cm and ebay_ref and cm.get("avg30"):
+        faktor = max(cm["avg30"], ebay_ref) / min(cm["avg30"], ebay_ref)
+        if faktor > cfg.get("max_abweichung_faktor", 1.8):
+            return f"Cardmarket ({cm['avg30']:.2f} €) und eBay ({ebay_ref:.2f} €) passen nicht zusammen – Preise gehören wohl zu verschiedenen Versionen"
+    return ""
+
+
+def _deal(a, karte_name, karte, cm, ebay_ref, cfg, quelle, vergleichstitel, aussortiert=None):
     b = bewerten(a["gesamt"], cm, ebay_ref, cfg)
     if not b or b["gewinn_sicher"] < cfg["min_gewinn_eur"] or b["rabatt_prozent"] < cfg["min_rabatt_prozent"]:
         return None
+    grund = plausibel(a["gesamt"], cm, ebay_ref, cfg)
+    if grund:
+        if aussortiert is not None:
+            kurz = "zu gut, um wahr zu sein" if grund.startswith("Preis nur") else "Cardmarket und eBay passen nicht zusammen"
+            aussortiert[kurz] = aussortiert.get(kurz, 0) + 1
+        return None
+    if karte and not karte.get("set_bestaetigt"):
+        b["warnungen"] = b["warnungen"] + [f"Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen"]
     if a.get("versand_unbekannt"):
         b["warnungen"] = b["warnungen"] + [f"Versandkosten im Angebot unbekannt – mit {a['versand']:.2f} € gerechnet, bitte prüfen"]
-    such = f"{karte['name']} {karte['nummer']}" if karte else karte_name
+    such = f"{karte['name']} {karte['nummer']} {karte.get('set') or ''}".strip() if karte else karte_name
     return {
         **a, **b,
         "karte": karte_name,
         "karten_id": (karte or {}).get("id"),
         "set": (karte or {}).get("set"),
+        "set_bestaetigt": (karte or {}).get("set_bestaetigt"),
+        "bild_referenz": (karte or {}).get("bild"),
         "quelle_researcher": quelle,
         "sprache_erkannt": sprache_von(a["titel"]),
         "cardmarket": cm,
@@ -143,6 +178,7 @@ def _deal(a, karte_name, karte, cm, ebay_ref, cfg, quelle, vergleichstitel):
 def recherchieren(ebay, cfg, gesehen, preise):
     """Gibt (deals, bericht) zurück."""
     deals, bericht, schon = [], [], set()
+    aussortiert = {}   # Grund -> Anzahl (steht im Bericht, damit du siehst, was der Researcher verworfen hat)
 
     # ---------- 1) Merkliste ----------
     for eintrag in cfg.get("merkliste") or []:
@@ -158,7 +194,7 @@ def recherchieren(ebay, cfg, gesehen, preise):
         cm = preise.cardmarket(karte["id"]) if karte else None
         info = {"karte": eintrag["name"], "gefunden": len(angebote), "vergleichbar": len(passend),
                 "links": preisquellen.suchlinks(eintrag["suchbegriff"], cfg["preis_max_eur"]), "cardmarket": cm}
-        alle = [a["gesamt"] for a in passend]
+        alle = vergleich_bereinigt([a["gesamt"] for a in passend])
         if len(alle) >= cfg["min_vergleiche"]:
             info["vergleichspreis"] = round(statistics.median(alle), 2)
         bericht.append(info)
@@ -166,9 +202,10 @@ def recherchieren(ebay, cfg, gesehen, preise):
             if a["id"] in gesehen or not (cfg["preis_min_eur"] <= a["gesamt"] <= cfg["preis_max_eur"]):
                 continue
             andere = list(alle)
-            andere.remove(a["gesamt"])
+            if a["gesamt"] in andere:
+                andere.remove(a["gesamt"])
             ref = statistics.median(andere) if len(andere) >= cfg["min_vergleiche"] else None
-            d = _deal(a, eintrag["name"], karte, cm, ref, cfg, "Merkliste", [x["titel"] for x in passend])
+            d = _deal(a, eintrag["name"], karte, cm, ref, cfg, "Merkliste", [x["titel"] for x in passend], aussortiert)
             if d:
                 deals.append(d)
                 schon.add(a["id"])
@@ -191,7 +228,10 @@ def recherchieren(ebay, cfg, gesehen, preise):
                     continue
                 gesehen_ids.add(a["id"])
                 t = _norm(a["titel"])
-                if any(w.lower() in t for w in cfg["ausschliessen"]) or GRADED.search(a["titel"]):
+                if any(w.lower() in t for w in cfg["ausschliessen"]):
+                    continue
+                if GRADED.search(a["titel"]):
+                    aussortiert["gegradet"] = aussortiert.get("gegradet", 0) + 1
                     continue
                 sprache = sprache_von(a["titel"])
                 if sprache not in sprachen and not (sprache == "unbekannt" and ecfg.get("unbekannte_sprache", False)):
@@ -200,6 +240,10 @@ def recherchieren(ebay, cfg, gesehen, preise):
                     break
                 karte = preise.karte_aus_titel(a["titel"], "de" if sprache in ("de", "unbekannt") else "en")
                 if not karte:
+                    grund = getattr(preise, "letzter_grund", "") or "nicht erkannt"
+                    if grund not in ("keine Nummer", "Karte nicht gefunden", "nicht erkannt"):
+                        kurz = grund.split(" (")[0].split(" –")[0]
+                        aussortiert[kurz] = aussortiert.get(kurz, 0) + 1
                     continue
                 erkannt += 1
                 versand.einkauf(a, cfg)
@@ -209,17 +253,22 @@ def recherchieren(ebay, cfg, gesehen, preise):
 
         for kid, g in gruppen.items():
             cm = preise.cardmarket(kid)
-            preise_gruppe = [a["gesamt"] for a in g["angebote"]]
+            preise_gruppe = vergleich_bereinigt([a["gesamt"] for a in g["angebote"]])
             for a in g["angebote"]:
                 if a["id"] in gesehen or not (cfg["preis_min_eur"] <= a["gesamt"] <= cfg["preis_max_eur"]):
                     continue
                 andere = list(preise_gruppe)
-                andere.remove(a["gesamt"])
+                if a["gesamt"] in andere:
+                    andere.remove(a["gesamt"])
                 ref = statistics.median(andere) if len(andere) >= cfg["min_vergleiche"] else None
                 name = f"{g['karte']['name']} {g['karte']['nummer']}" + (f" ({g['karte']['set']})" if g["karte"].get("set") else "")
-                d = _deal(a, name, g["karte"], cm, ref, cfg, "Entdeckt", [x["titel"] for x in g["angebote"]])
+                d = _deal(a, name, g["karte"], cm, ref, cfg, "Entdeckt",
+                          [x["titel"] for x in g["angebote"] if x["id"] != a["id"]], aussortiert)
                 if d:
                     deals.append(d)
 
+    if aussortiert:
+        bericht.append({"karte": "Aussortiert (Sicherheit)", "gefunden": sum(aussortiert.values()), "vergleichbar": 0,
+                        "hinweis": " · ".join(f"{k}: {v}" for k, v in sorted(aussortiert.items(), key=lambda x: -x[1]))})
     deals.sort(key=lambda d: (len(d["warnungen"]), -d["gewinn_sicher"]))
     return deals, bericht

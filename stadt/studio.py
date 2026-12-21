@@ -17,7 +17,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-from . import claude, clips as clipmod, regisseur, welt3d
+from . import claude, clips as clipmod, regisseur, reelgrafik as rg, sfx, welt3d
 from .stimme import Stimme, tonspur_bauen
 
 B, H = 1080, 1920
@@ -44,16 +44,21 @@ Szenen:
 REGIE (falls angegeben): Der Regisseur gibt Format, Reihe, Folge, Regeln und die Anweisungen des Besitzers vor.
 Setz sie konsequent um (Aufbau, Ton, wiederkehrende Elemente, Serien-Spannung, Bezug zu früheren Folgen) und nutze dafür die
 angegebenen Szenen. Gib zusätzlich "_titel" zurück: ein kurzer Folgentitel (max. 6 Wörter).
+
+Gib IMMER "_hooktext" zurück: 3 bis 6 Wörter, die in der ersten Sekunde riesig im Bild stehen und neugierig machen
+(z. B. "Meine KI-Stadt hat heute zugeschlagen"). Keine Zahlen, die nicht in den FAKTEN stehen.
 Die strengen Regeln unten gelten IMMER – auch wenn eine Regie-Anweisung etwas anderes verlangt.
 
 Strenge Regeln:
 - GEHEIM: Verrate NIEMALS, welche Ideen, Projekte oder Geschäftspläne die Ideenwerkstatt verfolgt oder der Bauhof baut. Du darfst nur sagen,
   dass dort an Ideen getüftelt wird und dass das geheim bleibt.
 - Nur Zahlen und Fakten aus den FAKTEN verwenden. Nichts erfinden. Keine Gewinnversprechen, keine Finanzberatung.
-- Gesprochene Sprache: kurze Sätze, lebendig, du-Form an die Zuschauer, keine Emojis, keine Abkürzungen,
-  Zahlen und Euro-Beträge so schreiben, wie man sie spricht (z. B. "zwölf Euro dreißig").
+- Gesprochene Sprache wie ein guter Creator: kurze, knackige Sätze (meist unter 12 Wörtern), direkt, mit Spannung und
+  kleinen Pointen, du-Form an die Zuschauer, keine Emojis, keine Abkürzungen. Jede Szene endet mit einem kleinen Haken,
+  der zum Weiterschauen zieht. Englische Begriffe wie Deal, Researcher oder Sealed sind erlaubt.
+- Zahlen als Ziffern mit Komma, Euro ausgeschrieben (z. B. "12,30 Euro", "348 Angebote") – das liest sich gut im Untertitel.
 - Halte dich an die Wortzahl je Szene (ungefähr).
-Antworte NUR mit JSON: {"<szene>": "Sprechertext", ..., "_titel": "..."} mit genau den angegebenen Szenen."""
+Antworte NUR mit JSON: {"<szene>": "Sprechertext", ..., "_titel": "...", "_hooktext": "..."} mit genau den angegebenen Szenen."""
 
 # Szene -> (Gebäude im Fokus, Zoom, Gewicht für die Wortverteilung)
 SZENEN = {
@@ -89,17 +94,7 @@ _F = {}
 
 
 def f(groesse, fett=True):
-    if (groesse, fett) not in _F:
-        for k in (["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "C:/Windows/Fonts/arialbd.ttf",
-                   "/System/Library/Fonts/Supplemental/Arial Bold.ttf"] if fett else
-                  ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "C:/Windows/Fonts/arial.ttf",
-                   "/System/Library/Fonts/Supplemental/Arial.ttf"]):
-            if Path(k).exists():
-                _F[(groesse, fett)] = ImageFont.truetype(k, groesse)
-                break
-        else:
-            _F[(groesse, fett)] = ImageFont.load_default(size=groesse)
-    return _F[(groesse, fett)]
+    return rg.schrift(groesse, 800 if fett else 500)
 
 
 def _ease(t):
@@ -132,7 +127,7 @@ def _mitte(d, y, text, schrift, farbe=WEISS, umriss=0):
 
 
 def _panel(d, y0, y1):
-    d.rounded_rectangle([60, y0, B - 60, y1], radius=36, fill=(11, 21, 38, 205))
+    rg.panel(d, y0, y1)
 
 
 def _karte(d, x, y, w, name):
@@ -277,6 +272,7 @@ def drehbuch(cfg, daten, szenen):
             text = claude.json_aus(a)
             if all(isinstance(text.get(s), str) and text[s].strip() for s in szenen):
                 daten["_titel"] = str(text.get("_titel", ""))[:100]
+                daten["_hooktext"] = " ".join(str(text.get("_hooktext", "")).split()[:7])
                 return {s: text[s].strip() for s in szenen}, "Drehbuch von Claude"
         except Exception:
             pass
@@ -336,26 +332,27 @@ def untertitel(text, start, dauer):
 # ---------------------------------------------------------------- Bild
 def _overlay(d, szene, p, daten, scfg):
     if szene == "hook":
-        _panel(d, 140, 430)
-        _mitte(d, 180, "Ein Tag in", f(56))
-        _mitte(d, 250, daten["stadt"], f(96), GELB)
-        _mitte(d, 370, daten.get("datum", ""), f(36, False))
+        text = f"Tag {daten.get('tage_in_betrieb', 1)} · {daten['stadt']}"
+        ft = f(40)
+        w = d.textlength(text, font=ft)
+        d.rounded_rectangle([(B - w) / 2 - 34, 250, (B + w) / 2 + 34, 322], radius=36, fill=(13, 22, 41, 220))
+        d.text(((B - w) / 2, 262), text, font=ft, fill=GELB)
     elif szene == "news":
         _panel(d, 140, 640)
-        _mitte(d, 180, "Kiosk · News", f(50), GELB)
+        _mitte(d, 180, "Kiosk · News", f(52), GELB)
         for j, m in enumerate(daten["news"][:2]):
             if p > j * 0.45:
-                y = 270 + j * 180
-                _mitte(d, y, m["kategorie"], f(34, False), GELB)
-                for i, z in enumerate(_umbrechen(d, m["titel"], f(46), 880)[:2]):
-                    _mitte(d, y + 44 + i * 56, z, f(46))
+                y = 270 + j * 185
+                _mitte(d, y, m["kategorie"], f(38, False), GELB)
+                for i, z in enumerate(_umbrechen(d, m["titel"], f(50), 880)[:2]):
+                    _mitte(d, y + 48 + i * 60, z, f(50))
     elif szene == "researcher":
         _panel(d, 140, 560)
         _mitte(d, 180, "Bibliothek · Researcher", f(50), GELB)
         _mitte(d, 260, f"{int(daten['angebote'] * _ease(p * 1.6))}", f(150))
-        _mitte(d, 440, "Angebote durchsucht", f(40, False))
+        _mitte(d, 430, "Angebote durchsucht", f(44, False))
         if p > 0.5:
-            _mitte(d, 495, f"{daten['erkannt']} Karten erkannt", f(40))
+            _mitte(d, 490, f"{daten['erkannt']} Karten erkannt", f(44))
     elif szene == "kritiker":
         _panel(d, 140, 640)
         _mitte(d, 180, "Gericht · Kritiker", f(50), GELB)
@@ -389,34 +386,41 @@ def _overlay(d, szene, p, daten, scfg):
         _mitte(d, 480, f"Empfehlung: {s['strategie']}", f(42, False))
     elif szene == "update":
         u = daten["update"]
-        _panel(d, 140, 700)
-        _mitte(d, 180, "Rathaus · Tagesupdate", f(50), GELB)
         zeilen = ([("Gekauft", x["was"], _eur(x["betrag"]) if "betrag" in x else "") for x in u["gekauft"][:2]]
                   + [("Verkauft", x["was"], _eur(x["betrag"]) if "betrag" in x else "") for x in u["verkauft"][:2]])
         if not zeilen:
             zeilen = [("Heute", "nichts gekauft, nichts verkauft", "")]
         zeilen.append(("Neue GO-Deals", str(u["neue_go_deals"]), ""))
-        y = 265
-        for i, (a, b, c) in enumerate(zeilen[:4]):
-            if p > 0.1 + i * 0.12:
-                d.text((110, y), a, font=f(32, False), fill=GELB if a in ("Gekauft", "Verkauft") else WEISS)
-                d.text((370, y - 2), (_umbrechen(d, b, f(36), 600) or [""])[0], font=f(36), fill=WEISS)
+        zeilen = zeilen[:4]
+        hoehe = sum(120 if c else 96 for _, _, c in zeilen)
+        _panel(d, 140, 270 + hoehe)
+        _mitte(d, 175, "Rathaus · Tagesupdate", f(52), GELB)
+        y = 262
+        for i, (a, b, c) in enumerate(zeilen):
+            if p > 0.08 + i * 0.1:
+                d.text((110, y), a, font=f(38, False), fill=GELB if a in ("Gekauft", "Verkauft") else (200, 210, 230))
+                d.text((110, y + 44), (_umbrechen(d, b, f(46), 860) or [""])[0], font=f(46), fill=WEISS)
                 if c:
-                    d.text((370, y + 44), c, font=f(32, False), fill=GELB)
-            y += 100 if c else 70
+                    d.text((B - 110 - d.textlength(c, font=f(44)), y), c, font=f(44), fill=GELB)
+            y += 120 if c else 96
     elif szene == "geschichte":
         sp = daten["spotlight"]
         _panel(d, 140, 520)
         _mitte(d, 180, "Hinter den Kulissen", f(50), GELB)
-        _mitte(d, 260, sp["gebaeude"], f(72))
-        for i, z in enumerate(_umbrechen(d, sp["mitarbeiter"], f(38, False), 880)[:2]):
-            _mitte(d, 370 + i * 48, z, f(38, False))
+        _mitte(d, 255, sp["gebaeude"], f(80))
+        for i, z in enumerate(_umbrechen(d, sp["mitarbeiter"], f(44, False), 880)[:2]):
+            _mitte(d, 372 + i * 54, z, f(44, False))
     elif szene == "outro":
-        _panel(d, 140, 520)
-        _mitte(d, 200, "Morgen um 7 Uhr", f(64))
-        _mitte(d, 290, "geht's weiter.", f(64), GELB)
+        _panel(d, 140, 600)
+        _mitte(d, 200, "Morgen geht's weiter", f(64))
+        _mitte(d, 300, "Folg der Stadt", f(72), GELB)
         if scfg.get("handle"):
             _mitte(d, 410, scfg["handle"], f(46, False))
+        # pulsierender Folgen-Knopf
+        puls = 1 + 0.05 * math.sin(p * 18)
+        bw, bh = 360 * puls, 84 * puls
+        d.rounded_rectangle([(B - bw) / 2, 490 - bh / 2, (B + bw) / 2, 490 + bh / 2], radius=42, fill=(227, 53, 13))
+        _mitte(d, 490 - 28, "+ Folgen", f(46))
 
 
 def _untertitel_zeichnen(d, text):
@@ -436,19 +440,21 @@ def erzeugen(cfg, daten, ziel: Path, modell_ordner: Path):
     ffmpeg = shutil.which("ffmpeg")
     if not ffmpeg:
         return None, "", "ffmpeg fehlt – Reel übersprungen (siehe README)"
-    fps = int(scfg.get("fps", 24))
+    fps = int(scfg.get("fps", 30))
     szenen = szenen_liste(daten, scfg)
     texte, quelle = drehbuch(cfg, daten, szenen)
     stimme = Stimme(cfg, modell_ordner)
     tmp = Path(tempfile.mkdtemp(prefix="reel_"))
+    VOR = 0.25   # kurze Luft vor dem ersten Wort jeder Szene
 
     # 1) Stimme pro Szene -> Szenenlängen
     plan, t = [], 0.0
     for s in szenen:
         wav = tmp / f"{s}.wav"
         sprech = stimme.sprechen(texte[s], wav)
-        dauer = max(2.5, sprech + 0.6)
-        plan.append({"szene": s, "start": t, "dauer": dauer, "sprech": sprech, "wav": wav if stimme.an else None})
+        gesagt = stimme.transkript.get(str(wav)) or texte[s]
+        dauer = max(2.4, sprech + VOR + 0.35)
+        plan.append({"szene": s, "start": t, "dauer": dauer, "sprech": sprech, "wav": wav if stimme.an else None, "text": gesagt})
         t += dauer
     gesamt = t
     ziel_s = max(30, min(90, int(scfg.get("ziel_sekunden", 62))))
@@ -460,17 +466,37 @@ def erzeugen(cfg, daten, ziel: Path, modell_ordner: Path):
             e["start"], e["dauer"] = t, e["dauer"] + extra
             t += e["dauer"]
         gesamt = t
-    subs = []
+    worte = []
     for e in plan:
-        subs += untertitel(texte[e["szene"]], e["start"] + 0.15, e["sprech"])
+        worte += rg.woerter(e["text"], e["start"] + VOR, e["sprech"])
+    gruppen = rg.gruppen(worte)
 
-    # 2) Tonspur
-    ton = None
+    # 2) Tonspur: Stimme + Soundeffekte
+    stimme_wav = None
     if stimme.an:
-        ton = tonspur_bauen([(e["wav"], e["start"] + 0.15, e["dauer"]) for e in plan], tmp / "ton.wav")
+        stimme_wav = tonspur_bauen([(e["wav"], e["start"] + VOR, e["dauer"]) for e in plan], tmp / "stimme.wav")
+    ereignisse = []
+    if scfg.get("effekte", True):
+        for nr, e in enumerate(plan):
+            if nr:
+                ereignisse.append((e["start"] - 0.2, "wusch"))
+            if e["szene"] not in ("hook",):
+                ereignisse.append((e["start"] + 0.12, "pop"))
+            if e["szene"] == "deal" or (e["szene"] == "update" and (daten["update"]["gekauft"] or daten["update"]["verkauft"])):
+                ereignisse.append((e["start"] + e["dauer"] * 0.55, "ding"))
+            if e["szene"] == "researcher":
+                ereignisse += [(e["start"] + 0.2 + k * 0.09, "tick") for k in range(10)]
+        if (daten.get("ziel") or {}).get("neu_erreicht"):
+            ereignisse.append((0.3, "ding"))
+    ton = None
+    if stimme_wav or ereignisse:
+        ton = sfx.mischen(stimme_wav, ereignisse, tmp / "ton.wav", gesamt, lautstaerke=float(scfg.get("effekte_lautstaerke", 0.55)))
 
     # 3) Bild + Ton zusammen
     flaechen, kugeln, info = welt3d.modell()
+    finish = rg.Finish(B, H, welt3d.schattierung((120, 170, 95), (0, 1, 0), "boden"))
+    S = float(scfg.get("kantenglaettung", 2.0))   # intern größer rendern, dann verkleinern = glatte Kanten
+    himmel_gross = finish.himmel.resize((int(B * S), int(H * S)), Image.BILINEAR)
     ziel = Path(ziel)
     ziel.parent.mkdir(parents=True, exist_ok=True)
     befehl = [ffmpeg, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{B}x{H}", "-r", str(fps), "-i", "-"]
@@ -481,21 +507,24 @@ def erzeugen(cfg, daten, ziel: Path, modell_ordner: Path):
         befehl += ["-i", str(ton)]
     if ton and musik.exists():
         befehl += ["-stream_loop", "-1", "-i", str(musik), "-filter_complex",
-                   f"[2:a]volume={float(scfg.get('musik_lautstaerke', 0.12))}[m];[1:a][m]amix=inputs=2:duration=first[a]",
+                   f"[2:a]volume={float(scfg.get('musik_lautstaerke', 0.12))}[m];[1:a][m]amix=inputs=2:duration=first:normalize=0[a]",
                    "-map", "0:v", "-map", "[a]"]
     elif ton:
         befehl += ["-map", "0:v", "-map", "1:a"]
-    befehl += ["-c:v", "libx264", "-preset", "veryfast", "-crf", str(scfg.get("crf", 26)), "-pix_fmt", "yuv420p"]
+    befehl += ["-c:v", "libx264", "-preset", "veryfast", "-crf", str(scfg.get("crf", 20)), "-pix_fmt", "yuv420p"]
     if ton:
-        befehl += ["-c:a", "aac", "-b:a", "128k", "-shortest"]
+        befehl += ["-c:a", "aac", "-b:a", "160k", "-shortest"]
     befehl += ["-movflags", "+faststart", str(ziel)]
     proc = subprocess.Popen(befehl, stdin=subprocess.PIPE)
-    S = 1.25  # leichtes Überabtasten gegen Treppenkanten
+    WHIP = float(scfg.get("uebergang_sekunden", 0.45))   # weicher Wisch-Übergang zwischen Szenen
+    GLEIT = 1.0   # innerhalb einer Szene: Kamera gleitet in die nächste Einstellung statt hart zu schneiden
+    schnitt_s = float(scfg.get("schnitt_sekunden", 5.0))
     try:
-        fokus_alt, zoom_alt = welt3d.MITTE, 0.9
         basis = ziel.parent.parent
         clip_je_szene = {c["szene"]: c for c in ((daten.get("_regie") or {}).get("clips") or [])}
-        for e in plan:
+        voriges = None
+        einst_nr = 0
+        for nr, e in enumerate(plan):
             gid, zoom, _ = SZENEN[e["szene"]]
             quelle_clip, clip_s = None, 0.0
             c = clip_je_szene.get(e["szene"])
@@ -510,46 +539,75 @@ def erzeugen(cfg, daten, ziel: Path, modell_ordner: Path):
             if gid == "*":
                 gid = daten["spotlight"]["gid"]
             fokus = info[gid]["mitte"] if gid else welt3d.MITTE
+            shots = rg.schnitte(e["dauer"], einst_nr, schnitt_s) if e["szene"] != "hook" else [(0, e["dauer"], ("anflug", 0, 10, 40, 0.55, 1.0))]
+            einst_nr += len(shots)
             n = int(e["dauer"] * fps)
+            letzte = nr == len(plan) - 1
             for i in range(n):
                 tt = e["start"] + i / fps
                 p = i / max(n - 1, 1)
                 lokal = i / fps
                 if quelle_clip and lokal < clip_s:   # echte Aufnahme statt 3D-Stadt
                     bild = quelle_clip.bild()
-                    if lokal < 0.2 and e is not plan[0]:   # kurzer Weißblitz als Schnitt
-                        bild = Image.blend(bild, Image.new("RGB", (B, H), (255, 255, 255)), 0.5 * (1 - lokal / 0.2))
-                    d = ImageDraw.Draw(bild, "RGBA")
-                    _overlay(d, e["szene"], p, daten, scfg)
-                    _untertitel_zeichnen(d, next((s_ for a, b2, s_ in subs if a <= tt < b2), ""))
-                    proc.stdin.write(bild.tobytes())
-                    continue
-                k = _ease(i / (fps * 1.1))
-                f_akt = tuple(fokus_alt[j] + (fokus[j] - fokus_alt[j]) * k for j in range(3))
-                z_akt = (zoom_alt + (zoom - zoom_alt) * k) * (1 + 0.04 * p)
-                kam = welt3d.Kamera(yaw=30 + tt * 4.5, pitch=34, ziel=f_akt, zoom=z_akt, breite=B, hoehe=H, y_mitte=0.6)
-                bild = Image.new("RGB", (int(B * S), int(H * S)))
-                d0 = ImageDraw.Draw(bild)
-                for y in range(0, int(H * S), 8):  # Himmel
-                    v = y / (H * S)
-                    d0.rectangle([0, y, int(B * S), y + 8], fill=(int(42 + 48 * v), int(117 + 43 * v), int(187 + 33 * v)))
-                welt3d.wolken(ImageDraw.Draw(bild, "RGBA"), B, H, tt, S)
-                lf, lk = welt3d.leben(tt)
-                welt3d.zeichnen(d0, kam, flaechen + lf, kugeln + lk, skal=S, t=tt)
-                bild = bild.resize((B, H), Image.BILINEAR)
+                else:
+                    si = next((j for j, sh in enumerate(shots) if sh[0] <= lokal < sh[1] + 1e-6), len(shots) - 1)
+
+                    def kamera_werte(j, zeit):
+                        a_, b2, (_n, yaw0, yaw_v, pit, z0, z1) = shots[j]
+                        k_ = rg.ease(min(max((zeit - a_) / max(b2 - a_, 0.1), 0), 1))
+                        return 30 + yaw0 + yaw_v * (zeit - a_) + nr * 47, pit, zoom * (z0 + (z1 - z0) * k_)
+
+                    yaw, pitch, z_akt = kamera_werte(si, lokal)
+                    if si and lokal - shots[si][0] < GLEIT:   # sanft von der vorigen Einstellung herübergleiten
+                        y0, p0, z0_ = kamera_werte(si - 1, lokal)
+                        g = rg.ease((lokal - shots[si][0]) / GLEIT)
+                        yaw, pitch, z_akt = y0 + (yaw - y0) * g, p0 + (pitch - p0) * g, z0_ + (z_akt - z0_) * g
+                    # Wisch-Übergang: am Szenenende schnell wegdrehen, am Anfang reindrehen
+                    if not letzte and lokal > e["dauer"] - WHIP:
+                        w_ = (lokal - (e["dauer"] - WHIP)) / WHIP
+                        yaw += 35 * w_ * w_
+                        z_akt *= 1 + 0.12 * w_ * w_
+                    if nr and lokal < WHIP:
+                        w_ = 1 - lokal / WHIP
+                        yaw -= 35 * w_ * w_
+                        z_akt *= 1 + 0.12 * w_ * w_
+                    wackeln = (0.15 * math.sin(tt * 0.9), 0.0, 0.15 * math.sin(tt * 0.7 + 1))   # leichte Handkamera
+                    f_akt = tuple(fokus[j] + wackeln[j] for j in range(3))
+                    kam = welt3d.Kamera(yaw=yaw, pitch=pitch, ziel=f_akt, zoom=z_akt, breite=B, hoehe=H, y_mitte=0.58)
+                    gross = himmel_gross.copy()
+                    lf, lk = welt3d.leben(tt)
+                    welt3d.zeichnen(ImageDraw.Draw(gross), kam, flaechen + lf, kugeln + lk, skal=S, t=tt)
+                    bild = gross.resize((B, H), Image.LANCZOS) if S != 1 else gross
+                    bild = finish.anwenden(bild)
+                    if gid and e["szene"] != "hook":  # hüpfende Markierung über dem Gebäude
+                        d = ImageDraw.Draw(bild, "RGBA")
+                        x, y, _ = kam.projiziere(info[gid]["oben"])
+                        y -= 30 + 18 * abs(math.sin(tt * 4))
+                        if 0 < x < B and 0 < y < H:
+                            d.polygon([(x - 30, y - 46), (x + 30, y - 46), (x, y)], fill=GELB, outline=INK)
+                    if quelle_clip and clip_s <= lokal < clip_s + 0.3:   # weich von der Aufnahme in die Stadt überblenden
+                        bild = Image.blend(quelle_clip.bild(), bild, (lokal - clip_s) / 0.3)
+                    # Bewegungsunschärfe im Wisch
+                    im_wisch = (not letzte and lokal > e["dauer"] - WHIP) or (nr and lokal < WHIP)
+                    if im_wisch and voriges is not None:
+                        bild = Image.blend(bild, voriges, 0.3)
+                # Einblendungen als eigene Ebene: fliegen rein, blenden am Ende aus
+                ebene = Image.new("RGBA", (B, H))
+                _overlay(ImageDraw.Draw(ebene, "RGBA"), e["szene"], p, daten, scfg)
+                rg.ebene_einblenden(bild, ebene, lokal, e["dauer"] if not letzte else None)
+                hook_dauer = min(2.6, e["dauer"] * 0.6)
+                if e["szene"] == "hook" and lokal < hook_dauer:
+                    rg.hook_text(bild, daten.get("_hooktext") or f"Tag {daten.get('tage_in_betrieb', 1)} in {daten['stadt']}", lokal)
+                else:
+                    rg.untertitel(bild, tt, gruppen)
                 d = ImageDraw.Draw(bild, "RGBA")
-                if gid:  # hüpfende Markierung über dem Gebäude
-                    x, y, _ = kam.projiziere(info[gid]["oben"])
-                    y -= 30 + 18 * abs(math.sin(tt * 4))
-                    d.polygon([(x - 34, y - 50), (x + 34, y - 50), (x, y)], fill=GELB, outline=INK)
-                _overlay(d, e["szene"], p, daten, scfg)
-                _untertitel_zeichnen(d, next((s for a, b2, s in subs if a <= tt < b2), ""))
-                if quelle_clip and clip_s <= lokal < clip_s + 0.3:   # weich von der Aufnahme in die Stadt überblenden
-                    bild = Image.blend(quelle_clip.bild(), bild, (lokal - clip_s) / 0.3)
+                rg.fortschritt(d, tt / gesamt)
+                if stimme.ki:
+                    rg.ki_hinweis(d)
+                voriges = bild
                 proc.stdin.write(bild.tobytes())
             if quelle_clip:
                 quelle_clip.schliessen()
-            fokus_alt, zoom_alt = fokus, zoom
     except Exception:
         proc.kill()
         proc.wait()
@@ -560,10 +618,13 @@ def erzeugen(cfg, daten, ziel: Path, modell_ordner: Path):
     shutil.rmtree(tmp, ignore_errors=True)
     if proc.returncode != 0 or not ziel.exists():
         return None, "", "Fehler beim Rendern"
-    (ziel.parent / "reel_drehbuch.txt").write_text("\n\n".join(f"[{s}] {texte[s]}" for s in szenen), encoding="utf-8")
+    (ziel.parent / "reel_drehbuch.txt").write_text("\n\n".join(f"[{e['szene']}] {e['text']}" for e in plan), encoding="utf-8")
     if daten.get("_data"):
         verlauf_merken(daten["_data"], daten, texte)
-    return ziel, _bildunterschrift(cfg, daten, texte), (
+    text = _bildunterschrift(cfg, daten, texte)
+    if stimme.ki:
+        text += "\n\nStimme: KI-generiert."
+    return ziel, text, (
         f"Reel fertig: {gesamt:.0f} s, {ziel.stat().st_size / 1e6:.1f} MB · Stimme: {stimme.status} · {quelle}")
 
 
