@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenten-Stadt</title>
+<meta name="claude:search" content="Interaktive Stadtansicht einer kleinen KI-Agenten-Stadt, die mit Sammelkarten handelt. Jedes Gebäude ist ein Agent – Researcher, Kritiker, Bank, Rathaus und Observatorium – und zeigt beim Antippen seinen Tagesbericht. Darunter stehen die gefundenen Deals mit Urteil, Kassenstand und Verlauf. Wirkt wie ein bunter Stadtplan im Spielstil, ähnlich einem Aufbauspiel-Dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#2a75bb,#0d2444);--sky2:light-dark(#5aa0dc,#16345e);--bg:light-dark(#fbf8f1,#0b1526);--card:light-dark(#ffffff,#13213a);--ink:light-dark(#14213d,#eef2fa);--mute:light-dark(#5b6577,#9aa8c0);--line:light-dark(#e6e0d2,#223452);--yel:#ffcb05;--red:#e3350d;--go:light-dark(#1f8a4c,#3ccf7a);--warn:light-dark(#b27b00,#ffcb05);--no:light-dark(#c0392b,#ff6b5a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,system-ui,sans-serif;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(var(--sky),var(--sky2));color:#fff;padding-top:22px}
+.hero h1{font-size:clamp(32px,6vw,52px)}
+.hero p{margin:6px 0 0;opacity:.9;font-size:15px}
+.town3d{position:relative;margin-top:8px}
+#town{display:block;width:100%;height:clamp(340px,70vw,560px);touch-action:none;cursor:grab}
+#town:active{cursor:grabbing}
+.hint{text-align:center;font-size:13px;opacity:.85;margin:2px 18px 0}
+.haeuser{display:flex;gap:8px;overflow-x:auto;padding:10px 18px 14px;scroll-snap-type:x proximity}
+.haeuser button{flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:0;background:rgba(255,255,255,.16);color:#fff;font-weight:600;scroll-snap-align:start}
+.haeuser button[aria-pressed=true]{background:var(--yel);color:#14213d}
+.haeuser button.frage::after{content:" !";color:var(--red);font-weight:800}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <h1 id="title">Agenten-Stadt</h1>
+    <p id="stand">Stadtansicht wird geladen …</p>
+  </div>
+  <div class="town3d"><canvas id="town" role="img" aria-label="Die Stadt in 3D: ziehen zum Drehen, antippen öffnet den Bericht"></canvas></div>
+  <p class="hint">Ziehen zum Drehen · zwei Finger zum Zoomen · Gebäude antippen · rotes ! = wartet auf dich</p>
+  <nav class="haeuser" id="haeuser" aria-label="Gebäude der Stadt"></nav>
+</header>
+
+<style>
+.clips{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin:6px 0;white-space:normal}
+.clips figure{margin:0}.clips img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:var(--line)}
+.clips figcaption{font-size:12px;line-height:1.3;word-break:break-all}
+.proj{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:6px 0;white-space:pre-wrap}
+.proj summary{cursor:pointer;white-space:normal}
+.ziel{background:var(--card);border-bottom:1px solid var(--line);padding:14px 20px}
+.ziel .kopf{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;font-size:14px;color:var(--mute)}
+.ziel .kopf b{font-family:Rubik,system-ui,sans-serif;font-size:18px;color:var(--ink)}
+.ziel .bahn{height:14px;border-radius:7px;background:var(--line);overflow:hidden;display:flex;margin:8px 0 6px}
+.ziel .bahn span{height:100%}
+.ziel .leg{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+.ziel .leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.ziel .feier{background:var(--yel);color:#14213d;border-radius:10px;padding:8px 12px;margin-bottom:10px;font-weight:600}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0;border-bottom:1px solid var(--line);background:var(--card)}
+.fig{padding:12px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fig b{display:block;font:700 clamp(26px,4vw,36px)/1.1 Rubik,sans-serif}
+.fig span{color:var(--mute);font-size:14px}
+.fig.hot b{color:var(--red)}
+</style>
+<section class="ziel" id="ziel" hidden></section>
+<section class="figs wrap" id="figs" style="max-width:none;padding:0"></section>
+
+<style>
+.arbeit{background:light-dark(#fff6d6,#1d2a44);border-bottom:1px solid var(--line)}
+.arbeit .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-block:12px}
+.arbeit b{font-family:Rubik,sans-serif}
+.btn{min-height:44px;padding:0 16px;border-radius:10px;border:0;background:var(--ink);color:var(--bg);font-weight:700}
+.btn.gelb{background:var(--yel);color:#14213d}.btn.hell{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.btn.gruen{background:var(--go);color:#fff}.btn.rot{background:var(--no);color:#fff}
+.btn:disabled{opacity:.5}
+.werk{margin-top:16px;background:var(--card);border:2px solid var(--yel);border-radius:14px;padding:16px 18px}
+.werk h3{font-size:20px;margin-bottom:10px}
+.werk .zeile{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.werk .zeile:last-child{border-bottom:0}
+.werk .was{flex:1 1 180px}
+.werk input,.werk textarea,.werk select,.dlg input{font:inherit;font-size:16px;min-height:44px;padding:8px 10px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.werk input.preis{width:110px}
+.werk textarea{width:100%;min-height:80px}
+.werk .ok{color:var(--go);font-weight:700}
+.werk .fehler{color:var(--no);font-weight:700}
+.wahl{display:inline-flex;border-radius:10px;overflow:hidden;border:2px solid var(--line)}
+.wahl button{min-height:40px;padding:0 14px;border:0;background:var(--bg);color:var(--ink);font-weight:700}
+.wahl button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.dlg{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;padding:16px;z-index:9}
+.dlg.auf{display:flex}
+.dlg>div{background:var(--card);color:var(--ink);border-radius:16px;padding:20px;max-width:520px;width:100%}
+.dlg input{width:100%;margin:8px 0}
+.dlg ol{padding-left:20px;font-size:15px}
+</style>
+<section class="arbeit" id="arbeit"><div class="wrap" id="arbeit-leiste"></div></section>
+<div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dlg-h"><div>
+  <h2 id="dlg-h" style="font-size:24px">Arbeitsbereich verbinden</h2>
+  <p>Damit du hier antworten kannst, braucht die Stadt einen GitHub-Schlüssel. Er wird <b>nur in diesem Browser</b> gespeichert – nicht in der Stadt, nicht bei GitHub Pages.</p>
+  <ol><li>GitHub → Settings → Developer settings → <b>Fine-grained tokens</b> → Generate new token</li>
+  <li>Repository access: <b>Only select repositories</b> → dein Stadt-Projekt</li>
+  <li>Permissions: <b>Issues</b>, <b>Contents</b> und <b>Actions</b> je auf „Read and write“</li>
+  <li>Token kopieren und hier einfügen</li></ol>
+  <label for="dlg-repo">Projekt (Besitzer/Name)</label><input id="dlg-repo" autocomplete="off" placeholder="z. B. max/agenten-stadt">
+  <label for="dlg-token">GitHub-Schlüssel</label><input id="dlg-token" type="password" autocomplete="off" placeholder="github_pat_…">
+  <p id="dlg-meldung" role="status"></p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn gelb" id="dlg-ok">Verbinden</button><button class="btn hell" id="dlg-abbr">Abbrechen</button></div>
+</div></div>
+
+<style>
+.panel{padding-block:26px 8px}
+.panel h2{font-size:clamp(24px,3.4vw,32px)}
+.role{color:var(--mute);margin:6px 0 14px}
+.rep{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;white-space:pre-wrap;font-size:15px}
+.rep table{width:100%;border-collapse:collapse;white-space:normal}
+.rep td,.rep th{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+.rep th{color:var(--mute);font-weight:600}
+.reel{width:min(100%,320px);aspect-ratio:9/16;border-radius:14px;background:#000;display:block}
+.copy{min-height:32px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:13px;margin-left:6px}
+</style>
+<section class="panel wrap" id="panel" aria-live="polite"></section>
+
+<style>
+.deals{padding-block:22px}
+.deals h2{font-size:clamp(24px,3.4vw,32px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-weight:600}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.deal{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.deal h3{font-size:19px}
+.deal .t{color:var(--mute);font-size:14px}
+.v{display:inline-block;font:700 13px Inter,sans-serif;padding:3px 10px;border-radius:999px;color:#fff;align-self:flex-start}
+.v.GO{background:var(--go)}.v.PRÜFEN{background:var(--warn);color:#14213d}.v.NOGO{background:var(--no)}
+.bars{display:grid;gap:4px;font-size:13px}
+.bar{display:grid;grid-template-columns:92px 1fr 64px;align-items:center;gap:8px}
+.bar i{display:block;height:10px;border-radius:5px;background:var(--line)}
+.bar i.me{background:var(--red)}
+.bar em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.gain{font:700 22px Rubik,sans-serif}
+.gain small{font:400 13px Inter,sans-serif;color:var(--mute)}
+.why{font-size:14px;font-style:italic}
+.pics{display:flex;gap:6px;overflow-x:auto}.pics img{height:120px;border-radius:8px;display:block}
+.price,.sell{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:15px}
+.sell{background:light-dark(#fff6d6,#2a2410);border-radius:10px;padding:8px 10px;flex-wrap:wrap}.sell b{font:700 20px Rubik,sans-serif}.sell small{color:var(--mute)}
+.sold{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px;font-size:13px}.sold b{grid-column:1/-1;font-size:14px}
+.sold span{display:flex;justify-content:space-between;color:var(--mute)}.sold em{font-style:normal;color:var(--ink);font-variant-numeric:tabular-nums}
+.warn{font-size:14px;color:var(--no)}
+.check{font-size:14px}.check summary{cursor:pointer;font-weight:600;min-height:32px}
+.links{display:flex;gap:12px;flex-wrap:wrap;font-size:14px}
+.go-btn{margin-top:auto;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;background:var(--yel);color:#14213d;font-weight:700;text-decoration:none}
+.empty{color:var(--mute);padding:20px;border:2px dashed var(--line);border-radius:14px;text-align:center}
+</style>
+<section class="deals wrap">
+  <h2 id="deals-h">Deals von heute</h2>
+  <div class="chips" id="chips" role="group" aria-label="Nach Urteil filtern"></div>
+  <div class="list" id="list"></div>
+</section>
+
+<style>
+.hist{padding-block:10px 40px}
+.hist h2{font-size:clamp(22px,3vw,28px);margin-bottom:12px}
+.cols{display:flex;align-items:flex-end;gap:6px;height:150px;border-bottom:2px solid var(--line);overflow-x:auto}
+.col{flex:1 0 18px;display:flex;flex-direction:column;justify-content:flex-end;height:100%;gap:2px}
+.col i{display:block;border-radius:4px 4px 0 0;background:var(--sky2)}
+.col i.g{background:var(--go);border-radius:0}
+.axis{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;margin-top:6px}
+.key{font-size:14px;color:var(--mute);margin-top:8px}
+.key b{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:4px}
+footer{background:var(--sky);color:#fff;padding:18px 0;font-size:14px}
+</style>
+<section class="hist wrap">
+  <h2>Die letzten Tage</h2>
+  <div class="cols" id="cols"></div>
+  <div class="axis"><span id="ax0"></span><span id="ax1"></span></div>
+  <p class="key"><b style="background:var(--go)"></b>GO-Deals &nbsp; <b style="background:var(--sky2)"></b>alle Deals</p>
+</section>
+<footer><div class="wrap">Die Stadt kauft nie selbst. Du gibst das Go, indem du einen Deal öffnest und kaufst – danach ins Kassenbuch eintragen.</div></footer>
+
+<script>
+{
+const D = /*__STADT_DATEN__*/null;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur = n => (Number(n) || 0).toLocaleString('de-DE', {style:'currency', currency:'EUR'});
+
+if (!D) {
+  $('stand').textContent = 'Noch keine Daten – die Stadt startet beim nächsten Lauf.';
+} else {
+  const deals = D.deals || [];
+  const nGo = deals.filter(d => d.urteil === 'GO').length;
+  const gut = deals.filter(d => d.urteil === 'GO' || d.urteil === 'PRÜFEN');
+  const gewinn = gut.reduce((s, d) => s + (d.gewinn_sicher ?? d.gewinn_erwartet), 0);
+  const F = D.finanzen;
+  const W = D.werkstatt || {};
+  const BH = D.bauhof || {};
+  const S = D.sealed || {};
+  const V = D.verkauf || {};
+  const ST = D.studio || {};
+  const N = D.news || {};
+  const fehler = (D.bericht || []).filter(b => b.fehler).length;
+
+  $('title').textContent = D.stadt;
+  $('stand').textContent = 'Stand: ' + D.stand + ' · tippe auf ein Gebäude';
+
+  // ---------- Gebäude = Agenten ----------
+  const B = [
+    {id:'researcher', name:'Bibliothek', who:'Researcher', x:6, w:100, h:150, c:'#3d7dd8', roof:'flat', icon:'🔍',
+      aktiv: true, role:'Durchsucht jeden Morgen eBay nach den Karten auf deiner Merkliste und vergleicht Preise.'},
+    {id:'kritiker', name:'Gericht', who:'Kritiker', x:116, w:92, h:175, c:'#7a5bc9', roof:'temple',
+      aktiv: deals.length > 0, role:'Prüft jeden Deal auf Fälschungen, falsche Sprache, schwache Verkäufer und zu gute Preise.'},
+    {id:'rathaus', name:'Rathaus', who:'Bürgermeister', x:220, w:132, h:205, c:'#e3350d', roof:'tower',
+      aktiv: true, role:'Bündelt alles zum Tagesbriefing und schickt es dir per Discord. Du gibst Go oder NoGo.'},
+    {id:'bank', name:'Bank', who:'Finanzen', x:364, w:92, h:160, c:'#1f8a4c', roof:'temple',
+      aktiv: true, frage: !!((F.rueckfragen || {}).offen || []).length, role:'Der Finanzchef: kennt dein Startkapital, bucht automatisch, was die Stadt kostet, und fragt bei gemeldeten Deals nach, ob du gekauft hast.'},
+    {id:'markthalle', name:'Markthalle', who:'Sealed', x:468, w:96, h:120, c:'#2a9d8f', roof:'market',
+      aktiv: !!(S.angebote || []).length, frage: (S.angebote || []).some(o => o.urteil === 'GO'),
+      role:'Der Sealed-Scout sucht Displays, Top-Trainer-Boxen und Kollektionen zur UVP, Amazon-Einladungen und Vorbestellungen. Der Sealed-Kritiker prüft: flippen, halten oder liegen lassen – und warnt vor Fake-Shops.'},
+    {id:'laden', name:'Laden', who:'Verkäufer', x:576, w:92, h:110, c:'#c2185b', roof:'shop',
+      aktiv: !!(V.artikel || []).length, frage: !!(V.neu || []).length || !!(V.erinnerungen || []).length,
+      role:'Der Verkäufer: Sobald ein Kauf gebucht ist, bereitet er das Angebot vor – beste Plattform, Preis, Untergrenze, Titel, Beschreibung und Versand. Einstellen tust du selbst.'},
+    {id:'studio', name:'Studio', who:'Studio', x:680, w:88, h:150, c:'#14213d', roof:'antenne',
+      aktiv: !!ST.datei, frage: !!ST.datei,
+      role:'Der Regisseur plant jedes Video: deine Formate und Reel-Reihen, deine Anweisungen und eigene Format-Ideen. Der Autor schreibt das Drehbuch, die Stimme spricht, die Kamera fliegt durch die 3D-Stadt. Deine Ideen und Projekte bleiben dabei geheim.'},
+    {id:'news', name:'Kiosk', who:'News', x:0, w:0, h:0, c:'#0f8b8d', roof:'kiosk',
+      aktiv: !!(N.meldungen || []).length, frage: (N.meldungen || []).some(m => m.wichtig) || ((N.chancen_info || {}).chancen || []).some(c => c.urteil === 'GO'),
+      role:'Der News-Agent: sucht jeden Morgen nach neuen Sets, Reprints, Promos, Terminen und Marktbewegungen und bündelt sie kurz. Der Chancen-Scout leitet daraus Käufe, Investments, Verkäufe und Ideen ab, ein eigener Kritiker hinterfragt jede Chance.'},
+    {id:'bauhof', name:'Bauhof', who:'Bauleiter', x:0, w:0, h:0, c:'#e0a100', roof:'kran',
+      aktiv: (BH.projekte || []).some(p => p.status !== 'fertig'), frage: (BH.projekte || []).some(p => p.aufgaben.some(a => a.status === 'wartet')),
+      role:'Setzt Projekte um, wenn du in der Ideenwerkstatt „Umsetzen“ drückst: Der Projektleiter macht einen Bauplan, die Macher bauen Internetseiten, Texte, Grafiken, Tabellen und Anschreiben, der Kritiker nimmt ab, dann entscheidest du. Live geht eine Seite nur mit deinem Go.'},
+    {id:'analyst', name:'Observatorium', who:'Analyst', x:780, w:84, h:140, c:'#2b3f66', roof:'dome',
+      aktiv: !!D.lernrunde, role:'Schaut einmal pro Woche zurück und schlägt neue Regeln vor. Du entscheidest, was übernommen wird.'},
+    {id:'werkstatt', name:'Ideenwerkstatt', who:'Ideen', x:876, w:96, h:130, c:'#f08a24', roof:'bulb',
+      aktiv: !!(W.tage || []).length, frage: !!W.offen || !!W.bericht_url,
+      role:'Denkt jeden Tag an deinen Projekten weiter: Ideengeber schlägt vor, Kritiker hinterfragt, Redakteur schreibt den Steckbrief. Eigene Ideen wirfst du in den Briefkasten: Die Werkstatt recherchiert alles, bewertet die Umsetzbarkeit und verfolgt sie weiter. Alle paar Tage kommt ein Bericht mit Ja/Nein-Fragen.'}
+  ];
+  // ---------- Gemeinsames Ziel ----------
+  const Z = F.ziel;
+  if (Z) {
+    const st = Z.stand, farben = {flipping:'#e3350d', kanal:'#2a75bb', ideen:'#f08a24', sonstiges:'#8e7cc3'};
+    const namen = {flipping:'Flipping', kanal:'Kanal', ideen:'Ideen', sonstiges:'Sonstiges'};
+    const plus = Object.keys(farben).filter(k => st[k] > 0);
+    const netto = Math.max(0, st.gesamt), brutto = plus.reduce((a, k) => a + st[k], 0) || 1;
+    const teile = plus.map(k => `<span title="${namen[k]}" style="width:${Math.min(100, netto / Z.ziel * 100) * st[k] / brutto}%;background:${farben[k]}"></span>`).join('');
+    const n = Z.neu_erreicht;
+    const mon = m => { const M = ['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember']; return M[+m.slice(5, 7) - 1] + ' ' + m.slice(0, 4); };
+    $('ziel').hidden = false;
+    $('ziel').innerHTML = (n ? `<div class="feier">🏆 Ziel erreicht! ${esc(mon(n.monat))}: ${eur(n.ergebnis)} Gewinn – Ziel ${eur(n.ziel)} geschafft. Neues Ziel: ${eur(n.neues_ziel)} pro Monat.</div>` : '') +
+      `<div class="kopf"><span>🎯 <b>Ziel: ${eur(Z.ziel)} pro Monat</b> · Stufe ${esc(Z.stufe)}</span>` +
+      `<span><b>${eur(st.gesamt)}</b> (${esc(Z.prozent)} %) ` + (Z.erreicht_diesen_monat ? '✅ geschafft!' : `· fehlen ${eur(Z.fehlt)} in ${esc(Z.rest_tage)} Tagen`) + `</span></div>` +
+      `<div class="bahn">${teile}</div>` +
+      `<div class="leg">${Object.keys(farben).filter(k => k !== 'sonstiges' || st[k]).map(k => `<span><i style="background:${farben[k]}"></i>${namen[k]} ${eur(st[k])}</span>`).join('')}` +
+      `<span>Stadtkosten −${eur(st.stadtkosten)}</span>` + (Z.prognose ? `<span>🔮 ${esc(Z.prognose.monat)}: ~${esc(Z.prognose.prozent)} %</span>` : '') + `</div>`;
+  }
+  // ---------- Kennzahlen ----------
+  $('figs').innerHTML = [
+    [eur(F.kasse), 'Kasse · Ausgaben Stadt diesen Monat ' + eur(F.stadtkosten_monat)],
+    [deals.length, 'neue Deals heute'],
+    [nGo, 'davon GO', nGo > 0],
+    [eur(gewinn), 'sicherer Gewinn (GO + PRÜFEN)']
+  ].map(([v, l, hot]) => `<div class="fig${hot ? ' hot' : ''}"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
+
+  // ---------- Berichte je Gebäude ----------
+  const tabelle = (kopf, zeilen) => `<table><thead><tr>${kopf.map(k => `<th>${esc(k)}</th>`).join('')}</tr></thead><tbody>${zeilen.map(z => `<tr>${z.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+  const bericht = {
+    researcher: () => tabelle(['Karte', 'eBay-Angebote', 'eBay-Vergleich', 'Cardmarket-Trend'],
+      (D.bericht || []).map(b => [b.karte, b.fehler ? 'Fehler' : `${b.gefunden ?? '–'} (${b.vergleichbar ?? '–'} passend)`, b.fehler ? b.fehler : (b.vergleichspreis ? eur(b.vergleichspreis) : (b.hinweis || '–')), b.cardmarket ? eur(b.cardmarket.trend) : '–'])) +
+      `\n<b>Gezählt wird der niedrigere Preis</b> aus eBay-Vergleich und Cardmarket-Trend – doppelte Absicherung.\n\n<b>Auch selbst schauen</b> (diese Seiten erlauben kein automatisches Auslesen):\n` +
+      (D.bericht || []).filter(b => b.links).map(b => `${esc(b.karte)}: ` + Object.entries(b.links).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(' · ')).join('\n'),
+    kritiker: () => `<b>${esc(D.kritiker)}</b>\n\n${deals.length} Deals geprüft: ${nGo}× GO, ${deals.filter(d => d.urteil === 'PRÜFEN').length}× PRÜFEN, ${deals.filter(d => d.urteil === 'NOGO').length}× NOGO.\n\n<b>Regeln, nach denen er urteilt:</b>\n${esc(D.regeln)}`,
+    rathaus: () => esc(D.briefing).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'),
+    bank: () => {
+      const rf = F.rueckfragen || {};
+      let h = `<b>Startkapital:</b> ${eur(F.startbudget)}\n<b>Kasse jetzt:</b> ${eur(F.kasse)}\n\n` +
+        `<b>Handel:</b> eingekauft ${eur(F.eingekauft)} · verkauft ${eur(F.verkauft)} · Nebenkosten ${eur(F.kosten)} · Saldo ${eur(F.gewinn)} (Lagerwert nicht eingerechnet, ${F.karten_im_lager} Karten im Lager)\n` +
+        `<b>Ausgaben der Stadt:</b> heute ${eur(F.stadtkosten_heute)} · diesen Monat ${eur(F.stadtkosten_monat)} · insgesamt ${eur(F.stadtkosten_gesamt)}\n`;
+      const posten = Object.entries(F.stadtkosten_posten || {});
+      if (posten.length) h += posten.map(([k, v]) => `   ${esc(k)}: ${eur(v)}`).join('\n') + '\n';
+      if ((rf.eingetragen || []).length) h += `\n<b>Heute aus deiner Antwort eingetragen:</b>\n` + rf.eingetragen.map(b => `✍️ ${esc(b.typ)} ${esc(b.karte || '')} – ${eur(b.betrag_eur)}`).join('\n') + '\n';
+      if ((rf.unklar || []).length) h += `\n❓ Nicht verstanden: <i>${esc(rf.unklar.join(' | '))}</i>\n`;
+      h += `\n<b>Rückfragen: Hast du gekauft?</b>\n`;
+      h += (rf.offen || []).length ? tabelle(['Nr.', 'Karte', 'Preis', 'gemeldet'], rf.offen.map(f => [f.nr, f.karte, eur(f.preis), f.datum.split('-').reverse().slice(0, 2).join('.') + '.'])) +
+        `\nAntworte z. B. „K2 ja“, „K3 ja 17,50“ oder „K4 nein“ – ` + (/^https:/.test(rf.link || '') ? `<a href="${esc(rf.link)}" target="_blank" rel="noopener">hier antworten</a>` : `in ${esc(rf.link || 'data/kasse_antwort.md')}`) + '.\n'
+        : 'Keine offenen Rückfragen. Verkäufe und Ausgaben kannst du trotzdem jederzeit melden.\n';
+      if (Z) {
+        h += `\n<b>🎯 Gemeinsames Ziel: ${eur(Z.ziel)} Gewinn pro Monat</b> (Stufe ${esc(Z.stufe)}, nach allen Kosten)\n` +
+          tabelle(['Monat', 'Ergebnis', 'vom Ziel'], (Z.verlauf || []).slice(-6).reverse().map(v => [v.monat, eur(v.ergebnis), Math.round(v.ergebnis / Z.ziel * 100) + ' %'])) +
+          `\nDiesen Monat ${Z.erreicht_diesen_monat ? 'geschafft ✅' : `noch nötig: ${eur(Z.fehlt)}, also ca. ${eur(Z.pro_tag_noetig)} pro Tag`}` +
+          (Z.bester_monat ? ` · bester Monat bisher: ${esc(Z.bester_monat.monat)} mit ${eur(Z.bester_monat.ergebnis)}` : '') + '\n' +
+          ((Z.geschafft || []).length ? `🏆 Geschafft: ` + Z.geschafft.map(g => `${eur(g.ziel)} (${esc(g.monat)})`).join(' · ') + '\n' : '') +
+          `<i>Einnahmen aus Kanal oder Ideen meldest du so: „Einnahme TikTok 12,40“ oder „Einnahme Print 30“.</i>\n`;
+      }
+      const P = F.prognose;
+      if (P) {
+        h += `\n<b>Prognose ${esc(P.monat)}</b> (wenn wir so weitermachen):\n` + tabelle(['Fall', 'Handel', 'Stadtkosten', 'Ergebnis', 'Kasse am Ende'],
+          Object.entries(P.szenarien).map(([n, v]) => [n, eur(v.gewinn_handel), eur(v.stadtkosten), eur(v.ergebnis), eur(v.kasse_ende)])) +
+          `\nGrundlage: ${P.tage_daten} Tage · ${esc(P.gute_deals_pro_tag)} gute Deals/Tag · ~${esc(P.erwartete_kaeufe)} Käufe · Ø ${eur(P.gewinn_pro_deal)} Gewinn/Deal · Kapitalbedarf ~${eur(P.kapitalbedarf)}\n` +
+          (P.warnungen || []).map(w => `⚠️ ${esc(w)}`).join('\n') + ((P.warnungen || []).length ? '\n' : '') +
+          (P.annahmen || []).map(a => `<i>Annahme: ${esc(a)}</i>`).join('\n') + '\n';
+      }
+      h += '\n<b>Letzte Buchungen:</b>\n' + ((F.letzte_buchungen || []).length ? tabelle(['Datum', 'Typ', 'Karte', 'Betrag'], F.letzte_buchungen.map(b => [b.datum, b.typ, b.karte, eur(b.betrag_eur)])) : 'Noch keine Buchungen.');
+      return h;
+    },
+    analyst: () => D.lernrunde ? esc(D.lernrunde) : 'Die erste Lernrunde findet am nächsten Sonntag statt.',
+    markthalle: () => {
+      const art = {einladung:'Amazon-Einladung', vorbestellung:'Vorbestellung', uvp:'zur UVP', angebot:'Angebot'};
+      const st = {flippen:'💸 flippen', halten:'🏦 halten', 'liegen lassen':'✋ liegen lassen'};
+      let h = `<b>Heute:</b> ${esc(S.status || '–')}\n\n`;
+      h += (S.angebote || []).length ? S.angebote.map(o => `<span class="v ${esc(o.urteil)}">${esc(o.urteil)} · Risiko ${esc(o.risiko)}/5</span> <b>${esc(o.karte)}</b> (${esc(o.sprache)})\n` +
+        `${esc(art[o.art] || o.art)} bei ${esc(o.haendler)} für <b>${eur(o.gesamt)}</b>` + (o.uvp ? ` · UVP ${eur(o.uvp)}` : '') + (o.marktpreis ? ` · Markt ca. ${eur(o.marktpreis)}` : '') +
+        `\nEmpfehlung: <b>${esc(st[o.strategie] || o.strategie)}</b>` + (o.gewinn_erwartet ? ` · Flip-Gewinn ca. ${eur(o.gewinn_erwartet)}` : '') +
+        `\n<i>${esc(o.begruendung)}</i>\n<a href="${esc(o.url)}" target="_blank" rel="noopener">Zum Angebot (${esc(o.domain)})</a>\n`).join('\n') : 'Heute keine neuen Sealed-Angebote.\n';
+      if ((S.termine || []).length) h += `\n<b>Kommende Termine:</b>\n` + S.termine.map(t => `• ${esc(t.datum)}: ${esc(t.was)}`).join('\n') + '\n';
+      const best = F.sealed_bestand || [];
+      h += `\n<b>Dein Sealed-Bestand:</b> ` + (best.length ? `${best.length} Produkte, Einkauf ${eur(F.sealed_einkauf)}\n` + best.map(x => `• ${esc(x.produkt)} – ${eur(x.preis)} (${esc(x.datum)})`).join('\n') : 'noch leer');
+      return h;
+    },
+    laden: () => {
+      const art = V.artikel || [];
+      let h = `<b>Offene Angebote:</b> ${V.offen || 0} · <b>Sealed im Portfolio (halten):</b> ${V.halten || 0}\n`;
+      if ((V.verkauft || []).length) h += `🎉 Verkauft: ${esc(V.verkauft.join(', '))}\n`;
+      (V.erinnerungen || []).forEach(r => h += `⏰ ${esc(r.karte)}: neuer Preis auf ${esc(r.plattform)} ${eur(r.neu)} statt ${eur(r.alt)} (nicht unter ${eur(r.nicht_unter)})\n`);
+      if (!art.length) return h + '\nNoch nichts gekauft. Sobald du dem Finanzchef einen Kauf meldest, liegt hier am nächsten Morgen das fertige Angebot.';
+      return h + art.map(a => {
+        if (a.status === 'halten') return `\n<b>${esc(a.id)} · ${esc(a.karte)}</b> – gekauft für ${eur(a.einkauf)}\n🏦 Strategie: halten. Kein Angebot, liegt im Sealed-Portfolio.\n`;
+        const e = a.empfehlung || {}, t = a.texte || {};
+        const kopier = (id, txt) => `<button class="copy" data-copy="${esc(id)}">Kopieren</button><span hidden id="${esc(id)}">${esc(txt)}</span>`;
+        return `\n<b>${esc(a.id)} · ${esc(a.karte)}</b> – gekauft für ${eur(a.einkauf)} am ${esc(a.kaufdatum)}\n` +
+          `➡️ <b>${esc(e.plattform)} für ${eur(e.preis)}</b> · nicht unter ${eur(e.nicht_unter)} · Gewinn ca. ${eur(e.gewinn)}\n` +
+          tabelle(['Plattform', 'Preis', 'nicht unter', 'Gewinn'], (a.plattformen || []).map(p => [p.plattform, eur(p.preis), eur(p.nicht_unter), eur(p.gewinn)])) +
+          (a.plattformen || []).filter(p => p.rechnung).map(p => `<small>${esc(p.plattform)}: ${esc(p.rechnung)}</small>`).join('\n') + '\n' +
+          (a.preis_hinweis ? `\n⚠️ ${esc(a.preis_hinweis)}` : '') +
+          `\n<b>Titel:</b> ${esc(t.ebay_titel)} ${kopier(a.id + '-t', t.ebay_titel)}\n<b>Beschreibung:</b> ${kopier(a.id + '-b', t.ebay_beschreibung)}\n${esc(t.ebay_beschreibung)}\n` +
+          `<b>Cardmarket-Kommentar:</b> ${esc(t.cardmarket_kommentar)}\n<b>Versand:</b> ${esc(t.versand)}\n` +
+          Object.entries(a.links || {}).slice(0, 2).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(' · ') + '\n';
+      }).join('');
+    },
+    news: () => {
+      const sym = {'Neues Set': '🆕', 'Reprint': '♻️', 'Promo': '🎁', 'Termin': '📅', 'Markt': '📈'};
+      const m = N.meldungen || [];
+      const CI = N.chancen_info || {}, art = {kaufen:'🛒 kaufen', halten:'🏦 halten', verkaufen:'🏷️ verkaufen', beobachten:'👀 beobachten', idee:'💡 Idee'};
+      const karte = c => `<span class="v ${esc(c.urteil)}">${esc(c.urteil)} · Risiko ${esc(c.risiko)}/5</span> <b>${esc(c.titel)}</b> · ${esc(art[c.art] || c.art)}\n` +
+        `${esc(c.was)}\n<i>Warum: ${esc(c.warum)}</i>\n⚖️ Kritiker: ${esc(c.gegenargument)}` + (c.muss_stimmen ? `\n✔️ Muss stimmen: ${esc(c.muss_stimmen)}` : '') +
+        (c.naechster_schritt ? `\n👉 ${esc(c.naechster_schritt)}` : '') + (c.zeitfenster ? `\n⏳ ${esc(c.zeitfenster)}` : '') + (c.kapital_eur ? ` · Kapital ca. ${eur(c.kapital_eur)}` : '') +
+        (c.lernpunkt ? `\n🎓 ${esc(c.lernpunkt)}` : '') + (c.merkliste ? `\n➕ Für die Merkliste: <b>${esc(c.merkliste.name)}</b> (in der Bibliothek hinzufügen)` : '') +
+        (/^https:/.test(c.quelle || '') ? `\n<a href="${esc(c.quelle)}" target="_blank" rel="noopener">News-Quelle</a>` : '') + '\n';
+      const heute = CI.chancen || [], alt = (CI.archiv || []).filter(c => !heute.some(h => h.titel === c.titel)).slice(-6).reverse();
+      const chancen = `\n<b>🔭 Chancen aus den News</b> – ${esc(CI.status || 'noch keine')}\n` + heute.map(karte).join('\n') +
+        (alt.length ? `\n<b>Frühere Chancen:</b>\n` + alt.map(c => `${esc(c.datum)} · <span class="v ${esc(c.urteil)}">${esc(c.urteil)}</span> ${esc(c.titel)} – ${esc(c.was)}`).join('\n') : '');
+      if (!m.length) return `<b>Heute:</b> ${esc(N.status || 'noch keine News')}\n` + chancen;
+      return `<b>Heute:</b> ${esc(N.status)}\n\n` + m.map(x => `${sym[x.kategorie] || '•'} <b>${esc(x.titel)}</b>${x.wichtig ? ' ❗' : ''}  <span class="v ${x.wichtig ? 'NOGO' : 'PRÜFEN'}">${esc(x.kategorie)}</span>\n${esc(x.kurz)}` +
+        (x.auswirkung ? `\n➡️ <i>${esc(x.auswirkung)}</i>` : '') + (x.datum ? `\n📅 ${esc(x.datum)}` : '') +
+        `\n<a href="${esc(x.quelle)}" target="_blank" rel="noopener">Quelle</a>\n`).join('\n') + chancen;
+    },
+    studio: () => {
+      let h = `<b>Heute:</b> ${esc(ST.status || '–')}\n`;
+      if (ST.datei) h += `\n<video class="reel" src="${esc(ST.datei)}" controls playsinline preload="metadata"></video>\n`;
+      if (ST.bildunterschrift) h += `\n<b>Bildunterschrift</b> <button class="copy" data-copy="st-cap">Kopieren</button><span hidden id="st-cap">${esc(ST.bildunterschrift)}</span>\n${esc(ST.bildunterschrift)}\n`;
+      if (ST.regie) h += `🎬 Heute: ${esc(ST.regie)}\n`;
+      const RB = ST.regiebuch || {};
+      h += `\n<b>🎬 Regiebuch des Regisseurs</b>\n`;
+      if ((ST.antworten || []).length) h += ST.antworten.map(a => `💬 ${esc(a)}`).join('\n') + '\n';
+      const F = RB.formate || [];
+      h += F.length ? F.map(f => `<details class="proj"><summary><b>${esc(f.id)} ${esc(f.name)}</b> · ${esc(f.status === 'aktiv' ? '🟢 aktiv' : '⏸️ pausiert')} · Folge ${esc(f.gesendet)}${f.folgen ? ' von ' + esc(f.folgen) : ''} · alle ${esc(f.rhythmus_tage)} Tage · ${f.herkunft === 'du' ? 'deine Reihe' : 'Idee des Regisseurs'}</summary>${esc(f.idee)}${f.regeln ? '\n\nAufbau: ' + esc(f.regeln) : ''}${(f.szenen || []).length ? '\nSzenen: ' + f.szenen.map(esc).join(' → ') : ''}</details>`).join('')
+        : 'Noch keine Formate – schreib dem Regisseur deine Reihen und Ideen (unten im Arbeitsbereich).\n';
+      const CL = ST.clips || [];
+      h += `\n<b>🎞️ Deine Clips</b> (Ordner <code>studio/clips</code>)\n` + (CL.length ?
+        `<div class="clips">` + CL.map(c => `<figure><img src="clips/${encodeURIComponent(c.name)}.jpg" alt="Vorschau ${esc(c.name)}" loading="lazy" onerror="this.style.visibility='hidden'"><figcaption>${esc(c.name)}<br><small>${c.art === 'video' ? '🎬 ' + (c.dauer ? esc(c.dauer) + ' s' : 'Video') : '📷 Foto'} · ${esc(c.mb)} MB</small></figcaption></figure>`).join('') + `</div>`
+        : 'Noch keine Clips – lade unten im Arbeitsbereich Fotos oder kurze Videos hoch.\n');
+      if ((RB.clips || []).length) h += `<b>Clip-Plan des Regisseurs</b>\n` + RB.clips.map(c => `• ${esc(c.datei)} → ${esc(c.szene)}${c.sekunden ? ' (' + esc(c.sekunden) + ' s)' : ' (ganze Szene)'} · ${esc(c.wann === 'naechstes' ? 'nächstes Video' : c.wann === 'immer' ? 'immer' : 'Reihe ' + c.format)}`).join('\n') + '\n';
+      if ((RB.anweisungen || []).length) h += `\n<b>Deine Daueranweisungen</b>\n` + RB.anweisungen.map(a => `• ${esc(a)}`).join('\n') + '\n';
+      if ((RB.wuensche || []).length) h += `\n<b>Wünsche für die nächsten Videos</b>\n` + RB.wuensche.map(w => `• ${esc(w.text)}`).join('\n') + '\n';
+      if ((RB.vorschlaege || []).length) h += `\n<b>Ideen des Regisseurs</b>\n` + RB.vorschlaege.map(v => `<details class="proj"><summary><b>${esc(v.id)} ${esc(v.name)}</b> · ${esc(v.status)}</summary>${esc(v.idee)}\n\nAufbau: ${esc(v.regeln)}\nWarum: ${esc(v.warum)}</details>`).join('');
+      if ((RB.verlauf || []).length) h += `\n<b>Letzte Videos</b>\n` + RB.verlauf.slice().reverse().map(v => `${esc(v.datum)} · ${esc(v.format || 'Standard')}${v.folge ? ' #' + esc(v.folge) : ''}${v.titel ? ' – ' + esc(v.titel) : ''}`).join('\n') + '\n';
+      h += `\n<b>Tipps zum Posten</b>\n• Die Videos sind gezeichnete 3D-Animation aus eigenem Code und enthalten keine KI-Herkunftsdaten (C2PA). Kennzeichnungspflicht gilt bei allen drei Plattformen vor allem für realistisch wirkende KI-Inhalte.\n• Instagram verlangt ein Label auch bei realistisch klingender künstlicher Stimme – im Zweifel „KI-Info“ setzen. Strafen gibt es fürs Weglassen, nicht fürs Kennzeichnen.\n• Reichweite bringt vor allem: starker Hook in der ersten Sekunde, Zuschauer bis zum Ende halten, Serien, die man weiterverfolgen will, und gelegentlich du selbst mit eigener Stimme.\n• Keine fremden Kartenbilder oder Logos hinzufügen.`;
+      return h;
+    },
+    bauhof: () => {
+      const PR = BH.projekte || [];
+      let h = `<b>Heute:</b> ${esc(BH.status || 'noch kein Projekt im Bau')}\n`;
+      if (!PR.length) return h + `\nSo startest du: In der Ideenwerkstatt bei einem Projekt auf <b>🏗️ Umsetzen</b> tippen (oder <code>umsetzen: P1</code> in den Briefkasten schreiben).`;
+      const art = {webseite:'🌐 Webseite', text:'✍️ Text', design:'🎨 Design', tabelle:'📊 Tabelle', vertrieb:'📨 Vertrieb', recherche:'🔎 Recherche'};
+      const st = {offen:'⬜ offen', nacharbeit:'🔧 in Überarbeitung', wartet:'👀 wartet auf dich', abgenommen:'✅ abgenommen'};
+      for (const p of PR) {
+        h += `\n<b>${esc(p.id)} ${esc(p.titel)}</b> · ${esc(p.pausiert ? '⏸️ pausiert' : p.status === 'planung' ? 'Bauplan entsteht' : p.status === 'fertig' ? '🎉 fertig' : 'im Bau')} · ${esc(p.fortschritt)} %\n` +
+          `<div class="ziel" style="padding:0;border:0;background:none"><div class="bahn"><span style="width:${+p.fortschritt}%;background:#e0a100"></span></div></div>`;
+        if (p.warnung) h += `⚠️ ${esc(p.warnung)} – du hast trotzdem Go gegeben.\n`;
+        if ((p.live || []).length) h += `🚀 Live: ` + p.live.map(l => `<a href="${esc(l)}" target="_blank" rel="noopener">${esc(l)}</a>`).join(' · ') + '\n';
+        if (p.plan && p.plan.ziel) h += `🎯 ${esc(p.plan.ziel)}` + (p.plan.kosten ? ` · Kosten: ${esc(p.plan.kosten)}` : '') + '\n';
+        if ((p.plan?.nur_du || []).length) h += `🙋 Nur du kannst: ${p.plan.nur_du.map(esc).join(' · ')}\n`;
+        for (const e of (p.plan?.etappen || [])) {
+          h += `\n<b>Etappe ${esc(e.nr)}: ${esc(e.titel)}</b>\n`;
+          h += p.aufgaben.filter(a => a.etappe === e.nr).map(a => {
+            let z = `<details class="proj"><summary>${esc(st[a.status] || a.status)} · <b>${esc(a.id)}</b> ${esc(a.titel)} · ${esc(art[a.art] || a.art)}</summary>${esc(a.beschreibung)}`;
+            if (a.notiz) z += `\n\n📝 ${esc(a.notiz)}`;
+            if (a.gut) z += `\n⚖️ Abnahme: ${esc(a.gut)}`;
+            if ((a.kritik_offen || []).length) z += `\n⚠️ Kritiker hat noch: ${a.kritik_offen.map(esc).join(' · ')}`;
+            if ((a.fehlt || []).length) z += `\n✏️ Fehlt noch fürs Veröffentlichen: ${a.fehlt.map(esc).join(', ')}`;
+            if ((a.feedback || []).length) z += `\n💬 Dein Wunsch: ${esc(a.feedback[0].text)}`;
+            if (a.vorschau) {
+              if (a.art === 'webseite') z += `\n\n<a class="btn hell" href="${esc(a.vorschau)}" target="_blank" rel="noopener">Entwurf ansehen</a>`;
+              else if (a.art === 'design') z += '\n' + (a.dateien || []).filter(d => /\.svg$/.test(d)).map(d => `<img src="${esc(a.vorschau + d)}" alt="${esc(a.titel)}" style="max-width:100%;max-height:340px;border:1px solid var(--line);border-radius:8px;margin-top:6px;background:#fff">`).join('');
+              else z += '\n' + (a.dateien || []).map(d => `<a href="${esc(a.vorschau + d)}" target="_blank" rel="noopener">${esc(d)}</a>`).join(' · ');
+            }
+            if (a.inhalt) z += `\n\n${esc(a.inhalt)}`;
+            return z + '</details>';
+          }).join('');
+        }
+      }
+      return h;
+    },
+    werkstatt: () => {
+      const tag = (W.tage || []).slice(-1)[0];
+      const sym = {behalten:'✅', verbessern:'🔧', verwerfen:'❌'};
+      let h = `<b>Projekt:</b> ${esc(W.projekt)}\n<b>Heute:</b> ${esc(W.status || 'noch nicht gelaufen')}\n`;
+      if (W.bericht_url) h += `\n<b>${W.offen ? 'Ein Bericht wartet auf deine Antwort' : 'Neuer Bericht'}:</b> ` + (/^https:/.test(W.bericht_url) ? `<a href="${esc(W.bericht_url)}" target="_blank" rel="noopener">Bericht öffnen und antworten</a>` : esc(W.bericht_url)) + '\n';
+      if (tag) {
+        const bw = Object.fromEntries((tag.bewertungen || []).map(b => [b.titel, b]));
+        if (tag.analyse) h += `\n<b>Erstanalyse ${esc(tag.projekt)} „${esc(tag.projekt_titel)}“</b>\n🔬 Umsetzbarkeit ${esc(tag.analyse.umsetzbarkeit)}/10 – ${esc(tag.analyse.grund)}\n⚖️ Kritiker: ${esc(tag.analyse.urteil)} – ${esc(tag.analyse.einwand)}\n⚠️ ${esc(tag.analyse.risiko)}\n✔️ Test muss zeigen: ${esc(tag.analyse.bedingung)}\n`;
+        else h += `\n<b>Ideen von heute (${esc(tag.projekt_titel ? tag.projekt_titel + ' · ' : '')}${esc(tag.thema)}):</b>\n` + (tag.ideen || []).map(i => `${sym[bw[i.titel]?.urteil] || '•'} <b>${esc(i.titel)}</b> – ${esc(i.beschreibung)}` + (bw[i.titel]?.einwand ? `\n   <i>Kritiker: ${esc(bw[i.titel].einwand)}</i>` : '')).join('\n') + '\n';
+        if ((tag.fragen || []).length) h += `\n<b>Fragen an dich:</b>\n` + tag.fragen.map((f, n) => `${n + 1}. ${esc(f)}`).join('\n') + '\n';
+      }
+      const PR = W.projekte || [];
+      if (PR.length) {
+        const sy = {aktiv:'🟢 aktiv', neu:'🆕 wartet auf Erstanalyse', pausiert:'⏸️ pausiert', gestoppt:'⛔ gestoppt', umsetzen:'🏗️ im Bauhof'};
+        h += `\n<b>Projekte der Werkstatt</b> (sie wechselt Tag für Tag zwischen den aktiven)\n` + PR.map(p =>
+          `<details class="proj"><summary><b>${esc(p.id)} ${esc(p.titel)}</b> · ${esc(sy[p.status] || p.status)}` +
+          (p.umsetzbarkeit ? ` · Umsetzbarkeit ${esc(p.umsetzbarkeit)}/10` : '') + (p.haupt ? ' · Hauptprojekt' : p.herkunft === 'werkstatt' ? ' · von der Werkstatt gefunden' : ' · deine Idee') +
+          (p.kritiker ? ` · Kritiker: ${esc(p.kritiker)}` : '') + `</summary>` +
+          (p.kurzfassung ? `<i>${esc(p.kurzfassung)}</i>\n\n` : '') + esc(p.steckbrief || 'Noch kein Steckbrief – kommt mit der Erstanalyse.') + `</details>`).join('');
+      }
+      else h += `\n<b>Aktuelles Konzept:</b>\n${esc(W.konzept)}`;
+      h += `\n<b>Deine bisherigen Entscheidungen:</b>\n${esc(W.entscheidungen)}`;
+      return h;
+    }
+  };
+  let auswahl = 'rathaus';
+  const zeigen = id => {
+    const b = B.find(x => x.id === id);
+    auswahl = id;
+    document.querySelectorAll('#haeuser button').forEach(k => k.setAttribute('aria-pressed', k.dataset.id === id));
+    stadt3d.neu();
+    $('panel').innerHTML = `<h2>${esc(b.name)} · ${esc(b.who)}</h2><p class="role">${esc(b.role)}</p><div class="rep">${bericht[id]()}</div>${arbeit.teil(id)}`;
+  };
+  // ---------- Arbeitsbereich (GitHub) ----------
+  const arbeit = (() => {
+    const GH = D.github || {};
+    const ls = {get: k => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch {} }};
+    const ortRepo = () => { const h = location.hostname.match(/^([^.]+)\.github\.io$/), p = location.pathname.split('/').filter(Boolean)[0]; return h && p ? `${h[1]}/${p}` : ''; };
+    let repo = ls.get('stadt_repo') || GH.repo || ortRepo(), token = ls.get('stadt_token');
+    const erledigt = JSON.parse(ls.get('stadt_erledigt') || '{}');
+    const merke = (k, v) => { erledigt[k] = v; ls.set('stadt_erledigt', JSON.stringify(erledigt)); };
+    const api = async (pfad, opt = {}) => {
+      const r = await fetch(`https://api.github.com${pfad}`, {...opt, headers: {'Authorization': `Bearer ${token}`, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(opt.body ? {'Content-Type': 'application/json'} : {})}});
+      if (r.status === 401) throw new Error('Schlüssel ungültig oder abgelaufen');
+      if (r.status === 403 || r.status === 404) throw new Error('Keine Berechtigung – prüfe Projektname und Rechte des Schlüssels');
+      if (!r.ok) throw new Error(`GitHub-Fehler ${r.status}`);
+      return r.status === 204 ? null : r.json();
+    };
+    const verbunden = () => !!(token && repo);
+    let kasseNr = GH.kasse_issue, kastenNr = GH.briefkasten_issue;
+    const kommentar = async (text, art) => {
+      if (art === 'kasse' && !kasseNr) {
+        const offen = await api(`/repos/${repo}/issues?labels=kasse&state=open&per_page=1`);
+        kasseNr = offen.length ? offen[0].number : (await api(`/repos/${repo}/issues`, {method: 'POST', body: JSON.stringify({title: 'Kasse: Rückfragen vom Finanzchef', body: 'Meldungen aus der Stadtansicht.', labels: ['kasse']})})).number;
+      }
+      if (art === 'briefkasten' && !kastenNr) {
+        const offen = await api(`/repos/${repo}/issues?labels=ideen-briefkasten&state=open&per_page=1`);
+        kastenNr = offen.length ? offen[0].number : (await api(`/repos/${repo}/issues`, {method: 'POST', body: JSON.stringify({title: '💡 Ideen-Briefkasten', body: 'Eigene Ideen für die Ideenwerkstatt – ein Kommentar = eine Idee. Dieses Issue bitte offen lassen.', labels: ['ideen-briefkasten']})})).number;
+      }
+      const nr = art === 'kasse' ? kasseNr : art === 'briefkasten' ? kastenNr : GH.ideen_issue;
+      if (!nr) throw new Error('Kein offener Bericht gefunden');
+      await api(`/repos/${repo}/issues/${nr}/comments`, {method: 'POST', body: JSON.stringify({body: text})});
+    };
+    const lauf = async modus => api(`/repos/${repo}/actions/workflows/stadt.yml/dispatches`, {method: 'POST', body: JSON.stringify({ref: 'main', inputs: {modus}})});
+    const leiste = () => {
+      $('arbeit-leiste').innerHTML = verbunden()
+        ? `<b>Arbeitsbereich</b><span>verbunden mit ${esc(repo)} ✓</span>
+           <button class="btn gelb" data-a="kurz">⚡ Antworten jetzt einarbeiten</button>
+           <button class="btn hell" data-a="voll">▶ Ganzen Tag neu starten</button>
+           <button class="btn hell" data-a="trennen">Trennen</button><span id="lauf-meldung" role="status"></span>`
+        : `<b>Arbeitsbereich</b><span>Verbinde die Stadt mit GitHub, dann kannst du hier direkt antworten.</span>
+           <button class="btn gelb" data-a="verbinden">Verbinden</button>`;
+    };
+    const status = (el, ok, text) => { if (el) { el.className = ok ? 'ok' : 'fehler'; el.textContent = text; } };
+    const nichtVerbunden = '<p>Verbinde zuerst den Arbeitsbereich (gelbe Leiste oben).</p>';
+
+    const teil = id => {
+      const rf = (D.finanzen || {}).rueckfragen || {};
+      if (id === 'bank') {
+        const offen = (rf.offen || []).filter(f => !erledigt[f.nr]);
+        return `<div class="werk"><h3>Arbeitsbereich · Finanzchef</h3>${verbunden() ? '' : nichtVerbunden}` +
+          (offen.length ? offen.map(f => `<div class="zeile" data-k="${esc(f.nr)}"><span class="was"><b>${esc(f.nr)}</b> · ${esc(f.karte)} · gemeldet ${eur(f.preis)}</span>
+              <label class="sr" for="p-${esc(f.nr)}" hidden>Preis</label><input class="preis" id="p-${esc(f.nr)}" inputmode="decimal" value="${esc(Number(f.preis).toFixed(2).replace('.', ','))}" aria-label="Kaufpreis">
+              <button class="btn gruen" data-a="ja" data-k="${esc(f.nr)}">Gekauft</button><button class="btn rot" data-a="nein" data-k="${esc(f.nr)}">Nicht gekauft</button><span class="st"></span></div>`).join('')
+            : '<p>Keine offenen Rückfragen.</p>') +
+          `<p style="margin-top:12px"><b>Verkauf, Kauf oder Ausgabe melden</b> – ganz normal schreiben:</p>
+           <textarea id="melden" placeholder="z. B. verkauft Glurak ex 199/165 für 42 € · Versand 1,80 · Einnahme TikTok 12,40"></textarea>
+           <p><button class="btn" data-a="melden">An den Finanzchef senden</button> <span id="melden-st"></span></p></div>`;
+      }
+      if (id === 'laden') {
+        const art = ((D.verkauf || {}).artikel || []).filter(a => a.status === 'vorbereitet' && !erledigt['v' + a.id]);
+        if (!art.length) return '';
+        return `<div class="werk"><h3>Arbeitsbereich · Verkauf melden</h3>${verbunden() ? '' : nichtVerbunden}` +
+          art.map(a => `<div class="zeile"><span class="was"><b>${esc(a.id)}</b> · ${esc(a.karte)}</span>
+            <input class="preis" id="v-${esc(a.id)}" inputmode="decimal" value="${esc((a.empfehlung || {}).preis ? Number(a.empfehlung.preis).toFixed(2).replace('.', ',') : '')}" aria-label="Verkaufspreis">
+            <button class="btn gruen" data-a="verkauft" data-id="${esc(a.id)}" data-karte="${esc(a.karte)}">Verkauft</button><span class="st"></span></div>`).join('') + '</div>';
+      }
+      if (id === 'werkstatt') {
+        const fr = GH.ideen_fragen || [];
+        const PR = (W.projekte || []).filter(p => p.status !== 'neu');
+        const kasten = `<div class="werk"><h3>Arbeitsbereich · Ideen-Briefkasten</h3>${verbunden() ? '' : nichtVerbunden}
+          <p><label for="idee-neu"><b>Deine Idee</b> – schreib ruhig alles, was du dir schon überlegt hast. Die Werkstatt recherchiert Markt, Wettbewerb, was man braucht, Kosten und Recht, bewertet die Umsetzbarkeit und verfolgt sie dann weiter.</label></p>
+          <textarea id="idee-neu" placeholder="z. B. Grading-Service-Vergleich als Website mit Affiliate-Links …"></textarea>
+          <p><button class="btn" data-a="idee">💡 Idee einwerfen</button> <span id="idee-st"></span></p>` +
+          (PR.length ? `<p style="margin-top:10px"><b>Projekte steuern</b></p>` + PR.map(p => `<div class="zeile"><span class="was"><b>${esc(p.id)}</b> ${esc(p.titel)} · ${esc(p.status)}</span>` +
+            (p.status === 'aktiv' ? `<button class="btn" data-a="proj" data-b="umsetzen" data-p="${esc(p.id)}">🏗️ Umsetzen</button>` : '') +
+            (['aktiv', 'umsetzen'].includes(p.status) ? `<button class="btn hell" data-a="proj" data-b="pause" data-p="${esc(p.id)}">Pausieren</button>` : `<button class="btn gruen" data-a="proj" data-b="weiter" data-p="${esc(p.id)}">Weiter</button>`) +
+            (p.status !== 'gestoppt' && !p.haupt ? `<button class="btn rot" data-a="proj" data-b="stopp" data-p="${esc(p.id)}">Stoppen</button>` : '') + `<span class="st"></span></div>`).join('') : '') + `</div>`;
+        if (!GH.ideen_issue || !fr.length || erledigt['ideen' + GH.ideen_issue]) return kasten;
+        return kasten + `<div class="werk"><h3>Arbeitsbereich · Ideenbericht beantworten</h3>${verbunden() ? '' : nichtVerbunden}` +
+          fr.map((f, i) => `<div class="zeile"><span class="was">${i + 1}. ${esc(f)}</span><span class="wahl" data-frage="${i + 1}" role="group" aria-label="Antwort auf Frage ${i + 1}"><button aria-pressed="false" data-w="ja">Ja</button><button aria-pressed="false" data-w="nein">Nein</button></span></div>`).join('') +
+          `<p style="margin-top:10px"><label for="meinung"><b>Deine Meinung oder Wünsche</b> (optional)</label></p><textarea id="meinung"></textarea>
+           <p><button class="btn" data-a="ideen">Antwort senden</button> <span id="ideen-st"></span></p></div>`;
+      }
+      if (id === 'studio') {
+        const RB = ST.regiebuch || {};
+        const V = (RB.vorschlaege || []).filter(v => !erledigt['v' + v.id]);
+        const F = (RB.formate || []);
+        return `<div class="werk"><h3>Arbeitsbereich · An den Regisseur</h3>${verbunden() ? '' : nichtVerbunden}
+          <p><label for="regie-neu">Formate, Reel-Reihen, Daueranweisungen oder Wünsche fürs nächste Video – einfach drauflosschreiben.</label></p>
+          <textarea id="regie-neu" placeholder="z. B. Neue Reihe „Deal oder kein Deal“: jeden Freitag zerlegt der Kritiker einen Deal, 10 Folgen. Und: Hook immer als Frage."></textarea>
+          <p><button class="btn" data-a="regie">🎬 An den Regisseur</button> <span id="regie-st"></span></p>
+          <p style="margin-top:14px"><b>Clip hochladen</b> – Foto oder kurzes Video (bis 25 MB). Achtung, das Projekt ist öffentlich: keine Adressen, Namen oder Versandlabels im Bild.</p>
+          <p><input type="file" id="clip-datei" accept="image/jpeg,image/png,image/webp,video/mp4,video/quicktime,video/webm" aria-label="Clip-Datei wählen"></p>
+          <p><label for="clip-name">Name (für den Regisseur):</label> <input id="clip-name" placeholder="z. B. hook_booster" style="width:60%"></p>
+          <p><button class="btn" data-a="clip-hoch">⬆️ Hochladen</button> <span id="clip-st"></span></p>` +
+          (ST.clips || []).map(c => `<div class="zeile"><span class="was">🎞️ ${esc(c.name)}</span><button class="btn rot" data-a="clip-weg" data-id="${esc(c.name)}">Löschen</button><span class="st"></span></div>`).join('') +
+          V.map(v => `<div class="zeile"><span class="was"><b>${esc(v.id)}</b> ${esc(v.name)}</span><button class="btn gruen" data-a="regie-v" data-id="${esc(v.id)}">Übernehmen</button><span class="st"></span></div>`).join('') +
+          F.map(f => `<div class="zeile"><span class="was"><b>${esc(f.id)}</b> ${esc(f.name)} · ${esc(f.status)}</span><button class="btn hell" data-a="regie-f" data-b="${f.status === 'aktiv' ? 'pausieren' : 'fortsetzen'}" data-id="${esc(f.name)}">${f.status === 'aktiv' ? 'Pausieren' : 'Fortsetzen'}</button><span class="st"></span></div>`).join('') + '</div>';
+      }
+      if (id === 'bauhof') {
+        const PR = BH.projekte || [];
+        const warten = PR.flatMap(p => p.aufgaben.filter(a => a.status === 'wartet' && !erledigt['b' + a.id]));
+        const live = PR.filter(p => p.kann_live && !erledigt['live' + p.id]);
+        if (!warten.length && !live.length) return '';
+        return `<div class="werk"><h3>Arbeitsbereich · Abnahme</h3>${verbunden() ? '' : nichtVerbunden}` +
+          warten.map(a => `<div class="zeile" style="flex-wrap:wrap"><span class="was"><b>${esc(a.id)}</b> ${esc(a.titel)}</span>
+            <button class="btn gruen" data-a="passt" data-id="${esc(a.id)}">Passt</button><span class="st"></span>
+            <textarea id="aend-${esc(a.id)}" placeholder="Was soll anders werden? (z. B. Farben wärmer, Preis 5 € statt 4 €)" aria-label="Änderungswunsch für ${esc(a.id)}" style="width:100%;min-height:60px"></textarea>
+            <button class="btn hell" data-a="aendern" data-id="${esc(a.id)}">Ändern lassen</button></div>`).join('') +
+          live.map(p => `<div class="zeile"><span class="was"><b>${esc(p.id)}</b> ${(p.live || []).length ? 'Webseite neu veröffentlichen (mit dem aktuellen Stand)' : 'Webseite live schalten'}<br><small>Nur möglich, wenn Impressum, Datenschutz und deine Angaben ausgefüllt sind (config.yaml → bauhof → angaben, Ordner bauhof/rechtstexte).</small></span>
+            <button class="btn" data-a="live" data-id="${esc(p.id)}">🚀 Veröffentlichen</button><span class="st"></span></div>`).join('') + '</div>';
+      }
+      if (id === 'researcher') {
+        const extra = D.merkliste_extra || [];
+        return `<div class="werk"><h3>Arbeitsbereich · Merkliste</h3>${verbunden() ? '' : nichtVerbunden}
+          <p>Beobachtet: ${esc((D.merkliste || []).join(', ') || '–')}</p>` +
+          extra.map((m, i) => `<div class="zeile"><span class="was">${esc(m.name)} <small>(hier hinzugefügt)</small></span><button class="btn hell" data-a="ml-weg" data-i="${i}">Entfernen</button></div>`).join('') +
+          `<p style="margin-top:10px"><b>Karte hinzufügen</b></p>
+          <div class="zeile"><input id="ml-name" placeholder="Name, z. B. Glurak ex" aria-label="Kartenname"><input id="ml-nr" placeholder="Nummer, z. B. 199/165" aria-label="Kartennummer" style="width:170px">
+          <select id="ml-sprache" aria-label="Sprache"><option value="de">Deutsch</option><option value="en">Englisch</option><option value="jp">Japanisch</option></select>
+          <select id="ml-zustand" aria-label="Zustand"><option value="raw">ungegradet</option><option value="graded">gegradet</option></select>
+          <button class="btn" data-a="ml-dazu">Hinzufügen</button></div><p id="ml-st"></p></div>`;
+      }
+      return '';
+    };
+
+    const merkliste = async aendern => {
+      const pfad = `/repos/${repo}/contents/data/merkliste_extra.json`;
+      let sha, liste = [];
+      try { const d = await api(pfad); sha = d.sha; liste = JSON.parse(decodeURIComponent(escape(atob(d.content.replace(/\n/g, ''))))); } catch (e) { if (!/Berechtigung/.test(e.message)) throw e; }
+      liste = aendern(liste);
+      await api(pfad, {method: 'PUT', body: JSON.stringify({message: 'Merkliste aus der Stadtansicht', content: btoa(unescape(encodeURIComponent(JSON.stringify(liste, null, 1)))), ...(sha ? {sha} : {})})});
+      D.merkliste_extra = liste;
+    };
+
+    const klick = async e => {
+      const k = e.target.closest('[data-a],[data-w]'); if (!k) return;
+      if (k.dataset.w) { k.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === k)); return; }
+      const a = k.dataset.a;
+      if (a === 'verbinden') return dialog(true);
+      if (a === 'trennen') { token = null; ls.set('stadt_token', null); leiste(); zeigen(auswahl); return; }
+      if (!verbunden()) return dialog(true);
+      k.disabled = true;
+      const st = k.parentNode.querySelector('.st') || $(k.dataset.a === 'melden' ? 'melden-st' : k.dataset.a === 'ideen' ? 'ideen-st' : k.dataset.a === 'idee' ? 'idee-st' : k.dataset.a === 'regie' ? 'regie-st' : k.dataset.a === 'clip-hoch' ? 'clip-st' : a.startsWith('ml') ? 'ml-st' : 'lauf-meldung');
+      try {
+        if (a === 'ja' || a === 'nein') {
+          const preis = (document.getElementById('p-' + k.dataset.k) || {}).value || '';
+          await kommentar(a === 'ja' ? `${k.dataset.k} ja ${preis}`.trim() : `${k.dataset.k} nein`, 'kasse');
+          merke(k.dataset.k, a); status(st, true, a === 'ja' ? 'Gekauft gemeldet ✓' : 'Notiert ✓');
+        } else if (a === 'melden') {
+          const t = $('melden').value.trim(); if (!t) throw new Error('Bitte erst etwas schreiben');
+          await kommentar(t, 'kasse'); $('melden').value = ''; status(st, true, 'Gesendet ✓ – wird beim nächsten Lauf eingetragen');
+        } else if (a === 'verkauft') {
+          const preis = (document.getElementById('v-' + k.dataset.id) || {}).value || '';
+          if (!preis) throw new Error('Bitte Verkaufspreis eintragen');
+          await kommentar(`verkauft ${k.dataset.karte} für ${preis} €`, 'kasse');
+          merke('v' + k.dataset.id, preis); status(st, true, 'Verkauf gemeldet ✓');
+        } else if (a === 'ideen') {
+          const antw = [...document.querySelectorAll('.wahl')].map(w => { const x = w.querySelector('[aria-pressed=true]'); return x ? `${w.dataset.frage} ${x.dataset.w}` : null; }).filter(Boolean);
+          const meinung = $('meinung').value.trim();
+          if (!antw.length && !meinung) throw new Error('Bitte mindestens eine Frage beantworten');
+          await kommentar(antw.join(', ') + (meinung ? `\n\nMeinung: ${meinung}` : ''), 'ideen');
+          merke('ideen' + GH.ideen_issue, 1); status(st, true, 'Antwort gesendet ✓');
+        } else if (a === 'idee') {
+          const t = $('idee-neu').value.trim(); if (t.length < 8) throw new Error('Bitte die Idee etwas ausführlicher beschreiben');
+          await kommentar(t, 'briefkasten'); $('idee-neu').value = '';
+          status(st, true, 'Eingeworfen ✓ – Erstanalyse beim nächsten Tageslauf (oder jetzt „▶ Ganzen Tag neu starten“)');
+        } else if (a === 'proj') {
+          await kommentar(`${k.dataset.b}: ${k.dataset.p}`, 'briefkasten');
+          status(st, true, (k.dataset.b === 'pause' ? 'Pausiert' : k.dataset.b === 'weiter' ? 'Läuft wieder' : k.dataset.b === 'umsetzen' ? 'Go an den Bauhof' : 'Gestoppt') + ' ✓ (ab dem nächsten Lauf)');
+        } else if (a === 'regie') {
+          const t = $('regie-neu').value.trim(); if (t.length < 4) throw new Error('Bitte schreib dem Regisseur etwas');
+          await kommentar('regie: ' + t, 'briefkasten'); $('regie-neu').value = '';
+          status(st, true, 'Angekommen ✓ – der Regisseur arbeitet es beim nächsten Lauf ein (⚡ Kurzlauf genügt)');
+        } else if (a === 'clip-hoch') {
+          const f = $('clip-datei').files[0]; if (!f) throw new Error('Bitte eine Datei wählen');
+          if (f.size > 25e6) throw new Error('Zu groß (max. 25 MB) – kürzer filmen oder kleiner exportieren');
+          const endung = (f.name.match(/\.(jpe?g|png|webp|mp4|mov|m4v|webm)$/i) || [])[1];
+          if (!endung) throw new Error('Nur Fotos (jpg, png, webp) oder Videos (mp4, mov, webm)');
+          const name = ($('clip-name').value.trim() || f.name.replace(/\.[^.]+$/, '')).toLowerCase().replace(/[äöüß]/g, x => ({ä:'ae',ö:'oe',ü:'ue',ß:'ss'})[x]).replace(/[^a-z0-9_-]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 60);
+          if (!name) throw new Error('Bitte einen Namen eingeben');
+          const datei = `${name}.${endung.toLowerCase()}`;
+          status(st, true, 'Lade hoch …');
+          const b64 = await new Promise((ok, nein) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(',')[1]); r.onerror = nein; r.readAsDataURL(f); });
+          await api(`/repos/${repo}/contents/studio/clips/${encodeURIComponent(datei)}`, {method: 'PUT', body: JSON.stringify({message: `Clip ${datei}`, content: b64})});
+          $('clip-name').value = ''; $('clip-datei').value = '';
+          status(st, true, `Hochgeladen ✓ als „${datei}“ – sag dem Regisseur, wo er ihn einsetzen soll`);
+        } else if (a === 'clip-weg') {
+          if (!confirm(`Clip „${k.dataset.id}“ wirklich löschen?`)) return;
+          const pfad = `/repos/${repo}/contents/studio/clips/${encodeURIComponent(k.dataset.id)}`;
+          const info = await api(pfad);
+          await api(pfad, {method: 'DELETE', body: JSON.stringify({message: `Clip ${k.dataset.id} gelöscht`, sha: info.sha})});
+          status(st, true, 'Gelöscht ✓');
+        } else if (a === 'regie-v') {
+          await kommentar(`regie: Vorschlag ${k.dataset.id} übernehmen`, 'briefkasten'); merke('v' + k.dataset.id, 1); status(st, true, 'Übernommen ✓');
+        } else if (a === 'regie-f') {
+          await kommentar(`regie: Format „${k.dataset.id}“ ${k.dataset.b}`, 'briefkasten'); status(st, true, 'Erledigt ✓ (ab dem nächsten Lauf)');
+        } else if (a === 'passt') {
+          await kommentar(`passt: ${k.dataset.id}`, 'briefkasten'); merke('b' + k.dataset.id, 1); status(st, true, 'Abgenommen ✓');
+        } else if (a === 'aendern') {
+          const t = (document.getElementById('aend-' + k.dataset.id) || {}).value?.trim(); if (!t) throw new Error('Bitte schreib, was anders werden soll');
+          await kommentar(`ändern: ${k.dataset.id} ${t}`, 'briefkasten'); merke('b' + k.dataset.id, 1); status(st, true, 'Geht zurück an den Macher ✓');
+        } else if (a === 'live') {
+          await kommentar(`veröffentlichen: ${k.dataset.id}`, 'briefkasten'); merke('live' + k.dataset.id, 1);
+          status(st, true, 'Auftrag gesendet ✓ – im nächsten Lauf (⚡ Kurzlauf genügt) wird geprüft und veröffentlicht');
+        } else if (a === 'ml-dazu') {
+          const name = $('ml-name').value.trim(), nr = $('ml-nr').value.trim();
+          if (!name || !/^[A-Za-z]{0,3}\d{1,3}\s?\/\s?[A-Za-z]{0,3}\d{1,3}$/.test(nr)) throw new Error('Bitte Name und Kartennummer wie 199/165 angeben');
+          await merkliste(l => l.concat([{name: `${name} ${nr}`, suchbegriff: `${name} ${nr}`, muss_enthalten: [nr.replace(/\s/g, '')], sprache: $('ml-sprache').value, zustand: $('ml-zustand').value}]));
+          zeigen('researcher'); status($('ml-st'), true, 'Hinzugefügt ✓ – ab dem nächsten Lauf beobachtet');
+        } else if (a === 'ml-weg') {
+          const i = +k.dataset.i;
+          await merkliste(l => l.filter((_, j) => j !== i));
+          zeigen('researcher'); status($('ml-st'), true, 'Entfernt ✓');
+        } else if (a === 'kurz' || a === 'voll') {
+          await lauf(a); status($('lauf-meldung'), true, a === 'kurz' ? 'Kurzlauf gestartet – in 1–2 Minuten neu laden' : 'Tageslauf gestartet – dauert einige Minuten');
+        }
+      } catch (err) { status(st, false, err.message); k.disabled = false; return; }
+      if (!['kurz', 'voll', 'melden', 'idee', 'regie', 'clip-hoch'].includes(a)) k.closest('.zeile')?.querySelectorAll('button,input').forEach(x => x.disabled = true); else k.disabled = false;
+    };
+
+    const dialog = auf => {
+      $('dlg').classList.toggle('auf', auf);
+      if (auf) { $('dlg-repo').value = repo || ''; $('dlg-token').value = ''; $('dlg-meldung').textContent = ''; $('dlg-token').focus(); }
+    };
+    $('dlg-abbr').addEventListener('click', () => dialog(false));
+    $('dlg').addEventListener('keydown', e => { if (e.key === 'Escape') dialog(false); });
+    $('dlg-ok').addEventListener('click', async () => {
+      const r = $('dlg-repo').value.trim(), t = $('dlg-token').value.trim();
+      if (!/^[\w.-]+\/[\w.-]+$/.test(r) || !t) { $('dlg-meldung').textContent = 'Bitte Projekt (Besitzer/Name) und Schlüssel eintragen.'; return; }
+      const altR = repo, altT = token; repo = r; token = t;
+      try { await api(`/repos/${repo}`); ls.set('stadt_repo', repo); ls.set('stadt_token', token); dialog(false); leiste(); zeigen(auswahl); }
+      catch (err) { repo = altR; token = altT; $('dlg-meldung').textContent = err.message; }
+    });
+    $('arbeit').addEventListener('click', klick);
+    $('panel').addEventListener('click', klick);
+    leiste();
+    return {teil};
+  })();
+
+  // ---------- 3D-Stadt ----------
+  const stadt3d = (() => {
+    const cv = $('town'), ctx = cv.getContext('2d'), M = D.welt || {f: [], k: [], info: {}, mitte: [15, 0, 15]};
+    const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let yaw = 35, pitch = 34, zoom = 1, ziehen = null, pinch = null, ruheBis = 0, polys = [], plan = false;
+    const fragen = new Set(B.filter(b => b.frage).map(b => b.id));
+    const groesse = () => { const r = cv.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2); cv.width = r.width * dpr; cv.height = r.height * dpr; return dpr; };
+    let dpr = groesse();
+    new ResizeObserver(() => { dpr = groesse(); neu(); }).observe(cv);
+    const proj = (p, k) => {
+      const x = p[0] - M.mitte[0], y = p[1] - M.mitte[1], z = p[2] - M.mitte[2];
+      const xr = x * k.ca - z * k.sa, zr = x * k.sa + z * k.ca;
+      return [cv.width / 2 + xr * k.s, cv.height * 0.58 - (y * k.cb - zr * k.sb) * k.s, y * k.sb + zr * k.cb];
+    };
+    // ---- Leben: Mitarbeiter, Passanten, Autos (gleiche Logik wie im Video) ----
+    const L = M.licht || [-0.45, 0.8, -0.35], LL = Math.hypot(...L), G = 1.9, HAUT = [241, 194, 160];
+    const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+    const hexs = c => '#' + c.map(v => Math.max(0, Math.min(255, v | 0)).toString(16).padStart(2, '0')).join('');
+    const schatten = (c, n) => { const d = Math.max(0, (n[0] * L[0] + n[1] * L[1] + n[2] * L[2]) / LL), f = 0.55 + 0.45 * d; return hexs(c.map(v => v * f)); };
+    const boxG = (out, cx, cy, cz, bb, hh, tt, w, farbe) => {
+      const a = w * Math.PI / 180, ca = Math.cos(a), sa = Math.sin(a), hb = bb / 2, ht = tt / 2;
+      const pt = (dx, dy, dz) => [cx + dx * ca - dz * sa, cy + dy, cz + dx * sa + dz * ca];
+      const nn = (dx, dz) => [dx * ca - dz * sa, 0, dx * sa + dz * ca];
+      const p = [pt(-hb, 0, -ht), pt(hb, 0, -ht), pt(hb, 0, ht), pt(-hb, 0, ht), pt(-hb, hh, -ht), pt(hb, hh, -ht), pt(hb, hh, ht), pt(-hb, hh, ht)];
+      [[[4, 5, 6, 7], [0, 1, 0]], [[0, 1, 5, 4], nn(0, -1)], [[2, 3, 7, 6], nn(0, 1)], [[3, 0, 4, 7], nn(-1, 0)], [[1, 2, 6, 5], nn(1, 0)]]
+        .forEach(([ix, n]) => out.f.push([ix.flatMap(i => p[i]), n, schatten(farbe, n), 'x', '']));
+    };
+    const aufWeg = (weg, s) => {
+      const st = weg.map((a, i) => { const b = weg[(i + 1) % weg.length]; return [a, b, Math.hypot(b[0] - a[0], b[1] - a[1])]; });
+      const ges = st.reduce((x, e) => x + e[2], 0) || 1; s = ((s % ges) + ges) % ges;
+      for (const [a, b, l] of st) { if (s <= l) { const k = l ? s / l : 0; return [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, Math.atan2(b[1] - a[1], b[0] - a[0]) * 180 / Math.PI - 90]; } s -= l; }
+      return [weg[0][0], weg[0][1], 0];
+    };
+    const crc = str => { let h = 0; for (const ch of str) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return h % 10; };
+    const figur = (out, x, z, w, hemd, mm, t, laeuft) => {
+      const a = w * Math.PI / 180, vor = [-Math.sin(a), Math.cos(a)], se = [Math.cos(a), Math.sin(a)], hc = rgb(hemd);
+      const teil = (ds, dy, dv, bb, hh, tt, c) => boxG(out, x + (se[0] * ds + vor[0] * dv) * G, dy * G, z + (se[1] * ds + vor[1] * dv) * G, bb * G, hh * G, tt * G, w, c);
+      const kugel = (ds, dy, dv, r, c) => out.k.push([[x + (se[0] * ds + vor[0] * dv) * G, dy * G, z + (se[1] * ds + vor[1] * dv) * G], r * G, hexs(c), '']);
+      const sch = laeuft ? Math.sin(t * 7) * 0.12 : 0;
+      for (const sg of [-1, 1]) { teil(0.09 * sg, 0, sch * sg, 0.12, 0.45, 0.12, [40, 45, 60]); teil(0.25 * sg, 0.5, -sch * sg, 0.1, 0.38, 0.1, hc); }
+      teil(0, 0.45, 0, 0.38, 0.45, 0.22, hc); kugel(0, 1.06, 0, 0.16, HAUT);
+      if (mm === 'lupe') { kugel(0.25, 0.85, 0.3, 0.12, [255, 203, 5]); teil(-0.25, 0.62, 0.2, 0.22, 0.28, 0.08, [200, 60, 50]); }
+      else if (mm === 'hammer') { teil(0.25, 0.85 + Math.abs(Math.sin(t * 3)) * 0.25, 0.3, 0.22, 0.1, 0.12, [120, 80, 40]); teil(0, 1.18, 0, 0.3, 0.06, 0.3, [20, 20, 25]); }
+      else if (mm === 'idee') kugel(0, 1.55 + Math.sin(t * 3) * 0.08, 0, 0.17, Math.floor(t * 2) % 4 ? [255, 226, 120] : [255, 250, 210]);
+      else if (mm === 'geldsack') kugel(0.25, 0.55, 0.28, 0.18, [230, 185, 40]);
+      else if (mm === 'kette') { teil(0, 0.72, 0.12, 0.26, 0.08, 0.02, [255, 203, 5]); teil(-0.3, 0.95 + Math.sin(t * 5) * 0.12, 0, 0.1, 0.35, 0.1, hc); }
+      else if (mm === 'klemmbrett') teil(0.2, 0.7, 0.28, 0.22, 0.3, 0.04, [245, 245, 240]);
+      else if (mm === 'kisten') { teil(0, 0.6, 0.3, 0.34, 0.22, 0.26, [240, 200, 120]); teil(0, 0.84, 0.3, 0.34, 0.22, 0.26, [42, 157, 143]); }
+      else if (mm === 'schild') { teil(0, 0.45, 0.01, 0.4, 0.4, 0.24, [255, 255, 255]); teil(0, 0, 0.5, 0.05, 0.9, 0.05, [90, 70, 50]); teil(0, 0.75, 0.5, 0.5, 0.35, 0.05, [255, 255, 255]); }
+      else if (mm === 'zeitung') { teil(0, 1.18, 0, 0.34, 0.08, 0.34, [60, 60, 70]); teil(0.27, 0.95 + (Math.sin(t * 2.5) > 0.7 ? 0.2 : 0), 0.3, 0.32, 0.4, 0.03, [245, 245, 238]); teil(-0.3, 0.55, 0.05, 0.2, 0.3, 0.32, [200, 170, 120]); }
+      else if (mm === 'kamera') { teil(0.25, 0.95, 0.3, 0.26, 0.2, 0.32, [25, 25, 30]); kugel(0.25, 1.08, 0.48, 0.05, Math.floor(t * 2) % 2 ? [227, 53, 13] : [90, 20, 10]); for (const sg of [-1, 0, 1]) teil(0.25 + 0.15 * sg, 0, 0.3, 0.04, 0.95, 0.04, [60, 60, 70]); }
+    };
+    const leben = t => {
+      const out = {f: [], k: []};
+      for (const p of M.leute || []) {
+        if (p.weg) { const [x, z, w] = aufWeg(p.weg, t * p.tempo + crc(p.hemd)); figur(out, x, z, w, p.hemd, p.merkmal, t, true); }
+        else { const [x, z, w] = p.platz; figur(out, x, z, w + Math.sin(t * 0.8) * 8, p.hemd, p.merkmal, t, false); }
+      }
+      for (const au of M.autos || []) {
+        const [x, z, w] = aufWeg(au.weg, t * au.tempo), c = rgb(au.farbe), ra = w * Math.PI / 180;
+        boxG(out, x, 0.2, z, 1.4, 0.75, 2.8, w, c); boxG(out, x, 0.95, z, 1.25, 0.55, 1.4, w, [200, 225, 245]);
+        for (const vz of [-0.9, 0.9]) for (const vx of [-0.72, 0.72]) boxG(out, x + vx * Math.cos(ra) - vz * Math.sin(ra), 0, z + vx * Math.sin(ra) + vz * Math.cos(ra), 0.15, 0.45, 0.5, w, [25, 25, 30]);
+      }
+      return out;
+    };
+    const wolken = t => {
+      ctx.fillStyle = 'rgba(255,255,255,.85)';
+      [[0.1, 1, 9], [0.2, 0.7, 6], [0.06, 0.55, 4]].forEach(([y, g, v], i) => {
+        const r = 34 * g * dpr, x = ((t * v * 4 * dpr + i * 260 * dpr) % (cv.width + 300 * dpr)) - 150 * dpr;
+        [[0, 0, 1], [0.9, 0.15, 0.8], [-0.9, 0.2, 0.75], [0.4, -0.35, 0.8]].forEach(([dx, dy, rr]) => { ctx.beginPath(); ctx.ellipse(x + dx * r, cv.height * y + dy * r, r * rr, r * rr * 0.75, 0, 0, 7); ctx.fill(); });
+      });
+    };
+    const zeichne = t => {
+      const a = yaw * Math.PI / 180, b = pitch * Math.PI / 180;
+      const k = {ca: Math.cos(a), sa: Math.sin(a), cb: Math.cos(b), sb: Math.sin(b), s: Math.min(cv.width, cv.height * 1.3) / 50 * zoom};
+      ctx.clearRect(0, 0, cv.width, cv.height);
+      wolken(t / 1000);
+      const liste = [], lb = leben(t / 1000);
+      const wipp = gid => { let h = 0; for (const ch of gid) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return 0.3 * Math.sin(t / 1000 * 2 + h % 7); };
+      const zurKamera = (p, gid) => { const m = (M.info[gid] || {}).mitte || [0, 0, 0], dx = p[0] - m[0], dz = p[2] - m[2];
+        return [m[0] + dx * k.ca + dz * k.sa, p[1] + wipp(gid), m[2] - dx * k.sa + dz * k.ca]; };
+      for (const [pf, n, farbe, art, gid] of M.f.concat(lb.f)) {
+        if (art !== 'b' && art !== 's' && art !== 'y') { const zr = n[0] * k.sa + n[2] * k.ca; if (n[1] * k.sb + zr * k.cb <= 0.01) continue; }
+        const pts = []; let tiefe = 0;
+        for (let i = 0; i < pf.length; i += 3) { let p = [pf[i], pf[i + 1], pf[i + 2]]; if (art === 'y') p = zurKamera(p, gid); const q = proj(p, k); pts.push(q); tiefe += q[2]; }
+        tiefe /= pts.length;
+        if (art === 'f') tiefe += 0.05;
+        if (art === 'b') tiefe = -1e9; else if (art === 's') tiefe = -1e8;
+        liste.push([tiefe, 0, pts, farbe, gid]);
+      }
+      for (let [p, r, farbe, gid] of M.k.concat(lb.k)) { if (gid && gid.endsWith('#s')) { gid = gid.slice(0, -2); p = zurKamera(p, gid); } const q = proj(p, k); liste.push([q[2] + r * 0.5, 1, q, farbe, gid, r * k.s]); }
+      liste.sort((x, y) => x[0] - y[0]);
+      polys = [];
+      for (const e of liste) {
+        ctx.fillStyle = e[3];
+        ctx.beginPath();
+        if (e[1] === 0) { e[2].forEach((q, i) => i ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1])); ctx.closePath(); ctx.fill(); if (e[4]) polys.push([e[2], e[4]]); }
+        else { ctx.arc(e[2][0], e[2][1], e[5], 0, 7); ctx.fill(); if (e[4]) polys.push([[[e[2][0] - e[5], e[2][1] - e[5]], [e[2][0] + e[5], e[2][1] - e[5]], [e[2][0] + e[5], e[2][1] + e[5]], [e[2][0] - e[5], e[2][1] + e[5]]], e[4]]); }
+      }
+      // Beschriftungen, Ausrufezeichen, Auswahl
+      ctx.font = `700 ${13 * dpr}px Inter, system-ui, sans-serif`; ctx.textAlign = 'center';
+      for (const [gid, inf] of Object.entries(M.info)) {
+        const q0 = proj(inf.oben, k), q = [q0[0], q0[1] - 18 * dpr], hop = ruhig ? 0 : Math.abs(Math.sin(t / 300 + gid.length)) * 6 * dpr;
+        const text = (B.find(b => b.id === gid) || {}).who || inf.agent, w = ctx.measureText(text).width + 14 * dpr;
+        if (gid === auswahl) {
+          ctx.fillStyle = '#ffcb05';
+          ctx.beginPath(); ctx.roundRect(q[0] - w / 2, q[1] - 34 * dpr - hop, w, 22 * dpr, 11 * dpr); ctx.fill();
+          ctx.fillStyle = '#14213d'; ctx.fillText(text, q[0], q[1] - 18.5 * dpr - hop);
+        } else if (fragen.has(gid)) {
+          ctx.fillStyle = '#e3350d'; ctx.beginPath(); ctx.arc(q0[0], q0[1] - 12 * dpr - hop, 10 * dpr, 0, 7); ctx.fill();
+          ctx.fillStyle = '#fff'; ctx.fillText('!', q0[0], q0[1] - 7.5 * dpr - hop);
+        }
+        if (gid === auswahl) {
+          ctx.fillStyle = '#ffcb05'; ctx.beginPath();
+          ctx.moveTo(q0[0] - 11 * dpr, q0[1] - 22 * dpr - hop); ctx.lineTo(q0[0] + 11 * dpr, q0[1] - 22 * dpr - hop); ctx.lineTo(q0[0], q0[1] - 6 * dpr - hop); ctx.fill();
+        }
+      }
+    };
+    const schleife = t => {
+      plan = false;
+      if (!ruhig && !ziehen && !pinch && t > ruheBis) yaw += 0.08;
+      zeichne(t);
+      if (!ruhig || ziehen || pinch) { plan = true; requestAnimationFrame(schleife); }
+    };
+    const neu = () => { if (!plan) { plan = true; requestAnimationFrame(schleife); } };
+    const innen = (pt, poly) => { let c = false; for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) { const [xi, yi] = poly[i], [xj, yj] = poly[j]; if ((yi > pt[1]) !== (yj > pt[1]) && pt[0] < (xj - xi) * (pt[1] - yi) / (yj - yi) + xi) c = !c; } return c; };
+    const zeiger = new Map();
+    cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); zeiger.set(e.pointerId, [e.clientX, e.clientY]); if (zeiger.size === 1) ziehen = {x: e.clientX, y: e.clientY, weg: 0}; else { ziehen = null; const [p1, p2] = [...zeiger.values()]; pinch = {d: Math.hypot(p1[0] - p2[0], p1[1] - p2[1]), z: zoom}; } neu(); });
+    cv.addEventListener('pointermove', e => {
+      if (!zeiger.has(e.pointerId)) return;
+      zeiger.set(e.pointerId, [e.clientX, e.clientY]);
+      if (pinch && zeiger.size >= 2) { const [p1, p2] = [...zeiger.values()]; zoom = Math.max(0.6, Math.min(3, pinch.z * Math.hypot(p1[0] - p2[0], p1[1] - p2[1]) / pinch.d)); }
+      else if (ziehen) { const dx = e.clientX - ziehen.x, dy = e.clientY - ziehen.y; ziehen.weg += Math.abs(dx) + Math.abs(dy); yaw += dx * 0.4; pitch = Math.max(18, Math.min(70, pitch - dy * 0.25)); ziehen.x = e.clientX; ziehen.y = e.clientY; }
+      ruheBis = performance.now() + 4000;
+    });
+    const los = e => {
+      const klick = ziehen && ziehen.weg < 8;
+      zeiger.delete(e.pointerId);
+      if (zeiger.size < 2) pinch = null;
+      if (klick) {
+        const r = cv.getBoundingClientRect(), pt = [(e.clientX - r.left) * dpr, (e.clientY - r.top) * dpr];
+        for (let i = polys.length - 1; i >= 0; i--) if (innen(pt, polys[i][0])) { zeigen(polys[i][1]); $('panel').scrollIntoView({behavior: ruhig ? 'auto' : 'smooth', block: 'start'}); break; }
+      }
+      ziehen = null; ruheBis = performance.now() + 4000; neu();
+    };
+    cv.addEventListener('pointerup', los); cv.addEventListener('pointercancel', los);
+    cv.addEventListener('wheel', e => { e.preventDefault(); zoom = Math.max(0.6, Math.min(3, zoom * (e.deltaY < 0 ? 1.1 : 0.9))); ruheBis = performance.now() + 4000; neu(); }, {passive: false});
+    $('haeuser').innerHTML = B.map(b => `<button data-id="${b.id}" class="${b.frage ? 'frage' : ''}" aria-pressed="false">${esc(b.who)}</button>`).join('');
+    $('haeuser').addEventListener('click', e => { const k = e.target.closest('[data-id]'); if (k) zeigen(k.dataset.id); });
+    return {neu};
+  })();
+  $('panel').addEventListener('click', e => {
+    const k = e.target.closest('[data-copy]'); if (!k) return;
+    const txt = document.getElementById(k.dataset.copy)?.textContent || '';
+    try { navigator.clipboard.writeText(txt).then(() => { k.textContent = 'Kopiert ✓'; }, () => { k.textContent = 'Bitte manuell kopieren'; }); } catch { k.textContent = 'Bitte manuell kopieren'; }
+  });
+  zeigen('rathaus');
+
+  // ---------- Deals ----------
+  let filter = gut.length ? 'gut' : 'alle';
+  const filters = [['gut', 'GO + PRÜFEN'], ['GO', 'Nur GO'], ['NOGO', 'Aussortiert'], ['alle', 'Alle']];
+  const karte = d => {
+    const cm = d.cardmarket || {};
+    const verkauft = [['avg1', 'Ø 1 Tag'], ['avg7', 'Ø 7 Tage'], ['avg30', 'Ø 30 Tage'], ['trend', 'Trend']].filter(([k]) => cm[k]);
+    const bilder = (d.bilder && d.bilder.length ? d.bilder : (d.bild ? [d.bild] : [])).slice(0, 4);
+    return `<article class="deal">
+      <span class="v ${esc(d.urteil)}">${esc(d.urteil)} · Risiko ${esc(d.risiko)}/5</span>
+      <h3>${esc(d.karte)}</h3>
+      ${bilder.length ? `<div class="pics">${bilder.map(b => `<a href="${esc(d.url)}" target="_blank" rel="noopener"><img src="${esc(b)}" alt="Angebotsbild" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>`).join('')}</div>` : ''}
+      <div class="t">${esc(d.titel)}</div>
+      <div class="price"><span>Einkauf inkl. Versand<small style="display:block;font-weight:400">${eur(d.preis ?? d.gesamt)} + ${eur(d.versand || 0)} Versand${d.versand_unbekannt ? ' (geschätzt)' : ''}</small></span><b>${eur(d.gesamt)}</b></div>
+      <div class="sold"><b>Zuletzt verkauft (Cardmarket)</b>${verkauft.length ? verkauft.map(([k, n]) => `<span>${n}<em>${eur(cm[k])}</em></span>`).join('') : '<span>keine Daten</span>'}
+        ${d.vergleich_ebay ? `<span>eBay-Angebote<em>${eur(d.vergleich_ebay)}</em></span>` : ''}</div>
+      <div class="sell">Einstellen für <b>${eur(d.einstellen_fuer)}</b><small>nicht unter ${eur(d.nicht_unter)}</small></div>
+      ${d.vk_rechnung ? `<div class="t">Verkauf: ${eur(d.vk_rechnung.preis)} + ${eur(d.vk_rechnung.versand_kaeufer)} Versand vom Käufer − ${eur(d.vk_rechnung.gebuehren)} Gebühren − ${eur(d.vk_rechnung.porto)} Porto/Material = <b>${eur(d.vk_rechnung.netto)}</b> für dich</div>` : ''}
+      <div class="gain">${eur(d.gewinn_sicher)} <small>sicherer Gewinn · ${eur(d.gewinn_bei_einstellpreis)} beim Einstellpreis</small></div>
+      ${(d.warnungen || []).map(w => `<div class="warn">⚠️ ${esc(w)}</div>`).join('')}
+      <div class="why">${esc(d.begruendung)}</div>
+      ${d.bild_befund ? `<div class="t">🔍 Bild-Check: ${esc(d.bild_befund)}</div>` : ''}
+      <details class="check"><summary>Bilder selbst prüfen – Checkliste</summary>Richtige Karte und Nummer? Sprache wie im Titel? Kanten und Ecken ohne Weißstellen? Holo ohne Kratzer? Keine Knicke (schräg ins Licht)? Echte Fotos statt Stockbild? Rückseite gezeigt?</details>
+      <div class="t">Verkäufer ${esc(d.verkaeufer)} · ${esc(d.bewertung_prozent)} % (${esc(d.bewertung_anzahl)}) · ${esc(d.quelle_researcher || '')}</div>
+      <div class="links">${Object.entries(d.links || {}).slice(0, 3).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</div>
+      <a class="go-btn" href="${esc(d.url)}" target="_blank" rel="noopener">Bilder & Angebot bei eBay ansehen</a>
+    </article>`;
+  };
+  const liste = () => {
+    const sicht = deals.filter(d => filter === 'alle' || (filter === 'gut' ? (d.urteil === 'GO' || d.urteil === 'PRÜFEN') : d.urteil === filter));
+    $('chips').innerHTML = filters.map(([k, l]) => `<button class="chip" data-f="${k}" aria-pressed="${k === filter}">${l}</button>`).join('');
+    $('list').innerHTML = sicht.length ? sicht.map(karte).join('') : `<div class="empty">Heute nichts in dieser Kategorie. Lieber kein Deal als ein schlechter.</div>`;
+  };
+  $('chips').addEventListener('click', e => { const f = e.target.closest('[data-f]'); if (f) { filter = f.dataset.f; liste(); } });
+  liste();
+  $('deals-h').textContent = deals.length ? `Deals von heute (${deals.length})` : 'Deals von heute';
+
+  // ---------- Verlauf ----------
+  const VL = D.verlauf || [];
+  const top = Math.max(1, ...VL.map(t => t.deals));
+  $('cols').innerHTML = VL.map(t => `<div class="col" title="${esc(t.datum)}: ${t.deals} Deals, ${t.go} GO, ${eur(t.gewinn)}"><i style="height:${(t.deals - t.go) / top * 100}%"></i><i class="g" style="height:${t.go / top * 100}%"></i></div>`).join('');
+  if (VL.length) { $('ax0').textContent = VL[0].datum; $('ax1').textContent = VL[VL.length - 1].datum; }
+
+  addEventListener('claude:export', e => e.detail.setRows('#list', deals.map(d => ({Karte: d.karte, Titel: d.titel, Einkauf: eur(d.gesamt), 'Einstellen für': eur(d.einstellen_fuer), 'Nicht unter': eur(d.nicht_unter), 'Gewinn sicher': eur(d.gewinn_sicher), Urteil: d.urteil, Begründung: d.begruendung, Link: d.url}))));
+}
+}
+</script>
+</body>
+</html>

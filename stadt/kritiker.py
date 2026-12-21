@@ -1,0 +1,107 @@
+"""Kritiker-Agent: hinterfragt jeden Deal, bevor er bei dir landet."""
+import json
+
+from . import claude
+
+SYSTEM = """Du bist der Kritiker einer kleinen KI-Agenten-Stadt, die mit Pokémon-Einzelkarten auf eBay.de handelt.
+Deine Aufgabe: Deals des Researchers kritisch prüfen. Du bist vorsichtig und ehrlich.
+Der Besitzer will sicheren Gewinn mit wenig Risiko – lieber weniger, dafür sichere Deals.
+
+Bewerte jeden Deal mit:
+- urteil: "GO" (sicher und lohnend), "PRÜFEN" (könnte gut sein, aber selbst ansehen) oder "NOGO"
+- risiko: 1 (sehr sicher) bis 5 (sehr riskant)
+- begruendung: ein kurzer deutscher Satz
+
+Achte auf: Fälschungen/Proxys, falsche Sprache, falsche Karte (Nummer/Set), Schäden,
+schwache Verkäufer, verdächtig niedrige Preise, unrealistische Vergleichspreise.
+
+Wichtig: Der Besitzer will nur Deals, bei denen der Flip SICHER Gewinn macht. "GO" nur, wenn auch der
+sichere Verkaufspreis noch Gewinn bringt und nichts auf eine falsche Karte, Sprache oder Schäden hindeutet.
+
+Antworte NUR mit einem JSON-Array: [{"id": "...", "urteil": "...", "risiko": 1, "begruendung": "...", "bild_befund": "..."}]"""
+
+
+def pruefen(deals, cfg, regeln_text):
+    """Ergänzt jeden Deal um urteil/risiko/begruendung. Gibt (deals, info) zurück."""
+    if not deals:
+        return deals, {"status": "nichts zu prüfen"}
+
+    if not (cfg.get("kritiker_aktiv") and claude.verfuegbar()):
+        for d in deals:
+            d.update(_regel_pruefung(d))
+        return deals, {"status": "nur Regelprüfung (kein Claude-Schlüssel)"}
+
+    eingabe = [
+        {
+            "id": d["id"],
+            "karte": d["karte"],
+            "titel": d["titel"],
+            "preis_inkl_versand": d["gesamt"],
+            "sicherer_verkaufspreis": d.get("verkauf_sicher"),
+            "gewinn_sicher": d.get("gewinn_sicher"),
+            "einstellen_fuer": d.get("einstellen_fuer"),
+            "cardmarket_verkaufsschnitt_sprachuebergreifend": d.get("cardmarket"),
+            "vergleich_ebay_angebote": d.get("vergleich_ebay"),
+            "warnungen": d.get("warnungen"),
+            "sprache_erkannt": d["sprache_erkannt"],
+            "zustand": d["zustand"],
+            "verkaeufer_bewertung_prozent": d["bewertung_prozent"],
+            "verkaeufer_bewertungen": d["bewertung_anzahl"],
+            "beispiele_vergleichsangebote": d["vergleichstitel"],
+        }
+        for d in deals
+    ]
+    text = f"REGELN DER STADT:\n{regeln_text}\n\nDEALS:\n{json.dumps(eingabe, ensure_ascii=False, indent=1)}"
+    inhalt = text
+    if cfg.get("bilder_pruefen"):
+        mit_bild = [d for d in deals if d.get("bild", "").startswith("https://")][:8]
+        if mit_bild:
+            inhalt = [{"type": "text", "text": text + "\n\nBILDER: Zu den folgenden Deals siehst du das erste Angebotsbild. "
+                       "Prüfe: richtige Karte? Sprache? sichtbare Schäden (Knicke, Kratzer, Weißstellen)? Fälschungsmerkmale? "
+                       "Stockfoto statt echtem Foto? Schreibe das Ergebnis in 'bild_befund'."}]
+            for d in mit_bild:
+                inhalt.append({"type": "text", "text": f"Bild zu Deal {d['id']}:"})
+                inhalt.append({"type": "image", "source": {"type": "url", "url": d["bild"]}})
+    try:
+        antwort, nutzung = claude.frage(cfg["kritiker_modell"], SYSTEM, inhalt)
+        urteile = {u["id"]: u for u in claude.json_aus(antwort)}
+    except Exception as e:
+        for d in deals:
+            d.update(_regel_pruefung(d))
+        return deals, {"status": f"Claude-Fehler, nur Regelprüfung: {e}"}
+
+    for d in deals:
+        u = urteile.get(d["id"]) or _regel_pruefung(d)
+        d["urteil"] = u.get("urteil", "PRÜFEN")
+        d["risiko"] = int(u.get("risiko", 3))
+        d["begruendung"] = u.get("begruendung", "")
+        d["bild_befund"] = u.get("bild_befund", "")
+    return deals, {"status": "Claude hat geprüft", "tokens": nutzung}
+
+
+def _regel_pruefung(d):
+    """Einfache Prüfung ohne KI."""
+    gruende, risiko = [], 2
+    titel = d["titel"].lower()
+    if any(w in titel for w in ("beschädigt", "damaged", "knick", "played", "kratzer", "defekt")):
+        gruende.append("Schaden im Titel – eher Restaurations-Kandidat")
+        risiko += 1
+    if d["bewertung_prozent"] < 98 or d["bewertung_anzahl"] < 20:
+        gruende.append("schwacher Verkäufer")
+        risiko += 2
+    for w in d.get("warnungen") or []:
+        gruende.append(w)
+        risiko += 1
+    if d["sprache_erkannt"] == "unbekannt":
+        gruende.append("Sprache unklar")
+        risiko += 1
+    if d["rabatt_prozent"] > 70:
+        gruende.append("verdächtig günstig")
+        risiko += 2
+    risiko = min(risiko, 5)
+    urteil = "GO" if risiko <= 2 else ("PRÜFEN" if risiko <= 3 else "NOGO")
+    return {
+        "urteil": urteil,
+        "risiko": risiko,
+        "begruendung": ", ".join(gruende) or "keine Auffälligkeiten nach Regeln",
+    }

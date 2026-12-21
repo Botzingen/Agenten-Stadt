@@ -1,0 +1,249 @@
+# ============================================================
+#  Agenten-Stadt – Einstellungen
+#  Diese Datei kannst du direkt auf GitHub bearbeiten (Stift-Symbol).
+#  Zeilen mit # sind Kommentare und werden ignoriert.
+# ============================================================
+
+stadt_name: "Kartenhausen"
+
+# ---------- Finanzen ----------
+startbudget_eur: 500
+
+# ---------- Was als Deal gilt ----------
+preis_min_eur: 1          # Einkaufspreis (inkl. Versand) mindestens
+preis_max_eur: 50         # Einkaufspreis (inkl. Versand) höchstens
+min_rabatt_prozent: 20    # so viel günstiger als der SICHERE Verkaufspreis muss ein Angebot sein
+min_gewinn_eur: 3         # erwarteter Gewinn nach allen Kosten mindestens
+min_vergleiche: 5         # so viele vergleichbare Angebote braucht es für einen fairen Vergleichspreis
+max_deals_pro_tag: 10     # mehr schickt der Bürgermeister nicht
+nur_mit_verkaufsdaten: true # nur Karten vorschlagen, für die es echte Verkaufspreise (Cardmarket 7/30 Tage) gibt
+bilder_pruefen: true        # Kritiker schaut sich die Angebotsbilder vorab an (kostet ca. 1 Cent pro Tag extra)
+
+# ---------- Entdecken: Researcher sucht selbst nach Singles (zusätzlich zur Merkliste) ----------
+entdecken:
+  aktiv: true
+  suchen:                   # breite eBay-Suchen; die Karte wird über die Nummer im Titel erkannt (z. B. 199/165)
+    - "pokemon karte deutsch"
+    - "pokemon holo deutsch"
+    - "pokemon ex deutsch"
+    - "pokemon illustration rare"
+  sprachen: [de]            # nur diese Sprachen vorschlagen (de / en / jp)
+  unbekannte_sprache: false # Angebote ohne Sprachangabe im Titel mitnehmen?
+  max_abrufe_pro_lauf: 250  # Grenze für Abfragen bei TCGdex pro Tag
+
+# ---------- Kosten beim Weiterverkauf ----------
+verkaeufer_status: "gewerblich"   # gewerblich (Kleingewerbe) oder privat – steuert Gebühren-Hinweise und Verkaufstexte
+# eBay.de, gewerblich, Kategorie Trading Cards (Stand Dez. 2026, Verkäufer mit Top-/überdurchschnittlichem Status):
+# 11 % bis 990 €, plus 0,35 € pro Bestellung bzw. 0,45 € bei Bestellungen über 10 €. Bei Änderungen hier anpassen.
+ebay_gebuehr_prozent: 11
+ebay_gebuehr_fix_eur: 0.35
+ebay_gebuehr_fix_ueber_10_eur: 0.45
+# ---------- Versand (Einkauf UND Verkauf) ----------
+# Einkauf: Preis + Versand des Verkäufers. Ohne Versandangabe wird vorsichtig mit einkauf_unbekannt_eur gerechnet.
+# Verkauf: Preis + was der Käufer an Versand zahlt − eBay-Gebühren (auf den Betrag inkl. Versand) − dein Porto + Material.
+# Trag hier deine echten Werte aus deinem eBay-Shop ein (Versandkosten-Einstellungen, Portokasse).
+versand:
+  einkauf_unbekannt_eur: 4.99
+  karte:
+    grenze_versichert_eur: 25        # ab diesem Verkaufspreis mit Sendungsverfolgung
+    kosten_eur: 1.80                 # dein Porto + Material (Brief, Hülle, Toploader)
+    kosten_versichert_eur: 4.50      # dein Porto + Material mit Sendungsverfolgung
+    kaeufer_zahlt_eur: 1.80          # Versand, den du dem Käufer berechnest (0 = kostenloser Versand)
+    kaeufer_zahlt_versichert_eur: 4.50
+  sealed:
+    kosten_eur: 5.49                 # Paket + Polsterung
+    kaeufer_zahlt_eur: 5.49
+versand_verkauf_eur: 1.80     # (alt, wird durch "versand" oben ersetzt)
+realismus_abschlag_prozent: 10  # Angebotspreise sind höher als echte Verkaufspreise -> Abschlag
+
+# ---------- Kritiker (Claude) ----------
+kritiker_aktiv: true
+kritiker_modell: "claude-haiku-5-5"   # günstigstes Modell, reicht für die Prüfung
+lernrunde_wochentag: 6                # 0 = Montag ... 6 = Sonntag
+
+# ---------- Wörter, die ein Angebot sofort aussortieren ----------
+ausschliessen:
+  - proxy
+  - fake
+  - custom
+  - fan art
+  - fanart
+  - orica
+  - replica
+  - konvolut
+  - sammlung
+  - lot
+  - bundle
+  - metal
+  - gold card
+  - nur hülle
+  - sleeve
+  - booster
+  - display
+  - code card
+  - digital
+
+# ---------- Merkliste: welche Karten die Stadt beobachtet ----------
+# suchbegriff:    was bei eBay eingegeben wird
+# muss_enthalten: Wörter/Nummern, die im Titel stehen MÜSSEN (am besten die Kartennummer!)
+#                 -> sorgt dafür, dass nur genau diese Karte verglichen wird
+# sprache:        de / en / jp  (Angebote in anderer Sprache fliegen raus)
+# tcgdex_id:      (optional) genaue Karten-ID für den Cardmarket-Preis, z. B. "sv03.5-199" – sonst sucht die Stadt selbst
+# zustand:        raw (ungegradet) oder graded (PSA, BGS, CGC ...)
+#
+# Die Einträge unten sind nur BEISPIELE – ersetze sie durch deine Wunschkarten.
+merkliste:
+  - name: "Glurak ex 199/165 (151)"
+    suchbegriff: "Glurak ex 199/165"
+    muss_enthalten: ["199/165"]
+    sprache: de
+    zustand: raw
+
+  - name: "Pikachu ex 238/191 (Stürmische Funken)"
+    suchbegriff: "Pikachu ex 238/191"
+    muss_enthalten: ["238/191"]
+    sprache: de
+    zustand: raw
+
+  - name: "Mew ex 205/165 (151)"
+    suchbegriff: "Mew ex 205/165"
+    muss_enthalten: ["205/165"]
+    sprache: de
+    zustand: raw
+
+# ---------- Ideenwerkstatt (denkt jeden Tag an einer Geschäftsidee weiter) ----------
+# Die Idee selbst steht in ideen/auftrag.md – dort kannst du sie jederzeit ändern.
+ideenwerkstatt:
+  aktiv: true
+  projekt: "Amateurfußball – Print on Demand"
+  modell: "claude-sonnet-5-5"   # gründlicher als Haiku, kostet etwas mehr (ca. 5–15 Cent pro Tag)
+  websuchen_pro_tag: 3          # Recherche im Web; 0 = aus (spart Kosten)
+  websuchen_erstanalyse: 5      # gründliche Recherche, wenn du eine eigene Idee in den Briefkasten wirfst (ca. 10–20 Cent)
+  bericht_alle_tage: 3          # alle wie viele Tage du einen Bericht bekommst
+  kreativitaet: 1.0             # 0 = nüchtern ... 1 = sehr kreativ (Ideengeber)
+  freie_tage_pro_woche: 3       # freie Tage: völlig losgelöst neue Geschäftsideen finden und erfinden (0–7)
+  websuchen_frei: 5             # Recherche an freien Tagen (Trends, Nachfrage, Lücken)
+  beste_idee_wird_projekt: true # stärkste Idee eines freien Tages wird automatisch ein Projekt (Erstanalyse + Weiterentwicklung)
+  mindest_potenzial: 7          # ab welchem Potenzial (1-10, vom Kritiker) eine Idee Projekt wird
+  max_aktive_projekte: 5        # mehr gleichzeitig nicht – sonst kommt jede nur selten dran
+  erstanalyse_zusaetzlich: true # Erstanalyse neuer Ideen zusätzlich zum normalen Werkstatt-Tag (ca. 10–20 Cent extra)
+
+# ---------- Bauhof: setzt Projekte um, wenn du "umsetzen: P1" sagst ----------
+bauhof:
+  aktiv: true
+  modell: "claude-sonnet-5-5"     # Projektleiter und Macher (Webseiten brauchen ein starkes Modell)
+  abnahme_modell: "claude-sonnet-5-5"
+  aufgaben_pro_tag: 2             # wie viele Ergebnisse pro Tag gebaut werden (Webseite ca. 15–30 Cent)
+  nacharbeit_runden: 1            # so oft baut der Macher nach, wenn die Abnahme Mängel findet
+  max_tokens_webseite: 16000
+  websuchen_recherche: 4
+  # Deine Angaben für Webseiten. Erst wenn alles ausgefüllt ist, kann eine Seite live gehen.
+  # ACHTUNG: Das Projekt ist öffentlich – trag hier nur ein, was ohnehin im Impressum stehen würde.
+  angaben:
+    NAME: ""
+    ADRESSE: ""
+    EMAIL: ""
+    BESTELL_LINK: ""     # z. B. dein PayPal-, Stripe- oder Etsy-Link (legst du selbst an)
+  # Rechtstexte (Impressum, Datenschutz, Widerruf) als HTML in bauhof/rechtstexte/ – z. B. mit einem Rechtstext-Generator erstellt
+
+# ---------- Stadtkosten (der Finanzchef rechnet damit) ----------
+# Preise laut Anthropic-Preisliste (USD pro 1 Million Tokens). Bei Preisänderungen hier anpassen.
+kosten:
+  usd_in_eur: 0.92        # Umrechnungskurs – grobe Annahme, bei Bedarf anpassen
+  websuche_usd: 0.01      # pro Websuche
+  modelle:
+    claude-sonnet-5-5: {input: 2.00, output: 10.00}
+    claude-haiku-5-5:  {input: 0.10, output: 0.50}
+  # Feste monatliche Kosten der Stadt (werden am 1. jedes Monats gebucht)
+  fixkosten_monat:
+    - {posten: "GitHub (kostenlos)", betrag_eur: 0}
+
+# ---------- Markthalle: Sealed-Produkte (Displays, Top-Trainer-Boxen, Kollektionen ...) ----------
+sealed:
+  aktiv: true
+  modell: "claude-sonnet-5-5"
+  websuchen_scout: 4          # Recherche nach Angeboten, Einladungen, Vorbestellungen
+  websuchen_kritiker: 3       # Recherche nach Marktpreisen
+  max_preis_eur: 150
+  sprachen: [de, en, jp]
+  # Wonach der Scout besonders schauen soll (leer lassen = alles)
+  beobachten:
+    - "Amazon Einladung Pokémon"
+    - "Top-Trainer-Box UVP"
+    - "Display Vorbestellung"
+  # Nur diese Shops gelten als seriös. Alles andere wird als mögliche Fake-Shop-Gefahr markiert.
+  # Eigene vertrauenswürdige Shops kannst du hier ergänzen.
+  haendler_bekannt:
+    - amazon.de
+    - smythstoys.com
+    - mueller.de
+    - mediamarkt.de
+    - saturn.de
+    - galeria.de
+    - otto.de
+    - kaufland.de
+    - thalia.de
+    - pokemoncenter.com
+    - games-island.eu
+
+# ---------- Prognose des Finanzchefs ----------
+# ---------- Gemeinsames Ziel (alle Agenten kennen es) ----------
+ziel:
+  monatsgewinn_eur: 1000   # Startziel: Gewinn pro Monat nach ALLEN Kosten (Flipping + Kanal + Ideen − Stadtkosten)
+  stufen: [1000, 1500, 2000, 3000]   # nächste Ziele der Reihe nach, sobald eins in einem Monat geschafft ist
+  steigerung: 1.5          # danach: jeweils +50 %
+  # Einnahmen außerhalb von Karten meldest du dem Finanzchef, z. B. "Einnahme TikTok 12,40" oder "Einnahme Print 30"
+
+prognose:
+  realisierung: 0.7   # Anteil des erwarteten Gewinns, der wirklich ankommt (vorsichtig)
+
+# ---------- Verkäufer (bereitet nach jedem Kauf das Angebot vor) ----------
+verkauf:
+  modell: "claude-haiku-5-5"      # schreibt Titel und Beschreibung
+  versand_sealed_eur: 5.49        # (alt – jetzt unter "versand: sealed")
+  preis_senken_nach_tagen: 14     # nicht verkauft? dann neuen Preis vorschlagen (nie unter der Untergrenze)
+  kleinanzeigen_empfehlen: false   # gewerblich auf Kleinanzeigen nur mit gewerblichem Konto  # Kleinanzeigen nur als Option zeigen, nicht empfehlen (Betrugsgefahr)
+  # Gebühren beim Verkaufen – bitte mit deinen echten Konditionen abgleichen
+  plattformen:
+    ebay:          {gebuehr_prozent: 11, gebuehr_fix_eur: 0.35, gebuehr_fix_ueber_10_eur: 0.45}
+    cardmarket:    {gebuehr_prozent: 5,  gebuehr_fix_eur: 0}
+    kleinanzeigen: {gebuehr_prozent: 0,  gebuehr_fix_eur: 0}
+
+# ---------- Studio (Reel / Short / TikTok über den Tag der Stadt) ----------
+studio:
+  aktiv: true
+  taeglich: true            # false = nur einmal pro Woche (wochentag)
+  wochentag: 6              # 0 = Montag ... 6 = Sonntag
+  ziel_sekunden: 62         # 30–90. TikTok Creator Rewards zählt nur Videos ÜBER 1 Minute
+  preise_zeigen: true       # Einkauf/Verkauf/Gewinn des Deals im Reel zeigen (false = nur Prozent)
+  regisseur:
+    aktiv: true
+    modell: "claude-sonnet-5-5"
+    ideen_alle_tage: 7      # so oft entwickelt der Regisseur eigene Format-Ideen
+    pilotfolgen: true       # jede eigene Idee läuft einmal als Pilotfolge – danach entscheidest du
+  kasse_zeigen: false       # Kassenstand im Reel zeigen? (Privatsache – standardmäßig aus)
+  handle: ""                # z. B. "@kartenhausen" für den Abspann
+  autor_modell: "claude-sonnet-5-5"  # schreibt Hook, Story und Call to Action
+  modell: "claude-haiku-5-5"         # schreibt die Bildunterschrift
+  stimme:
+    art: piper              # piper (Thorsten, kostenlos) · espeak (robotisch) · aus (nur Untertitel)
+    tempo: 1.08             # 1.0 = normal, höher = schneller
+  musik: "studio/musik.mp3" # optional: eigene, lizenzfreie Musik hier ablegen – sonst ohne Musik
+  musik_lautstaerke: 0.12
+  fps: 24
+  crf: 26                   # Bildqualität: kleiner = besser, aber größere Datei
+
+# ---------- Kiosk: Pokémon-News (neue Sets, Reprints, Promos, Termine, Markt) ----------
+news:
+  aktiv: true
+  modell: "claude-sonnet-5-5"
+  websuchen: 4              # Recherche pro Tag (ca. 4 Cent)
+  max_meldungen: 5          # kurz gebündelt
+
+# ---------- Chancen aus den News (Scout + Kritiker, nur an Tagen mit neuen News) ----------
+chancen:
+  aktiv: true
+  modell: "claude-sonnet-5-5"            # Chancen-Scout
+  kritiker_modell: "claude-sonnet-5-5"   # Chancen-Kritiker (hinterfragt jede Chance)
+  websuchen_kritiker: 2                  # darf News kurz gegenprüfen (ca. 2 Cent)
+  max_chancen: 3
