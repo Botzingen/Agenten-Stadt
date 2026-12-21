@@ -1,0 +1,15 @@
+[hook] Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen. Tag 1 in Botzingen – und es ist einiges passiert.
+
+[update] Das Tagesupdate: Heute wurde nichts gekauft und nichts verkauft. Lieber warten, als einen schlechten Deal zu machen. Der Researcher hat 0 neue Deals mit grünem Licht gefunden.
+
+[news] Neues vom Kiosk: Reprint: 30th Celebration: Reprint von Displays und Boxen angekündigt. Neues Set: Nächstes deutsches Set: „Flinke Fäuste“ am 6. Februar 2027.
+
+[researcher] In der Bibliothek hat der Researcher heute 1076 Angebote durchsucht und 197 Karten erkannt.
+
+[kritiker] Vor Gericht: 0 Mal grünes Licht, 1 Mal genauer hinsehen. Lieber kein Deal als ein schlechter.
+
+[deal] Der Deal des Tages: Bisaflor 15/102 (Grundset). Einkauf 26,95 Euro, sicher verkaufbar für etwa 72,41 Euro.
+
+[geschichte] Und heute schauen wir hinter die Kulissen: Bibliothek. Hier arbeitet der Researcher mit Lupe und Buch. Die Aufgabe: sucht jeden Morgen hunderte Angebote durch und vergleicht sie mit echten Verkaufspreisen.
+
+[outro] Morgen sucht die Stadt weiter – und wer weiß, was dann im Kassenbuch steht. Folg der Stadt, damit du es nicht verpasst.

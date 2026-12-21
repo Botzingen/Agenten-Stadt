@@ -1,0 +1,728 @@
+[
+ {
+  "datum": "2026-12-21",
+  "zeit": "19:34",
+  "deals": [
+   {
+    "id": "v1|267878659145|0",
+    "titel": "Pokémon TCG Schimmerndes Celebi 106/105, 30 Jahre, Deutsch, Holo in NM  - (39)",
+    "preis": 24.99,
+    "versand": 1.3,
+    "url": "https://www.ebay.de/itm/267878659145?_skw=pokemon+holo+deutsch&hash=item3e5ecff449:g:sRcAAeSw2q5rKWcS",
+    "bild": "https://i.ebayimg.com/images/g/sRcAAeSw2q5rKWcS/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/sRcAAeSw2q5rKWcS/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/1GQAAeSwUeRrKWcc/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "brini_1989",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 383,
+    "gesamt": 26.29,
+    "verkauf_sicher": 469.0,
+    "gewinn_sicher": 390.17,
+    "einstellen_fuer": 477.99,
+    "nicht_unter": 34.5,
+    "vk_rechnung": {
+     "preis": 477.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 53.52,
+     "porto": 4.5,
+     "netto": 424.47
+    },
+    "vk_rechnung_sicher": {
+     "preis": 469.0,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 52.54,
+     "porto": 4.5,
+     "netto": 416.46
+    },
+    "gewinn_bei_einstellpreis": 398.18,
+    "rabatt_prozent": 94,
+    "preisquellen": {
+     "avg7": 469.0,
+     "avg30": 477.0,
+     "trend": 477.38
+    },
+    "warnungen": [],
+    "karte": "Schimmerndes Celebi 106/105 (Neo Destiny)",
+    "karten_id": "neo4-106",
+    "set": "Neo Destiny",
+    "quelle_researcher": "Entdeckt",
+    "sprache_erkannt": "de",
+    "cardmarket": {
+     "avg1": 600.0,
+     "avg7": 469.0,
+     "avg30": 477.0,
+     "trend": 477.38,
+     "low": 129.99,
+     "stand": "2026-12-21"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 469.0,
+    "gewinn_erwartet": 390.17,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Schimmerndes+Celebi+106%2F105&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Schimmerndes+Celebi+106%2F105",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-schimmerndes-celebi-106-105/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Schimmerndes+Celebi+106%2F105&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Schimmerndes+Celebi+106%2F105&LH_BIN=1&_udhi=50"
+    },
+    "urteil": "NOGO",
+    "risiko": 4,
+    "begruendung": "verdächtig günstig"
+   },
+   {
+    "id": "v1|138022624978|0",
+    "titel": "Gengar (Prime) 94/102 30 Jahre Deutsch",
+    "preis": 40.0,
+    "versand": 1.8,
+    "url": "https://www.ebay.de/itm/138022624978?_skw=pokemon+holo+deutsch&hash=item2022ca1ed2:g:un8AAeSw~BNrKW72",
+    "bild": "https://i.ebayimg.com/images/g/un8AAeSw~BNrKW72/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/un8AAeSw~BNrKW72/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/vAwAAeSwrSRrKW72/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/uiIAAeSw2jhrKW72/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/uwQAAeSw22hrKW72/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/uiEAAeSw2jhrKW72/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/ujwAAeSw23trKW73/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "er_5332",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 153,
+    "gesamt": 41.8,
+    "verkauf_sicher": 368.78,
+    "gewinn_sicher": 285.47,
+    "einstellen_fuer": 387.99,
+    "nicht_unter": 52.0,
+    "vk_rechnung": {
+     "preis": 387.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 43.62,
+     "porto": 4.5,
+     "netto": 344.37
+    },
+    "vk_rechnung_sicher": {
+     "preis": 368.78,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 41.51,
+     "porto": 4.5,
+     "netto": 327.27
+    },
+    "gewinn_bei_einstellpreis": 302.57,
+    "rabatt_prozent": 89,
+    "preisquellen": {
+     "avg7": 394.28,
+     "avg30": 387.37,
+     "trend": 368.78
+    },
+    "warnungen": [],
+    "karte": "Gengar 94/102 (Triumph)",
+    "karten_id": "hgss4-94",
+    "set": "Triumph",
+    "quelle_researcher": "Entdeckt",
+    "sprache_erkannt": "de",
+    "cardmarket": {
+     "avg1": 1153.51,
+     "avg7": 394.28,
+     "avg30": 387.37,
+     "trend": 368.78,
+     "low": 49.0,
+     "stand": "2026-12-21"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 368.78,
+    "gewinn_erwartet": 285.47,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Gengar+94%2F102&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Gengar+94%2F102",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-gengar-94-102/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Gengar+94%2F102&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Gengar+94%2F102&LH_BIN=1&_udhi=50"
+    },
+    "urteil": "NOGO",
+    "risiko": 4,
+    "begruendung": "verdächtig günstig"
+   },
+   {
+    "id": "v1|800540413132|0",
+    "titel": "Pikachu ex 238/191 Gold Frame and Art Insert",
+    "preis": 36.0,
+    "versand": 4.0,
+    "url": "https://www.ebay.de/itm/800540413132?_skw=Pikachu+ex+238%2F191&hash=itemba63ed4ccc:g:eJMAAeSwijdqhxRb&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL1n5iSPJD%2FwAK7kXoFQXUcKafTUXkswp7PQIoQDWCE%2FKdNyqCk7KUU%2B0IuKP9IzG4IQhU3OPkv%2F3Ile6VLdAmDDcWoRfQSgRSqer5EbSNFgcz89xNg3h%2F2Yu51ZD7%2FGyxrQcPdYcvO6ta5n1MVYX6Cj0ETv8E78y%2FDkzRX%2F9dtJrH8jeDpgmW8X6St9r%2FLfQRhcARkts0phvkRrveulO144%2BvBDe%2F7jxdJ%2FvYc7hFSeL3LJ28I%2B%2BNPt%2FaxX%2FnUWHX%2BygY5t31i2%2Fpw%2BvjGPmdNFNui0E51uC0zpsA9ddJdUQ%3D%3D",
+    "bild": "https://i.ebayimg.com/images/g/eJMAAeSwijdqhxRb/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/eJMAAeSwijdqhxRb/s-l225.jpg"
+    ],
+    "zustand": "Neu",
+    "verkaeufer": "cardxstudio",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 8,
+    "gesamt": 40.0,
+    "verkauf_sicher": 227.11,
+    "gewinn_sicher": 161.18,
+    "einstellen_fuer": 232.99,
+    "nicht_unter": 49.5,
+    "vk_rechnung": {
+     "preis": 232.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 26.57,
+     "porto": 4.5,
+     "netto": 206.42
+    },
+    "vk_rechnung_sicher": {
+     "preis": 227.11,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 25.93,
+     "porto": 4.5,
+     "netto": 201.18
+    },
+    "gewinn_bei_einstellpreis": 166.42,
+    "rabatt_prozent": 82,
+    "preisquellen": {
+     "avg7": 260.22,
+     "avg30": 232.62,
+     "trend": 227.11,
+     "ebay_angebote_mit_abschlag": 230.84
+    },
+    "warnungen": [],
+    "karte": "Pikachu ex 238/191 (Stürmische Funken)",
+    "karten_id": "sv08-238",
+    "set": "Stürmische Funken",
+    "quelle_researcher": "Merkliste",
+    "sprache_erkannt": "unbekannt",
+    "cardmarket": {
+     "avg1": 411.19,
+     "avg7": 260.22,
+     "avg30": 232.62,
+     "trend": 227.11,
+     "low": 145.0,
+     "stand": "2026-12-21"
+    },
+    "vergleich_ebay": 256.49,
+    "vergleichspreis": 227.11,
+    "gewinn_erwartet": 161.18,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu-ex+238%2F191&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu-ex+238%2F191",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-pikachu-ex-238-191/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Pikachu-ex+238%2F191&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Pikachu-ex+238%2F191&LH_BIN=1&_udhi=50"
+    },
+    "urteil": "NOGO",
+    "risiko": 5,
+    "begruendung": "schwacher Verkäufer, Sprache unklar, verdächtig günstig"
+   },
+   {
+    "id": "v1|960336839598|0",
+    "titel": "Scherox ex 108/115 Pokemon 30 Jahre Deutsch",
+    "preis": 13.0,
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/960336839598?_skw=pokemon+holo+deutsch&hash=itemdf988943ae:g:pRIAAeSw3ftrKT23",
+    "bild": "https://i.ebayimg.com/images/g/pRIAAeSw3ftrKT23/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/pRIAAeSw3ftrKT23/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/pUUAAeSw3ftrKT3A/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "eichi-de2014",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 13,
+    "gesamt": 14.1,
+    "verkauf_sicher": 135.51,
+    "gewinn_sicher": 105.56,
+    "einstellen_fuer": 135.99,
+    "nicht_unter": 20.5,
+    "vk_rechnung": {
+     "preis": 135.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 15.9,
+     "porto": 4.5,
+     "netto": 120.09
+    },
+    "vk_rechnung_sicher": {
+     "preis": 135.51,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 15.85,
+     "porto": 4.5,
+     "netto": 119.66
+    },
+    "gewinn_bei_einstellpreis": 105.99,
+    "rabatt_prozent": 90,
+    "preisquellen": {
+     "avg7": 140.62,
+     "avg30": 135.51,
+     "trend": 219.78
+    },
+    "warnungen": [],
+    "karte": "Scherox-ex 108/115 (EX Verborgene Mächte)",
+    "karten_id": "ex10-108",
+    "set": "EX Verborgene Mächte",
+    "quelle_researcher": "Entdeckt",
+    "sprache_erkannt": "de",
+    "cardmarket": {
+     "avg1": 20.0,
+     "avg7": 140.62,
+     "avg30": 135.51,
+     "trend": 219.78,
+     "low": 20.0,
+     "stand": "2026-12-21"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 135.51,
+    "gewinn_erwartet": 105.56,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Scherox-ex+108%2F115&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Scherox-ex+108%2F115",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-scherox-ex-108-115/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Scherox-ex+108%2F115&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Scherox-ex+108%2F115&LH_BIN=1&_udhi=50"
+    },
+    "urteil": "NOGO",
+    "risiko": 5,
+    "begruendung": "schwacher Verkäufer, verdächtig günstig"
+   },
+   {
+    "id": "v1|267878683173|0",
+    "titel": "Scherox EX - 108/115 - Deutsch POKEMON - 30 Jahre - in New Mint - (41)",
+    "preis": 12.99,
+    "versand": 1.3,
+    "url": "https://www.ebay.de/itm/267878683173?_skw=pokemon+holo+deutsch&hash=item3e5ed05225:g:~8MAAeSwERdrKWx~",
+    "bild": "https://i.ebayimg.com/images/g/~8MAAeSwERdrKWx~/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/~8MAAeSwERdrKWx~/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/9s4AAeSwGvRrKWyA/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "brini_1989",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 383,
+    "gesamt": 14.29,
+    "verkauf_sicher": 135.51,
+    "gewinn_sicher": 105.37,
+    "einstellen_fuer": 135.99,
+    "nicht_unter": 20.5,
+    "vk_rechnung": {
+     "preis": 135.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 15.9,
+     "porto": 4.5,
+     "netto": 120.09
+    },
+    "vk_rechnung_sicher": {
+     "preis": 135.51,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 15.85,
+     "porto": 4.5,
+     "netto": 119.66
+    },
+    "gewinn_bei_einstellpreis": 105.8,
+    "rabatt_prozent": 89,
+    "preisquellen": {
+     "avg7": 140.62,
+     "avg30": 135.51,
+     "trend": 219.78
+    },
+    "warnungen": [],
+    "karte": "Scherox-ex 108/115 (EX Verborgene Mächte)",
+    "karten_id": "ex10-108",
+    "set": "EX Verborgene Mächte",
+    "quelle_researcher": "Entdeckt",
+    "sprache_erkannt": "de",
+    "cardmarket": {
+     "avg1": 20.0,
+     "avg7": 140.62,
+     "avg30": 135.51,
+     "trend": 219.78,
+     "low": 20.0,
+     "stand": "2026-12-21"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 135.51,
+    "gewinn_erwartet": 105.37,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Scherox-ex+108%2F115&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Scherox-ex+108%2F115",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-scherox-ex-108-115/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Scherox-ex+108%2F115&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Scherox-ex+108%2F115&LH_BIN=1&_udhi=50"
+    },
+    "urteil": "NOGO",
+    "risiko": 4,
+    "begruendung": "verdächtig günstig"
+   },
+   {
+    "id": "v1|294988972529|0",
+    "titel": "Pokemon Turtok HOLO | Deutsch 2/102 Celebrations | Jubiläum 25th | Near Mint",
+    "preis": 29.99,
+    "versand": 0.0,
+    "url": "https://www.ebay.de/itm/294988972529?_skw=pokemon+holo+deutsch&hash=item44aeb681f1:g:muAAAOSw3CVihPm3",
+    "bild": "https://i.ebayimg.com/images/g/muAAAOSw3CVihPm3/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/muAAAOSw3CVihPm3/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/4p4AAOSwZLxihPnB/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "dirricards",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 18004,
+    "gesamt": 29.99,
+    "verkauf_sicher": 148.07,
+    "gewinn_sicher": 100.85,
+    "einstellen_fuer": 148.99,
+    "nicht_unter": 38.5,
+    "vk_rechnung": {
+     "preis": 148.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 17.33,
+     "porto": 4.5,
+     "netto": 131.66
+    },
+    "vk_rechnung_sicher": {
+     "preis": 148.07,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 17.23,
+     "porto": 4.5,
+     "netto": 130.84
+    },
+    "gewinn_bei_einstellpreis": 101.67,
+    "rabatt_prozent": 80,
+    "preisquellen": {
+     "avg7": 193.13,
+     "avg30": 148.07,
+     "trend": 166.19
+    },
+    "warnungen": [],
+    "karte": "Turtok 2/102 (Grundset)",
+    "karten_id": "base1-2",
+    "set": "Grundset",
+    "quelle_researcher": "Entdeckt",
+    "sprache_erkannt": "de",
+    "cardmarket": {
+     "avg1": 52.5,
+     "avg7": 193.13,
+     "avg30": 148.07,
+     "trend": 166.19,
+     "low": 20.0,
+     "stand": "2026-12-21"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 148.07,
+    "gewinn_erwartet": 100.85,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Turtok+2%2F102&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Turtok+2%2F102",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-turtok-2-102/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Turtok+2%2F102&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Turtok+2%2F102&LH_BIN=1&_udhi=50"
+    },
+    "urteil": "NOGO",
+    "risiko": 4,
+    "begruendung": "verdächtig günstig"
+   },
+   {
+    "id": "v1|117556495794|0",
+    "titel": "Darkrai/Cresselia 99/102 |30 Jahre|Classic | Pokemon Karte | Deutsch NM",
+    "preis": 16.79,
+    "versand": 0.0,
+    "url": "https://www.ebay.de/itm/117556495794?_skw=pokemon+karte+deutsch&hash=item1b5ee9c5b2:g:v2oAAeSwOk1rEplU",
+    "bild": "https://i.ebayimg.com/images/g/v2oAAeSwOk1rEplU/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/v2oAAeSwOk1rEplU/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "buibui-games-and-cards",
+    "bewertung_prozent": 99.5,
+    "bewertung_anzahl": 47874,
+    "gesamt": 16.79,
+    "verkauf_sicher": 75.18,
+    "gewinn_sicher": 49.18,
+    "einstellen_fuer": 75.99,
+    "nicht_unter": 23.5,
+    "vk_rechnung": {
+     "preis": 75.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 9.3,
+     "porto": 4.5,
+     "netto": 66.69
+    },
+    "vk_rechnung_sicher": {
+     "preis": 75.18,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 9.21,
+     "porto": 4.5,
+     "netto": 65.97
+    },
+    "gewinn_bei_einstellpreis": 49.9,
+    "rabatt_prozent": 78,
+    "preisquellen": {
+     "avg7": 89.72,
+     "avg30": 102.71,
+     "trend": 75.18
+    },
+    "warnungen": [],
+    "karte": "Darkrai & Cresselia LEGENDE 99/102 (Triumph)",
+    "karten_id": "hgss4-99",
+    "set": "Triumph",
+    "quelle_researcher": "Entdeckt",
+    "sprache_erkannt": "de",
+    "cardmarket": {
+     "avg1": 63.6,
+     "avg7": 89.72,
+     "avg30": 102.71,
+     "trend": 75.18,
+     "low": 20.0,
+     "stand": "2026-12-21"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 75.18,
+    "gewinn_erwartet": 49.18,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Darkrai+%26+Cresselia+LEGENDE+99%2F102&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Darkrai+%26+Cresselia+LEGENDE+99%2F102",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-darkrai--cresselia-legende-99-102/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Darkrai+%26+Cresselia+LEGENDE+99%2F102&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Darkrai+%26+Cresselia+LEGENDE+99%2F102&LH_BIN=1&_udhi=50"
+    },
+    "urteil": "NOGO",
+    "risiko": 4,
+    "begruendung": "verdächtig günstig"
+   },
+   {
+    "id": "v1|920279475660|0",
+    "titel": "Pokémon TCG Mimigma 245/236 Welten im Wandel Secret Rare Full Art Holo DE",
+    "preis": 38.99,
+    "versand": 3.45,
+    "url": "https://www.ebay.de/itm/920279475660?_skw=pokemon+holo+deutsch&hash=itemd644ee65cc:g:98MAAeSwM4lrKUsA",
+    "bild": "https://i.ebayimg.com/images/g/98MAAeSwM4lrKUsA/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/98MAAeSwM4lrKUsA/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/sHIAAeSwCv9rKUr5/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "pokecards02",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 2,
+    "gesamt": 42.44,
+    "verkauf_sicher": 90.79,
+    "gewinn_sicher": 37.42,
+    "einstellen_fuer": 90.99,
+    "nicht_unter": 52.5,
+    "vk_rechnung": {
+     "preis": 90.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 10.95,
+     "porto": 4.5,
+     "netto": 80.04
+    },
+    "vk_rechnung_sicher": {
+     "preis": 90.79,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 10.93,
+     "porto": 4.5,
+     "netto": 79.86
+    },
+    "gewinn_bei_einstellpreis": 37.6,
+    "rabatt_prozent": 53,
+    "preisquellen": {
+     "avg7": 130.27,
+     "avg30": 96.62,
+     "trend": 90.79
+    },
+    "warnungen": [],
+    "karte": "Mimigma 245/236 (Welten im Wandel)",
+    "karten_id": "sm12-245",
+    "set": "Welten im Wandel",
+    "quelle_researcher": "Entdeckt",
+    "sprache_erkannt": "de",
+    "cardmarket": {
+     "avg1": 25.0,
+     "avg7": 130.27,
+     "avg30": 96.62,
+     "trend": 90.79,
+     "low": 12.0,
+     "stand": "2026-12-21"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 90.79,
+    "gewinn_erwartet": 37.42,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mimigma+245%2F236&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mimigma+245%2F236",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mimigma-245-236/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Mimigma+245%2F236&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mimigma+245%2F236&LH_BIN=1&_udhi=50"
+    },
+    "urteil": "NOGO",
+    "risiko": 4,
+    "begruendung": "schwacher Verkäufer"
+   },
+   {
+    "id": "v1|336564805546|0",
+    "titel": "Pokémon Karte | Bisaflor HOLO | 15/102 Celebrations | Deutsch | NM 🍃✨",
+    "preis": 26.95,
+    "versand": 0.0,
+    "url": "https://www.ebay.de/itm/336564805546?_skw=pokemon+karte+deutsch&hash=item4e5cd35faa:g:TXIAAeSwppNp9kDq",
+    "bild": "https://i.ebayimg.com/images/g/TXIAAeSwppNp9kDq/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/TXIAAeSwppNp9kDq/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/hxIAAeSwe69p9kDy/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/UhQAAeSwx-9p9kD2/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/i~4AAeSwQMdp9kDd/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "cardmaster-juppi",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 1029,
+    "gesamt": 26.95,
+    "verkauf_sicher": 72.41,
+    "gewinn_sicher": 36.55,
+    "einstellen_fuer": 85.99,
+    "nicht_unter": 35.0,
+    "vk_rechnung": {
+     "preis": 85.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 10.4,
+     "porto": 4.5,
+     "netto": 75.59
+    },
+    "vk_rechnung_sicher": {
+     "preis": 72.41,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 8.91,
+     "porto": 4.5,
+     "netto": 63.5
+    },
+    "gewinn_bei_einstellpreis": 48.64,
+    "rabatt_prozent": 63,
+    "preisquellen": {
+     "avg7": 85.32,
+     "avg30": 123.33,
+     "trend": 80.45
+    },
+    "warnungen": [
+     "Preis fällt (7-Tage-Schnitt deutlich unter 30-Tage-Schnitt)"
+    ],
+    "karte": "Bisaflor 15/102 (Grundset)",
+    "karten_id": "base1-15",
+    "set": "Grundset",
+    "quelle_researcher": "Entdeckt",
+    "sprache_erkannt": "de",
+    "cardmarket": {
+     "avg1": 86.5,
+     "avg7": 85.32,
+     "avg30": 123.33,
+     "trend": 80.45,
+     "low": 20.0,
+     "stand": "2026-12-21"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 72.41,
+    "gewinn_erwartet": 36.55,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Bisaflor+15%2F102&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Bisaflor+15%2F102",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-bisaflor-15-102/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Bisaflor+15%2F102&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Bisaflor+15%2F102&LH_BIN=1&_udhi=50"
+    },
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Preis fällt (7-Tage-Schnitt deutlich unter 30-Tage-Schnitt)"
+   }
+  ],
+  "bericht": [
+   {
+    "karte": "Glurak ex 199/165 (151)",
+    "gefunden": 59,
+    "vergleichbar": 23,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glurak+ex+199%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-glurak-ex-199-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Glurak+ex+199%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 329.95,
+     "avg7": 300.52,
+     "avg30": 310.89,
+     "trend": 301.53,
+     "low": 150.0,
+     "stand": "2026-12-21"
+    },
+    "vergleichspreis": 406.19
+   },
+   {
+    "karte": "Pikachu ex 238/191 (Stürmische Funken)",
+    "gefunden": 72,
+    "vergleichbar": 30,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu+ex+238%2F191",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-pikachu-ex-238-191/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Pikachu+ex+238%2F191&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 411.19,
+     "avg7": 260.22,
+     "avg30": 232.62,
+     "trend": 227.11,
+     "low": 145.0,
+     "stand": "2026-12-21"
+    },
+    "vergleichspreis": 253.24
+   },
+   {
+    "karte": "Mew ex 205/165 (151)",
+    "gefunden": 145,
+    "vergleichbar": 30,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mew+ex+205%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mew-ex-205-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Mew+ex+205%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 17.49,
+     "avg7": 15.31,
+     "avg30": 20.54,
+     "trend": 11.82,
+     "low": 8.0,
+     "stand": "2026-12-21"
+    },
+    "vergleichspreis": 44.99
+   },
+   {
+    "karte": "Entdecken: „pokemon karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 46,
+    "hinweis": "46 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon holo deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 68,
+    "hinweis": "68 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon ex deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon illustration rare“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   }
+  ],
+  "kritiker": "Claude-Fehler, nur Regelprüfung: Keine JSON-Antwort erhalten",
+  "kasse": 249.47,
+  "sealed": []
+ }
+]

@@ -1,0 +1,54 @@
+{
+ "archiv": [
+  {
+   "datum": "2026-12-21",
+   "titel": "30th-Celebration-Display bis zur Klärung beobachten",
+   "art": "beobachten",
+   "news": "30th Celebration: Reprint von Displays und Boxen angekündigt",
+   "quelle": "https://pokezentrum.de/pokemon-karten-news/reprint-fuer-pokemon-30th-celebration-boxen-angekuendigt/",
+   "was": "Deutsche Preise für das 30th-Celebration-Display auf die Merkliste setzen und vorerst nichts kaufen, bis das Reprint-Lieferdatum geklärt ist.",
+   "warum": "Der Straßenpreis liegt laut Netto-Bericht schon unter 80 €, und der Reprint kommt noch dazu. Ein Sealed-Flip hat dadurch kaum Spielraum. Ein Kauf lohnt erst, wenn der Preis nach dem Reprint stabil ist oder deutlich darunter liegt. Das schützt vor einem Verlustgeschäft.",
+   "zeitfenster": "bis das Lieferdatum geklärt ist (Januar oder April 2027)",
+   "kapital_eur": 0.0,
+   "urteil": "GO",
+   "risiko": 1,
+   "gegenargument": "Das Beobachten kostet nichts, bringt aber auch keinen Gewinn, und die Merkliste mischt wahrscheinlich japanische und deutsche Displays mit ganz verschiedenen Preisen.",
+   "muss_stimmen": "Die Merkliste muss die Sprachversion trennen. Das Netto-Angebot (unter 80 €) ist sonst nicht mit japanischen Displays vergleichbar. Außerdem darf der Besitzer nicht kaufen, nur weil der Preis kurz fällt.",
+   "naechster_schritt": "Merkliste anlegen, aber mit der Sprache im Namen (z. B. „30th Celebration Display DE“ und „JP“ getrennt). Nichts kaufen, solange die Reprints noch ausstehen. Die Termine sind nicht offen, wie der Scout schreibt: Laut Recherche gibt es mehrere offizielle Reprints. Ein Reprint der Booster-Displays hat",
+   "lernpunkt": "Bei einer so stark gefragten Neuheit kommen oft mehrere Reprint-Runden. Ein einzelnes Lieferdatum zu erwarten ist falsch, und der Preisdruck hält länger an, als man denkt.",
+   "merkliste": {
+    "name": "30th Celebration Booster Display",
+    "suchbegriff": "30th Celebration Display",
+    "muss_enthalten": [
+     "30th",
+     "Display"
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-21",
+   "titel": "Prismatic-Evolutions-ETB: deutschen Preisverlauf verfolgen",
+   "art": "beobachten",
+   "news": "Sealed-Preise: Reprints und Restocks drücken Prismatic Evolutions",
+   "quelle": "https://tcginvest.io/blog/pokemon-reprints-2026",
+   "was": "Die Top-Trainer-Box von Prismatische Entwicklungen auf die Merkliste setzen und den deutschen Preis mit den US-Daten (121 $) vergleichen.",
+   "warum": "Der US-Preis ist von 213 $ auf 121 $ gefallen. Ob die deutschen Preise dem folgen, wissen wir nicht, denn die Daten sind nur aus den USA. Wir kaufen erst, wenn sich der Preis stabilisiert hat und der deutsche Marktpreis klar bekannt ist.",
+   "zeitfenster": "Wochen bis Monate, Preisverlauf verfolgen",
+   "kapital_eur": 0.0,
+   "urteil": "PRÜFEN",
+   "risiko": 2,
+   "gegenargument": "Die Datenbasis sind nur US-Preise (TCGplayer) in Dollar, und ein deutscher ETB-Preis kann ganz anders laufen, etwa wegen Importkosten, Händlerlagern und Steuer.",
+   "muss_stimmen": "Es muss deutsche Preisdaten geben (Cardmarket, Idealo, Händler), die zeigen, dass der Preis stabil ist oder schon gefallen ist. Außerdem muss der gemeinte Artikel klar sein: Top-Trainer-Box (ETB) von Prismatische Entwicklungen, nicht eine andere Box.",
+   "naechster_schritt": "Merkliste anlegen, aber nichts kaufen. Zuerst mit zwei bis drei deutschen Quellen den Preis der letzten Wochen prüfen. Erst wenn der deutsche Preis über Wochen stabil ist und der Abstand zum Einkauf nach Gebühren und Versand klar größer als null ist, neu bewerten. Mit 250 € Kasse wäre ein einzelner ",
+   "lernpunkt": "Ein stark gefallener Preis ist kein Kaufsignal, sondern erst einmal ein Warnsignal. Man sollte erst kaufen, wenn der Boden im eigenen Markt belegt ist.",
+   "merkliste": {
+    "name": "Prismatische Entwicklungen Top-Trainer-Box",
+    "suchbegriff": "Prismatische Entwicklungen Top-Trainer-Box",
+    "muss_enthalten": [
+     "Prismatische",
+     "Top-Trainer"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "tage": [
+  {
+   "datum": "2026-12-21",
+   "projekt": "P0",
+   "projekt_titel": "Amateurfußball – Print on Demand",
+   "thema": "Produkte",
+   "frei": false,
+   "ideen": [
+    {
+     "titel": "Meilenstein-Karte als Einstiegsprodukt: Debüt, erstes Tor, 100. Spiel",
+     "beschreibung": "Verkauft wird nicht \"eine Karte für alle\", sondern eine Karte für einen Anlass: Debüt, erstes Tor, Hattrick, 100. Spiel oder Abschied. Anlässe lösen Gefühle und Geschenkkäufe aus. Oft kaufen Eltern, Partnerinnen oder Großeltern, nicht der Spieler selbst. Die Daten (Datum, Ort, Ergebnis, Toren) liefert der Besteller selbst per einfachem Formular. Damit werden keine Daten von fussball.de gebraucht. Gestartet wird mit einem neutralen Design in Vereinsfarben und ohne Wappen. Warum das gut ist: Ein klarer Anlass erleichtert die Ansprache (\"Dein Sohn hat sein erstes Tor gemacht – mach es zur Karte\"). Außerdem lässt sich das Produkt jedes Wochenende wiederholen.",
+     "aufwand": "klein",
+     "kosten": "Schätzung: niedrig. Für Tests reichen ein paar Musterdrucke bei einem Print-on-Demand-Anbieter. Genaue Preise müssen vorher geprüft werden.",
+     "wild": false
+    },
+    {
+     "titel": "Mannschafts-Kartenset mit Seltenheitsstufen",
+     "beschreibung": "Aus dem Einzelprodukt wird ein Set für die ganze Mannschaft, z. B. Kader plus Trainer, Betreuer und Platzwart. Jede Karte hat eine Seltenheitsstufe wie \"Kapitän\", \"Dauerbrenner\" oder \"Joker-Held\". Das nutzt den Sammeltrieb und den Lokalstolz. Der Trainer oder Kassenwart bestellt im Voraus für das ganze Team. So gibt es kein Lagerrisiko, und pro Bestellung entsteht mehr Umsatz. Das Set eignet sich als Saisonabschluss-Geschenk. Bei Jugendteams ist die Einwilligung der Eltern pro Kind Pflicht, und ohne sie gibt es keine Karte.",
+     "aufwand": "mittel",
+     "kosten": "Schätzung: niedrig bis mittel. Die Kosten hängen von Kartenzahl und Druckanbieter ab und müssen noch recherchiert werden.",
+     "wild": false
+    },
+    {
+     "titel": "Gast-Spieler-Karte für den Gegner (Fairplay-Edition)",
+     "beschreibung": "Zu jedem Match gibt es optional eine Karte für den besten Spieler des Gegners, mit dem Zusatz \"Gegner des Tages\". Die Idee kommt aus Ritualen wie dem gemeinsamen Bier nach dem Spiel. Sie schafft Gesprächsstoff und Respekt zwischen Vereinen. Außerdem kommen so neue Vereine als Kunden dazu, ohne dass wir Werbung machen müssen. Der Heimverein kann sie dem Gegner als nette Geste überreichen. Das ist ein Test, ob so eine Geste Anklang findet. Eine Einwilligung gilt auch hier für jede einzelne Person.",
+     "aufwand": "klein",
+     "kosten": "Schätzung: gering. Es braucht nur eine zusätzliche Vorlage im Design.",
+     "wild": false
+    },
+    {
+     "titel": "Mannschafts-Quartett mit selbst gewählten Spaßwerten",
+     "beschreibung": "Aus dem Team wird ein Quartett-Kartenspiel. Die Werte vergibt die Mannschaft selbst, z. B. \"Ausreden nach Niederlagen\", \"Kabinen-DJ\", \"Grillkompetenz\" oder \"Wetterfestigkeit\". So muss keine echte Leistungsstatistik erfunden oder abgegriffen werden. Das Spiel passt als Weihnachts- oder Saisonabschluss-Geschenk für die ganze Truppe und kann in den Gruppenchats geteilt werden. Als Zukunftsidee könnte ein Verein das Quartett als Fanartikel verkaufen. Das ist wahrscheinlich zu groß für den Start, aber der Funke ist der Humor, der Mannschaften zusammenschweißt. Als erster Test genügt ein Prototyp mit 8 Karten für ein befreundetes Team.",
+     "aufwand": "groß",
+     "kosten": "Schätzung: mittel. Ein Kartenspiel in kleiner Auflage ist teurer als einzelne Karten. Die Preise sind noch zu prüfen.",
+     "wild": true
+    }
+   ],
+   "bewertungen": [],
+   "kurzfassung": "Das stärkste Einstiegsprodukt ist die Meilenstein-Karte: eine Karte pro Anlass (Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied), neutral gestaltet, ohne Wappen, mit Daten vom Besteller. Mannschafts-Sets und die Gegner-Karte kommen als Ausbau dazu. Zuerst werden 2–3 Musterdrucke bestellt und die Kaufbereitschaft im Bekanntenkreis getestet. Preise und Gewinn pro Karte sind noch offen, weil die Druckkosten nicht geprüft sind.",
+   "fragen": [
+    "Soll der Start zunächst nur Erwachsenenteams ansprechen (ohne Jugendspieler), um die Elterneinwilligung am Anfang zu umgehen?",
+    "Soll die erste Karte ganz ohne Foto auskommen (nur Grafik, Name und Spieldaten), um Bildrechte und Datenschutz klein zu halten?",
+    "Dürfen die ersten Karten kostenlos an 2–3 befreundete Spieler gehen, um Rückmeldung zu bekommen, bevor wir verkaufen?"
+   ],
+   "neues_projekt": ""
+  }
+ ],
+ "berichte": {},
+ "letzter_bericht": "2026-12-20",
+ "projekte": [
+  {
+   "id": "P0",
+   "titel": "Amateurfußball – Print on Demand",
+   "haupt": true,
+   "status": "aktiv",
+   "konzept": "ideen/konzept.md",
+   "themen_nr": 1,
+   "zuletzt": "2026-12-21"
+  }
+ ],
+ "briefkasten_issue": 1,
+ "zeiger": 1
+}
