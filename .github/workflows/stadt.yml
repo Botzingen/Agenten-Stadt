@@ -1,0 +1,76 @@
+name: Agenten-Stadt Tageslauf
+
+on:
+  schedule:
+    - cron: "0 6 * * *"     # jeden Morgen 07:00 Uhr (Winterzeit) / 08:00 Uhr (Sommerzeit)
+  workflow_dispatch:        # Knopf "Run workflow" – oder der Knopf in der Stadtansicht
+    inputs:
+      modus:
+        description: "voll = ganzer Tag · kurz = nur deine Antworten einarbeiten (1–2 Minuten)"
+        required: false
+        default: "voll"
+
+permissions:
+  contents: write
+  pages: write
+  issues: write
+  id-token: write
+
+concurrency:
+  group: stadt
+  cancel-in-progress: false
+
+jobs:
+  tageslauf:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Stimmmodell aus dem Zwischenspeicher
+        if: ${{ inputs.modus != 'kurz' }}
+        uses: actions/cache@v4
+        with:
+          path: modelle
+          key: piper-thorsten-high-v1
+
+      - name: Werkzeuge installieren
+        run: |
+          pip install -r requirements.txt
+          if [ "${{ inputs.modus }}" != "kurz" ]; then
+            pip install piper-tts || echo "Piper nicht installiert – Reel nutzt dann espeak oder nur Untertitel"
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core espeak-ng
+          fi
+
+      - name: Ein Tag in der Stadt
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_ACTIONS: "true"
+          STADT_MODUS: ${{ inputs.modus || 'voll' }}
+        run: python run.py
+
+      - name: Gedächtnis speichern
+        run: |
+          git config user.name "agenten-stadt"
+          git config user.email "agenten-stadt@users.noreply.github.com"
+          mkdir -p angebote bauhof studio && git add data docs ideen angebote bauhof studio
+          git diff --cached --quiet || git commit -m "Tageslauf $(date +%F) (${{ inputs.modus || 'voll' }})"
+          git pull --rebase -X theirs origin ${{ github.ref_name }} || true
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: pages
+        uses: actions/deploy-pages@v4
