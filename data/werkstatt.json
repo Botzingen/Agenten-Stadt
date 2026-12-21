@@ -44,6 +44,59 @@
     "Dürfen die ersten Karten kostenlos an 2–3 befreundete Spieler gehen, um Rückmeldung zu bekommen, bevor wir verkaufen?"
    ],
    "neues_projekt": ""
+  },
+  {
+   "datum": "2026-12-21",
+   "projekt": "",
+   "projekt_titel": "Freier Tag",
+   "thema": "Freier Tag",
+   "frei": true,
+   "ideen": [
+    {
+     "titel": "KI-lesbar-Check für lokale Händler: Produktseiten für ChatGPT & Co. aufbereiten",
+     "beschreibung": "Immer mehr Kunden lassen sich Geschenke und Produkte von KI-Assistenten empfehlen. Kleine Läden und Manufakturen haben aber oft Seiten, die für Maschinen unlesbar sind (fehlende Strukturdaten, unklare FAQs, keine Vergleichstabellen). Wir auditieren die Shops automatisch, schreiben Produktdaten, FAQs und Schema-Markup maschinenlesbar um und verkaufen das als Festpreis-Paket (z. B. 149 €) plus monatlichen Re-Check als Abo.",
+     "aufwand": "mittel",
+     "kosten": "Gering: Crawler, LLM-Zugang und Hosting, ca. 50–150 €/Monat. Kunden gewinnt man über Kaltakquise bei Etsy- und Shopify-Händlern.",
+     "wild": false,
+     "gefunden": "https://blog.mean.ceo/consumer-trends-december-2026/"
+    },
+    {
+     "titel": "KI-Abo-Kassensturz: Haushalts-Check für überflüssige KI-Abos",
+     "beschreibung": "Die Ausgaben für KI-Abos sind laut Kartendaten im November gegenüber dem Vorjahr um 175 % gestiegen. Der Anteil zahlender Haushalte verdoppelt sich etwa alle 11 Monate, und viele Haushalte haben mehrere Abos parallel. Wir bieten einen Service an: Kunden laden Kontoauszüge hoch oder verbinden eine Mail-Weiterleitung. Wir zeigen ihnen doppelte oder ungenutzte KI-Abos und schlagen Bündel oder günstigere Alternativen vor. Verdient wird mit einer kleinen Jahresgebühr oder mit Affiliate-Provisionen.",
+     "aufwand": "mittel",
+     "kosten": "Gering bis mittel: Landingpage, Auswertungslogik und Datenschutzkonzept (DSGVO). Rechtsberatung ca. 500–1.500 € einmalig.",
+     "wild": false,
+     "gefunden": "https://www.pnc.com/en/about-pnc/media/economic-reports/consumer-health-check/consumer-health-check-2026-december.html"
+    },
+    {
+     "titel": "Kauf-Votum-Link: Freunde stimmen über Geschenke und Anschaffungen ab",
+     "beschreibung": "In China stellen junge Käufer geplante Käufe über WeChat-Mini-Programme zur öffentlichen Abstimmung. Das gibt es in Europa kaum. Wir bauen einen Web-Dienst, bei dem man 2–4 Produktkandidaten einstellt und einen Link in die Familien- oder Freundes-Chat-Gruppe schickt. Die Gruppe stimmt ab, kommentiert und legt zusammen. Verdient wird über Affiliate-Provisionen beim Kauf des Siegerprodukts und über eine Premium-Version für Hochzeits- und Geburtstagslisten.",
+     "aufwand": "mittel",
+     "kosten": "Gering: Web-App-Baukasten oder eigener Mini-Code, Domain und Affiliate-Konten. Etwa 200–500 € bis zum Start.",
+     "wild": false,
+     "gefunden": "https://www.foresightfactory.co/blog/whats-trending-december-2026-consumer-trends/"
+    },
+    {
+     "titel": "Hintergrund-Entfernung als Ein-Klick-Dienst für Gelegenheitsverkäufer",
+     "beschreibung": "Die Suche nach \"Background Removal\" ist laut Trenddaten um rund 687 % gegenüber dem Vorjahr gestiegen. Das spricht für viele neue Menschen, die Produkte inszenieren und listen, etwa auf Vinted, Kleinanzeigen und Etsy. Wir bauen eine deutschsprachige Mini-Lösung für Gelegenheitsverkäufer. Man fotografiert den Artikel, bekommt Freisteller, passenden Hintergrund und gleich einen fertigen Anzeigentext für die jeweilige Plattform. Verdient wird über Credits-Pakete (z. B. 20 Bilder für 4,90 €).",
+     "aufwand": "klein",
+     "kosten": "Sehr gering: fertige Bild-APIs, Zahlungsanbieter und eine einfache Weboberfläche. Ca. 0,01–0,05 € pro Bild an API-Kosten.",
+     "wild": false,
+     "gefunden": "https://www.risingtrends.co/trends/retail-trends-2027"
+    },
+    {
+     "titel": "2016-Zeitkapsel: Vermietung echter Alt-Handys für authentische Retro-Inhalte",
+     "beschreibung": "\"2026 is the new 2016\" ist ein Social-Media-Trend. Gen Alpha und Gen Z romantisieren die 2010er und drehen Posts bewusst mit Geräten aus der Zeit. Wir kaufen gebrauchte iPhones, Digitalkameras und Handys von damals auf, setzen sie mit passender Software und Zubehör auf (alte Filter-Apps, Spotify-Playlists, Hüllen) und vermieten sie als Wochenend-Set an Creator, Hochzeitsgäste und Marken-Shootings. Zusätzlich gibt es ein \"2016-Party-Kit\" für Geburtstage und Firmenfeiern.",
+     "aufwand": "mittel",
+     "kosten": "Mittel: Anfangsbestand ca. 800–2.000 € (gebrauchte Geräte), dazu Versand, Reinigung und Versicherung.",
+     "wild": true,
+     "gefunden": "https://en.wikipedia.org/wiki/2026_is_the_new_2016"
+    }
+   ],
+   "bewertungen": [],
+   "kurzfassung": "Fünf neue Ideen zu aktuellen Trends: KI-lesbar-Check für Händler, KI-Abo-Kassensturz, Kauf-Votum-Link, Hintergrund-Entfernung für Gelegenheitsverkäufer und 2016-Handy-Vermietung (die wilde Idee). Der Kritiker hat diesmal kein Urteil geliefert, daher ist alles ungeprüft; die Zahlen (z. B. +687 % Suchinteresse, +175 % KI-Abo-Ausgaben) stammen nur aus den Quellen und sind noch nicht verifiziert. Mein vorläufiger Eindruck als Schätzung: Die Hintergrund-Entfernung passt am besten zu deinem Profil (kleiner Aufwand, sehr geringe Kosten, kein Programmieren nötig), das Risiko liegt in der starken Konkurrenz durch kostenlose Tools. Die Alt-Handy-Vermietung bindet 800–2.000 € Kapital und ist für den Start zu riskant.",
+   "fragen": [],
+   "neues_projekt": ""
   }
  ],
  "berichte": {},
@@ -60,5 +113,6 @@
   }
  ],
  "briefkasten_issue": 1,
- "zeiger": 1
+ "zeiger": 1,
+ "blick_nr": 1
 }
