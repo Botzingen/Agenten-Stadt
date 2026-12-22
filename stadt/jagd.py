@@ -295,7 +295,7 @@ def embed_deal(d, titel_vorsatz=""):
         kopf.append(f"Feedback-Code `{d['code']}`")
     zeilen = ([" · ".join(kopf)] if kopf else []) + [f"🃏 Erkannt als: **{d['karte']}**" + (" · Set ✅" if d.get("set_bestaetigt") else " · Set ⚠️")
               + (f" · [Referenzkarte]({d['bild_referenz']})" if d.get("bild_referenz") else "")]
-    if d.get("auktion"):
+    if d.get("max_gebot") is not None:   # Auktion mit Maximalgebot (Sofortkäufe mit Auktionsoption haben keins)
         zeilen += [f"⏰ Endet **{ende_text(d['ende'])}** · aktuell {d['preis']:.2f} € + {d['versand']:.2f} € Versand · {d.get('gebote', 0)} Gebote",
                    f"🔨 **Maximalgebot: {d['max_gebot']:.2f} €** (darüber nicht bieten)",
                    f"Gewinn beim Maximalgebot ca. {d['gewinn_bei_max']:.2f} € · Verkaufen für ca. {d['einstellen_fuer']:.2f} €"]
