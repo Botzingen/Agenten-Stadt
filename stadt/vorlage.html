@@ -265,10 +265,28 @@ if (!D) {
   // ---------- Berichte je Gebäude ----------
   const tabelle = (kopf, zeilen) => `<table><thead><tr>${kopf.map(k => `<th>${esc(k)}</th>`).join('')}</tr></thead><tbody>${zeilen.map(z => `<tr>${z.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
   const bericht = {
-    researcher: () => tabelle(['Karte', 'eBay-Angebote', 'eBay-Vergleich', 'Cardmarket-Trend'],
+    researcher: () => {
+      const J = D.jagd || {};
+      const zeit = iso => { try { return new Date(iso).toLocaleString('de-DE', {weekday: 'short', hour: '2-digit', minute: '2-digit'}); } catch { return iso; } };
+      let h = `<b>Vorschläge heute:</b> ${gut.length} (${nGo}× GO) – die Karten stehen unten unter „Deals von heute“.\n`;
+      const AU = J.auktionen || [];
+      h += `\n<b>🔨 Auktionen mit Luft bis zum Maximalgebot</b> (${AU.length})\n` + (AU.length ? AU.map(a =>
+        `${a.urteil === 'GO' ? '🟢' : '🟡'} <a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.karte)}</a> · endet ${esc(zeit(a.ende))} · jetzt ${eur(a.preis)} + ${eur(a.versand)} · ${esc(a.gebote)} Gebote\n   🔨 <b>Maximalgebot ${eur(a.max_gebot)}</b> · Gewinn dann ca. ${eur(a.gewinn_bei_max)}${a.qualitaet != null ? ' · Qualität ' + esc(a.qualitaet) + '/100' : ''}${a.code ? ' · <code>' + esc(a.code) + '</code>' : ''}` +
+        ((a.warnungen || []).length ? `\n   ⚠️ ${esc(a.warnungen.join('; '))}` : '')).join('\n') + '\n' : 'Heute keine.\n');
+      const CM = J.cardmarket || [];
+      h += `\n<b>🛒 Cardmarket-Einkaufsliste</b> (${CM.length}) – auf Cardmarket kaufen (Filter: Deutsch, NM), im eBay-Shop verkaufen\n` + (CM.length ? CM.map(c =>
+        `• <a href="${esc(c.link_cardmarket)}" target="_blank" rel="noopener">${esc(c.karte)}</a> – kaufen bis <b>${eur(c.max_einkauf)}</b> (ca. ${eur(c.cm_einkauf_ca)}) → eBay ca. ${eur(c.verkauf_sicher)} · Gewinn ca. ${eur(c.gewinn_ca)}`).join('\n') + '\n' : 'Heute keine.\n');
+      const SC = J.schnell || [];
+      h += `\n<b>⚡ Schnellsuche – letzte Treffer</b>\n` + (SC.length ? SC.map(t => `${t.urteil === 'GO' ? '🟢' : '🟡'} ${esc(zeit(t.zeit))} · <a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.karte)}</a> · ${eur(t.preis)} · Gewinn ${eur(t.gewinn)}`).join('\n') + '\n' : 'Noch keine.\n');
+      const VP = J.verpasst || [];
+      if (VP.length) h += `\n<b>🤏 Knapp verpasst</b>\n` + VP.map(v => `• ${v.url ? `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.karte)}</a>` : esc(v.karte)} – ${esc(v.score)}/100, Schwachpunkt: ${esc(v.grund_text || v.grund)}`).join('\n') + '\n';
+      if (J.lernbericht) h += `\n${esc(J.lernbericht).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')}\n`;
+      if (J.feedback_link && /^https:/.test(J.feedback_link)) h += `\n👍👎 <a href="${esc(J.feedback_link)}" target="_blank" rel="noopener">Feedback zu Vorschlägen geben</a> (Code steht bei jedem Vorschlag)\n`;
+      return h + `\n<b>Suchen heute</b>\n` + tabelle(['Karte', 'eBay-Angebote', 'eBay-Vergleich', 'Cardmarket-Trend'],
       (D.bericht || []).map(b => [b.karte, b.fehler ? 'Fehler' : `${b.gefunden ?? '–'} (${b.vergleichbar ?? '–'} passend)`, b.fehler ? b.fehler : (b.vergleichspreis ? eur(b.vergleichspreis) : (b.hinweis || '–')), b.cardmarket ? eur(b.cardmarket.trend) : '–'])) +
       `\n<b>Gezählt wird der niedrigere Preis</b> aus eBay-Vergleich und Cardmarket-Trend – doppelte Absicherung.\n\n<b>Auch selbst schauen</b> (diese Seiten erlauben kein automatisches Auslesen):\n` +
-      (D.bericht || []).filter(b => b.links).map(b => `${esc(b.karte)}: ` + Object.entries(b.links).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(' · ')).join('\n'),
+      (D.bericht || []).filter(b => b.links).map(b => `${esc(b.karte)}: ` + Object.entries(b.links).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(' · ')).join('\n');
+    },
     kritiker: () => `<b>${esc(D.kritiker)}</b>\n\n${deals.length} Deals geprüft: ${nGo}× GO, ${deals.filter(d => d.urteil === 'PRÜFEN').length}× PRÜFEN, ${deals.filter(d => d.urteil === 'NOGO').length}× NOGO.\n\n<b>Regeln, nach denen er urteilt:</b>\n${esc(D.regeln)}`,
     rathaus: () => esc(D.briefing).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'),
     bank: () => {
@@ -900,8 +918,9 @@ if (!D) {
     const verkauft = [['avg1', 'Ø 1 Tag'], ['avg7', 'Ø 7 Tage'], ['avg30', 'Ø 30 Tage'], ['trend', 'Trend']].filter(([k]) => cm[k]);
     const bilder = (d.bilder && d.bilder.length ? d.bilder : (d.bild ? [d.bild] : [])).slice(0, 4);
     return `<article class="deal">
-      <span class="v ${esc(d.urteil)}">${esc(d.urteil)} · Risiko ${esc(d.risiko)}/5</span>
+      <span class="v ${esc(d.urteil)}">${esc(d.urteil)} · Risiko ${esc(d.risiko)}/5${d.qualitaet != null ? ' · Qualität ' + esc(d.qualitaet) + '/100' : ''}</span>
       <h3>${esc(d.karte)}</h3>
+      <div class="t">${d.set_bestaetigt ? 'Set ✅' : 'Set ⚠️ nicht im Titel'}${d.bild_referenz ? ` · <a href="${esc(d.bild_referenz)}" target="_blank" rel="noopener">Referenzkarte</a>` : ''}${d.code ? ` · Feedback-Code <code>${esc(d.code)}</code>` : ''}${d.quelle_researcher ? ' · ' + esc(d.quelle_researcher) : ''}</div>
       ${bilder.length ? `<div class="pics">${bilder.map(b => `<a href="${esc(d.url)}" target="_blank" rel="noopener"><img src="${esc(b)}" alt="Angebotsbild" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>`).join('')}</div>` : ''}
       <div class="t">${esc(d.titel)}</div>
       <div class="price"><span>Einkauf inkl. Versand<small style="display:block;font-weight:400">${eur(d.preis ?? d.gesamt)} + ${eur(d.versand || 0)} Versand${d.versand_unbekannt ? ' (geschätzt)' : ''}</small></span><b>${eur(d.gesamt)}</b></div>
@@ -913,6 +932,7 @@ if (!D) {
       ${(d.warnungen || []).map(w => `<div class="warn">⚠️ ${esc(w)}</div>`).join('')}
       <div class="why">${esc(d.begruendung)}</div>
       ${d.bild_befund ? `<div class="t">🔍 Bild-Check: ${esc(d.bild_befund)}</div>` : ''}
+      ${d.grund_billig ? `<div class="t">💡 Warum so billig: ${esc(d.grund_billig)}</div>` : ''}
       <details class="check"><summary>Bilder selbst prüfen – Checkliste</summary>Richtige Karte und Nummer? Sprache wie im Titel? Kanten und Ecken ohne Weißstellen? Holo ohne Kratzer? Keine Knicke (schräg ins Licht)? Echte Fotos statt Stockbild? Rückseite gezeigt?</details>
       <div class="t">Verkäufer ${esc(d.verkaeufer)} · ${esc(d.bewertung_prozent)} % (${esc(d.bewertung_anzahl)}) · ${esc(d.quelle_researcher || '')}</div>
       <div class="links">${Object.entries(d.links || {}).slice(0, 3).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</div>
