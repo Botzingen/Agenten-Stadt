@@ -49,6 +49,55 @@
      "Top-Trainer"
     ]
    }
+  },
+  {
+   "datum": "2026-12-22",
+   "titel": "Pokémon-Day-2027-Kollektion: Preis vor Vorbestellung prüfen",
+   "art": "beobachten",
+   "news": "Pokémon Day 2027 Kollektion mit Pikachu-Stempel-Promo",
+   "quelle": "https://www.gate-to-the-games.de/Pokemon-Karten/Pokemon-Sammelkarten/",
+   "was": "Die Kollektion auf die Merkliste setzen und den Vorverkaufspreis deutscher Händler mit den Preisen früherer Pokémon-Day-Kollektionen vergleichen, bevor etwas vorbestellt wird.",
+   "warum": "Stempel-Promos sind meist am Release-Tag (29.01.2027) am gefragtesten, danach oft weniger. Eine Vorbestellung lohnt nur bei fairem Preis ohne Hype-Aufschlag, und der Vergleich mit früheren Kollektionen zeigt, ob das realistisch ist.",
+   "zeitfenster": "bis Release am 29.01.2027",
+   "kapital_eur": 0.0,
+   "urteil": "PRÜFEN",
+   "risiko": 2,
+   "gegenargument": "Der Pikachu-Stempel ist nur ein Neudruck einer Ascended-Heroes-Karte in einer Massenware-Kollektion für etwa 15 $ (US-UVP). Solche Boxen werden meist breit gedruckt, und der Hype-Aufschlag am Release-Tag ist kaum wiederholbar zu verdienen.",
+   "muss_stimmen": "Der deutsche UVP und Vorverkaufspreis liegt nahe am US-Preis, und die Auflage bleibt knapp. Der Release am 29.01.2027 ist bestätigt (pokemon.com), der deutsche Preis ist es nicht. Außerdem müsste die Einzelkarte bei früheren Pokémon-Day-Kollektionen nach dem Release stabil geblieben sein. Das ist ni",
+   "naechster_schritt": "Nichts vorbestellen. Den deutschen Vorverkaufspreis notieren und die Preisverläufe der Pokémon-Day-Vorjahre in einer Preis-Historie nachsehen (Einzelkarte und Box, 2 bis 4 Wochen nach Release). Erst danach entscheiden, ob es sich überhaupt lohnt. Pro Box bleibt nach Gebühren und Versand voraussichtl",
+   "lernpunkt": "Stempel-Promos in günstigen Kollektionen sind meist Masse. Die Marge ist klein, und der Hype-Spitzenpreis am Release-Tag ist schwer zu treffen.",
+   "merkliste": {
+    "name": "Pokémon Day 2027 Kollektion (Pikachu-Stempel-Promo)",
+    "suchbegriff": "Pokémon Day 2027 Kollektion Pikachu",
+    "muss_enthalten": [
+     "Pokémon Day",
+     "2027"
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-22",
+   "titel": "Mega-Lucario-Z-ex-Preise rund um Release verfolgen",
+   "art": "beobachten",
+   "news": "Flinke Fäuste: Pre-Release ab 23. Januar 2027",
+   "quelle": "https://gemcards.de/blogs/news/pokemon-release-kalender",
+   "was": "Mega-Lucario-Z-ex-Einzelkarten auf die Merkliste setzen und den Preisverlauf von Pre-Release (23.01.) bis nach dem Handels-Release (06.02.2027) dokumentieren, ohne vorher zu kaufen.",
+   "warum": "Die Preise sind kurz nach dem Pre-Release oft am höchsten und sinken meist nach dem Release. Die Premium-Kollektion und die Stapel-Tin im März 2027 erhöhen das Angebot zusätzlich. Wer wartet, vermeidet Hype-Preise und lernt, wie sich Preise nach dem Release entwickeln.",
+   "zeitfenster": "23.01. bis ca. März 2027",
+   "kapital_eur": 0.0,
+   "urteil": "GO",
+   "risiko": 1,
+   "gegenargument": "Das bringt keinen direkten Gewinn. Wer nur beobachtet, verdient nichts, und der Preisverlauf kann auch gegen die Faustregel laufen. Ein starkes Meta-Deck könnte Mega-Lucario Z-ex dauerhaft teuer halten.",
+   "muss_stimmen": "Termine: Pre-Release ab 23.01., Handels-Release am 06.02.2027 (laut Pokémon bestätigt). Der Besitzer muss die Preise wirklich regelmäßig dokumentieren, am besten im festen Rhythmus mit denselben Quellen. Die Premium-Kollektion und die Stapel-Tin im März 2027 stammen nur von pokezentrum.de und sind n",
+   "naechster_schritt": "Mega-Lucario Z-ex (058/080) und ein bis zwei weitere Z-ex-Karten auf die Merkliste setzen. Dann am 23.01., 06.02., 20.02. und im März den Preis mit Zeitstempel notieren. Bis zur Auswertung kein Kapital einsetzen (Kasse 248,54 € bleibt unangetastet). Erst eine eigene Regel ableiten, dann mit kleinem ",
+   "lernpunkt": "Neue Chase-Karten sind oft kurz nach dem Pre-Release am teuersten, weil das Angebot noch knapp ist. Wer mit eigenen Messwerten wartet, vermeidet teure Hype-Käufe und liefert die Datenbasis für wiederholbare Gewinne.",
+   "merkliste": {
+    "name": "Mega-Lucario Z-ex (Flinke Fäuste)",
+    "suchbegriff": "Mega Lucario Z-ex",
+    "muss_enthalten": [
+     "Lucario"
+    ]
+   }
   }
  ]
 }

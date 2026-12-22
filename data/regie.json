@@ -2,7 +2,44 @@
  "formate": [],
  "anweisungen": [],
  "wuensche": [],
- "vorschlaege": [],
+ "vorschlaege": [
+  {
+   "id": "V1",
+   "datum": "2026-12-22",
+   "name": "Der Stadtrat tagt",
+   "idee": "Jede Woche liegt ein heikles Pokémon-Karten-Dilemma auf dem Tisch, zum Beispiel: Soll die Stadt eine überteuerte Karte kaufen, weil sie gerade hypet? Der Researcher liefert die Fakten, der Kritiker zerpflückt sie, und die Zuschauer stimmen in den Kommentaren mit 'JA' oder 'NEIN' ab. In der nächsten Folge fällt die Entscheidung, die Stadt handelt wirklich, und das Ergebnis wird gezeigt.",
+   "regeln": "1) Hook: Das Dilemma als Frage in einem Satz. 2) Researcher: Zahlen und Fakten zur Karte, Preistrend, Seltenheit. 3) Kritiker: Gegenargumente und die Risiken. 4) Deal: Das konkrete Angebot mit Preis. 5) Outro: Abstimmungsaufruf 'JA oder NEIN in die Kommentare'. Ab Folge 2 beginnt der Hook mit dem Ergebnis der letzten Abstimmung (Prozentzahl der Kommentare) und dem Ausgang des Deals. Am Ende jeder Folge steht eine Stadtratsbilanz mit Gewinn und Verlust der Stadtkasse, die über die Serie mitläuft.",
+   "folgen": 8,
+   "rhythmus_tage": 7,
+   "szenen": [
+    "hook",
+    "researcher",
+    "kritiker",
+    "deal",
+    "outro"
+   ],
+   "warum": "Abstimmungen machen Zuschauer zu Mitentscheidern, die in der nächsten Folge nachsehen, ob sie recht hatten, und die laufende Stadtkasse erzeugt Serienspannung.",
+   "status": "pilot gesendet"
+  },
+  {
+   "id": "V2",
+   "datum": "2026-12-22",
+   "name": "Das Siegel-Rätsel",
+   "idee": "Jede Folge zeigt ein verschlossenes Sealed-Produkt, und die Stadt rätselt, was drinsteckt und ob sich das Öffnen lohnt. Die Zuschauer tippen in den Kommentaren auf die beste Karte oder den Wert des Inhalts. Die Auflösung kommt in der Folgewoche, und die besten Tipper werden namentlich im Reel genannt, sodass eine Rangliste der treuesten Rater entsteht.",
+   "regeln": "1) Hook: 'Was steckt im Siegel?' mit einem Hinweis (Set, Preis, Jahr). 2) Sealed: Das Produkt in Szene gesetzt, mit drei Fakten dazu. 3) News: Ein aktueller Marktbezug, der den Wert beeinflussen könnte. 4) Geschichte: Eine kurze Anekdote aus der Stadt, wer das Siegel gefunden oder gekauft hat. 5) Outro: Tipp-Aufruf plus Hinweis auf die Auflösung. Ab Folge 2 beginnt der Hook mit der Auflösung der Vorwoche, den Namen der besten Tipper und dem Punktestand der Rater-Rangliste.",
+   "folgen": 8,
+   "rhythmus_tage": 7,
+   "szenen": [
+    "hook",
+    "sealed",
+    "news",
+    "geschichte",
+    "outro"
+   ],
+   "warum": "Das Raten mit namentlicher Nennung und Rangliste motiviert zum Kommentieren und bringt Zuschauer jede Woche zurück, um die Auflösung und ihre Platzierung zu sehen.",
+   "status": "pilot"
+  }
+ ],
  "verlauf": [
   {
    "datum": "2026-12-21",
@@ -21,6 +58,13 @@
    "art": "standard",
    "format": "",
    "titel": ""
+  },
+  {
+   "datum": "2026-12-22",
+   "art": "pilot",
+   "format": "Der Stadtrat tagt",
+   "titel": "",
+   "vorschlag_id": "V1"
   }
  ],
  "antworten": [],

@@ -1,6 +1,6 @@
 {
  "stadt": "Botzingen",
- "stand": "22.12.2026 07:40",
+ "stand": "22.12.2026 07:56",
  "deals": [],
  "bericht": [
   {
@@ -69,32 +69,32 @@
   {
    "karte": "Entdecken: „pokemon karte deutsch“",
    "gefunden": 200,
-   "vergleichbar": 42,
-   "hinweis": "42 Karten erkannt"
+   "vergleichbar": 43,
+   "hinweis": "43 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon holo deutsch“",
    "gefunden": 200,
-   "vergleichbar": 67,
-   "hinweis": "67 Karten erkannt"
+   "vergleichbar": 68,
+   "hinweis": "68 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon ex deutsch“",
    "gefunden": 200,
-   "vergleichbar": 25,
-   "hinweis": "25 Karten erkannt"
+   "vergleichbar": 74,
+   "hinweis": "74 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon illustration rare“",
    "gefunden": 200,
-   "vergleichbar": 0,
-   "hinweis": "0 Karten erkannt"
+   "vergleichbar": 94,
+   "hinweis": "94 Karten erkannt"
   },
   {
    "karte": "Aussortiert (Sicherheit)",
-   "gefunden": 20,
+   "gefunden": 48,
    "vergleichbar": 0,
-   "hinweis": "Sonderset/Nachdruck im Titel: 12 · anderes Set im Titel: 6 · gegradet: 2"
+   "hinweis": "gegradet: 18 · Sonderset/Nachdruck im Titel: 17 · anderes Set im Titel: 13"
   }
  ],
  "kritiker": "nichts zu prüfen",
@@ -105,19 +105,19 @@
   "kosten": 0.0,
   "gewinn": 0.0,
   "einnahmen": 0.0,
-  "stadtkosten_gesamt": 1.46,
-  "stadtkosten_monat": 1.46,
+  "stadtkosten_gesamt": 1.99,
+  "stadtkosten_monat": 1.99,
   "stadtkosten_posten": {
-   "Claude API": 1.46,
+   "Claude API": 1.99,
    "GitHub (kostenlos)": 0.0
   },
-  "kasse": 248.54,
+  "kasse": 248.01,
   "karten_im_lager": 0,
   "lager": [],
   "letzte_buchungen": [],
   "sealed_bestand": [],
   "sealed_einkauf": 0,
-  "stadtkosten_heute": 0.3759,
+  "stadtkosten_heute": 0.5271,
   "rueckfragen": {
    "eingetragen": [],
    "unklar": [],
@@ -136,21 +136,21 @@
    "szenarien": {
     "vorsichtig": {
      "gewinn_handel": 0.0,
-     "stadtkosten": 27.22,
-     "ergebnis": -27.22,
-     "kasse_ende": 221.32
+     "stadtkosten": 37.02,
+     "ergebnis": -37.02,
+     "kasse_ende": 210.99
     },
     "wie bisher": {
      "gewinn_handel": 0.0,
-     "stadtkosten": 22.68,
-     "ergebnis": -22.68,
-     "kasse_ende": 225.86
+     "stadtkosten": 30.85,
+     "ergebnis": -30.85,
+     "kasse_ende": 217.16
     },
     "gut": {
      "gewinn_handel": 0.0,
-     "stadtkosten": 22.68,
-     "ergebnis": -22.68,
-     "kasse_ende": 225.86
+     "stadtkosten": 30.85,
+     "ergebnis": -30.85,
+     "kasse_ende": 217.16
     }
    },
    "annahmen": [
@@ -171,14 +171,14 @@
     "kanal": 0.0,
     "ideen": 0.0,
     "sonstiges": 0.0,
-    "stadtkosten": 1.46,
+    "stadtkosten": 1.99,
     "verkaeufe": 0,
-    "gesamt": -1.46
+    "gesamt": -1.99
    },
    "prozent": 0,
-   "fehlt": 1001.46,
+   "fehlt": 1001.99,
    "rest_tage": 10,
-   "pro_tag_noetig": 100.15,
+   "pro_tag_noetig": 100.2,
    "erreicht_diesen_monat": false,
    "neu_erreicht": null,
    "geschafft": [],
@@ -186,17 +186,17 @@
    "verlauf": [
     {
      "monat": "2026-12",
-     "ergebnis": -1.46
+     "ergebnis": -1.99
     }
    ],
    "prognose": {
     "monat": "Januar 2027",
-    "ergebnis": -22.68,
+    "ergebnis": -30.85,
     "prozent": 0
    }
   }
  },
- "briefing": "🏛️ **Tagesbriefing aus Botzingen**\n🔎 Researcher: 3 Karten beobachtet, 0 neue Deals gefunden\n⚖️ Kritiker: 0× GO · 0× PRÜFEN · 0× NOGO\n💶 Kasse: 248.54 € (Startkapital 250.00 €) · Lager: 0 Karten\n🧾 Ausgaben der Stadt: heute 0.38 € · diesen Monat 1.46 €\n🎯 Ziel 1000 €/Monat: ░░░░░░░░░░ 0 % · -1.46 € (Flipping 0.00 · Kanal 0.00 · Ideen 0.00 · Kosten −1.46) · fehlen 1001.46 € in 10 Tagen · Prognose Januar 2027: 0 %\n🔮 Prognose Januar 2027: Ergebnis ca. -22.68 € (Spanne -27.22 bis -22.68 €), Stadtkosten ca. 22.68 € ⚠️\n💡 Ideenwerkstatt: Tag 3: P0 Amateurfußball – Print on Demand · Zielgruppe und Verkauf – 4 Ideen, 0 geparkt, 0 verworfen\n🗺️ Stadtansicht: https://botzingen.github.io/Agenten-Stadt/\n👉 Dein Go: Deal öffnen und selbst kaufen. Gekauft? Ins Kassenbuch eintragen.",
+ "briefing": "🏛️ **Tagesbriefing aus Botzingen**\n🔎 Researcher: 3 Karten beobachtet, 0 neue Deals gefunden\n⚖️ Kritiker: 0× GO · 0× PRÜFEN · 0× NOGO\n💶 Kasse: 248.01 € (Startkapital 250.00 €) · Lager: 0 Karten\n🧾 Ausgaben der Stadt: heute 0.53 € · diesen Monat 1.99 €\n📰 Kiosk: 5 neue Pokémon-News – wichtig: Neuer Enhanced 2-Pack Blister mit Nachdruck-Karten\n🔭 **Chancen aus den News:** Pokémon-Day-2027-Kollektion: Preis vor Vorbestellung prüfen (PRÜFEN) · Mega-Lucario-Z-ex-Preise rund um Release verfolgen (GO) – Details unten\n🎯 Ziel 1000 €/Monat: ░░░░░░░░░░ 0 % · -1.99 € (Flipping 0.00 · Kanal 0.00 · Ideen 0.00 · Kosten −1.99) · fehlen 1001.99 € in 10 Tagen · Prognose Januar 2027: 0 %\n🔮 Prognose Januar 2027: Ergebnis ca. -30.85 € (Spanne -37.02 bis -30.85 €), Stadtkosten ca. 30.85 € ⚠️\n💡 Ideenwerkstatt: Tag 4: Freier Tag – 0 Ideen, 0 geparkt, 0 verworfen\n🗺️ Stadtansicht: https://botzingen.github.io/Agenten-Stadt/\n👉 Dein Go: Deal öffnen und selbst kaufen. Gekauft? Ins Kassenbuch eintragen.",
  "lernrunde": "",
  "regeln": "# Regeln des Kritikers\n\nDiese Datei ist das Gedächtnis der Stadt. Der Kritiker liest sie bei jeder Prüfung.\nJeden Sonntag schlägt die Lernrunde neue Regeln vor (im Discord und in `data/regel_vorschlaege.md`).\nWas du davon übernehmen willst, schreibst du einfach hier unten dazu.\n\n## Grundregeln\n- Sicherheit vor Gewinn: Im Zweifel lieber \"PRÜFEN\" oder \"NOGO\".\n- Verkäufer mit weniger als 98 % positiver Bewertung oder unter 20 Bewertungen sind ein Risiko.\n- Titel mit \"beschädigt\", \"damaged\", \"Knick\", \"played\", \"Kratzer\" sind kein Flip, außer zum Restaurieren.\n- Wenn die Sprache im Titel nicht klar ist, nicht als sicher einstufen.\n- Ein extrem niedriger Preis (unter 30 % des Vergleichspreises) ist eher verdächtig als ein Schnäppchen.\n- Fremdsprachige Karten, die als deutsch verkauft werden, sind ein Warnsignal.\n\n## Gelernte Regeln\n(hier kommen deine übernommenen Regeln hin)\n",
  "merkliste": [
@@ -214,16 +214,53 @@
   "artikel": []
  },
  "studio": {
-  "status": "Reel fertig: 62 s, 16.0 MB · Stimme: OpenAI (marin) · Drehbuch aus Vorlage · Regie: Standard-Tagesvideo · an Discord gesendet",
-  "bildunterschrift": "Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen.\nHeute: 1096 Angebote durchsucht, 0 Deals mit GO – entscheiden tue am Ende ich.\nWelche Karte sollen die Agenten als Nächstes jagen?\n#pokemon #pokemonkarten #tcg #sammelkarten #ki #kiagenten #nebenbusiness #flipping #pokemontcg #cardcollector\n\nStimme: KI-generiert.",
+  "status": "Reel fertig: 62 s, 12.2 MB · Stimme: OpenAI (marin) · Drehbuch aus Vorlage · Regie: Der Stadtrat tagt – Folge 1 (Pilot) · an Discord gesendet",
+  "bildunterschrift": "Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen.\nHeute: 1124 Angebote durchsucht, 0 Deals mit GO – entscheiden tue am Ende ich.\nWelche Karte sollen die Agenten als Nächstes jagen?\n#pokemon #pokemonkarten #tcg #sammelkarten #ki #kiagenten #nebenbusiness #flipping #pokemontcg #cardcollector\n\nStimme: KI-generiert.",
   "datei": "reel.mp4",
-  "regie": "Standard-Tagesvideo",
+  "regie": "Der Stadtrat tagt – Folge 1 (Pilot)",
   "regiebuch": {
    "formate": [],
    "anweisungen": [],
    "wuensche": [],
    "clips": [],
-   "vorschlaege": [],
+   "vorschlaege": [
+    {
+     "id": "V1",
+     "datum": "2026-12-22",
+     "name": "Der Stadtrat tagt",
+     "idee": "Jede Woche liegt ein heikles Pokémon-Karten-Dilemma auf dem Tisch, zum Beispiel: Soll die Stadt eine überteuerte Karte kaufen, weil sie gerade hypet? Der Researcher liefert die Fakten, der Kritiker zerpflückt sie, und die Zuschauer stimmen in den Kommentaren mit 'JA' oder 'NEIN' ab. In der nächsten Folge fällt die Entscheidung, die Stadt handelt wirklich, und das Ergebnis wird gezeigt.",
+     "regeln": "1) Hook: Das Dilemma als Frage in einem Satz. 2) Researcher: Zahlen und Fakten zur Karte, Preistrend, Seltenheit. 3) Kritiker: Gegenargumente und die Risiken. 4) Deal: Das konkrete Angebot mit Preis. 5) Outro: Abstimmungsaufruf 'JA oder NEIN in die Kommentare'. Ab Folge 2 beginnt der Hook mit dem Ergebnis der letzten Abstimmung (Prozentzahl der Kommentare) und dem Ausgang des Deals. Am Ende jeder Folge steht eine Stadtratsbilanz mit Gewinn und Verlust der Stadtkasse, die über die Serie mitläuft.",
+     "folgen": 8,
+     "rhythmus_tage": 7,
+     "szenen": [
+      "hook",
+      "researcher",
+      "kritiker",
+      "deal",
+      "outro"
+     ],
+     "warum": "Abstimmungen machen Zuschauer zu Mitentscheidern, die in der nächsten Folge nachsehen, ob sie recht hatten, und die laufende Stadtkasse erzeugt Serienspannung.",
+     "status": "pilot gesendet"
+    },
+    {
+     "id": "V2",
+     "datum": "2026-12-22",
+     "name": "Das Siegel-Rätsel",
+     "idee": "Jede Folge zeigt ein verschlossenes Sealed-Produkt, und die Stadt rätselt, was drinsteckt und ob sich das Öffnen lohnt. Die Zuschauer tippen in den Kommentaren auf die beste Karte oder den Wert des Inhalts. Die Auflösung kommt in der Folgewoche, und die besten Tipper werden namentlich im Reel genannt, sodass eine Rangliste der treuesten Rater entsteht.",
+     "regeln": "1) Hook: 'Was steckt im Siegel?' mit einem Hinweis (Set, Preis, Jahr). 2) Sealed: Das Produkt in Szene gesetzt, mit drei Fakten dazu. 3) News: Ein aktueller Marktbezug, der den Wert beeinflussen könnte. 4) Geschichte: Eine kurze Anekdote aus der Stadt, wer das Siegel gefunden oder gekauft hat. 5) Outro: Tipp-Aufruf plus Hinweis auf die Auflösung. Ab Folge 2 beginnt der Hook mit der Auflösung der Vorwoche, den Namen der besten Tipper und dem Punktestand der Rater-Rangliste.",
+     "folgen": 8,
+     "rhythmus_tage": 7,
+     "szenen": [
+      "hook",
+      "sealed",
+      "news",
+      "geschichte",
+      "outro"
+     ],
+     "warum": "Das Raten mit namentlicher Nennung und Rangliste motiviert zum Kommentieren und bringt Zuschauer jede Woche zurück, um die Auflösung und ihre Platzierung zu sehen.",
+     "status": "pilot"
+    }
+   ],
    "verlauf": [
     {
      "datum": "2026-12-21",
@@ -242,20 +279,128 @@
      "art": "standard",
      "format": "",
      "titel": ""
+    },
+    {
+     "datum": "2026-12-22",
+     "art": "pilot",
+     "format": "Der Stadtrat tagt",
+     "titel": "",
+     "vorschlag_id": "V1"
     }
    ],
    "antworten": []
   },
   "clips": [],
   "antworten": [],
-  "neue_vorschlaege": 0
+  "neue_vorschlaege": 2
  },
  "news": {
-  "status": "heute nichts Neues",
-  "meldungen": [],
+  "status": "5 neue Meldungen",
+  "meldungen": [
+   {
+    "titel": "Neuer Enhanced 2-Pack Blister mit Nachdruck-Karten",
+    "kurz": "PokeGuardian meldet einen neuen Enhanced 2-Pack Blister mit Flygon, Goodra und Kommo-o. Die Karten stammen aus Flowing Fists, Delta Reign und Crimson Invasion. Release-Datum und Preis für Deutschland standen nicht in der Meldung.",
+    "kategorie": "Reprint",
+    "datum": "2026-12-17",
+    "quelle": "https://www.pokeguardian.com/",
+    "auswirkung": "Zusätzliches Angebot kann die Preise der Einzelkarten drücken. Vor dem Kauf prüfen, ob Flygon, Goodra oder Kommo-o als Einzelkarten gerade teuer sind, und vorerst keine Bestände aufbauen.",
+    "wichtig": true,
+    "gefunden": "2026-12-22"
+   },
+   {
+    "titel": "Pokémon Day 2027 Kollektion mit Pikachu-Stempel-Promo",
+    "kurz": "Die Pokémon Day 2027 Kollektion erscheint am 29.01.2027. Sie enthält eine holografische Pikachu-Promo mit Pokémon-Day-Stempel, eine Münze und 3 Boosterpacks. Deutsche Händler haben sie im Vorverkauf.",
+    "kategorie": "Promo",
+    "datum": "2026-12-22",
+    "quelle": "https://www.gate-to-the-games.de/Pokemon-Karten/Pokemon-Sammelkarten/",
+    "auswirkung": "Stempel-Promos sind meist am Release-Tag am gefragtesten, danach oft weniger. Vorbestellung nur bei fairem Preis und ohne Hype-Aufschlag erwägen. Die Preise von früheren Pokémon-Day-Kollektionen vorher prüfen.",
+    "wichtig": true,
+    "gefunden": "2026-12-22"
+   },
+   {
+    "titel": "Flinke Fäuste: Pre-Release ab 23. Januar 2027",
+    "kurz": "Laut gemcards.de (mit Verweis auf BisaFans) beginnen die Pre-Release-Turniere am 23.01.2027. In Pokémon TCG Live ist das Set ab 4.02. spielbar, im Handel erscheint es am 06.02.2027. Das Set erscheint an einem Samstag.",
+    "kategorie": "Termin",
+    "datum": "2026-12-15",
+    "quelle": "https://gemcards.de/blogs/news/pokemon-release-kalender",
+    "auswirkung": "Die Preise von Mega-Lucario-Z-ex-Karten sind kurz nach dem Pre-Release oft am höchsten und sinken meist nach dem Release. Für sicheres Flipping die Preise in diesem Zeitraum beobachten, statt früh zu kaufen.",
+    "wichtig": false,
+    "gefunden": "2026-12-22"
+   },
+   {
+    "titel": "Pokémon Center: 30th-Celebration-UPC-Bundle erneut nachgelegt",
+    "kurz": "Ein Restock-Account auf X meldet am 10. Dezember einen Restock des UPC-Bundles im Pokémon Center. Gekauft werden konnte nur mit Einladung. Die Meldung betrifft das Pokémon Center (US) und ist nicht von Pokémon selbst bestätigt.",
+    "kategorie": "Markt",
+    "datum": "2026-12-10",
+    "quelle": "https://x.com/PokemonRestocks/status/2131101868688359683",
+    "auswirkung": "Weitere Nachschübe sprechen gegen langfristig hohe Aufschläge auf Sealed. Keine Einkäufe zu Marktaufschlägen. Für Deutschland erst bestätigte Preise und Verfügbarkeit abwarten.",
+    "wichtig": false,
+    "gefunden": "2026-12-22"
+   },
+   {
+    "titel": "Mega-Lucario-Z-ex Premium-Kollektion und Stapel-Tin kommen 2027",
+    "kurz": "Laut pokezentrum.de erscheint die Premium-Kollektion mit Mega-Lucario Z-ex im März 2027. Die Stapel-Tin-Box ist ebenfalls für März 2027 angekündigt.",
+    "kategorie": "Neues Set",
+    "datum": "2026-12-17",
+    "quelle": "https://pokezentrum.de/kategorie/pokemon-karten-news/",
+    "auswirkung": "Premium-Kollektionen werden oft in großer Menge gedruckt. Mehr Angebot im Q1 kann die Preise für Mega-Lucario-Z-Karten und Sealed drücken. Den Termin in der Planung für Einkäufe berücksichtigen.",
+    "wichtig": false,
+    "gefunden": "2026-12-22"
+   }
+  ],
   "chancen_info": {
-   "status": "keine neuen News – keine neuen Chancen",
-   "chancen": [],
+   "status": "2 Chancen aus den News, 2 halten der Kritik stand",
+   "chancen": [
+    {
+     "datum": "2026-12-22",
+     "titel": "Pokémon-Day-2027-Kollektion: Preis vor Vorbestellung prüfen",
+     "art": "beobachten",
+     "news": "Pokémon Day 2027 Kollektion mit Pikachu-Stempel-Promo",
+     "quelle": "https://www.gate-to-the-games.de/Pokemon-Karten/Pokemon-Sammelkarten/",
+     "was": "Die Kollektion auf die Merkliste setzen und den Vorverkaufspreis deutscher Händler mit den Preisen früherer Pokémon-Day-Kollektionen vergleichen, bevor etwas vorbestellt wird.",
+     "warum": "Stempel-Promos sind meist am Release-Tag (29.01.2027) am gefragtesten, danach oft weniger. Eine Vorbestellung lohnt nur bei fairem Preis ohne Hype-Aufschlag, und der Vergleich mit früheren Kollektionen zeigt, ob das realistisch ist.",
+     "zeitfenster": "bis Release am 29.01.2027",
+     "kapital_eur": 0.0,
+     "urteil": "PRÜFEN",
+     "risiko": 2,
+     "gegenargument": "Der Pikachu-Stempel ist nur ein Neudruck einer Ascended-Heroes-Karte in einer Massenware-Kollektion für etwa 15 $ (US-UVP). Solche Boxen werden meist breit gedruckt, und der Hype-Aufschlag am Release-Tag ist kaum wiederholbar zu verdienen.",
+     "muss_stimmen": "Der deutsche UVP und Vorverkaufspreis liegt nahe am US-Preis, und die Auflage bleibt knapp. Der Release am 29.01.2027 ist bestätigt (pokemon.com), der deutsche Preis ist es nicht. Außerdem müsste die Einzelkarte bei früheren Pokémon-Day-Kollektionen nach dem Release stabil geblieben sein. Das ist ni",
+     "naechster_schritt": "Nichts vorbestellen. Den deutschen Vorverkaufspreis notieren und die Preisverläufe der Pokémon-Day-Vorjahre in einer Preis-Historie nachsehen (Einzelkarte und Box, 2 bis 4 Wochen nach Release). Erst danach entscheiden, ob es sich überhaupt lohnt. Pro Box bleibt nach Gebühren und Versand voraussichtl",
+     "lernpunkt": "Stempel-Promos in günstigen Kollektionen sind meist Masse. Die Marge ist klein, und der Hype-Spitzenpreis am Release-Tag ist schwer zu treffen.",
+     "merkliste": {
+      "name": "Pokémon Day 2027 Kollektion (Pikachu-Stempel-Promo)",
+      "suchbegriff": "Pokémon Day 2027 Kollektion Pikachu",
+      "muss_enthalten": [
+       "Pokémon Day",
+       "2027"
+      ]
+     }
+    },
+    {
+     "datum": "2026-12-22",
+     "titel": "Mega-Lucario-Z-ex-Preise rund um Release verfolgen",
+     "art": "beobachten",
+     "news": "Flinke Fäuste: Pre-Release ab 23. Januar 2027",
+     "quelle": "https://gemcards.de/blogs/news/pokemon-release-kalender",
+     "was": "Mega-Lucario-Z-ex-Einzelkarten auf die Merkliste setzen und den Preisverlauf von Pre-Release (23.01.) bis nach dem Handels-Release (06.02.2027) dokumentieren, ohne vorher zu kaufen.",
+     "warum": "Die Preise sind kurz nach dem Pre-Release oft am höchsten und sinken meist nach dem Release. Die Premium-Kollektion und die Stapel-Tin im März 2027 erhöhen das Angebot zusätzlich. Wer wartet, vermeidet Hype-Preise und lernt, wie sich Preise nach dem Release entwickeln.",
+     "zeitfenster": "23.01. bis ca. März 2027",
+     "kapital_eur": 0.0,
+     "urteil": "GO",
+     "risiko": 1,
+     "gegenargument": "Das bringt keinen direkten Gewinn. Wer nur beobachtet, verdient nichts, und der Preisverlauf kann auch gegen die Faustregel laufen. Ein starkes Meta-Deck könnte Mega-Lucario Z-ex dauerhaft teuer halten.",
+     "muss_stimmen": "Termine: Pre-Release ab 23.01., Handels-Release am 06.02.2027 (laut Pokémon bestätigt). Der Besitzer muss die Preise wirklich regelmäßig dokumentieren, am besten im festen Rhythmus mit denselben Quellen. Die Premium-Kollektion und die Stapel-Tin im März 2027 stammen nur von pokezentrum.de und sind n",
+     "naechster_schritt": "Mega-Lucario Z-ex (058/080) und ein bis zwei weitere Z-ex-Karten auf die Merkliste setzen. Dann am 23.01., 06.02., 20.02. und im März den Preis mit Zeitstempel notieren. Bis zur Auswertung kein Kapital einsetzen (Kasse 248,54 € bleibt unangetastet). Erst eine eigene Regel ableiten, dann mit kleinem ",
+     "lernpunkt": "Neue Chase-Karten sind oft kurz nach dem Pre-Release am teuersten, weil das Angebot noch knapp ist. Wer mit eigenen Messwerten wartet, vermeidet teure Hype-Käufe und liefert die Datenbasis für wiederholbare Gewinne.",
+     "merkliste": {
+      "name": "Mega-Lucario Z-ex (Flinke Fäuste)",
+      "suchbegriff": "Mega Lucario Z-ex",
+      "muss_enthalten": [
+       "Lucario"
+      ]
+     }
+    }
+   ],
    "archiv": [
     {
      "datum": "2026-12-21",
@@ -304,6 +449,55 @@
       "muss_enthalten": [
        "Prismatische",
        "Top-Trainer"
+      ]
+     }
+    },
+    {
+     "datum": "2026-12-22",
+     "titel": "Pokémon-Day-2027-Kollektion: Preis vor Vorbestellung prüfen",
+     "art": "beobachten",
+     "news": "Pokémon Day 2027 Kollektion mit Pikachu-Stempel-Promo",
+     "quelle": "https://www.gate-to-the-games.de/Pokemon-Karten/Pokemon-Sammelkarten/",
+     "was": "Die Kollektion auf die Merkliste setzen und den Vorverkaufspreis deutscher Händler mit den Preisen früherer Pokémon-Day-Kollektionen vergleichen, bevor etwas vorbestellt wird.",
+     "warum": "Stempel-Promos sind meist am Release-Tag (29.01.2027) am gefragtesten, danach oft weniger. Eine Vorbestellung lohnt nur bei fairem Preis ohne Hype-Aufschlag, und der Vergleich mit früheren Kollektionen zeigt, ob das realistisch ist.",
+     "zeitfenster": "bis Release am 29.01.2027",
+     "kapital_eur": 0.0,
+     "urteil": "PRÜFEN",
+     "risiko": 2,
+     "gegenargument": "Der Pikachu-Stempel ist nur ein Neudruck einer Ascended-Heroes-Karte in einer Massenware-Kollektion für etwa 15 $ (US-UVP). Solche Boxen werden meist breit gedruckt, und der Hype-Aufschlag am Release-Tag ist kaum wiederholbar zu verdienen.",
+     "muss_stimmen": "Der deutsche UVP und Vorverkaufspreis liegt nahe am US-Preis, und die Auflage bleibt knapp. Der Release am 29.01.2027 ist bestätigt (pokemon.com), der deutsche Preis ist es nicht. Außerdem müsste die Einzelkarte bei früheren Pokémon-Day-Kollektionen nach dem Release stabil geblieben sein. Das ist ni",
+     "naechster_schritt": "Nichts vorbestellen. Den deutschen Vorverkaufspreis notieren und die Preisverläufe der Pokémon-Day-Vorjahre in einer Preis-Historie nachsehen (Einzelkarte und Box, 2 bis 4 Wochen nach Release). Erst danach entscheiden, ob es sich überhaupt lohnt. Pro Box bleibt nach Gebühren und Versand voraussichtl",
+     "lernpunkt": "Stempel-Promos in günstigen Kollektionen sind meist Masse. Die Marge ist klein, und der Hype-Spitzenpreis am Release-Tag ist schwer zu treffen.",
+     "merkliste": {
+      "name": "Pokémon Day 2027 Kollektion (Pikachu-Stempel-Promo)",
+      "suchbegriff": "Pokémon Day 2027 Kollektion Pikachu",
+      "muss_enthalten": [
+       "Pokémon Day",
+       "2027"
+      ]
+     }
+    },
+    {
+     "datum": "2026-12-22",
+     "titel": "Mega-Lucario-Z-ex-Preise rund um Release verfolgen",
+     "art": "beobachten",
+     "news": "Flinke Fäuste: Pre-Release ab 23. Januar 2027",
+     "quelle": "https://gemcards.de/blogs/news/pokemon-release-kalender",
+     "was": "Mega-Lucario-Z-ex-Einzelkarten auf die Merkliste setzen und den Preisverlauf von Pre-Release (23.01.) bis nach dem Handels-Release (06.02.2027) dokumentieren, ohne vorher zu kaufen.",
+     "warum": "Die Preise sind kurz nach dem Pre-Release oft am höchsten und sinken meist nach dem Release. Die Premium-Kollektion und die Stapel-Tin im März 2027 erhöhen das Angebot zusätzlich. Wer wartet, vermeidet Hype-Preise und lernt, wie sich Preise nach dem Release entwickeln.",
+     "zeitfenster": "23.01. bis ca. März 2027",
+     "kapital_eur": 0.0,
+     "urteil": "GO",
+     "risiko": 1,
+     "gegenargument": "Das bringt keinen direkten Gewinn. Wer nur beobachtet, verdient nichts, und der Preisverlauf kann auch gegen die Faustregel laufen. Ein starkes Meta-Deck könnte Mega-Lucario Z-ex dauerhaft teuer halten.",
+     "muss_stimmen": "Termine: Pre-Release ab 23.01., Handels-Release am 06.02.2027 (laut Pokémon bestätigt). Der Besitzer muss die Preise wirklich regelmäßig dokumentieren, am besten im festen Rhythmus mit denselben Quellen. Die Premium-Kollektion und die Stapel-Tin im März 2027 stammen nur von pokezentrum.de und sind n",
+     "naechster_schritt": "Mega-Lucario Z-ex (058/080) und ein bis zwei weitere Z-ex-Karten auf die Merkliste setzen. Dann am 23.01., 06.02., 20.02. und im März den Preis mit Zeitstempel notieren. Bis zur Auswertung kein Kapital einsetzen (Kasse 248,54 € bleibt unangetastet). Erst eine eigene Regel ableiten, dann mit kleinem ",
+     "lernpunkt": "Neue Chase-Karten sind oft kurz nach dem Pre-Release am teuersten, weil das Angebot noch knapp ist. Wer mit eigenen Messwerten wartet, vermeidet teure Hype-Käufe und liefert die Datenbasis für wiederholbare Gewinne.",
+     "merkliste": {
+      "name": "Mega-Lucario Z-ex (Flinke Fäuste)",
+      "suchbegriff": "Mega Lucario Z-ex",
+      "muss_enthalten": [
+       "Lucario"
       ]
      }
     }
@@ -439,7 +633,7 @@
  },
  "werkstatt": {
   "projekt": "Amateurfußball – Print on Demand",
-  "status": "Tag 3: P0 Amateurfußball – Print on Demand · Zielgruppe und Verkauf – 4 Ideen, 0 geparkt, 0 verworfen",
+  "status": "Tag 4: Freier Tag – 0 Ideen, 0 geparkt, 0 verworfen",
   "konzept": "# Konzept: Erinnerungskarten für den Amateurfußball\n\n## Kurzfassung\nWir verkaufen Erinnerungskarten für einen konkreten Anlass im Amateurfußball (Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied). Gedruckt wird per Print on Demand, also ohne Lager. Einstiegsprodukt ist die **Meilenstein-Karte**, später folgen Mannschafts-Sets und eine Gegner-Karte. Die Spieldaten liefert der Besteller selbst, wir greifen nichts von fussball.de ab. Zuerst klären wir, wer wirklich zahlt und wer im Verein mitentscheidet, bevor wir etwas verkaufen.\n\n## Produkt\n**1. Einstieg: Meilenstein-Karte (eine Karte, ein Anlass)**\n- Anlässe: Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied.\n- Inhalt: Name, Datum, Ort, Ergebnis, Tore und ein kurzer Text zum besonderen Moment.\n- Das Design ist neutral, in frei wählbaren Vereinsfarben und ohne Wappen.\n- Warum das stärkste Einstiegsprodukt: Ein Anlass löst Gefühle und Geschenkkäufe aus, und jedes Wochenende entstehen neue Anlässe.\n\n**2. Ausbau: Mannschafts-Kartenset**\n- Kader plus Trainer, Betreuer und Platzwart, mit Rollen wie \"Kapitän\" oder \"Dauerbrenner\".\n- Trainer oder Kassenwart bestellen vorab für das Team. Das bedeutet kein Lagerrisiko und voraussichtlich mehr Umsatz pro Bestellung (Annahme, der Test muss sie prüfen).\n\n**3. Zusatz: Gegner-Karte**\n- Optionale Karte für den besten Gegenspieler. Sie braucht nur eine zusätzliche Vorlage und ist zunächst ein Test, ob die Geste ankommt.\n\n## Zielgruppe\nKäufer und Entscheider sind oft verschiedene Personen. Wer beide bedient, verkauft leichter.\n- **Eltern, Partner, Großeltern:** Sie zahlen die Einzelkarte. Das ist unser Startpunkt.\n- **Trainer, Kassenwart, Jugendleiter, Vorstand:** Sie bestellen Sets oder müssen etwas erlauben (z. B. Weiterleitung im Mannschaftschat, Wappen). Wer was entscheidet, ist noch eine Vermutung. Das prüfen wir.\n- Start mit einem kleinen, persönlich bekannten Umfeld.\n\n## Preise & Kosten\n- Es gibt noch keine belastbaren Zahlen. Druck- und Versandkosten der Anbieter müssen erst verglichen werden.\n- Regel: Verkaufspreis minus Druck, Versand, Gebühren und Steuern ergibt den Gewinn pro Karte. Erst damit lässt sich ausrechnen, wie viele Verkäufe das Stadtziel (1000 € Gewinn im Monat) braucht.\n- Kosten bis zum Test (Schätzung): niedrig, im Wesentlichen ein paar Musterdrucke plus Zeit.\n\n## Umsetzung\n- Ein einfaches Bestellformular fragt Anlass, Name, Datum, Ort, Ergebnis und Tore ab.\n- Eine Design-Vorlage pro Anlass, mit Claude als Hilfe beim Bauen. Programmieren ist nicht nötig.\n- Zuerst 2–3 Musterdrucke bestellen und Qualität prüfen. Erst danach wird etwas verkauft.\n- Zeitaufwand: Die erste Vorlage braucht einige Wochen bei 5–10 Std./Woche.\n\n## Recht\n- Keine Daten von fussball.de und keine Logos von DFB oder Ligen.\n- Vereinswappen nur mit schriftlicher Zustimmung des Vereins.\n- Bei Jugendlichen ist die Einwilligung der Eltern Pflicht. Ohne Einwilligung gibt es keine Karte, auch keine Gegner-Karte.\n- Namen und Fotos werden nur für den Auftrag genutzt. Datenschutzerklärung und Impressum sind nötig.\n- Offen vor dem ersten Verkauf: Gewerbeanmeldung, Steuern, Widerrufsrecht bei personalisierter Ware. Ich bin kein Rechtsberater, bitte fachlich prüfen lassen.\n\n## Marketing\n- Der Anlass steht im Mittelpunkt der Ansprache, nicht das Produkt.\n- **Weg über den Mannschaftschat:** Wir erstellen einen kurzen, teilbaren Text mit Bild, z. B. \"Wann war das erste Tor deines Kindes?\". Ein Trainer oder Elternteil leitet ihn freiwillig in die Elterngruppe weiter. Wer antwortet, bekommt einen kostenlosen digitalen Entwurf. Wir schreiben niemanden ungefragt an. Warum das gut ist: Die Gruppe trägt die Idee weiter, es kostet kaum etwas außer Zeit, und wir sehen schnell, ob Interesse besteht. Datenschutz: Antworten mit Kindernamen gehen privat an uns, nicht in die Gruppe. Entwürfe für Jugendliche gibt es nur mit Zustimmung der Eltern.\n- Die Gegner-Karte kann als Gesprächsanlass zwischen Vereinen dienen.\n- Social-Media-Grafiken kommen erst später.\n\n## Nächster Test\n1. **Mini-Umfrage** mit 5–8 Personen aus dem Bekanntenkreis (0 €): Wer entscheidet bei euch im Verein über so etwas? Wer würde zahlen, wer müsste erlauben? Daraus entsteht eine einfache Übersicht je Verein.\n2. Eine Vorlage \"Erstes Tor\" bauen, neutral, ohne Wappen und ohne Foto.\n3. 2–3 Musterdrucke bestellen, Qualität und echte Kosten notieren.\n4. Den Mannschaftschat-Aufruf über einen bekannten Trainer oder ein Elternteil testen. Gezählt wird, wie viele Personen antworten und ob jemand einen Preis nennt.\n5. Erst danach über Sets entscheiden. Eine Kaufzusage zählt mehr als freundliches Lob.\n\n## Offene Punkte\n- Echte Druck- und Versandkosten sowie ein Preisrahmen.\n- Auswahl des Print-on-Demand-Anbieters (Qualität, Versand, Datenschutz).\n- Einwilligung der Eltern bei Jugendspielern: Wie wird sie eingeholt und dokumentiert?\n- Foto oder kein Foto auf der Karte?\n- Gewerbeanmeldung und Steuerfragen.\n- Vereinsprovision für die Mannschaftskasse als Anreiz für Trainer: Das prüfen wir erst, wenn die echten Kosten bekannt sind. Dann muss die Marge danach noch positiv sein, und steuerliche und vereinsrechtliche Fragen müssen vorher geklärt werden.\n",
   "entscheidungen": "# Deine Entscheidungen\n\nHier sammelt die Werkstatt deine Antworten auf die Berichte. Sie gelten für alle weiteren Ideen.\nDu kannst hier auch selbst etwas dazuschreiben.\n\n",
   "tage": [
@@ -585,6 +779,18 @@
      "Soll die Vereinsprovision (Geld für die Mannschaftskasse) erst nach den ersten echten Verkäufen und der Kostenrechnung geprüft werden?"
     ],
     "neues_projekt": ""
+   },
+   {
+    "datum": "2026-12-22",
+    "projekt": "",
+    "projekt_titel": "Freier Tag",
+    "thema": "Freier Tag",
+    "frei": true,
+    "ideen": [],
+    "bewertungen": [],
+    "kurzfassung": "Heute sind keine neuen Ideen und kein Kritiker-Urteil eingegangen. Zum Blickwinkel \"Was Leute nervt\" gibt es also nichts zusammenzufassen, und ich erfinde nichts dazu. Da keine Idee vorliegt, entsteht heute auch kein neues Projekt. Das kostet nichts, und bis zum nächsten Durchlauf bleibt alles, wie es ist.",
+    "fragen": [],
+    "neues_projekt": ""
    }
   ],
   "bericht_url": "",
@@ -624,7 +830,7 @@
    "deals": 0,
    "go": 0,
    "gewinn": 0,
-   "kasse": 248.54
+   "kasse": 248.01
   }
  ],
  "github": {

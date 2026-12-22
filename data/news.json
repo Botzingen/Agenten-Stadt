@@ -4,7 +4,12 @@
   "httpspokezentrumdepokemonkartensetsneuepokemonsets": "2026-12-21",
   "httpspcgameshardwaredepokemonserie204702news30jahrepokemonsammelkartenboosterdisplaytcgtiefstpreisangebotscalper1562474": "2026-12-21",
   "httpstcginvestioblogpokemonreprints2026": "2026-12-21",
-  "httpspokezentrumdepokemonkartennewspokemonmegafestamagikarpreprintfuerpromokarteangekuendigt": "2026-12-21"
+  "httpspokezentrumdepokemonkartennewspokemonmegafestamagikarpreprintfuerpromokarteangekuendigt": "2026-12-21",
+  "httpswwwpokeguardiancom": "2026-12-22",
+  "httpswwwgatetothegamesdepokemonkartenpokemonsammelkarten": "2026-12-22",
+  "httpsgemcardsdeblogsnewspokemonreleasekalender": "2026-12-22",
+  "httpsxcompokemonrestocksstatus2131101868688359683": "2026-12-22",
+  "httpspokezentrumdekategoriepokemonkartennews": "2026-12-22"
  },
  "archiv": [
   {
@@ -56,6 +61,56 @@
    "auswirkung": "Ein Reprint senkt tendenziell den Preis der Promo. Wir kaufen sie nicht zu Spitzenpreisen und warten, bis sich der Preis nach dem Reprint stabilisiert hat.",
    "wichtig": false,
    "gefunden": "2026-12-21"
+  },
+  {
+   "titel": "Neuer Enhanced 2-Pack Blister mit Nachdruck-Karten",
+   "kurz": "PokeGuardian meldet einen neuen Enhanced 2-Pack Blister mit Flygon, Goodra und Kommo-o. Die Karten stammen aus Flowing Fists, Delta Reign und Crimson Invasion. Release-Datum und Preis für Deutschland standen nicht in der Meldung.",
+   "kategorie": "Reprint",
+   "datum": "2026-12-17",
+   "quelle": "https://www.pokeguardian.com/",
+   "auswirkung": "Zusätzliches Angebot kann die Preise der Einzelkarten drücken. Vor dem Kauf prüfen, ob Flygon, Goodra oder Kommo-o als Einzelkarten gerade teuer sind, und vorerst keine Bestände aufbauen.",
+   "wichtig": true,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "Pokémon Day 2027 Kollektion mit Pikachu-Stempel-Promo",
+   "kurz": "Die Pokémon Day 2027 Kollektion erscheint am 29.01.2027. Sie enthält eine holografische Pikachu-Promo mit Pokémon-Day-Stempel, eine Münze und 3 Boosterpacks. Deutsche Händler haben sie im Vorverkauf.",
+   "kategorie": "Promo",
+   "datum": "2026-12-22",
+   "quelle": "https://www.gate-to-the-games.de/Pokemon-Karten/Pokemon-Sammelkarten/",
+   "auswirkung": "Stempel-Promos sind meist am Release-Tag am gefragtesten, danach oft weniger. Vorbestellung nur bei fairem Preis und ohne Hype-Aufschlag erwägen. Die Preise von früheren Pokémon-Day-Kollektionen vorher prüfen.",
+   "wichtig": true,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "Flinke Fäuste: Pre-Release ab 23. Januar 2027",
+   "kurz": "Laut gemcards.de (mit Verweis auf BisaFans) beginnen die Pre-Release-Turniere am 23.01.2027. In Pokémon TCG Live ist das Set ab 4.02. spielbar, im Handel erscheint es am 06.02.2027. Das Set erscheint an einem Samstag.",
+   "kategorie": "Termin",
+   "datum": "2026-12-15",
+   "quelle": "https://gemcards.de/blogs/news/pokemon-release-kalender",
+   "auswirkung": "Die Preise von Mega-Lucario-Z-ex-Karten sind kurz nach dem Pre-Release oft am höchsten und sinken meist nach dem Release. Für sicheres Flipping die Preise in diesem Zeitraum beobachten, statt früh zu kaufen.",
+   "wichtig": false,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "Pokémon Center: 30th-Celebration-UPC-Bundle erneut nachgelegt",
+   "kurz": "Ein Restock-Account auf X meldet am 10. Dezember einen Restock des UPC-Bundles im Pokémon Center. Gekauft werden konnte nur mit Einladung. Die Meldung betrifft das Pokémon Center (US) und ist nicht von Pokémon selbst bestätigt.",
+   "kategorie": "Markt",
+   "datum": "2026-12-10",
+   "quelle": "https://x.com/PokemonRestocks/status/2131101868688359683",
+   "auswirkung": "Weitere Nachschübe sprechen gegen langfristig hohe Aufschläge auf Sealed. Keine Einkäufe zu Marktaufschlägen. Für Deutschland erst bestätigte Preise und Verfügbarkeit abwarten.",
+   "wichtig": false,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "Mega-Lucario-Z-ex Premium-Kollektion und Stapel-Tin kommen 2027",
+   "kurz": "Laut pokezentrum.de erscheint die Premium-Kollektion mit Mega-Lucario Z-ex im März 2027. Die Stapel-Tin-Box ist ebenfalls für März 2027 angekündigt.",
+   "kategorie": "Neues Set",
+   "datum": "2026-12-17",
+   "quelle": "https://pokezentrum.de/kategorie/pokemon-karten-news/",
+   "auswirkung": "Premium-Kollektionen werden oft in großer Menge gedruckt. Mehr Angebot im Q1 kann die Preise für Mega-Lucario-Z-Karten und Sealed drücken. Den Termin in der Planung für Einkäufe berücksichtigen.",
+   "wichtig": false,
+   "gefunden": "2026-12-22"
   }
  ]
 }

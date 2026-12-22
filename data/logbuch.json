@@ -225,7 +225,7 @@
  },
  {
   "datum": "2026-12-22",
-  "zeit": "07:40",
+  "zeit": "07:56",
   "deals": [],
   "bericht": [
    {
@@ -294,36 +294,36 @@
    {
     "karte": "Entdecken: „pokemon karte deutsch“",
     "gefunden": 200,
-    "vergleichbar": 42,
-    "hinweis": "42 Karten erkannt"
+    "vergleichbar": 43,
+    "hinweis": "43 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon holo deutsch“",
     "gefunden": 200,
-    "vergleichbar": 67,
-    "hinweis": "67 Karten erkannt"
+    "vergleichbar": 68,
+    "hinweis": "68 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon ex deutsch“",
     "gefunden": 200,
-    "vergleichbar": 25,
-    "hinweis": "25 Karten erkannt"
+    "vergleichbar": 74,
+    "hinweis": "74 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon illustration rare“",
     "gefunden": 200,
-    "vergleichbar": 0,
-    "hinweis": "0 Karten erkannt"
+    "vergleichbar": 94,
+    "hinweis": "94 Karten erkannt"
    },
    {
     "karte": "Aussortiert (Sicherheit)",
-    "gefunden": 20,
+    "gefunden": 48,
     "vergleichbar": 0,
-    "hinweis": "Sonderset/Nachdruck im Titel: 12 · anderes Set im Titel: 6 · gegradet: 2"
+    "hinweis": "gegradet: 18 · Sonderset/Nachdruck im Titel: 17 · anderes Set im Titel: 13"
    }
   ],
   "kritiker": "nichts zu prüfen",
-  "kasse": 248.54,
+  "kasse": 248.01,
   "sealed": []
  }
 ]
