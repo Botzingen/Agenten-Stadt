@@ -34,12 +34,16 @@ SONDERSET_WOERTER = [
 class Preise:
     """Merkt sich Sets, erkannte Karten und Tagespreise in data/tcgdex_cache.json."""
 
-    def __init__(self, data_ordner):
-        self.pfad = Path(data_ordner) / "tcgdex_cache.json"
-        try:
-            self.cache = json.loads(self.pfad.read_text(encoding="utf-8"))
-        except (FileNotFoundError, json.JSONDecodeError):
-            self.cache = {}
+    def __init__(self, data_ordner, datei="tcgdex_cache.json"):
+        """datei: eigene Cache-Datei (die Schnellsuche nutzt eine eigene, startet aber mit dem Wissen des Tageslaufs)."""
+        self.pfad = Path(data_ordner) / datei
+        self.cache = {}
+        for pfad in (self.pfad, Path(data_ordner) / "tcgdex_cache.json"):
+            try:
+                self.cache = json.loads(pfad.read_text(encoding="utf-8"))
+                break
+            except (FileNotFoundError, json.JSONDecodeError):
+                continue
         self.cache.setdefault("sets", {})
         self.cache.setdefault("titel", {})
         self.cache.setdefault("preise", {})
@@ -48,6 +52,7 @@ class Preise:
             self.cache["preise"] = {}
             self.cache["preise_tag"] = heute
         self.abrufe = 0
+        self.letzter_grund = ""
         self.demo = os.environ.get("STADT_DEMO") == "1"
 
     def speichern(self):

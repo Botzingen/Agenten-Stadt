@@ -9,7 +9,7 @@ from zoneinfo import ZoneInfo
 import yaml
 
 from stadt import bauhof, buergermeister, chancen, regisseur, dashboard, finanzen, ideenwerkstatt, kasse, kritiker, lernrunde, news, prognose, researcher, sealed, studio, verkaeufer
-from stadt import welt3d, ziel, claude, clips as clipmod
+from stadt import welt3d, ziel, claude, clips as clipmod, jagd, qualitaet
 from stadt.preisquellen import Preise
 from stadt.ebay import EbayClient
 
@@ -130,6 +130,8 @@ def main():
     gesehen = laden(DATA / "gesehen.json", {})
     grenze = (JETZT - timedelta(days=7)).date().isoformat()
     gesehen = {k: v for k, v in gesehen.items() if v >= grenze}
+    schnell_gesehen = laden(DATA / "schnell_gesehen.json", {})   # schon von der Schnellsuche gemeldet
+    gesehen_alle = {**schnell_gesehen, **gesehen}
 
     # 0) Kiosk: News des Tages (zuerst, damit die Kritiker sie kennen)
     news_info = news.holen(cfg, DATA, JETZT.date())
@@ -137,14 +139,47 @@ def main():
     news_text = news.kontext(DATA)
     regeln_mit_news = regeln + (f"\n\nAKTUELLE POKÉMON-NEWS (z. B. Reprints beachten!):\n{news_text}" if news_text else "")
 
+    # 0b) Qualität: Feedback einlesen, mit echten Verkäufen kalibrieren
+    q = qualitaet.kontext(DATA, cfg)
+    cfg["_q"] = q
+    fb = qualitaet.feedback_verarbeiten(q, DATA)
+    try:
+        q.kalibrieren(laden(DATA / "logbuch.json", []))
+    except Exception as e:
+        print(f"Kalibrierung übersprungen: {e}")
+    print(f"Qualität: {q.status_text() or 'Standard-Gewichte'}" + (f" · neues Feedback: {len(fb['neu'])}" if fb.get("neu") else ""))
+
     # 1) Researcher
     preise = Preise(DATA)
+    referenz = {}
     try:
-        deals, bericht = researcher.recherchieren(EbayClient(), cfg, gesehen, preise)
+        deals, bericht = researcher.recherchieren(EbayClient(), cfg, gesehen_alle, preise, referenz)
     except RuntimeError as e:  # z. B. eBay-Schlüssel fehlen
         deals, bericht = [], [{"karte": "alle", "fehler": str(e)}]
     deals = deals[: cfg["max_deals_pro_tag"] * 2]
     print(f"Researcher: {len(deals)} Kandidaten")
+
+    # 1b) Jagd: Auktionen mit Maximalgebot + Cardmarket-Einkaufsliste (ohne KI)
+    jagd_info = {"auktionen": [], "cardmarket": []}
+    try:
+        q.sprachfaktor_lernen(referenz, JETZT.date())
+        ref_alle = jagd.referenz_speichern(DATA, referenz, JETZT.date())
+        jagd_info["auktionen"], a_info = jagd.auktionen(EbayClient(), cfg, preise, ref_alle, gesehen_alle)
+        jagd_info["cardmarket"], c_info = jagd.cardmarket_liste(cfg, ref_alle)
+        print(f"Auktionshaus: {a_info['status']} · Einkäufer: {c_info['status']}")
+        for a in jagd_info["auktionen"]:
+            gesehen[a["id"]] = JETZT.date().isoformat()
+        gestern = (JETZT - timedelta(days=1)).isoformat()
+        jagd_info["verpasst"] = q.verpasst_top(3)
+        jagd_info["feedback_link"] = fb.get("link", "")
+        jagd_info["schnell_treffer"] = sum(1 for v in laden(DATA / "schnell_treffer.json", []) if v.get("zeit", "") >= gestern)
+    except Exception as e:
+        print(f"Jagd-Fehler: {e}")
+
+    try:
+        q.speichern()
+    except Exception as e:
+        print(f"Qualität nicht gespeichert: {e}")
 
     # 2) Kritiker
     deals, kritiker_info = kritiker.pruefen(deals, cfg, regeln_mit_news)
@@ -228,8 +263,16 @@ def main():
     ziel_setzen(cfg, fin["ziel"])
     print("Ziel:", ziel.kurzzeile(fin["ziel"]))
 
+    # 7b) Lernbericht der Qualität (alle paar Tage)
+    try:
+        q.zaehlen(deals)
+        jagd_info["lernbericht"] = q.lernbericht(JETZT.date())
+        q.speichern()
+    except Exception as e:
+        print(f"Lernbericht übersprungen: {e}")
+
     # 8) Bürgermeister
-    briefing = buergermeister.senden(cfg, deals, fin, bericht, url, lern_text, werkstatt, sealed_angebote, verkauf_info, news_info)
+    briefing = buergermeister.senden(cfg, deals, fin, bericht, url, lern_text, werkstatt, sealed_angebote, verkauf_info, news_info, jagd_info)
 
     wz = json.loads((DATA / "werkstatt.json").read_text(encoding="utf-8")) if (DATA / "werkstatt.json").exists() else {}
 

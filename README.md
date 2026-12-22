@@ -214,6 +214,36 @@ Fotos mit langsamem Zoom; Untertitel und Einblendungen liegen darüber, danach w
 Szenen ohne Inhalt fallen weg (z. B. „deal“, wenn es heute keinen Deal gibt) – dann auch der Clip dafür.
 **Das Projekt ist öffentlich:** keine Adressen, Namen, Versandlabels oder Bestellungen im Bild.
 
+**Qualitäts-Score (0–100) statt harter Filter (Einstellungen unter `qualitaet:`):** Erkennung (30), Preisbasis (30),
+Angebot (20), Markt (20). GO ab 80 – nur mit Set im Titel und mind. 5 deutschen eBay-Vergleichen –, PRÜFEN ab 55.
+Unsicherheit (wenige/streuende Vergleiche, unklare Sprache) erhöht den Sicherheitsabschlag statt auszuschließen.
+Die Stadt lernt je Set einen Sprachfaktor (deutsche Preise vs. sprachgemischter Cardmarket-Schnitt), liest
+👍/👎-Feedback mit Code (Issue „Researcher-Feedback“) und gleicht ihre Schätzung mit echten Verkäufen aus dem
+Kassenbuch ab. „Knapp verpasst“ im Briefing zeigt die besten Angebote unter der Schwelle. Höchstens 5 Vorschläge
+pro Tag. Der Kritiker nennt zusätzlich, warum ein Angebot so billig ist – ohne plausiblen Grund kein GO.
+
+**Jagd – drei zusätzliche Wege zu Deals (ohne KI, kostenlos, Einstellungen unter `jagd:`):**
+1. *Auktionshaus:* eBay-Auktionen, die in den nächsten 30 Stunden enden. Für jede erkannte Karte steht ein sicheres
+   **Maximalgebot** im Briefing – höher nicht bieten, dann bleibt der Mindestgewinn nach Gebühren und Versand.
+2. *Schnellsuche:* eigener Workflow `schnellsuche.yml`, tagsüber alle 30 Minuten. Prüft nur neu eingestellte
+   Sofortkäufe und meldet Treffer sofort in Discord. Nutzt die eBay-Vergleichspreise des letzten Tageslaufs.
+3. *Einkäufer:* Cardmarket-Einkaufsliste mit Karten, die auf eBay deutlich mehr bringen. „Kaufen bis“ ist der
+   höchste Cardmarket-Preis (ohne Versand), bei dem sich der Flip noch lohnt. Auf Cardmarket nach Deutsch/NM filtern.
+Die Stadt bietet, kauft und verkauft nie selbst.
+
+**Kartenzuordnung (Sicherheit):** Der Researcher ordnet jede Karte über Nummer UND Set zu. Nachdrucke und
+Jubiläums-Sets (Celebrations, 25th/30th, Classic Collection, Promos), gegradete Karten (PSA, BGS, CGC, …) und
+Nummern, die es in mehreren Sets gibt, werden aussortiert. Angebote unter 40 % vom Marktpreis gelten als „zu gut,
+um wahr zu sein“. Im Bericht stehen „Erkannt als“, ein Link zur Referenzkarte und die Vergleichsangebote;
+was aussortiert wurde, steht unter „Aussortiert (Sicherheit)“. Ohne Set im Titel gibt es nie GO, nur PRÜFEN.
+
+**Stimme und Look:** Standard ist eine OpenAI-Stimme (`studio.stimme.art: openai`, Secret `OPENAI_API_KEY`): energiegeladen,
+warm, spricht englische Begriffe richtig, ca. 1–2 Cent pro Reel. Laut OpenAI-Nutzungsregeln muss erkennbar sein, dass die Stimme
+KI ist – das Reel zeigt dezent „KI-Stimme“ und die Bildunterschrift endet mit „Stimme: KI-generiert.“ Ohne Schlüssel oder bei
+einem Fehler spricht automatisch die kostenlose Piper-Stimme. Bild: 30 fps, geglättete Kanten, Miniatur-Look (Tilt-Shift),
+mehrere Kamera-Einstellungen pro Szene, Wisch-Übergänge, animierte Karten, Wort-für-Wort-Untertitel (Schrift Montserrat, OFL)
+und selbst erzeugte Soundeffekte (`effekte`).
+
 **KI-Kennzeichnung:** Die Reels sind gezeichnete 3D-Animation aus eigenem Code ohne KI-Herkunftsdaten (C2PA). TikTok, YouTube
 und Instagram verlangen ein Label vor allem für realistisch wirkende KI-Inhalte. Instagram nennt ausdrücklich auch realistisch
 klingende künstliche Stimmen – im Zweifel kennzeichnen. Bestraft wird das Weglassen eines nötigen Labels, nicht das Kennzeichnen.

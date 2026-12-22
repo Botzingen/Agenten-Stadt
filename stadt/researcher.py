@@ -78,18 +78,37 @@ def _auf_99(v):
     return math.floor(v) + 0.99 if v - math.floor(v) <= 0.99 else math.ceil(v) + 0.99
 
 
-def bewerten(einkauf, cm, ebay_ref, cfg):
-    """Sichere Gewinnrechnung + Einstellpreis. Gibt None zurück, wenn keine Verkaufsdaten da sind."""
+def ref_stat(preise_liste):
+    """Median, Anzahl und Streuung (relativer Quartilsabstand) der eBay-Vergleichspreise."""
+    if not preise_liste:
+        return {"median": None, "n": 0, "streuung": None}
+    m = statistics.median(preise_liste)
+    if len(preise_liste) >= 4:
+        q = statistics.quantiles(preise_liste, n=4)
+        st = (q[2] - q[0]) / m if m else None
+    else:
+        st = (max(preise_liste) - min(preise_liste)) / (2 * m) if m else None
+    return {"median": round(m, 2), "n": len(preise_liste), "streuung": round(st, 3) if st is not None else None}
+
+
+def bewerten(einkauf, cm, ebay_ref, cfg, abschlag_prozent=None, cm_faktor=1.0):
+    """Sichere Gewinnrechnung + Einstellpreis. Gibt None zurück, wenn keine Verkaufsdaten da sind.
+    abschlag_prozent: Sicherheitsabschlag auf eBay-Angebotspreise (Standard: realismus_abschlag_prozent)
+    cm_faktor: Sprachkorrektur für den sprachgemischten Cardmarket-Schnitt (≤ 1)."""
     werte, quellen = [], {}
     if cm:
         for f in ("avg7", "avg30", "trend"):
             if cm.get(f):
-                werte.append(cm[f])
-                quellen[f] = cm[f]
+                werte.append(cm[f] * cm_faktor)
+                quellen[f] = round(cm[f] * cm_faktor, 2)
+        if cm_faktor < 1:
+            quellen["sprachfaktor"] = cm_faktor
     if ebay_ref:
-        e = ebay_ref * (1 - cfg["realismus_abschlag_prozent"] / 100)
+        ab = cfg["realismus_abschlag_prozent"] if abschlag_prozent is None else abschlag_prozent
+        e = ebay_ref * (1 - ab / 100)
         werte.append(e)
         quellen["ebay_angebote_mit_abschlag"] = round(e, 2)
+        quellen["abschlag_prozent"] = round(ab, 1)
     if not werte:
         return None
     if cfg.get("nur_mit_verkaufsdaten", True) and not (cm and (cm.get("avg7") or cm.get("avg30"))):
@@ -105,7 +124,7 @@ def bewerten(einkauf, cm, ebay_ref, cfg):
     if cm and ebay_ref and abs(cm.get("trend", ebay_ref) - ebay_ref) / ebay_ref > 0.4:
         warnungen.append("eBay und Cardmarket weichen stark ab – Sprache/Version prüfen")
 
-    mitte = statistics.median([v for v in (cm or {}).values() if isinstance(v, (int, float)) and v] or [sicher])
+    mitte = statistics.median([v * cm_faktor for k, v in (cm or {}).items() if k != "low" and isinstance(v, (int, float)) and v] or [sicher])
     vk = _auf_99(max(mitte, sicher))
     return {
         "verkauf_sicher": round(sicher, 2),
@@ -129,7 +148,7 @@ def vergleich_bereinigt(preise_liste):
     return [p for p in preise_liste if 0.5 * m <= p <= 2.0 * m]
 
 
-def plausibel(einkauf, cm, ebay_ref, cfg):
+def plausibel(einkauf, cm, ebay_ref, cfg, max_faktor=None):
     """Zu gut, um wahr zu sein? Dann ist es fast immer die falsche Karte, ein Nachdruck oder eine Fälschung."""
     anteil = cfg.get("plausibel_min_anteil", 0.4)
     ref = [v for v in ((cm or {}).get("avg30"), (cm or {}).get("trend"), ebay_ref) if v]
@@ -137,16 +156,28 @@ def plausibel(einkauf, cm, ebay_ref, cfg):
         return f"Preis nur {einkauf / min(ref) * 100:.0f} % vom Marktpreis – zu gut, um wahr zu sein (falsche Version/Nachdruck?)"
     if cm and ebay_ref and cm.get("avg30"):
         faktor = max(cm["avg30"], ebay_ref) / min(cm["avg30"], ebay_ref)
-        if faktor > cfg.get("max_abweichung_faktor", 1.8):
+        if faktor > (max_faktor or cfg.get("max_abweichung_faktor", 1.8)):
             return f"Cardmarket ({cm['avg30']:.2f} €) und eBay ({ebay_ref:.2f} €) passen nicht zusammen – Preise gehören wohl zu verschiedenen Versionen"
     return ""
 
 
-def _deal(a, karte_name, karte, cm, ebay_ref, cfg, quelle, vergleichstitel, aussortiert=None):
-    b = bewerten(a["gesamt"], cm, ebay_ref, cfg)
-    if not b or b["gewinn_sicher"] < cfg["min_gewinn_eur"] or b["rabatt_prozent"] < cfg["min_rabatt_prozent"]:
+def _deal(a, karte_name, karte, cm, ebay_ref, cfg, quelle, vergleichstitel, aussortiert=None, ref_info=None):
+    q = cfg.get("_q")
+    sprache = sprache_von(a["titel"])
+    a["sprache_erkannt"] = sprache
+    if ref_info is None:
+        ref_info = {"median": ebay_ref, "n": 0 if not ebay_ref else cfg["min_vergleiche"], "streuung": None}
+    set_id = ((karte or {}).get("id") or "").rsplit("-", 1)[0]
+    if q and q.aktiv:
+        b = bewerten(a["gesamt"], cm, ebay_ref, cfg, q.abschlag(ref_info.get("n", 0), ref_info.get("streuung"), sprache),
+                     q.cm_faktor(set_id))
+        min_rabatt, hart = q.q.get("min_rabatt_prozent", 10), q.q.get("max_abweichung_hart", 2.2)
+    else:
+        b = bewerten(a["gesamt"], cm, ebay_ref, cfg)
+        min_rabatt, hart = cfg["min_rabatt_prozent"], None
+    if not b or b["gewinn_sicher"] < cfg["min_gewinn_eur"] or b["rabatt_prozent"] < min_rabatt:
         return None
-    grund = plausibel(a["gesamt"], cm, ebay_ref, cfg)
+    grund = plausibel(a["gesamt"], cm, ebay_ref, cfg, hart)
     if grund:
         if aussortiert is not None:
             kurz = "zu gut, um wahr zu sein" if grund.startswith("Preis nur") else "Cardmarket und eBay passen nicht zusammen"
@@ -157,26 +188,40 @@ def _deal(a, karte_name, karte, cm, ebay_ref, cfg, quelle, vergleichstitel, auss
     if a.get("versand_unbekannt"):
         b["warnungen"] = b["warnungen"] + [f"Versandkosten im Angebot unbekannt – mit {a['versand']:.2f} € gerechnet, bitte prüfen"]
     such = f"{karte['name']} {karte['nummer']} {karte.get('set') or ''}".strip() if karte else karte_name
-    return {
-        **a, **b,
+    deal = {
+        **{k: v for k, v in a.items() if k != "_karte"}, **b,
         "karte": karte_name,
         "karten_id": (karte or {}).get("id"),
         "set": (karte or {}).get("set"),
         "set_bestaetigt": (karte or {}).get("set_bestaetigt"),
         "bild_referenz": (karte or {}).get("bild"),
         "quelle_researcher": quelle,
-        "sprache_erkannt": sprache_von(a["titel"]),
+        "sprache_erkannt": sprache,
         "cardmarket": cm,
         "vergleich_ebay": round(ebay_ref, 2) if ebay_ref else None,
         "vergleichspreis": b["verkauf_sicher"],
         "gewinn_erwartet": b["gewinn_sicher"],
         "links": preisquellen.suchlinks(such, cfg["preis_max_eur"]),
         "vergleichstitel": vergleichstitel[:5],
+        "vergleich_anzahl": ref_info.get("n", 0),
     }
+    if q and q.aktiv:
+        from .qualitaet import code
+        score, punkte, schwach = q.bewerten(deal, karte, cm, ref_info)
+        deal.update(qualitaet=score, qualitaet_punkte=punkte, qualitaet_schwach=schwach, code=code(a["id"]),
+                    urteil_score=q.urteil(score, deal, ref_info))
+        if not deal["urteil_score"]:
+            q.knapp_verpasst(deal, score, schwach)
+            return None
+        if deal["urteil_score"] == "PRÜFEN" and ref_info.get("n", 0) < cfg["min_vergleiche"]:
+            deal["warnungen"] = deal["warnungen"] + ["Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"]
+    return deal
 
 
-def recherchieren(ebay, cfg, gesehen, preise):
-    """Gibt (deals, bericht) zurück."""
+def recherchieren(ebay, cfg, gesehen, preise, referenz=None):
+    """Gibt (deals, bericht) zurück.
+    referenz (optional, dict): wird mit eBay-Vergleichspreisen je Karte gefüllt – für Auktionen,
+    Schnellsuche und Cardmarket-Einkaufsliste."""
     deals, bericht, schon = [], [], set()
     aussortiert = {}   # Grund -> Anzahl (steht im Bericht, damit du siehst, was der Researcher verworfen hat)
 
@@ -204,8 +249,9 @@ def recherchieren(ebay, cfg, gesehen, preise):
             andere = list(alle)
             if a["gesamt"] in andere:
                 andere.remove(a["gesamt"])
-            ref = statistics.median(andere) if len(andere) >= cfg["min_vergleiche"] else None
-            d = _deal(a, eintrag["name"], karte, cm, ref, cfg, "Merkliste", [x["titel"] for x in passend], aussortiert)
+            ri = ref_stat(andere)
+            ref = ri["median"] if (ri["n"] >= cfg["min_vergleiche"] or cfg.get("_q")) and ri["n"] else None
+            d = _deal(a, eintrag["name"], karte, cm, ref, cfg, "Merkliste", [x["titel"] for x in passend], aussortiert, ri)
             if d:
                 deals.append(d)
                 schon.add(a["id"])
@@ -234,7 +280,8 @@ def recherchieren(ebay, cfg, gesehen, preise):
                     aussortiert["gegradet"] = aussortiert.get("gegradet", 0) + 1
                     continue
                 sprache = sprache_von(a["titel"])
-                if sprache not in sprachen and not (sprache == "unbekannt" and ecfg.get("unbekannte_sprache", False)):
+                q_unbekannt = (cfg.get("qualitaet") or {}).get("unbekannte_sprache", True) if cfg.get("_q") else False
+                if sprache not in sprachen and not (sprache == "unbekannt" and (ecfg.get("unbekannte_sprache", False) or q_unbekannt)):
                     continue
                 if preise.abrufe >= ecfg.get("max_abrufe_pro_lauf", 250):
                     break
@@ -247,6 +294,7 @@ def recherchieren(ebay, cfg, gesehen, preise):
                     continue
                 erkannt += 1
                 versand.einkauf(a, cfg)
+                a["_karte"] = karte   # je Angebot merken: Set kann im einen Titel stehen, im anderen nicht
                 gruppen.setdefault(karte["id"], {"karte": karte, "angebote": []})["angebote"].append(a)
             bericht.append({"karte": f"Entdecken: „{such}“", "gefunden": len(angebote), "vergleichbar": erkannt,
                             "hinweis": f"{erkannt} Karten erkannt"})
@@ -254,21 +302,29 @@ def recherchieren(ebay, cfg, gesehen, preise):
         for kid, g in gruppen.items():
             cm = preise.cardmarket(kid)
             preise_gruppe = vergleich_bereinigt([a["gesamt"] for a in g["angebote"]])
+            if referenz is not None and len(preise_gruppe) >= 3:
+                referenz[kid] = {**ref_stat(preise_gruppe), "karte": g["karte"], "cardmarket": cm}
             for a in g["angebote"]:
                 if a["id"] in gesehen or not (cfg["preis_min_eur"] <= a["gesamt"] <= cfg["preis_max_eur"]):
                     continue
                 andere = list(preise_gruppe)
                 if a["gesamt"] in andere:
                     andere.remove(a["gesamt"])
-                ref = statistics.median(andere) if len(andere) >= cfg["min_vergleiche"] else None
+                ri = ref_stat(andere)
+                ref = ri["median"] if (ri["n"] >= cfg["min_vergleiche"] or (cfg.get("_q") and ri["n"] >= 3)) else None
+                if not ref:
+                    ri = {"median": None, "n": 0, "streuung": None}
                 name = f"{g['karte']['name']} {g['karte']['nummer']}" + (f" ({g['karte']['set']})" if g["karte"].get("set") else "")
-                d = _deal(a, name, g["karte"], cm, ref, cfg, "Entdeckt",
-                          [x["titel"] for x in g["angebote"] if x["id"] != a["id"]], aussortiert)
+                d = _deal(a, name, a.get("_karte") or g["karte"], cm, ref, cfg, "Entdeckt",
+                          [x["titel"] for x in g["angebote"] if x["id"] != a["id"]], aussortiert, ri)
                 if d:
                     deals.append(d)
 
     if aussortiert:
         bericht.append({"karte": "Aussortiert (Sicherheit)", "gefunden": sum(aussortiert.values()), "vergleichbar": 0,
                         "hinweis": " · ".join(f"{k}: {v}" for k, v in sorted(aussortiert.items(), key=lambda x: -x[1]))})
-    deals.sort(key=lambda d: (len(d["warnungen"]), -d["gewinn_sicher"]))
+    if cfg.get("_q"):
+        deals.sort(key=lambda d: -(d.get("qualitaet", 50) / 100) * d["gewinn_sicher"])
+    else:
+        deals.sort(key=lambda d: (len(d["warnungen"]), -d["gewinn_sicher"]))
     return deals, bericht

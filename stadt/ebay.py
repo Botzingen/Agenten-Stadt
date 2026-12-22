@@ -39,10 +39,22 @@ class EbayClient:
         self._token = r.json()["access_token"]
         return self._token
 
-    def suche(self, suchbegriff, limit=200):
-        """Sofort-Kaufen-Angebote aus Deutschland zu einem Suchbegriff."""
+    def suche(self, suchbegriff, limit=200, art="sofort", sortierung=None, ende_bis=None, start_ab=None):
+        """Angebote aus Deutschland zu einem Suchbegriff.
+        art: "sofort" (Sofort-Kaufen) oder "auktion"
+        sortierung: None (beste Treffer), "newlyListed" (neueste zuerst) oder "endingSoonest" (endet bald)
+        ende_bis / start_ab: Zeitpunkt als ISO-Text in UTC, z. B. "2026-12-22T20:00:00Z"."""
         if self.demo:
-            return _demo_angebote(suchbegriff)
+            return _demo_angebote(suchbegriff, art)
+        filter_ = ["buyingOptions:{AUCTION}" if art == "auktion" else "buyingOptions:{FIXED_PRICE}",
+                   "itemLocationCountry:DE", "deliveryCountry:DE", "priceCurrency:EUR"]
+        if ende_bis:
+            filter_.append(f"itemEndDate:[..{ende_bis}]")
+        if start_ab:
+            filter_.append(f"itemStartDate:[{start_ab}]")
+        params = {"q": suchbegriff, "limit": str(limit), "filter": ",".join(filter_)}
+        if sortierung:
+            params["sort"] = sortierung
         r = requests.get(
             SEARCH_URL,
             headers={
@@ -50,11 +62,7 @@ class EbayClient:
                 "X-EBAY-C-MARKETPLACE-ID": "EBAY_DE",
                 "Accept-Language": "de-DE",
             },
-            params={
-                "q": suchbegriff,
-                "limit": str(limit),
-                "filter": "buyingOptions:{FIXED_PRICE},itemLocationCountry:DE,deliveryCountry:DE,priceCurrency:EUR",
-            },
+            params=params,
             timeout=30,
         )
         r.raise_for_status()
@@ -70,10 +78,16 @@ def _vereinfachen(x):
             break
     seller = x.get("seller") or {}
     bilder = [(x.get("image") or {}).get("imageUrl", "")] + [b.get("imageUrl", "") for b in x.get("additionalImages", []) or []]
+    gebot = (x.get("currentBidPrice") or {}).get("value")
+    preis = (x.get("price") or {}).get("value")
     return {
         "id": x.get("itemId"),
         "titel": x.get("title", ""),
-        "preis": float((x.get("price") or {}).get("value", 0)),
+        "preis": float(gebot if gebot is not None else (preis or 0)),
+        "auktion": "AUCTION" in (x.get("buyingOptions") or []),
+        "gebote": int(x.get("bidCount") or 0),
+        "ende": x.get("itemEndDate", ""),
+        "start": x.get("itemCreationDate", "") or x.get("itemOriginDate", ""),
         "versand": versand,
         "url": x.get("itemWebUrl", ""),
         "bild": bilder[0],
@@ -90,9 +104,23 @@ DEMO_KARTEN = [("Glurak ex", "199/165"), ("Pikachu ex", "238/191"), ("Mew ex", "
                ("Evoli", "167/131"), ("Gengar", "092/091"), ("Lugia V", "186/195")]
 
 
-def _demo_angebote(suchbegriff):
+def _demo_angebote(suchbegriff, art="sofort"):
+    from datetime import datetime, timedelta, timezone
+    liste = _demo_roh(suchbegriff + ("|a" if art == "auktion" else ""))
+    jetzt = datetime.now(timezone.utc)
+    for i, a in enumerate(liste):
+        a["auktion"] = art == "auktion"
+        a["gebote"] = (i * 7) % 5 if art == "auktion" else 0
+        a["ende"] = (jetzt + timedelta(hours=1 + (i * 5) % 30)).strftime("%Y-%m-%dT%H:%M:%S.000Z") if art == "auktion" else ""
+        a["start"] = (jetzt - timedelta(minutes=(i * 11) % 90)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        if art == "auktion":
+            a["preis"] = round(a["preis"] * 0.45, 2)   # Auktionen stehen oft noch niedrig
+    return liste
+
+
+def _demo_roh(suchbegriff):
     rnd = random.Random(suchbegriff)
-    if "/" not in suchbegriff:  # Entdecken-Suche: gemischte Karten
+    if "/" not in suchbegriff.split("|")[0]:  # Entdecken-Suche: gemischte Karten
         out = []
         for i in range(60):
             name, nr = rnd.choice(DEMO_KARTEN)
@@ -102,6 +130,7 @@ def _demo_angebote(suchbegriff):
             out.append(_demo(suchbegriff, 200 + i, titel, preis, rnd))
         return out
     basis = rnd.uniform(18, 45)
+    suchbegriff = suchbegriff.split("|")[0]
     nummer = suchbegriff.split()[-1]
     name = " ".join(suchbegriff.split()[:-1])
     angebote = []

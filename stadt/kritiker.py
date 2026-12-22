@@ -23,10 +23,16 @@ Set-Prüfung (sehr wichtig): Vergleiche den Angebotstitel mit "erkannt_als" (Nam
   ein Konvolut, dann stimmt der Vergleichspreis nicht -> NOGO.
 - set_im_titel_bestaetigt = false: höchstens "PRÜFEN", nie "GO".
 
+"Warum ist das so billig?" – Nenne für jeden Deal in "grund_billig" einen plausiblen Grund, warum das Angebot
+unter Marktwert liegt (z. B. Tippfehler oder fehlende Nummer im Titel, Privatverkäufer räumt Sammlung aus,
+neuer Verkäufer, schlechtes Foto, ungünstige Kategorie, Sofortkauf zu früh eingestellt). Findest du KEINEN
+plausiblen Grund, schreibe "" und gib höchstens "PRÜFEN" – dann ist oft etwas faul (falsche Version, Schaden, Fake).
+"qualitaet" ist der Qualitäts-Score der Stadt (0–100); unter 80 nie "GO".
+
 Wichtig: Der Besitzer will nur Deals, bei denen der Flip SICHER Gewinn macht. "GO" nur, wenn auch der
 sichere Verkaufspreis noch Gewinn bringt und nichts auf eine falsche Karte, Sprache oder Schäden hindeutet.
 
-Antworte NUR mit einem JSON-Array: [{"id": "...", "urteil": "...", "risiko": 1, "begruendung": "...", "bild_befund": "..."}]"""
+Antworte NUR mit einem JSON-Array: [{"id": "...", "urteil": "...", "risiko": 1, "begruendung": "...", "grund_billig": "...", "bild_befund": "..."}]"""
 
 
 def pruefen(deals, cfg, regeln_text):
@@ -46,6 +52,8 @@ def pruefen(deals, cfg, regeln_text):
             "karte": d["karte"],
             "erkannt_als": {"name": d.get("karte"), "set": d.get("set"), "karten_id": d.get("karten_id")},
             "set_im_titel_bestaetigt": d.get("set_bestaetigt"),
+            "qualitaet": d.get("qualitaet"),
+            "deutsche_ebay_vergleiche": d.get("vergleich_anzahl"),
             "titel": d["titel"],
             "preis_inkl_versand": d["gesamt"],
             "sicherer_verkaufspreis": d.get("verkauf_sicher"),
@@ -93,12 +101,20 @@ def pruefen(deals, cfg, regeln_text):
         d["risiko"] = int(u.get("risiko", 3))
         d["begruendung"] = u.get("begruendung", "")
         d["bild_befund"] = u.get("bild_befund", "")
+        d["grund_billig"] = (u.get("grund_billig") or "").strip()
+        if not d["grund_billig"] and d["urteil"] == "GO" and d["id"] in urteile:
+            d["urteil"] = "PRÜFEN"
+            d["begruendung"] = (d["begruendung"] + " Kein plausibler Grund, warum es so billig ist.").strip()
         _set_regel(d)
     return deals, {"status": "Claude hat geprüft", "tokens": nutzung}
 
 
 def _set_regel(d):
-    """Ohne bestätigtes Set nie GO – nur PRÜFEN (Bild mit Referenzkarte vergleichen)."""
+    """Ohne bestätigtes Set nie GO – nur PRÜFEN (Bild mit Referenzkarte vergleichen).
+    Der Qualitäts-Score deckelt das Urteil: sagt er PRÜFEN, wird aus GO ein PRÜFEN."""
+    if d.get("urteil") == "GO" and d.get("urteil_score") == "PRÜFEN":
+        d["urteil"] = "PRÜFEN"
+        d["begruendung"] = (d.get("begruendung", "") + f" Qualität {d.get('qualitaet')}/100 – schwächster Punkt: {d.get('qualitaet_schwach')}.").strip()
     if d.get("urteil") == "GO" and d.get("set_bestaetigt") is False:
         d["urteil"] = "PRÜFEN"
         d["begruendung"] = (d.get("begruendung", "") + " Set nicht im Titel bestätigt – Bild mit Referenz vergleichen.").strip()
@@ -125,6 +141,10 @@ def _regel_pruefung(d):
         risiko += 2
     risiko = min(risiko, 5)
     urteil = "GO" if risiko <= 2 else ("PRÜFEN" if risiko <= 3 else "NOGO")
+    if d.get("urteil_score"):   # Qualitäts-Score hat Erkennung, Verkäufer und Sprache schon eingepreist
+        schaden = any("Schaden" in g for g in gruende)
+        urteil = "NOGO" if schaden else d["urteil_score"]
+        gruende.insert(0, f"Qualität {d.get('qualitaet')}/100")
     return {
         "urteil": urteil,
         "risiko": risiko,
