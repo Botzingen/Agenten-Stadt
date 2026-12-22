@@ -225,97 +225,816 @@
  },
  {
   "datum": "2026-12-22",
-  "zeit": "18:45",
+  "zeit": "20:47",
   "deals": [
    {
-    "id": "v1|128262025260|0",
-    "titel": "Mauzi ex 121/088 SIR / Pokemon Optimale Ordnung / Deutsch / NM",
-    "preis": 45.0,
+    "id": "v1|287793068649|0",
+    "titel": "Pokémon TCG Glumanda 101/100 Sturmtief Secret Rare Holo Deutsch 2009",
+    "preis": 25.0,
     "auktion": false,
     "gebote": 0,
     "ende": "",
-    "start": "2026-12-20T23:44:13.000Z",
+    "start": "2026-12-11T12:51:23.000Z",
     "versand": 1.1,
-    "url": "https://www.ebay.de/itm/128262025260?_skw=pokemon+illustration+rare&hash=item1ddd03302c:g:RfkAAeSwlhNrKGfJ",
-    "bild": "https://i.ebayimg.com/images/g/RfkAAeSwlhNrKGfJ/s-l225.jpg",
+    "url": "https://www.ebay.de/itm/287793068649?_skw=pokemon+secret+rare+deutsch&hash=item4301cdba69:g:h4kAAeSw5mFrG~GV",
+    "bild": "https://i.ebayimg.com/images/g/h4kAAeSw5mFrG~GV/s-l225.jpg",
     "bilder": [
-     "https://i.ebayimg.com/images/g/RfkAAeSwlhNrKGfJ/s-l225.jpg",
-     "https://i.ebayimg.com/images/g/lCYAAeSwCLZrKGfG/s-l225.jpg"
+     "https://i.ebayimg.com/images/g/h4kAAeSw5mFrG~GV/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/H0YAAeSwzdlrG~GO/s-l225.jpg"
     ],
     "zustand": "Nicht bewertet",
-    "verkaeufer": "jayemmm",
+    "verkaeufer": "samnae-59",
     "bewertung_prozent": 100.0,
-    "bewertung_anzahl": 31,
-    "gesamt": 46.1,
+    "bewertung_anzahl": 36,
+    "gesamt": 26.1,
     "sprache_erkannt": "de",
-    "verkauf_sicher": 65.24,
-    "gewinn_sicher": 11.02,
-    "einstellen_fuer": 68.99,
-    "nicht_unter": 57.0,
+    "verkauf_sicher": 50.5,
+    "gewinn_sicher": 17.9,
+    "einstellen_fuer": 55.99,
+    "nicht_unter": 34.5,
     "vk_rechnung": {
-     "preis": 68.99,
+     "preis": 55.99,
      "versand_kaeufer": 4.5,
-     "gebuehren": 8.53,
+     "gebuehren": 7.1,
      "porto": 4.5,
-     "netto": 60.46
+     "netto": 48.89
     },
     "vk_rechnung_sicher": {
-     "preis": 65.24,
+     "preis": 50.5,
      "versand_kaeufer": 4.5,
-     "gebuehren": 8.12,
+     "gebuehren": 6.5,
      "porto": 4.5,
-     "netto": 57.12
+     "netto": 44.0
     },
-    "gewinn_bei_einstellpreis": 14.36,
-    "rabatt_prozent": 29,
+    "gewinn_bei_einstellpreis": 22.79,
+    "rabatt_prozent": 48,
     "preisquellen": {
-     "avg7": 65.24,
-     "avg30": 70.53,
-     "trend": 66.59
+     "avg7": 50.5,
+     "avg30": 56.78,
+     "trend": 58.43
     },
     "warnungen": [
      "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
     ],
-    "karte": "Mauzi-ex 121/088 (Optimale Ordnung)",
-    "karten_id": "me03-121",
-    "set": "Optimale Ordnung",
+    "karte": "Glumanda 101/100 (Sturmtief)",
+    "karten_id": "dp7-101",
+    "set": "Sturmtief",
     "set_bestaetigt": true,
-    "bild_referenz": "https://assets.tcgdex.net/de/me/me03/121/high.webp",
+    "erkannt_ueber": "titel",
+    "bild_referenz": null,
     "quelle_researcher": "Entdeckt",
     "cardmarket": {
-     "avg1": 85.0,
-     "avg7": 65.24,
-     "avg30": 70.53,
-     "trend": 66.59,
-     "low": 47.0,
-     "stand": "2026-12-21"
+     "avg1": 54.0,
+     "avg7": 50.5,
+     "avg30": 56.78,
+     "trend": 58.43,
+     "low": 18.0,
+     "stand": "2026-12-22"
     },
     "vergleich_ebay": null,
-    "vergleichspreis": 65.24,
-    "gewinn_erwartet": 11.02,
+    "vergleichspreis": 50.5,
+    "gewinn_erwartet": 17.9,
     "links": {
-     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mauzi-ex+121%2F088+Optimale+Ordnung+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mauzi-ex+121%2F088+Optimale+Ordnung",
-     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mauzi-ex-121-088-optimale-ordnung/k0",
-     "Vinted": "https://www.vinted.de/catalog?search_text=Mauzi-ex+121%2F088+Optimale+Ordnung&price_to=50",
-     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mauzi-ex+121%2F088+Optimale+Ordnung+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glumanda+101%2F100+Sturmtief+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glumanda+101%2F100+Sturmtief",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-glumanda-101-100-sturmtief/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Glumanda+101%2F100+Sturmtief&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Glumanda+101%2F100+Sturmtief+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
     },
     "vergleich_anzahl": 0,
-    "qualitaet": 64,
+    "qualitaet": 66,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 16,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F8649",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Qualität 66/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|336955954317|0",
+    "titel": "Pokémon TCG Aerodactyl Fossil 1/62 Holo Rare Deutsch Unlimited",
+    "preis": 15.9,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-22T19:09:44.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/336955954317?_skw=pokemon+holo+deutsch&hash=item4e7423d48d:g:TdoAAeSwhFVrKspO",
+    "bild": "https://i.ebayimg.com/images/g/TdoAAeSwhFVrKspO/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/TdoAAeSwhFVrKspO/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/86sAAeSwV5ZrKso9/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/8xEAAeSw~59rKspG/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "painremains",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 7,
+    "gesamt": 17.0,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 39.86,
+    "gewinn_sicher": 17.53,
+    "einstellen_fuer": 40.99,
+    "nicht_unter": 23.5,
+    "vk_rechnung": {
+     "preis": 40.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 5.45,
+     "porto": 4.5,
+     "netto": 35.54
+    },
+    "vk_rechnung_sicher": {
+     "preis": 39.86,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 5.33,
+     "porto": 4.5,
+     "netto": 34.53
+    },
+    "gewinn_bei_einstellpreis": 18.54,
+    "rabatt_prozent": 57,
+    "preisquellen": {
+     "avg7": 39.86,
+     "avg30": 45.84,
+     "trend": 41.09
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Aerodactyl 1/62 (Fossil)",
+    "karten_id": "base3-1",
+    "set": "Fossil",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": null,
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 20.5,
+     "avg7": 39.86,
+     "avg30": 45.84,
+     "trend": 41.09,
+     "low": 6.9,
+     "stand": "2026-12-22"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 39.86,
+    "gewinn_erwartet": 17.53,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Aerodactyl+1%2F62+Fossil+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Aerodactyl+1%2F62+Fossil",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-aerodactyl-1-62-fossil/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Aerodactyl+1%2F62+Fossil&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Aerodactyl+1%2F62+Fossil+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 55,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 13,
+     "markt": 12
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F4317",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 5,
+    "begruendung": "Qualität 55/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|327512529547|0",
+    "titel": "Pokémon TCG Brutalanda ex 187/159 Reisegefährten Deutsch Holo Special Illus.",
+    "preis": 40.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-17T09:55:42.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/327512529547?_skw=pokemon+special+illustration+rare+deutsch&hash=item4c41449a8b:g:uH4AAeSw7AprI7Fu",
+    "bild": "https://i.ebayimg.com/images/g/uH4AAeSw7AprI7Fu/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/uH4AAeSw7AprI7Fu/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/YE4AAeSwKMBrI7Fs/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "ke_glk_90",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 97,
+    "gesamt": 41.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 53.74,
+    "gewinn_sicher": 5.78,
+    "einstellen_fuer": 54.99,
+    "nicht_unter": 51.5,
+    "vk_rechnung": {
+     "preis": 54.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 6.99,
+     "porto": 4.5,
+     "netto": 48.0
+    },
+    "vk_rechnung_sicher": {
+     "preis": 53.74,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 6.86,
+     "porto": 4.5,
+     "netto": 46.88
+    },
+    "gewinn_bei_einstellpreis": 6.9,
+    "rabatt_prozent": 24,
+    "preisquellen": {
+     "avg7": 55.4,
+     "avg30": 53.74,
+     "trend": 56.21
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Brutalanda-ex 187/159 (Reisegefährten)",
+    "karten_id": "sv09-187",
+    "set": "Reisegefährten",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/sv/sv09/187/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 43.72,
+     "avg7": 55.4,
+     "avg30": 53.74,
+     "trend": 56.21,
+     "low": 29.99,
+     "stand": "2026-12-22"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 53.74,
+    "gewinn_erwartet": 5.78,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Brutalanda-ex+187%2F159+Reisegef%C3%A4hrten+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Brutalanda-ex+187%2F159+Reisegef%C3%A4hrten",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-brutalanda-ex-187-159-reisegef%C3%A4hrten/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Brutalanda-ex+187%2F159+Reisegef%C3%A4hrten&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Brutalanda-ex+187%2F159+Reisegef%C3%A4hrten+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 66,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 16,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F9547",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Qualität 66/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|407450617579|0",
+    "titel": "Pokémon Bells Hingabe 209/162 Deutsch Special Illustration Rare Trainer",
+    "preis": 9.99,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-22T16:08:36.000Z",
+    "versand": 1.8,
+    "url": "https://www.ebay.de/itm/407450617579?_skw=pokemon+illustration+rare&hash=item5eddf306eb:g:1ZAAAeSwAdZrKojI",
+    "bild": "https://i.ebayimg.com/images/g/1ZAAAeSwAdZrKojI/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/1ZAAAeSwAdZrKojI/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/ZNcAAeSwjDZrKojI/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "marwar-8204",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 483,
+    "gesamt": 11.79,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 21.4,
+    "gewinn_sicher": 6.61,
+    "einstellen_fuer": 21.99,
+    "nicht_unter": 18.0,
+    "vk_rechnung": {
+     "preis": 21.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 3.07,
+     "porto": 1.8,
+     "netto": 18.92
+    },
+    "vk_rechnung_sicher": {
+     "preis": 21.4,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 3.0,
+     "porto": 1.8,
+     "netto": 18.4
+    },
+    "gewinn_bei_einstellpreis": 7.13,
+    "rabatt_prozent": 45,
+    "preisquellen": {
+     "avg7": 21.93,
+     "avg30": 21.72,
+     "trend": 21.4
+    },
+    "warnungen": [
+     "Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen",
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Bells Hingabe 209/162 (Gewalten der Zeit)",
+    "karten_id": "sv05-209",
+    "set": "Gewalten der Zeit",
+    "set_bestaetigt": false,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/sv/sv05/209/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 21.0,
+     "avg7": 21.93,
+     "avg30": 21.72,
+     "trend": 21.4,
+     "low": 13.87,
+     "stand": "2026-12-22"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 21.4,
+    "gewinn_erwartet": 6.61,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Bells+Hingabe+209%2F162+Gewalten+der+Zeit+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Bells+Hingabe+209%2F162+Gewalten+der+Zeit",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-bells-hingabe-209-162-gewalten-der-zeit/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Bells+Hingabe+209%2F162+Gewalten+der+Zeit&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Bells+Hingabe+209%2F162+Gewalten+der+Zeit+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 50,
+    "qualitaet_punkte": {
+     "erkennung": 12,
+     "preisbasis": 0,
+     "angebot": 18,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F7579",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 4,
+    "begruendung": "Qualität 50/100, Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|860227155511|0",
+    "titel": "Pokémon Karte Lusardin Full Art 240/236 Welten im Wandel Deutsch",
+    "preis": 5.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-12T10:49:59.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/860227155511?_skw=pokemon+full+art+deutsch&hash=itemc84988b637:g:lAkAAeSw4w9rHSZb",
+    "bild": "https://i.ebayimg.com/images/g/lAkAAeSw4w9rHSZb/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/lAkAAeSw4w9rHSZb/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/I9oAAeSwnqprHSZb/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "leeviolki",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 81,
+    "gesamt": 6.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 10.86,
+    "gewinn_sicher": 2.92,
+    "einstellen_fuer": 11.99,
+    "nicht_unter": 11.5,
+    "vk_rechnung": {
+     "preis": 11.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.97,
+     "porto": 1.8,
+     "netto": 10.02
+    },
+    "vk_rechnung_sicher": {
+     "preis": 10.86,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.84,
+     "porto": 1.8,
+     "netto": 9.02
+    },
+    "gewinn_bei_einstellpreis": 3.92,
+    "rabatt_prozent": 44,
+    "preisquellen": {
+     "avg7": 10.86,
+     "avg30": 11.16,
+     "trend": 11.08
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Lusardin 240/236 (Welten im Wandel)",
+    "karten_id": "sm12-240",
+    "set": "Welten im Wandel",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/sm/sm12/240/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 14.0,
+     "avg7": 10.86,
+     "avg30": 11.16,
+     "trend": 11.08,
+     "low": 4.98,
+     "stand": "2026-12-22"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 10.86,
+    "gewinn_erwartet": 2.92,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Lusardin+240%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Lusardin+240%2F236+Welten+im+Wandel",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-lusardin-240-236-welten-im-wandel/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Lusardin+240%2F236+Welten+im+Wandel&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Lusardin+240%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 66,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 16,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F5511",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Qualität 66/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|307341543716|0",
+    "titel": "Mary 200/202 Pokémon TCG Schwert & Schild Full Art Holo Ultra Rare Deutsch",
+    "preis": 24.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-18T11:01:01.000Z",
+    "versand": 1.8,
+    "url": "https://www.ebay.de/itm/307341543716?_skw=pokemon+full+art+deutsch&hash=item478efbc924:g:vH4AAeSwh35rJRIm",
+    "bild": "https://i.ebayimg.com/images/g/vH4AAeSwh35rJRIm/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/vH4AAeSwh35rJRIm/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/pKAAAeSwy85rJRIZ/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "luwohl_0",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 6,
+    "gesamt": 25.8,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 33.29,
+    "gewinn_sicher": 2.88,
+    "einstellen_fuer": 36.99,
+    "nicht_unter": 34.0,
+    "vk_rechnung": {
+     "preis": 36.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 5.01,
+     "porto": 4.5,
+     "netto": 31.98
+    },
+    "vk_rechnung_sicher": {
+     "preis": 33.29,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 4.61,
+     "porto": 4.5,
+     "netto": 28.68
+    },
+    "gewinn_bei_einstellpreis": 6.18,
+    "rabatt_prozent": 22,
+    "preisquellen": {
+     "avg7": 37.77,
+     "avg30": 35.05,
+     "trend": 33.29
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Mary 200/202 (Schwert & Schild)",
+    "karten_id": "swsh1-200",
+    "set": "Schwert & Schild",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh1/200/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 64.6,
+     "avg7": 37.77,
+     "avg30": 35.05,
+     "trend": 33.29,
+     "low": 15.0,
+     "stand": "2026-12-22"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 33.29,
+    "gewinn_erwartet": 2.88,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mary+200%2F202+Schwert+%26+Schild+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mary+200%2F202+Schwert+%26+Schild",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mary-200-202-schwert--schild/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Mary+200%2F202+Schwert+%26+Schild&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mary+200%2F202+Schwert+%26+Schild+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 59,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 13,
+     "markt": 16
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F3716",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 5,
+    "begruendung": "Qualität 59/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|920217995758|0",
+    "titel": "Pokémon TCG Bissbark Welten im Wandel CEC 248/236 Deutsch Secret Rare",
+    "preis": 3.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-04T14:02:46.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/920217995758?_skw=pokemon+secret+rare+deutsch&hash=itemd6414449ee:g:JRoAAeSw3yxq1K0u",
+    "bild": "https://i.ebayimg.com/images/g/JRoAAeSw3yxq1K0u/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/JRoAAeSw3yxq1K0u/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/ix8AAeSwa~Rq1K0P/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/Kq0AAeSwb0pq1K0P/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/liwAAeSwlVVq1K0P/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "poketobi27",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 419,
+    "gesamt": 4.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 7.95,
+    "gewinn_sicher": 2.43,
+    "einstellen_fuer": 8.99,
+    "nicht_unter": 9.5,
+    "vk_rechnung": {
+     "preis": 8.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.64,
+     "porto": 1.8,
+     "netto": 7.35
+    },
+    "vk_rechnung_sicher": {
+     "preis": 7.95,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.42,
+     "porto": 1.8,
+     "netto": 6.53
+    },
+    "gewinn_bei_einstellpreis": 3.25,
+    "rabatt_prozent": 48,
+    "preisquellen": {
+     "avg7": 8.57,
+     "avg30": 8.02,
+     "trend": 7.95
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Bissbark 248/236 (Welten im Wandel)",
+    "karten_id": "sm12-248",
+    "set": "Welten im Wandel",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/sm/sm12/248/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 9.23,
+     "avg7": 8.57,
+     "avg30": 8.02,
+     "trend": 7.95,
+     "low": 1.99,
+     "stand": "2026-12-22"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 7.95,
+    "gewinn_erwartet": 2.43,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Bissbark+248%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Bissbark+248%2F236+Welten+im+Wandel",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-bissbark-248-236-welten-im-wandel/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Bissbark+248%2F236+Welten+im+Wandel&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Bissbark+248%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 68,
     "qualitaet_punkte": {
      "erkennung": 30,
      "preisbasis": 0,
      "angebot": 18,
-     "markt": 16
+     "markt": 20
     },
     "qualitaet_schwach": "Preisbasis",
-    "code": "K5260",
+    "code": "F5758",
     "urteil_score": "PRÜFEN",
-    "urteil": "NOGO",
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Qualität 68/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|117575805295|0",
+    "titel": "Pokémon TCG Feldgebläse Trainer 163/145 DE Secret Rare Reverse Holo",
+    "preis": 4.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-20T15:02:56.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/117575805295?_skw=pokemon+secret+rare+deutsch&hash=item1b6010696f:g:uLMAAeSwWSRrJ-4B",
+    "bild": "https://i.ebayimg.com/images/g/uLMAAeSwWSRrJ-4B/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/uLMAAeSwWSRrJ-4B/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/dT4AAeSwk2hrJ-3s/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "lifad10",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 295,
+    "gesamt": 5.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 9.04,
+    "gewinn_sicher": 2.3,
+    "einstellen_fuer": 11.99,
+    "nicht_unter": 10.5,
+    "vk_rechnung": {
+     "preis": 11.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.97,
+     "porto": 1.8,
+     "netto": 10.02
+    },
+    "vk_rechnung_sicher": {
+     "preis": 9.04,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.64,
+     "porto": 1.8,
+     "netto": 7.4
+    },
+    "gewinn_bei_einstellpreis": 4.92,
+    "rabatt_prozent": 44,
+    "preisquellen": {
+     "avg7": 9.04,
+     "avg30": 9.99,
+     "trend": 13.03
+    },
+    "warnungen": [
+     "Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen",
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Feldgebläse 163/145 (Stunde der Wächter)",
+    "karten_id": "sm2-163",
+    "set": "Stunde der Wächter",
+    "set_bestaetigt": false,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/sm/sm2/163/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 16.99,
+     "avg7": 9.04,
+     "avg30": 9.99,
+     "trend": 13.03,
+     "low": 3.8,
+     "stand": "2026-12-22"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 9.04,
+    "gewinn_erwartet": 2.3,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Feldgebl%C3%A4se+163%2F145+Stunde+der+W%C3%A4chter+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Feldgebl%C3%A4se+163%2F145+Stunde+der+W%C3%A4chter",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-feldgebl%C3%A4se-163-145-stunde-der-w%C3%A4chter/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Feldgebl%C3%A4se+163%2F145+Stunde+der+W%C3%A4chter&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Feldgebl%C3%A4se+163%2F145+Stunde+der+W%C3%A4chter+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 50,
+    "qualitaet_punkte": {
+     "erkennung": 12,
+     "preisbasis": 0,
+     "angebot": 18,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F5295",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
     "risiko": 4,
-    "begruendung": "Qualitäts-Score 64 liegt unter der Grenze von 80, es gibt keinen deutschen eBay-Vergleich, und der Zustand ist nicht bewertet. Der Gewinn von etwa 11 € hängt an einem Cardmarket-Schnitt, der über alle Sprachen mischt und stark schwankt (avg1 85 €, avg7 65 €).",
-    "bild_befund": "Das Angebotsbild zeigt die Karte offenbar in einer Schutzhülle mit Etikett, eventuell eine gegradete Slab. Das ist auf dem kleinen Bild nicht sicher zu erkennen. Set-Symbol und Nummer sind nicht lesbar, Schäden sind nicht erkennbar, die Sprache lässt sich nicht prüfen. Der Vergleich mit der Referenzkarte ist deshalb nicht belegbar.",
-    "grund_billig": ""
+    "begruendung": "Qualität 50/100, Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|198884878561|0",
+    "titel": "Arceus AR3 Holo Deutsch Pokémon TCG Karte KP 80 (Arceus, 2010)",
+    "preis": 6.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-22T07:58:58.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/198884878561?_skw=pokemon+karte+deutsch&hash=item2e4e7668e1:g:Fw8AAeSwLnFrKi2p",
+    "bild": "https://i.ebayimg.com/images/g/Fw8AAeSwLnFrKi2p/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/Fw8AAeSwLnFrKi2p/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/zWsAAeSwMcFrKi2X/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/zSAAAeSwVlVrKi2X/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "finn20095",
+    "bewertung_prozent": 0.0,
+    "bewertung_anzahl": 0,
+    "sprache_erkannt": "de",
+    "gesamt": 7.1,
+    "verkauf_sicher": 11.24,
+    "gewinn_sicher": 2.26,
+    "einstellen_fuer": 15.99,
+    "nicht_unter": 12.5,
+    "vk_rechnung": {
+     "preis": 15.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 2.41,
+     "porto": 1.8,
+     "netto": 13.58
+    },
+    "vk_rechnung_sicher": {
+     "preis": 11.24,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.88,
+     "porto": 1.8,
+     "netto": 9.36
+    },
+    "gewinn_bei_einstellpreis": 6.48,
+    "rabatt_prozent": 37,
+    "preisquellen": {
+     "avg7": 14.23,
+     "avg30": 17.28,
+     "trend": 12.49
+    },
+    "warnungen": [
+     "Preis fällt (7-Tage-Schnitt deutlich unter 30-Tage-Schnitt)",
+     "Über die eBay-Artikelmerkmale erkannt – Nummer auf dem Foto prüfen",
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Arceus AR3/99 (Arceus)",
+    "karten_id": "pl4-AR3",
+    "set": "Arceus",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "merkmale",
+    "bild_referenz": null,
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 20.0,
+     "avg7": 14.23,
+     "avg30": 17.28,
+     "trend": 12.49,
+     "low": 2.0,
+     "stand": "2026-12-22"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 11.24,
+    "gewinn_erwartet": 2.26,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Arceus+AR3%2F99+Arceus+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Arceus+AR3%2F99+Arceus",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-arceus-ar3-99-arceus/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Arceus+AR3%2F99+Arceus&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Arceus+AR3%2F99+Arceus+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 47,
+    "qualitaet_punkte": {
+     "erkennung": 27,
+     "preisbasis": 0,
+     "angebot": 10,
+     "markt": 10
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F8561",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 5,
+    "begruendung": "Qualität 47/100, schwacher Verkäufer, Preis fällt (7-Tage-Schnitt deutlich unter 30-Tage-Schnitt), Über die eBay-Artikelmerkmale erkannt – Nummer auf dem Foto prüfen, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
    }
   ],
   "bericht": [
@@ -363,7 +1082,7 @@
    },
    {
     "karte": "Mew ex 205/165 (151)",
-    "gefunden": 142,
+    "gefunden": 143,
     "vergleichbar": 26,
     "links": {
      "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
@@ -385,85 +1104,108 @@
    {
     "karte": "Entdecken: „pokemon karte deutsch“",
     "gefunden": 200,
-    "vergleichbar": 44,
-    "hinweis": "44 Karten erkannt"
+    "vergleichbar": 51,
+    "hinweis": "51 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon holo deutsch“",
     "gefunden": 200,
-    "vergleichbar": 85,
-    "hinweis": "85 Karten erkannt"
+    "vergleichbar": 91,
+    "hinweis": "91 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon ex deutsch“",
     "gefunden": 200,
-    "vergleichbar": 67,
-    "hinweis": "67 Karten erkannt"
+    "vergleichbar": 69,
+    "hinweis": "69 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon illustration rare“",
     "gefunden": 200,
-    "vergleichbar": 114,
-    "hinweis": "114 Karten erkannt"
+    "vergleichbar": 119,
+    "hinweis": "119 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 80,
+    "hinweis": "80 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon special illustration rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 84,
+    "hinweis": "84 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon secret rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 58,
+    "hinweis": "58 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon vmax deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon v karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon trainer full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon gold karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karmesin purpur karte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon schwert schild karte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon alternate art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karte nm“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon einzelkarte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
    },
    {
     "karte": "Aussortiert (Sicherheit)",
-    "gefunden": 53,
+    "gefunden": 318,
     "vergleichbar": 0,
-    "hinweis": "gegradet: 22 · Sonderset/Nachdruck im Titel: 18 · anderes Set im Titel: 12 · zu gut, um wahr zu sein: 1"
+    "hinweis": "kein Set erkennbar: 133 · mehrere Versionen im Set: 47 · gegradet: 43 · Karte im Set nicht gefunden: 34 · Sonderset/Nachdruck im Titel: 28 · anderes Set im Titel: 27 · mehrere Sets im Titel: 3 · zu gut, um wahr zu sein: 3"
    }
   ],
-  "kritiker": "Claude hat geprüft",
-  "kasse": 247.36,
-  "sealed": [
-   {
-    "id": "S-d9173a689c",
-    "karte": "Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina)",
-    "titel": "Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina)",
-    "sprache": "de",
-    "haendler": "Amazon.de",
-    "domain": "pcgames.de",
-    "url": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
-    "gesamt": 52.99,
-    "uvp": 54.99,
-    "art": "einladung",
-    "hinweis": "PC Games hat am 5.12. berichtet, dass man bei Amazon eine Kaufeinladung anfordern kann. Das ist 17 Tage her, also Verfügbarkeit selbst prüfen. Der Link führt zum Artikel, nicht zur Amazon-Seite. Die A",
-    "quelle": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
-    "bekannter_haendler": false,
-    "urteil": "PRÜFEN",
-    "strategie": "halten",
-    "risiko": 4,
-    "begruendung": "⚠️ Unbekannter Shop (pcgames.de) – Fake-Shop-Gefahr, erst prüfen. Gilt für die Box Delta-Herrschaft (die ID ist doppelt vergeben). Beim Flippen bleibt fast nichts übrig: 66 € × 0,89 − 5 € − 52,99 € ≈ +0,7 €. Bei einem realistischen Verkaufspreis um 60 € wäre es ein Verlust von etwa 4–5 €. Das hilft dem Monatsziel nicht. Als Langfrist-Position zur UVP ist sie vertretbar: Das Set ist beliebt (Mega-Rayquaza), und der Preis ist seit Wochen stabil. Mega-Entwicklung steht ein Jahr nach Release bei etwa 96–101 € (opasladen.de), das ist aber keine Garantie. Dazu gilt dieselbe Einschränkung wie oben: kein verifizierter Amazon-Link, Einladung nicht garantiert. Nur kaufen, wenn sie zur UVP ohne Aufwand kommt, und dann einlagern statt flippen. Einladung musst du selbst auf der Amazon-Seite anfragen.",
-    "marktpreis": 66.0,
-    "marktpreis_quelle": "Cardmarket-Trend der Delta-Herrschaft Top-Trainer-Box: 65,91 €, 30-Tage-Schnitt 67,48 €. Die Cardmarket-Seite mischt Sprachen, und opasladen.de nennt für die Standardbox etwa 66 € (Stand 9.12.). Die UVP von 54,99 € stammt von tcgcheck.de.",
-    "gewinn_erwartet": 0.7,
-    "vergleichspreis": 66.0,
-    "rabatt_prozent": 20
-   },
-   {
-    "id": "S-d9173a689c",
-    "karte": "Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza)",
-    "titel": "Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza)",
-    "sprache": "de",
-    "haendler": "Amazon.de",
-    "domain": "pcgames.de",
-    "url": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
-    "gesamt": 52.99,
-    "uvp": 54.99,
-    "art": "einladung",
-    "hinweis": "Laut demselben PC-Games-Artikel vom 5.12. gilt auch hier eine Einladungsanfrage bei Amazon. Status selbst prüfen. Der Link führt zum Artikel, nicht zur Amazon-Seite. Die UVP von 54,99 € stammt von TCG",
-    "quelle": "https://www.tcgcheck.de/pokemon/set/de/delta-herrschaft/delta-herrschaft-top-trainer-box",
-    "bekannter_haendler": false,
-    "urteil": "PRÜFEN",
-    "strategie": "halten",
-    "risiko": 4,
-    "begruendung": "⚠️ Unbekannter Shop (pcgames.de) – Fake-Shop-Gefahr, erst prüfen. Gilt für die Box Delta-Herrschaft (die ID ist doppelt vergeben). Beim Flippen bleibt fast nichts übrig: 66 € × 0,89 − 5 € − 52,99 € ≈ +0,7 €. Bei einem realistischen Verkaufspreis um 60 € wäre es ein Verlust von etwa 4–5 €. Das hilft dem Monatsziel nicht. Als Langfrist-Position zur UVP ist sie vertretbar: Das Set ist beliebt (Mega-Rayquaza), und der Preis ist seit Wochen stabil. Mega-Entwicklung steht ein Jahr nach Release bei etwa 96–101 € (opasladen.de), das ist aber keine Garantie. Dazu gilt dieselbe Einschränkung wie oben: kein verifizierter Amazon-Link, Einladung nicht garantiert. Nur kaufen, wenn sie zur UVP ohne Aufwand kommt, und dann einlagern statt flippen. Einladung musst du selbst auf der Amazon-Seite anfragen.",
-    "marktpreis": 66.0,
-    "marktpreis_quelle": "Cardmarket-Trend der Delta-Herrschaft Top-Trainer-Box: 65,91 €, 30-Tage-Schnitt 67,48 €. Die Cardmarket-Seite mischt Sprachen, und opasladen.de nennt für die Standardbox etwa 66 € (Stand 9.12.). Die UVP von 54,99 € stammt von tcgcheck.de.",
-    "gewinn_erwartet": 0.7,
-    "vergleichspreis": 66.0,
-    "rabatt_prozent": 20
-   }
-  ]
+  "kritiker": "Claude-Fehler, nur Regelprüfung: Keine JSON-Antwort erhalten",
+  "kasse": 246.74,
+  "sealed": []
  }
 ]

@@ -8,9 +8,9 @@
  "abschlag_korrektur": 0.0,
  "zaehler": {
   "go": 0,
-  "pruefen": 0,
-  "verpasst": 2,
-  "laeufe": 1
+  "pruefen": 9,
+  "verpasst": 3,
+  "laeufe": 2
  },
  "letzter_bericht": {
   "datum": "2026-12-22",

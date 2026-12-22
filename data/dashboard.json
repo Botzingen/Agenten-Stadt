@@ -1,96 +1,815 @@
 {
  "stadt": "Botzingen",
- "stand": "22.12.2026 18:45",
+ "stand": "22.12.2026 20:47",
  "deals": [
   {
-   "id": "v1|128262025260|0",
-   "titel": "Mauzi ex 121/088 SIR / Pokemon Optimale Ordnung / Deutsch / NM",
-   "preis": 45.0,
+   "id": "v1|287793068649|0",
+   "titel": "Pokémon TCG Glumanda 101/100 Sturmtief Secret Rare Holo Deutsch 2009",
+   "preis": 25.0,
    "auktion": false,
    "gebote": 0,
    "ende": "",
-   "start": "2026-12-20T23:44:13.000Z",
+   "start": "2026-12-11T12:51:23.000Z",
    "versand": 1.1,
-   "url": "https://www.ebay.de/itm/128262025260?_skw=pokemon+illustration+rare&hash=item1ddd03302c:g:RfkAAeSwlhNrKGfJ",
-   "bild": "https://i.ebayimg.com/images/g/RfkAAeSwlhNrKGfJ/s-l225.jpg",
+   "url": "https://www.ebay.de/itm/287793068649?_skw=pokemon+secret+rare+deutsch&hash=item4301cdba69:g:h4kAAeSw5mFrG~GV",
+   "bild": "https://i.ebayimg.com/images/g/h4kAAeSw5mFrG~GV/s-l225.jpg",
    "bilder": [
-    "https://i.ebayimg.com/images/g/RfkAAeSwlhNrKGfJ/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/lCYAAeSwCLZrKGfG/s-l225.jpg"
+    "https://i.ebayimg.com/images/g/h4kAAeSw5mFrG~GV/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/H0YAAeSwzdlrG~GO/s-l225.jpg"
    ],
    "zustand": "Nicht bewertet",
-   "verkaeufer": "jayemmm",
+   "verkaeufer": "samnae-59",
    "bewertung_prozent": 100.0,
-   "bewertung_anzahl": 31,
-   "gesamt": 46.1,
+   "bewertung_anzahl": 36,
+   "gesamt": 26.1,
    "sprache_erkannt": "de",
-   "verkauf_sicher": 65.24,
-   "gewinn_sicher": 11.02,
-   "einstellen_fuer": 68.99,
-   "nicht_unter": 57.0,
+   "verkauf_sicher": 50.5,
+   "gewinn_sicher": 17.9,
+   "einstellen_fuer": 55.99,
+   "nicht_unter": 34.5,
    "vk_rechnung": {
-    "preis": 68.99,
+    "preis": 55.99,
     "versand_kaeufer": 4.5,
-    "gebuehren": 8.53,
+    "gebuehren": 7.1,
     "porto": 4.5,
-    "netto": 60.46
+    "netto": 48.89
    },
    "vk_rechnung_sicher": {
-    "preis": 65.24,
+    "preis": 50.5,
     "versand_kaeufer": 4.5,
-    "gebuehren": 8.12,
+    "gebuehren": 6.5,
     "porto": 4.5,
-    "netto": 57.12
+    "netto": 44.0
    },
-   "gewinn_bei_einstellpreis": 14.36,
-   "rabatt_prozent": 29,
+   "gewinn_bei_einstellpreis": 22.79,
+   "rabatt_prozent": 48,
    "preisquellen": {
-    "avg7": 65.24,
-    "avg30": 70.53,
-    "trend": 66.59
+    "avg7": 50.5,
+    "avg30": 56.78,
+    "trend": 58.43
    },
    "warnungen": [
     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
    ],
-   "karte": "Mauzi-ex 121/088 (Optimale Ordnung)",
-   "karten_id": "me03-121",
-   "set": "Optimale Ordnung",
+   "karte": "Glumanda 101/100 (Sturmtief)",
+   "karten_id": "dp7-101",
+   "set": "Sturmtief",
    "set_bestaetigt": true,
-   "bild_referenz": "https://assets.tcgdex.net/de/me/me03/121/high.webp",
+   "erkannt_ueber": "titel",
+   "bild_referenz": null,
    "quelle_researcher": "Entdeckt",
    "cardmarket": {
-    "avg1": 85.0,
-    "avg7": 65.24,
-    "avg30": 70.53,
-    "trend": 66.59,
-    "low": 47.0,
-    "stand": "2026-12-21"
+    "avg1": 54.0,
+    "avg7": 50.5,
+    "avg30": 56.78,
+    "trend": 58.43,
+    "low": 18.0,
+    "stand": "2026-12-22"
    },
    "vergleich_ebay": null,
-   "vergleichspreis": 65.24,
-   "gewinn_erwartet": 11.02,
+   "vergleichspreis": 50.5,
+   "gewinn_erwartet": 17.9,
    "links": {
-    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mauzi-ex+121%2F088+Optimale+Ordnung+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mauzi-ex+121%2F088+Optimale+Ordnung",
-    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mauzi-ex-121-088-optimale-ordnung/k0",
-    "Vinted": "https://www.vinted.de/catalog?search_text=Mauzi-ex+121%2F088+Optimale+Ordnung&price_to=50",
-    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mauzi-ex+121%2F088+Optimale+Ordnung+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glumanda+101%2F100+Sturmtief+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glumanda+101%2F100+Sturmtief",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-glumanda-101-100-sturmtief/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Glumanda+101%2F100+Sturmtief&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Glumanda+101%2F100+Sturmtief+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
    },
    "vergleich_anzahl": 0,
-   "qualitaet": 64,
+   "qualitaet": 66,
+   "qualitaet_punkte": {
+    "erkennung": 30,
+    "preisbasis": 0,
+    "angebot": 16,
+    "markt": 20
+   },
+   "qualitaet_schwach": "Preisbasis",
+   "code": "F8649",
+   "urteil_score": "PRÜFEN",
+   "urteil": "PRÜFEN",
+   "risiko": 3,
+   "begruendung": "Qualität 66/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+  },
+  {
+   "id": "v1|336955954317|0",
+   "titel": "Pokémon TCG Aerodactyl Fossil 1/62 Holo Rare Deutsch Unlimited",
+   "preis": 15.9,
+   "auktion": false,
+   "gebote": 0,
+   "ende": "",
+   "start": "2026-12-22T19:09:44.000Z",
+   "versand": 1.1,
+   "url": "https://www.ebay.de/itm/336955954317?_skw=pokemon+holo+deutsch&hash=item4e7423d48d:g:TdoAAeSwhFVrKspO",
+   "bild": "https://i.ebayimg.com/images/g/TdoAAeSwhFVrKspO/s-l225.jpg",
+   "bilder": [
+    "https://i.ebayimg.com/images/g/TdoAAeSwhFVrKspO/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/86sAAeSwV5ZrKso9/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/8xEAAeSw~59rKspG/s-l225.jpg"
+   ],
+   "zustand": "Nicht bewertet",
+   "verkaeufer": "painremains",
+   "bewertung_prozent": 100.0,
+   "bewertung_anzahl": 7,
+   "gesamt": 17.0,
+   "sprache_erkannt": "de",
+   "verkauf_sicher": 39.86,
+   "gewinn_sicher": 17.53,
+   "einstellen_fuer": 40.99,
+   "nicht_unter": 23.5,
+   "vk_rechnung": {
+    "preis": 40.99,
+    "versand_kaeufer": 4.5,
+    "gebuehren": 5.45,
+    "porto": 4.5,
+    "netto": 35.54
+   },
+   "vk_rechnung_sicher": {
+    "preis": 39.86,
+    "versand_kaeufer": 4.5,
+    "gebuehren": 5.33,
+    "porto": 4.5,
+    "netto": 34.53
+   },
+   "gewinn_bei_einstellpreis": 18.54,
+   "rabatt_prozent": 57,
+   "preisquellen": {
+    "avg7": 39.86,
+    "avg30": 45.84,
+    "trend": 41.09
+   },
+   "warnungen": [
+    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   ],
+   "karte": "Aerodactyl 1/62 (Fossil)",
+   "karten_id": "base3-1",
+   "set": "Fossil",
+   "set_bestaetigt": true,
+   "erkannt_ueber": "titel",
+   "bild_referenz": null,
+   "quelle_researcher": "Entdeckt",
+   "cardmarket": {
+    "avg1": 20.5,
+    "avg7": 39.86,
+    "avg30": 45.84,
+    "trend": 41.09,
+    "low": 6.9,
+    "stand": "2026-12-22"
+   },
+   "vergleich_ebay": null,
+   "vergleichspreis": 39.86,
+   "gewinn_erwartet": 17.53,
+   "links": {
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Aerodactyl+1%2F62+Fossil+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Aerodactyl+1%2F62+Fossil",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-aerodactyl-1-62-fossil/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Aerodactyl+1%2F62+Fossil&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Aerodactyl+1%2F62+Fossil+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+   },
+   "vergleich_anzahl": 0,
+   "qualitaet": 55,
+   "qualitaet_punkte": {
+    "erkennung": 30,
+    "preisbasis": 0,
+    "angebot": 13,
+    "markt": 12
+   },
+   "qualitaet_schwach": "Preisbasis",
+   "code": "F4317",
+   "urteil_score": "PRÜFEN",
+   "urteil": "PRÜFEN",
+   "risiko": 5,
+   "begruendung": "Qualität 55/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+  },
+  {
+   "id": "v1|327512529547|0",
+   "titel": "Pokémon TCG Brutalanda ex 187/159 Reisegefährten Deutsch Holo Special Illus.",
+   "preis": 40.0,
+   "auktion": false,
+   "gebote": 0,
+   "ende": "",
+   "start": "2026-12-17T09:55:42.000Z",
+   "versand": 1.1,
+   "url": "https://www.ebay.de/itm/327512529547?_skw=pokemon+special+illustration+rare+deutsch&hash=item4c41449a8b:g:uH4AAeSw7AprI7Fu",
+   "bild": "https://i.ebayimg.com/images/g/uH4AAeSw7AprI7Fu/s-l225.jpg",
+   "bilder": [
+    "https://i.ebayimg.com/images/g/uH4AAeSw7AprI7Fu/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/YE4AAeSwKMBrI7Fs/s-l225.jpg"
+   ],
+   "zustand": "Nicht bewertet",
+   "verkaeufer": "ke_glk_90",
+   "bewertung_prozent": 100.0,
+   "bewertung_anzahl": 97,
+   "gesamt": 41.1,
+   "sprache_erkannt": "de",
+   "verkauf_sicher": 53.74,
+   "gewinn_sicher": 5.78,
+   "einstellen_fuer": 54.99,
+   "nicht_unter": 51.5,
+   "vk_rechnung": {
+    "preis": 54.99,
+    "versand_kaeufer": 4.5,
+    "gebuehren": 6.99,
+    "porto": 4.5,
+    "netto": 48.0
+   },
+   "vk_rechnung_sicher": {
+    "preis": 53.74,
+    "versand_kaeufer": 4.5,
+    "gebuehren": 6.86,
+    "porto": 4.5,
+    "netto": 46.88
+   },
+   "gewinn_bei_einstellpreis": 6.9,
+   "rabatt_prozent": 24,
+   "preisquellen": {
+    "avg7": 55.4,
+    "avg30": 53.74,
+    "trend": 56.21
+   },
+   "warnungen": [
+    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   ],
+   "karte": "Brutalanda-ex 187/159 (Reisegefährten)",
+   "karten_id": "sv09-187",
+   "set": "Reisegefährten",
+   "set_bestaetigt": true,
+   "erkannt_ueber": "titel",
+   "bild_referenz": "https://assets.tcgdex.net/de/sv/sv09/187/high.webp",
+   "quelle_researcher": "Entdeckt",
+   "cardmarket": {
+    "avg1": 43.72,
+    "avg7": 55.4,
+    "avg30": 53.74,
+    "trend": 56.21,
+    "low": 29.99,
+    "stand": "2026-12-22"
+   },
+   "vergleich_ebay": null,
+   "vergleichspreis": 53.74,
+   "gewinn_erwartet": 5.78,
+   "links": {
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Brutalanda-ex+187%2F159+Reisegef%C3%A4hrten+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Brutalanda-ex+187%2F159+Reisegef%C3%A4hrten",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-brutalanda-ex-187-159-reisegef%C3%A4hrten/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Brutalanda-ex+187%2F159+Reisegef%C3%A4hrten&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Brutalanda-ex+187%2F159+Reisegef%C3%A4hrten+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+   },
+   "vergleich_anzahl": 0,
+   "qualitaet": 66,
+   "qualitaet_punkte": {
+    "erkennung": 30,
+    "preisbasis": 0,
+    "angebot": 16,
+    "markt": 20
+   },
+   "qualitaet_schwach": "Preisbasis",
+   "code": "F9547",
+   "urteil_score": "PRÜFEN",
+   "urteil": "PRÜFEN",
+   "risiko": 3,
+   "begruendung": "Qualität 66/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+  },
+  {
+   "id": "v1|407450617579|0",
+   "titel": "Pokémon Bells Hingabe 209/162 Deutsch Special Illustration Rare Trainer",
+   "preis": 9.99,
+   "auktion": false,
+   "gebote": 0,
+   "ende": "",
+   "start": "2026-12-22T16:08:36.000Z",
+   "versand": 1.8,
+   "url": "https://www.ebay.de/itm/407450617579?_skw=pokemon+illustration+rare&hash=item5eddf306eb:g:1ZAAAeSwAdZrKojI",
+   "bild": "https://i.ebayimg.com/images/g/1ZAAAeSwAdZrKojI/s-l225.jpg",
+   "bilder": [
+    "https://i.ebayimg.com/images/g/1ZAAAeSwAdZrKojI/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/ZNcAAeSwjDZrKojI/s-l225.jpg"
+   ],
+   "zustand": "Nicht bewertet",
+   "verkaeufer": "marwar-8204",
+   "bewertung_prozent": 100.0,
+   "bewertung_anzahl": 483,
+   "gesamt": 11.79,
+   "sprache_erkannt": "de",
+   "verkauf_sicher": 21.4,
+   "gewinn_sicher": 6.61,
+   "einstellen_fuer": 21.99,
+   "nicht_unter": 18.0,
+   "vk_rechnung": {
+    "preis": 21.99,
+    "versand_kaeufer": 1.8,
+    "gebuehren": 3.07,
+    "porto": 1.8,
+    "netto": 18.92
+   },
+   "vk_rechnung_sicher": {
+    "preis": 21.4,
+    "versand_kaeufer": 1.8,
+    "gebuehren": 3.0,
+    "porto": 1.8,
+    "netto": 18.4
+   },
+   "gewinn_bei_einstellpreis": 7.13,
+   "rabatt_prozent": 45,
+   "preisquellen": {
+    "avg7": 21.93,
+    "avg30": 21.72,
+    "trend": 21.4
+   },
+   "warnungen": [
+    "Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen",
+    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   ],
+   "karte": "Bells Hingabe 209/162 (Gewalten der Zeit)",
+   "karten_id": "sv05-209",
+   "set": "Gewalten der Zeit",
+   "set_bestaetigt": false,
+   "erkannt_ueber": "titel",
+   "bild_referenz": "https://assets.tcgdex.net/de/sv/sv05/209/high.webp",
+   "quelle_researcher": "Entdeckt",
+   "cardmarket": {
+    "avg1": 21.0,
+    "avg7": 21.93,
+    "avg30": 21.72,
+    "trend": 21.4,
+    "low": 13.87,
+    "stand": "2026-12-22"
+   },
+   "vergleich_ebay": null,
+   "vergleichspreis": 21.4,
+   "gewinn_erwartet": 6.61,
+   "links": {
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Bells+Hingabe+209%2F162+Gewalten+der+Zeit+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Bells+Hingabe+209%2F162+Gewalten+der+Zeit",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-bells-hingabe-209-162-gewalten-der-zeit/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Bells+Hingabe+209%2F162+Gewalten+der+Zeit&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Bells+Hingabe+209%2F162+Gewalten+der+Zeit+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+   },
+   "vergleich_anzahl": 0,
+   "qualitaet": 50,
+   "qualitaet_punkte": {
+    "erkennung": 12,
+    "preisbasis": 0,
+    "angebot": 18,
+    "markt": 20
+   },
+   "qualitaet_schwach": "Preisbasis",
+   "code": "F7579",
+   "urteil_score": "PRÜFEN",
+   "urteil": "PRÜFEN",
+   "risiko": 4,
+   "begruendung": "Qualität 50/100, Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+  },
+  {
+   "id": "v1|860227155511|0",
+   "titel": "Pokémon Karte Lusardin Full Art 240/236 Welten im Wandel Deutsch",
+   "preis": 5.0,
+   "auktion": false,
+   "gebote": 0,
+   "ende": "",
+   "start": "2026-12-12T10:49:59.000Z",
+   "versand": 1.1,
+   "url": "https://www.ebay.de/itm/860227155511?_skw=pokemon+full+art+deutsch&hash=itemc84988b637:g:lAkAAeSw4w9rHSZb",
+   "bild": "https://i.ebayimg.com/images/g/lAkAAeSw4w9rHSZb/s-l225.jpg",
+   "bilder": [
+    "https://i.ebayimg.com/images/g/lAkAAeSw4w9rHSZb/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/I9oAAeSwnqprHSZb/s-l225.jpg"
+   ],
+   "zustand": "Nicht bewertet",
+   "verkaeufer": "leeviolki",
+   "bewertung_prozent": 100.0,
+   "bewertung_anzahl": 81,
+   "gesamt": 6.1,
+   "sprache_erkannt": "de",
+   "verkauf_sicher": 10.86,
+   "gewinn_sicher": 2.92,
+   "einstellen_fuer": 11.99,
+   "nicht_unter": 11.5,
+   "vk_rechnung": {
+    "preis": 11.99,
+    "versand_kaeufer": 1.8,
+    "gebuehren": 1.97,
+    "porto": 1.8,
+    "netto": 10.02
+   },
+   "vk_rechnung_sicher": {
+    "preis": 10.86,
+    "versand_kaeufer": 1.8,
+    "gebuehren": 1.84,
+    "porto": 1.8,
+    "netto": 9.02
+   },
+   "gewinn_bei_einstellpreis": 3.92,
+   "rabatt_prozent": 44,
+   "preisquellen": {
+    "avg7": 10.86,
+    "avg30": 11.16,
+    "trend": 11.08
+   },
+   "warnungen": [
+    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   ],
+   "karte": "Lusardin 240/236 (Welten im Wandel)",
+   "karten_id": "sm12-240",
+   "set": "Welten im Wandel",
+   "set_bestaetigt": true,
+   "erkannt_ueber": "titel",
+   "bild_referenz": "https://assets.tcgdex.net/de/sm/sm12/240/high.webp",
+   "quelle_researcher": "Entdeckt",
+   "cardmarket": {
+    "avg1": 14.0,
+    "avg7": 10.86,
+    "avg30": 11.16,
+    "trend": 11.08,
+    "low": 4.98,
+    "stand": "2026-12-22"
+   },
+   "vergleich_ebay": null,
+   "vergleichspreis": 10.86,
+   "gewinn_erwartet": 2.92,
+   "links": {
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Lusardin+240%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Lusardin+240%2F236+Welten+im+Wandel",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-lusardin-240-236-welten-im-wandel/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Lusardin+240%2F236+Welten+im+Wandel&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Lusardin+240%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+   },
+   "vergleich_anzahl": 0,
+   "qualitaet": 66,
+   "qualitaet_punkte": {
+    "erkennung": 30,
+    "preisbasis": 0,
+    "angebot": 16,
+    "markt": 20
+   },
+   "qualitaet_schwach": "Preisbasis",
+   "code": "F5511",
+   "urteil_score": "PRÜFEN",
+   "urteil": "PRÜFEN",
+   "risiko": 3,
+   "begruendung": "Qualität 66/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+  },
+  {
+   "id": "v1|307341543716|0",
+   "titel": "Mary 200/202 Pokémon TCG Schwert & Schild Full Art Holo Ultra Rare Deutsch",
+   "preis": 24.0,
+   "auktion": false,
+   "gebote": 0,
+   "ende": "",
+   "start": "2026-12-18T11:01:01.000Z",
+   "versand": 1.8,
+   "url": "https://www.ebay.de/itm/307341543716?_skw=pokemon+full+art+deutsch&hash=item478efbc924:g:vH4AAeSwh35rJRIm",
+   "bild": "https://i.ebayimg.com/images/g/vH4AAeSwh35rJRIm/s-l225.jpg",
+   "bilder": [
+    "https://i.ebayimg.com/images/g/vH4AAeSwh35rJRIm/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/pKAAAeSwy85rJRIZ/s-l225.jpg"
+   ],
+   "zustand": "Nicht bewertet",
+   "verkaeufer": "luwohl_0",
+   "bewertung_prozent": 100.0,
+   "bewertung_anzahl": 6,
+   "gesamt": 25.8,
+   "sprache_erkannt": "de",
+   "verkauf_sicher": 33.29,
+   "gewinn_sicher": 2.88,
+   "einstellen_fuer": 36.99,
+   "nicht_unter": 34.0,
+   "vk_rechnung": {
+    "preis": 36.99,
+    "versand_kaeufer": 4.5,
+    "gebuehren": 5.01,
+    "porto": 4.5,
+    "netto": 31.98
+   },
+   "vk_rechnung_sicher": {
+    "preis": 33.29,
+    "versand_kaeufer": 4.5,
+    "gebuehren": 4.61,
+    "porto": 4.5,
+    "netto": 28.68
+   },
+   "gewinn_bei_einstellpreis": 6.18,
+   "rabatt_prozent": 22,
+   "preisquellen": {
+    "avg7": 37.77,
+    "avg30": 35.05,
+    "trend": 33.29
+   },
+   "warnungen": [
+    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   ],
+   "karte": "Mary 200/202 (Schwert & Schild)",
+   "karten_id": "swsh1-200",
+   "set": "Schwert & Schild",
+   "set_bestaetigt": true,
+   "erkannt_ueber": "titel",
+   "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh1/200/high.webp",
+   "quelle_researcher": "Entdeckt",
+   "cardmarket": {
+    "avg1": 64.6,
+    "avg7": 37.77,
+    "avg30": 35.05,
+    "trend": 33.29,
+    "low": 15.0,
+    "stand": "2026-12-22"
+   },
+   "vergleich_ebay": null,
+   "vergleichspreis": 33.29,
+   "gewinn_erwartet": 2.88,
+   "links": {
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mary+200%2F202+Schwert+%26+Schild+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mary+200%2F202+Schwert+%26+Schild",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mary-200-202-schwert--schild/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Mary+200%2F202+Schwert+%26+Schild&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mary+200%2F202+Schwert+%26+Schild+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+   },
+   "vergleich_anzahl": 0,
+   "qualitaet": 59,
+   "qualitaet_punkte": {
+    "erkennung": 30,
+    "preisbasis": 0,
+    "angebot": 13,
+    "markt": 16
+   },
+   "qualitaet_schwach": "Preisbasis",
+   "code": "F3716",
+   "urteil_score": "PRÜFEN",
+   "urteil": "PRÜFEN",
+   "risiko": 5,
+   "begruendung": "Qualität 59/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+  },
+  {
+   "id": "v1|920217995758|0",
+   "titel": "Pokémon TCG Bissbark Welten im Wandel CEC 248/236 Deutsch Secret Rare",
+   "preis": 3.0,
+   "auktion": false,
+   "gebote": 0,
+   "ende": "",
+   "start": "2026-12-04T14:02:46.000Z",
+   "versand": 1.1,
+   "url": "https://www.ebay.de/itm/920217995758?_skw=pokemon+secret+rare+deutsch&hash=itemd6414449ee:g:JRoAAeSw3yxq1K0u",
+   "bild": "https://i.ebayimg.com/images/g/JRoAAeSw3yxq1K0u/s-l225.jpg",
+   "bilder": [
+    "https://i.ebayimg.com/images/g/JRoAAeSw3yxq1K0u/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/ix8AAeSwa~Rq1K0P/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/Kq0AAeSwb0pq1K0P/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/liwAAeSwlVVq1K0P/s-l225.jpg"
+   ],
+   "zustand": "Nicht bewertet",
+   "verkaeufer": "poketobi27",
+   "bewertung_prozent": 100.0,
+   "bewertung_anzahl": 419,
+   "gesamt": 4.1,
+   "sprache_erkannt": "de",
+   "verkauf_sicher": 7.95,
+   "gewinn_sicher": 2.43,
+   "einstellen_fuer": 8.99,
+   "nicht_unter": 9.5,
+   "vk_rechnung": {
+    "preis": 8.99,
+    "versand_kaeufer": 1.8,
+    "gebuehren": 1.64,
+    "porto": 1.8,
+    "netto": 7.35
+   },
+   "vk_rechnung_sicher": {
+    "preis": 7.95,
+    "versand_kaeufer": 1.8,
+    "gebuehren": 1.42,
+    "porto": 1.8,
+    "netto": 6.53
+   },
+   "gewinn_bei_einstellpreis": 3.25,
+   "rabatt_prozent": 48,
+   "preisquellen": {
+    "avg7": 8.57,
+    "avg30": 8.02,
+    "trend": 7.95
+   },
+   "warnungen": [
+    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   ],
+   "karte": "Bissbark 248/236 (Welten im Wandel)",
+   "karten_id": "sm12-248",
+   "set": "Welten im Wandel",
+   "set_bestaetigt": true,
+   "erkannt_ueber": "titel",
+   "bild_referenz": "https://assets.tcgdex.net/de/sm/sm12/248/high.webp",
+   "quelle_researcher": "Entdeckt",
+   "cardmarket": {
+    "avg1": 9.23,
+    "avg7": 8.57,
+    "avg30": 8.02,
+    "trend": 7.95,
+    "low": 1.99,
+    "stand": "2026-12-22"
+   },
+   "vergleich_ebay": null,
+   "vergleichspreis": 7.95,
+   "gewinn_erwartet": 2.43,
+   "links": {
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Bissbark+248%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Bissbark+248%2F236+Welten+im+Wandel",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-bissbark-248-236-welten-im-wandel/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Bissbark+248%2F236+Welten+im+Wandel&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Bissbark+248%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+   },
+   "vergleich_anzahl": 0,
+   "qualitaet": 68,
    "qualitaet_punkte": {
     "erkennung": 30,
     "preisbasis": 0,
     "angebot": 18,
-    "markt": 16
+    "markt": 20
    },
    "qualitaet_schwach": "Preisbasis",
-   "code": "K5260",
+   "code": "F5758",
    "urteil_score": "PRÜFEN",
-   "urteil": "NOGO",
+   "urteil": "PRÜFEN",
+   "risiko": 3,
+   "begruendung": "Qualität 68/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+  },
+  {
+   "id": "v1|117575805295|0",
+   "titel": "Pokémon TCG Feldgebläse Trainer 163/145 DE Secret Rare Reverse Holo",
+   "preis": 4.0,
+   "auktion": false,
+   "gebote": 0,
+   "ende": "",
+   "start": "2026-12-20T15:02:56.000Z",
+   "versand": 1.1,
+   "url": "https://www.ebay.de/itm/117575805295?_skw=pokemon+secret+rare+deutsch&hash=item1b6010696f:g:uLMAAeSwWSRrJ-4B",
+   "bild": "https://i.ebayimg.com/images/g/uLMAAeSwWSRrJ-4B/s-l225.jpg",
+   "bilder": [
+    "https://i.ebayimg.com/images/g/uLMAAeSwWSRrJ-4B/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/dT4AAeSwk2hrJ-3s/s-l225.jpg"
+   ],
+   "zustand": "Nicht bewertet",
+   "verkaeufer": "lifad10",
+   "bewertung_prozent": 100.0,
+   "bewertung_anzahl": 295,
+   "gesamt": 5.1,
+   "sprache_erkannt": "de",
+   "verkauf_sicher": 9.04,
+   "gewinn_sicher": 2.3,
+   "einstellen_fuer": 11.99,
+   "nicht_unter": 10.5,
+   "vk_rechnung": {
+    "preis": 11.99,
+    "versand_kaeufer": 1.8,
+    "gebuehren": 1.97,
+    "porto": 1.8,
+    "netto": 10.02
+   },
+   "vk_rechnung_sicher": {
+    "preis": 9.04,
+    "versand_kaeufer": 1.8,
+    "gebuehren": 1.64,
+    "porto": 1.8,
+    "netto": 7.4
+   },
+   "gewinn_bei_einstellpreis": 4.92,
+   "rabatt_prozent": 44,
+   "preisquellen": {
+    "avg7": 9.04,
+    "avg30": 9.99,
+    "trend": 13.03
+   },
+   "warnungen": [
+    "Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen",
+    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   ],
+   "karte": "Feldgebläse 163/145 (Stunde der Wächter)",
+   "karten_id": "sm2-163",
+   "set": "Stunde der Wächter",
+   "set_bestaetigt": false,
+   "erkannt_ueber": "titel",
+   "bild_referenz": "https://assets.tcgdex.net/de/sm/sm2/163/high.webp",
+   "quelle_researcher": "Entdeckt",
+   "cardmarket": {
+    "avg1": 16.99,
+    "avg7": 9.04,
+    "avg30": 9.99,
+    "trend": 13.03,
+    "low": 3.8,
+    "stand": "2026-12-22"
+   },
+   "vergleich_ebay": null,
+   "vergleichspreis": 9.04,
+   "gewinn_erwartet": 2.3,
+   "links": {
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Feldgebl%C3%A4se+163%2F145+Stunde+der+W%C3%A4chter+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Feldgebl%C3%A4se+163%2F145+Stunde+der+W%C3%A4chter",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-feldgebl%C3%A4se-163-145-stunde-der-w%C3%A4chter/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Feldgebl%C3%A4se+163%2F145+Stunde+der+W%C3%A4chter&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Feldgebl%C3%A4se+163%2F145+Stunde+der+W%C3%A4chter+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+   },
+   "vergleich_anzahl": 0,
+   "qualitaet": 50,
+   "qualitaet_punkte": {
+    "erkennung": 12,
+    "preisbasis": 0,
+    "angebot": 18,
+    "markt": 20
+   },
+   "qualitaet_schwach": "Preisbasis",
+   "code": "F5295",
+   "urteil_score": "PRÜFEN",
+   "urteil": "PRÜFEN",
    "risiko": 4,
-   "begruendung": "Qualitäts-Score 64 liegt unter der Grenze von 80, es gibt keinen deutschen eBay-Vergleich, und der Zustand ist nicht bewertet. Der Gewinn von etwa 11 € hängt an einem Cardmarket-Schnitt, der über alle Sprachen mischt und stark schwankt (avg1 85 €, avg7 65 €).",
-   "bild_befund": "Das Angebotsbild zeigt die Karte offenbar in einer Schutzhülle mit Etikett, eventuell eine gegradete Slab. Das ist auf dem kleinen Bild nicht sicher zu erkennen. Set-Symbol und Nummer sind nicht lesbar, Schäden sind nicht erkennbar, die Sprache lässt sich nicht prüfen. Der Vergleich mit der Referenzkarte ist deshalb nicht belegbar.",
-   "grund_billig": ""
+   "begruendung": "Qualität 50/100, Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+  },
+  {
+   "id": "v1|198884878561|0",
+   "titel": "Arceus AR3 Holo Deutsch Pokémon TCG Karte KP 80 (Arceus, 2010)",
+   "preis": 6.0,
+   "auktion": false,
+   "gebote": 0,
+   "ende": "",
+   "start": "2026-12-22T07:58:58.000Z",
+   "versand": 1.1,
+   "url": "https://www.ebay.de/itm/198884878561?_skw=pokemon+karte+deutsch&hash=item2e4e7668e1:g:Fw8AAeSwLnFrKi2p",
+   "bild": "https://i.ebayimg.com/images/g/Fw8AAeSwLnFrKi2p/s-l225.jpg",
+   "bilder": [
+    "https://i.ebayimg.com/images/g/Fw8AAeSwLnFrKi2p/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/zWsAAeSwMcFrKi2X/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/zSAAAeSwVlVrKi2X/s-l225.jpg"
+   ],
+   "zustand": "Nicht bewertet",
+   "verkaeufer": "finn20095",
+   "bewertung_prozent": 0.0,
+   "bewertung_anzahl": 0,
+   "sprache_erkannt": "de",
+   "gesamt": 7.1,
+   "verkauf_sicher": 11.24,
+   "gewinn_sicher": 2.26,
+   "einstellen_fuer": 15.99,
+   "nicht_unter": 12.5,
+   "vk_rechnung": {
+    "preis": 15.99,
+    "versand_kaeufer": 1.8,
+    "gebuehren": 2.41,
+    "porto": 1.8,
+    "netto": 13.58
+   },
+   "vk_rechnung_sicher": {
+    "preis": 11.24,
+    "versand_kaeufer": 1.8,
+    "gebuehren": 1.88,
+    "porto": 1.8,
+    "netto": 9.36
+   },
+   "gewinn_bei_einstellpreis": 6.48,
+   "rabatt_prozent": 37,
+   "preisquellen": {
+    "avg7": 14.23,
+    "avg30": 17.28,
+    "trend": 12.49
+   },
+   "warnungen": [
+    "Preis fällt (7-Tage-Schnitt deutlich unter 30-Tage-Schnitt)",
+    "Über die eBay-Artikelmerkmale erkannt – Nummer auf dem Foto prüfen",
+    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   ],
+   "karte": "Arceus AR3/99 (Arceus)",
+   "karten_id": "pl4-AR3",
+   "set": "Arceus",
+   "set_bestaetigt": true,
+   "erkannt_ueber": "merkmale",
+   "bild_referenz": null,
+   "quelle_researcher": "Entdeckt",
+   "cardmarket": {
+    "avg1": 20.0,
+    "avg7": 14.23,
+    "avg30": 17.28,
+    "trend": 12.49,
+    "low": 2.0,
+    "stand": "2026-12-22"
+   },
+   "vergleich_ebay": null,
+   "vergleichspreis": 11.24,
+   "gewinn_erwartet": 2.26,
+   "links": {
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Arceus+AR3%2F99+Arceus+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Arceus+AR3%2F99+Arceus",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-arceus-ar3-99-arceus/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Arceus+AR3%2F99+Arceus&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Arceus+AR3%2F99+Arceus+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+   },
+   "vergleich_anzahl": 0,
+   "qualitaet": 47,
+   "qualitaet_punkte": {
+    "erkennung": 27,
+    "preisbasis": 0,
+    "angebot": 10,
+    "markt": 10
+   },
+   "qualitaet_schwach": "Preisbasis",
+   "code": "F8561",
+   "urteil_score": "PRÜFEN",
+   "urteil": "PRÜFEN",
+   "risiko": 5,
+   "begruendung": "Qualität 47/100, schwacher Verkäufer, Preis fällt (7-Tage-Schnitt deutlich unter 30-Tage-Schnitt), Über die eBay-Artikelmerkmale erkannt – Nummer auf dem Foto prüfen, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
   }
  ],
  "bericht": [
@@ -138,7 +857,7 @@
   },
   {
    "karte": "Mew ex 205/165 (151)",
-   "gefunden": 142,
+   "gefunden": 143,
    "vergleichbar": 26,
    "links": {
     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
@@ -160,35 +879,107 @@
   {
    "karte": "Entdecken: „pokemon karte deutsch“",
    "gefunden": 200,
-   "vergleichbar": 44,
-   "hinweis": "44 Karten erkannt"
+   "vergleichbar": 51,
+   "hinweis": "51 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon holo deutsch“",
    "gefunden": 200,
-   "vergleichbar": 85,
-   "hinweis": "85 Karten erkannt"
+   "vergleichbar": 91,
+   "hinweis": "91 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon ex deutsch“",
    "gefunden": 200,
-   "vergleichbar": 67,
-   "hinweis": "67 Karten erkannt"
+   "vergleichbar": 69,
+   "hinweis": "69 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon illustration rare“",
    "gefunden": 200,
-   "vergleichbar": 114,
-   "hinweis": "114 Karten erkannt"
+   "vergleichbar": 119,
+   "hinweis": "119 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon full art deutsch“",
+   "gefunden": 200,
+   "vergleichbar": 80,
+   "hinweis": "80 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon special illustration rare deutsch“",
+   "gefunden": 200,
+   "vergleichbar": 84,
+   "hinweis": "84 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon secret rare deutsch“",
+   "gefunden": 200,
+   "vergleichbar": 58,
+   "hinweis": "58 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon vmax deutsch“",
+   "gefunden": 200,
+   "vergleichbar": 0,
+   "hinweis": "0 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon v karte deutsch“",
+   "gefunden": 200,
+   "vergleichbar": 0,
+   "hinweis": "0 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon trainer full art deutsch“",
+   "gefunden": 200,
+   "vergleichbar": 0,
+   "hinweis": "0 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon gold karte deutsch“",
+   "gefunden": 200,
+   "vergleichbar": 0,
+   "hinweis": "0 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon karmesin purpur karte“",
+   "gefunden": 200,
+   "vergleichbar": 0,
+   "hinweis": "0 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon schwert schild karte“",
+   "gefunden": 200,
+   "vergleichbar": 0,
+   "hinweis": "0 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon alternate art deutsch“",
+   "gefunden": 200,
+   "vergleichbar": 0,
+   "hinweis": "0 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon karte nm“",
+   "gefunden": 200,
+   "vergleichbar": 0,
+   "hinweis": "0 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon einzelkarte“",
+   "gefunden": 200,
+   "vergleichbar": 0,
+   "hinweis": "0 Karten erkannt"
   },
   {
    "karte": "Aussortiert (Sicherheit)",
-   "gefunden": 53,
+   "gefunden": 318,
    "vergleichbar": 0,
-   "hinweis": "gegradet: 22 · Sonderset/Nachdruck im Titel: 18 · anderes Set im Titel: 12 · zu gut, um wahr zu sein: 1"
+   "hinweis": "kein Set erkennbar: 133 · mehrere Versionen im Set: 47 · gegradet: 43 · Karte im Set nicht gefunden: 34 · Sonderset/Nachdruck im Titel: 28 · anderes Set im Titel: 27 · mehrere Sets im Titel: 3 · zu gut, um wahr zu sein: 3"
   }
  ],
- "kritiker": "Claude hat geprüft",
+ "kritiker": "Claude-Fehler, nur Regelprüfung: Keine JSON-Antwort erhalten",
  "finanzen": {
   "startbudget": 250.0,
   "eingekauft": 0.0,
@@ -196,89 +987,52 @@
   "kosten": 0.0,
   "gewinn": 0.0,
   "einnahmen": 0.0,
-  "stadtkosten_gesamt": 2.64,
-  "stadtkosten_monat": 2.64,
+  "stadtkosten_gesamt": 3.26,
+  "stadtkosten_monat": 3.26,
   "stadtkosten_posten": {
-   "Claude API": 2.64,
+   "Claude API": 3.26,
    "GitHub (kostenlos)": 0.0
   },
-  "kasse": 247.36,
+  "kasse": 246.74,
   "karten_im_lager": 0,
   "lager": [],
   "letzte_buchungen": [],
   "sealed_bestand": [],
   "sealed_einkauf": 0,
-  "stadtkosten_heute": 0.6477,
+  "stadtkosten_heute": 0.6172,
   "rueckfragen": {
    "eingetragen": [],
    "unklar": [],
-   "offen": [
-    {
-     "nr": "K1",
-     "deal_id": "S-d9173a689c",
-     "karte": "Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina)",
-     "titel": "Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina)",
-     "preis": 52.99,
-     "url": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
-     "datum": "2026-12-22",
-     "status": "offen",
-     "art": "sealed",
-     "deal": {
-      "sprache": "de",
-      "strategie": "halten",
-      "marktpreis": 66.0,
-      "titel": "Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina)",
-      "haendler": "Amazon.de"
-     }
-    },
-    {
-     "nr": "K2",
-     "deal_id": "S-d9173a689c",
-     "karte": "Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza)",
-     "titel": "Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza)",
-     "preis": 52.99,
-     "url": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
-     "datum": "2026-12-22",
-     "status": "offen",
-     "art": "sealed",
-     "deal": {
-      "sprache": "de",
-      "strategie": "halten",
-      "marktpreis": 66.0,
-      "titel": "Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza)",
-      "haendler": "Amazon.de"
-     }
-    }
-   ],
+   "offen": [],
    "link": "https://github.com/Botzingen/Agenten-Stadt/issues/3",
    "fehler": ""
   },
   "prognose": {
    "monat": "Januar 2027",
    "tage_daten": 2,
-   "gute_deals_pro_tag": 0.0,
-   "erwartete_kaeufe": 0.0,
-   "gewinn_pro_deal": 0,
-   "kapitalbedarf": 0.0,
+   "gute_deals_pro_tag": 4.5,
+   "erwartete_kaeufe": 34.9,
+   "gewinn_pro_deal": 6.73,
+   "kapitalbedarf": 558.74,
    "kaufquote": 0.25,
    "szenarien": {
     "vorsichtig": {
-     "gewinn_handel": 0.0,
-     "stadtkosten": 49.07,
-     "ergebnis": -49.07,
-     "kasse_ende": 198.29
+     "gewinn_handel": 82.2,
+     "stadtkosten": 60.55,
+     "ergebnis": 21.66,
+     "kasse_ende": 268.4
     },
     "wie bisher": {
-     "gewinn_handel": 0.0,
-     "stadtkosten": 40.89,
-     "ergebnis": -40.89,
-     "kasse_ende": 206.47
+     "gewinn_handel": 164.4,
+     "stadtkosten": 50.46,
+     "ergebnis": 113.95,
+     "kasse_ende": 360.69
     },
     "gut": {
-     "gewinn_handel": 0.0,
-     "stadtkosten": 40.89,
-     "ergebnis": -40.89,
-     "kasse_ende": 206.47
+     "gewinn_handel": 230.17,
+     "stadtkosten": 50.46,
+     "ergebnis": 179.71,
+     "kasse_ende": 426.45
     }
    },
    "annahmen": [
@@ -287,7 +1041,7 @@
    ],
    "warnungen": [
     "Erst 2 Tage Daten – die Prognose ist noch sehr unsicher.",
-    "Im normalen Fall kostet die Stadt mehr, als sie einbringt."
+    "Für alle erwarteten Käufe bräuchtest du ca. 559 €, in der Kasse sind 247 €."
    ]
   },
   "ziel": {
@@ -299,14 +1053,14 @@
     "kanal": 0.0,
     "ideen": 0.0,
     "sonstiges": 0.0,
-    "stadtkosten": 2.64,
+    "stadtkosten": 3.26,
     "verkaeufe": 0,
-    "gesamt": -2.64
+    "gesamt": -3.26
    },
    "prozent": 0,
-   "fehlt": 1002.64,
+   "fehlt": 1003.26,
    "rest_tage": 10,
-   "pro_tag_noetig": 100.26,
+   "pro_tag_noetig": 100.33,
    "erreicht_diesen_monat": false,
    "neu_erreicht": null,
    "geschafft": [],
@@ -314,17 +1068,17 @@
    "verlauf": [
     {
      "monat": "2026-12",
-     "ergebnis": -2.64
+     "ergebnis": -3.26
     }
    ],
    "prognose": {
     "monat": "Januar 2027",
-    "ergebnis": -40.89,
-    "prozent": 0
+    "ergebnis": 113.95,
+    "prozent": 11
    }
   }
  },
- "briefing": "🏛️ **Tagesbriefing aus Botzingen**\n🔎 Researcher: 3 Karten beobachtet, 1 neue Deals gefunden\n⚖️ Kritiker: 0× GO · 0× PRÜFEN · 1× NOGO\n🔨 Auktionen: 0 mit Luft bis zum Maximalgebot · 🛒 Cardmarket-Liste: 0 Karten · ⚡ Schnellsuche seit gestern: 0 Treffer\n🤏 Knapp verpasst: Mantirps 189/182 (Paradoxrift) (50/100, schwach: Preisbasis) · Brutalanda-ex 187/159 (Reisegefährten) (37/100, schwach: Preisbasis)\n👍👎 Feedback zu Vorschlägen: https://github.com/Botzingen/Agenten-Stadt/issues/2\n💶 Kasse: 247.36 € (Startkapital 250.00 €) · Lager: 0 Karten\n🧾 Ausgaben der Stadt: heute 0.65 € · diesen Monat 2.64 €\n📰 Kiosk: 5 neue Pokémon-News – wichtig: 30th Celebration Booster Bundle fast auf Marktpreis\n🔭 **Chancen aus den News:** 30th Celebration Booster Bundle: deutschen Preis prüfen (PRÜFEN) · Content: Warum Vorbestellpreise oft Hype-Preise sind (PRÜFEN) – Details unten\n🎯 Ziel 1000 €/Monat: ░░░░░░░░░░ 0 % · -2.64 € (Flipping 0.00 · Kanal 0.00 · Ideen 0.00 · Kosten −2.64) · fehlen 1002.64 € in 10 Tagen · Prognose Januar 2027: 0 %\n🔮 Prognose Januar 2027: Ergebnis ca. -40.89 € (Spanne -49.07 bis -40.89 €), Stadtkosten ca. 40.89 € ⚠️\n📦 Markthalle: 2 Sealed-Angebote geprüft, 2 interessant (davon 2 Amazon-Einladung)\n🏦 **Finanzchef fragt: Hast du gekauft?** K1 Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina) (52.99 €), K2 Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza) (52.99 €) → antworten: https://github.com/Botzingen/Agenten-Stadt/issues/3\n💡 Ideenwerkstatt: Fehler in der Werkstatt: Keine JSON-Antwort erhalten\n🗺️ Stadtansicht: https://botzingen.github.io/Agenten-Stadt/\n👉 Dein Go: Deal öffnen und selbst kaufen. Gekauft? Ins Kassenbuch eintragen.",
+ "briefing": "🏛️ **Tagesbriefing aus Botzingen**\n🔎 Researcher: 3 Karten beobachtet, 9 neue Deals gefunden\n⚖️ Kritiker: 0× GO · 9× PRÜFEN · 0× NOGO\n🔨 Auktionen: 2 mit Luft bis zum Maximalgebot · 🛒 Cardmarket-Liste: 0 Karten · ⚡ Schnellsuche seit gestern: 0 Treffer\n🤏 Knapp verpasst: Brutalanda-ex 187/159 (Reisegefährten) (37/100, schwach: Preisbasis)\n👍👎 Feedback zu den Vorschlägen (Codes stehen dabei): https://github.com/Botzingen/Agenten-Stadt/issues/2\n💶 Kasse: 246.74 € (Startkapital 250.00 €) · Lager: 0 Karten\n🧾 Ausgaben der Stadt: heute 0.62 € · diesen Monat 3.26 €\n📰 Kiosk: 3 neue Pokémon-News – wichtig: Cardmarket: 30th Celebration Classic Collection bei rund 149 €\n🔭 **Chancen aus den News:** Classic Collection: Preis-Spread beobachten (PRÜFEN) · Feste Ankauf-Checkliste: Fake-Check plus Preisquellen (GO) – Details unten\n🎯 Ziel 1000 €/Monat: ░░░░░░░░░░ 0 % · -3.26 € (Flipping 0.00 · Kanal 0.00 · Ideen 0.00 · Kosten −3.26) · fehlen 1003.26 € in 10 Tagen · Prognose Januar 2027: 11 %\n🔮 Prognose Januar 2027: Ergebnis ca. +113.95 € (Spanne +21.66 bis +179.71 €), Stadtkosten ca. 50.46 € ⚠️\n📈 Möglicher Gewinn der guten Deals: ~60.61 €\n💡 Ideenwerkstatt: Tag 5: P0 Amateurfußball – Print on Demand · Preise und Kosten – 4 Ideen, 1 geparkt, 0 verworfen\n🗺️ Stadtansicht: https://botzingen.github.io/Agenten-Stadt/\n👉 Dein Go: Deal öffnen und selbst kaufen. Gekauft? Ins Kassenbuch eintragen.",
  "lernrunde": "",
  "regeln": "# Regeln des Kritikers\n\nDiese Datei ist das Gedächtnis der Stadt. Der Kritiker liest sie bei jeder Prüfung.\nJeden Sonntag schlägt die Lernrunde neue Regeln vor (im Discord und in `data/regel_vorschlaege.md`).\nWas du davon übernehmen willst, schreibst du einfach hier unten dazu.\n\n## Grundregeln\n- Sicherheit vor Gewinn: Im Zweifel lieber \"PRÜFEN\" oder \"NOGO\".\n- Verkäufer mit weniger als 98 % positiver Bewertung oder unter 20 Bewertungen sind ein Risiko.\n- Titel mit \"beschädigt\", \"damaged\", \"Knick\", \"played\", \"Kratzer\" sind kein Flip, außer zum Restaurieren.\n- Wenn die Sprache im Titel nicht klar ist, nicht als sicher einstufen.\n- Ein extrem niedriger Preis (unter 30 % des Vergleichspreises) ist eher verdächtig als ein Schnäppchen.\n- Fremdsprachige Karten, die als deutsch verkauft werden, sind ein Warnsignal.\n\n## Gelernte Regeln\n(hier kommen deine übernommenen Regeln hin)\n",
  "merkliste": [
@@ -342,10 +1096,10 @@
   "artikel": []
  },
  "studio": {
-  "status": "Reel fertig: 62 s, 14.3 MB · Stimme: OpenAI (marin) · Drehbuch aus Vorlage · Regie: Das Siegel-Rätsel – Folge 1 (Pilot) · an Discord gesendet",
-  "bildunterschrift": "Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen.\nHeute: 1127 Angebote durchsucht, 0 Deals mit GO – entscheiden tue am Ende ich.\nWelche Karte sollen die Agenten als Nächstes jagen?\n#pokemon #pokemonkarten #tcg #sammelkarten #ki #kiagenten #nebenbusiness #flipping #pokemontcg #cardcollector\n\nStimme: KI-generiert.",
+  "status": "Reel fertig: 78 s, 17.2 MB · Stimme: OpenAI (marin) · Drehbuch aus Vorlage · Regie: Standard-Tagesvideo · an Discord gesendet",
+  "bildunterschrift": "Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen.\nHeute: 3793 Angebote durchsucht, 0 Deals mit GO – entscheiden tue am Ende ich.\nWelche Karte sollen die Agenten als Nächstes jagen?\n#pokemon #pokemonkarten #tcg #sammelkarten #ki #kiagenten #nebenbusiness #flipping #pokemontcg #cardcollector\n\nStimme: KI-generiert.",
   "datei": "reel.mp4",
-  "regie": "Das Siegel-Rätsel – Folge 1 (Pilot)",
+  "regie": "Standard-Tagesvideo",
   "regiebuch": {
    "formate": [],
    "anweisungen": [],
@@ -421,64 +1175,103 @@
      "format": "Das Siegel-Rätsel",
      "titel": "",
      "vorschlag_id": "V2"
+    },
+    {
+     "datum": "2026-12-22",
+     "art": "standard",
+     "format": "",
+     "titel": ""
     }
    ],
-   "antworten": []
+   "antworten": [],
+   "videoplan": [
+    {
+     "datum": "2026-12-22",
+     "wochentag": "Di",
+     "art": "Standard",
+     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "tag": null
+    },
+    {
+     "datum": "2026-12-23",
+     "wochentag": "Mi",
+     "art": "Standard",
+     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "tag": 1
+    },
+    {
+     "datum": "2026-12-24",
+     "wochentag": "Do",
+     "art": "Standard",
+     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "tag": 2
+    },
+    {
+     "datum": "2026-12-25",
+     "wochentag": "Fr",
+     "art": "Standard",
+     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "tag": 3
+    },
+    {
+     "datum": "2026-12-26",
+     "wochentag": "Sa",
+     "art": "Standard",
+     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "tag": 4
+    },
+    {
+     "datum": "2026-12-27",
+     "wochentag": "So",
+     "art": "Standard",
+     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "tag": 5
+    },
+    {
+     "datum": "2026-12-28",
+     "wochentag": "Mo",
+     "art": "Standard",
+     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "tag": 6
+    }
+   ],
+   "tag_eins": "2026-12-23",
+   "probe": true
   },
   "clips": [],
   "antworten": [],
   "neue_vorschlaege": 0
  },
  "news": {
-  "status": "5 neue Meldungen",
+  "status": "3 neue Meldungen",
   "meldungen": [
    {
-    "titel": "30th Celebration Booster Bundle fast auf Marktpreis",
-    "kurz": "Walmart (USA) verkauft das 30th Celebration Booster Bundle seit dem 18.12. für 63,97 $. Das liegt nur etwa 3 $ über dem TCGplayer-Marktpreis von 60,97 $. Zur Release-Zeit kostete es als Vorbestellung fast 100 $.",
+    "titel": "Cardmarket: 30th Celebration Classic Collection bei rund 149 €",
+    "kurz": "Cardmarket zeigte laut Preisguide vom 12.12.2026 einen Trendpreis von 149,20 € für die 30th Celebration Classic Collection. Das günstigste Angebot lag bei 119,99 €.",
     "kategorie": "Markt",
-    "datum": "2026-12-18",
-    "quelle": "https://shopping.yahoo.com/deals/articles/pok-mon-tcg-30th-celebration-105657858.html",
-    "auswirkung": "Wenn der Händlerpreis fast so hoch ist wie der Marktpreis, bleibt für Sealed-Flipping keine Marge. Deshalb nur kaufen, wenn nach Gebühren und Versand noch Gewinn übrig ist. Das ist eine US-Quelle, die Lage in Deutschland vorher prüfen.",
+    "datum": "2026-12-12",
+    "quelle": "https://otakura.com/en/blogs/la-tana-del-nerd/how-to-spot-fake-pokemon-cards",
+    "auswirkung": "Zwischen Trend und günstigstem Angebot liegen etwa 20 %. Rechne deshalb mit dem tatsächlich erzielbaren Verkaufspreis nach Gebühren, nicht mit dem Trend. Das Produkt ist teuer und bindet viel Kapital.",
     "wichtig": true,
     "gefunden": "2026-12-22"
    },
    {
-    "titel": "30th Celebration ex Tins mit Sylveon-/Greninja-ex-Promo",
-    "kurz": "Seit dem 4. Dezember gibt es zwei 30th Celebration ex Tins. Jede enthält eine Folien-Promo (Sylveon ex oder Greninja ex) und Booster aus dem Set. Am 11. Dezember folgte das Mega Greninja ex League Battle Deck.",
-    "kategorie": "Promo",
-    "datum": "2026-12-01",
-    "quelle": "https://pokemonblog.com/2026/12/01/pokemon-tcg-december-2026-releases-include-30th-celebration-tins-mega-greninja-ex-deck/",
-    "auswirkung": "Tin-Promos sind meist Massenware und selten Flipping-Material. Nur beobachten, ob eine der beiden Promos deutlich teurer gehandelt wird als die andere.",
+    "titel": "eBay führt Price Guide gegen Preismanipulation bei Pokémon-Karten ein",
+    "kurz": "Laut Kanto Post will eBay mit seinem neuen Price Guide die Auswirkungen von Preismanipulation bei Pokémon-Karten verringern. Die Meldung erschien am 7. Dezember.",
+    "kategorie": "Markt",
+    "datum": "2026-12-07",
+    "quelle": "https://www.kantopost.com/pokemon-tcg/fake-pokemon-cards/",
+    "auswirkung": "eBay-Verkaufspreise könnten künftig verlässlicher sein. Prüfe Preise trotzdem mit mehreren Quellen (Cardmarket, eBay-Verkäufe), bevor du einkaufst.",
     "wichtig": false,
     "gefunden": "2026-12-22"
    },
    {
-    "titel": "Europe International Championships: London, 19.–21. Februar 2027",
-    "kurz": "Die EUIC 2027 findet im ExCeL London statt, mit Junior-, Senior- und Masters-Turnier. Die Anmeldung schließt am 14. Februar 2027.",
-    "kategorie": "Termin",
-    "datum": "",
-    "quelle": "https://www.rk9.gg/tournament/EU001-y2IXD46VeI0Ml2",
-    "auswirkung": "Die Woche nach Flinke Fäuste (Release 6.2.) ist ein Meta-Event. Preise für spielbare Karten können sich danach schnell bewegen, deshalb Einzelkarten-Bestände nicht zu lange halten.",
-    "wichtig": false,
-    "gefunden": "2026-12-22"
-   },
-   {
-    "titel": "Japan: Drei „ex Star“-Sets erscheinen am 21. Mai 2027",
-    "kurz": "„Magma Heartbeat“, „Lightning Impact“ und „Aurora Ripples“ erscheinen am selben Tag, am 21. Mai 2027. Es sind die ersten Sets der neuen Serie „Pokémon ex Star“. Pokezentrum.de schreibt, die Preise für japanische Boosterpacks würden ab Mai steigen.",
-    "kategorie": "Neues Set",
-    "datum": "2026-11-17",
-    "quelle": "https://pokezentrum.de/pokemon-karten-news/neue-pokemon-sets-magma-heartbeat-lightning-impact-und-aurora-ripples-erscheinen-im-mai-2027/",
-    "auswirkung": "Das betrifft zunächst nur Japan und Import-Sealed. Ein Einfluss auf deutsche Preise ist noch nicht belegt. Bis Mai besteht kein Handlungsbedarf, nur beobachten.",
-    "wichtig": false,
-    "gefunden": "2026-12-22"
-   },
-   {
-    "titel": "Japan: „MEGA x MEGA Parade“ High Class Pack am 19. Februar",
-    "kurz": "Das japanische High Class Pack für Sammler erscheint laut Pokezentrum.de am 19. Februar 2027. Es verschiebt sich wegen des 30th-Celebration-Sets ins Jahr 2027. Laut Release-Kalender folgt am 19. März ein „Mega Attack Special Set“. Die Inhalte sind noch offen, Spekulationen über neue Mega-ex sind ein Gerücht.",
-    "kategorie": "Neues Set",
-    "datum": "2026-08-25",
-    "quelle": "https://pokezentrum.de/pokemon-karten-news/japanisches-pokemon-set-mega-x-mega-parade-erscheint-2027/",
-    "auswirkung": "Japanische High-Class-Sets sind oft Import-Chancen. Erst nach Bekanntwerden der Chase-Karten und Preise prüfen und keine Vorabkäufe auf Spekulation.",
+    "titel": "Fälschungs-Ratgeber: 8 Tests für Einzelkarten und Slabs",
+    "kurz": "Elbenwald hat am 19.12.2026 einen Ratgeber mit 8 Tests aktualisiert. Er behandelt Einzelkarten und gradete Karten (Slabs). Das ist ein allgemeiner Ratgeber und keine konkrete Fälschungswarnung.",
+    "kategorie": "Markt",
+    "datum": "2026-12-19",
+    "quelle": "https://elbenwald.com/blogs/gaming/how-to-spot-fake-pokemon-cards",
+    "auswirkung": "Prüfe Karten vor jedem Ankauf mit einer festen Checkliste. Ein vermiedener Fake-Kauf ist für die Stadt mehr wert als ein riskanter Schnäppchen-Deal.",
     "wichtig": false,
     "gefunden": "2026-12-22"
    }
@@ -488,45 +1281,44 @@
    "chancen": [
     {
      "datum": "2026-12-22",
-     "titel": "30th Celebration Booster Bundle: deutschen Preis prüfen",
+     "titel": "Classic Collection: Preis-Spread beobachten",
      "art": "beobachten",
-     "news": "30th Celebration Booster Bundle fast auf Marktpreis",
-     "quelle": "https://shopping.yahoo.com/deals/articles/pok-mon-tcg-30th-celebration-105657858.html",
-     "was": "Das Booster Bundle auf die Merkliste setzen und den deutschen Preis (Händler und Cardmarket) mit dem US-Preis von ca. 64 $ vergleichen.",
-     "warum": "In den USA ist der Preis von fast 100 $ zur Vorbestellung auf etwa 61 $ Marktpreis gefallen, und der Händlerpreis liegt kaum darüber. Ein Flip lohnt sich nur, wenn nach Gebühren und Versand noch Marge bleibt. Das lässt sich erst mit deutschen Preisen beurteilen.",
-     "zeitfenster": "laufend, in den nächsten Wochen",
+     "news": "Cardmarket: 30th Celebration Classic Collection bei rund 149 €",
+     "quelle": "https://otakura.com/en/blogs/la-tana-del-nerd/how-to-spot-fake-pokemon-cards",
+     "was": "Die 30th Celebration Classic Collection auf die Merkliste setzen und Trendpreis sowie günstigstes Angebot einige Wochen verfolgen.",
+     "warum": "Trend (149,20 €) und günstigstes Angebot (119,99 €) liegen etwa 20 % auseinander. Ob ein Flip nach Gebühren lohnt, zeigt erst der real erzielte Verkaufspreis, nicht der Trend. Das Produkt bindet viel Kapital. Die Quelle der Meldung wirkt thematisch unpassend, deshalb die Zahlen auf Cardmarket selbst gegenprüfen.",
+     "zeitfenster": "Wochen, vor jedem Kauf",
      "kapital_eur": 0.0,
      "urteil": "PRÜFEN",
      "risiko": 2,
-     "gegenargument": "Der Preis fällt seit September (ca. 100 $ → 61 $ Marktpreis) und Händler verkaufen fast zum Marktpreis. Das spricht für Überangebot und gegen einen Flip. Nach Gebühren, Versand und Zoll/Einfuhr-USt aus den USA bleibt kaum Marge.",
-     "muss_stimmen": "Der deutsche Preis (Händler oder Cardmarket) muss klar über dem Einkaufspreis liegen. Dabei zählen Cardmarket-Gebühren, Versand und ein Preisverfall in den nächsten Wochen. Außerdem darf der Preis nicht weiter fallen. Die News ist durch Yahoo, Particle und Walmart-Listings bestätigt, aber sie ist ei",
-     "naechster_schritt": "Kein Kauf jetzt. Auf die Merkliste setzen, den günstigsten deutschen Händlerpreis und den Cardmarket-Preis notieren und den Verlauf 1–2 Wochen beobachten. Erst bei einem Abstand von mindestens 15–20 % nach allen Kosten und gleichzeitig steigendem oder stabilem Preis neu bewerten. Kapital nicht binde",
-     "lernpunkt": "Wenn Händler ihre Preise Richtung Marktpreis senken, ist das meist ein Zeichen für ausreichend Angebot und nicht für Knappheit. Sealed-Preise fallen nach dem Hype oft weiter.",
+     "gegenargument": "Die 149,20 € passen nicht zu dem, was ich auf Cardmarket finde. Das 30th Celebration Classic Collection Booster hat dort einen Trendpreis von 72,08 €. Die Zahl stammt zudem aus einem Blog über Fake-Karten, nicht aus einem Preisguide. Vermutlich ist ein anderes Produkt oder eine Einzelkarte gemeint, ",
+     "muss_stimmen": "Es gibt ein klar benanntes Cardmarket-Produkt mit Trend um 149 € und günstigstem Angebot um 120 €. Der Abstand von etwa 20 % muss mehrere Wochen bestehen bleiben. Der Verkaufspreis nach Gebühren und Versand muss deutlich über dem Einkaufspreis liegen. Außerdem muss das Produkt tatsächlich verkauft w",
+     "naechster_schritt": "Nichts kaufen. Öffne Cardmarket selbst und suche das genaue Produkt. Prüfe, ob es überhaupt eines mit rund 149 € gibt, und schaue dir den 30-Tage- und 7-Tage-Schnitt an. Wenn du es nicht findest, streiche den Eintrag von der Merkliste. Wenn du es findest, notiere dir 2 bis 3 Wochen lang Trend, günst",
+     "lernpunkt": "Der Name eines Produkts allein reicht nicht. Eine Zahl aus einer unpassenden Quelle kann sich auf ein ganz anderes Produkt beziehen, und erst der Abgleich mit der Originalseite zeigt, was gemeint ist.",
      "merkliste": {
-      "name": "30th Celebration Booster Bundle",
-      "suchbegriff": "30th Celebration Booster Bundle",
+      "name": "30th Celebration Classic Collection",
+      "suchbegriff": "30th Celebration Classic Collection",
       "muss_enthalten": [
-       "30th Celebration",
-       "Booster Bundle"
+       "Classic Collection"
       ]
      }
     },
     {
      "datum": "2026-12-22",
-     "titel": "Content: Warum Vorbestellpreise oft Hype-Preise sind",
+     "titel": "Feste Ankauf-Checkliste: Fake-Check plus Preisquellen",
      "art": "idee",
-     "news": "30th Celebration Booster Bundle fast auf Marktpreis",
-     "quelle": "https://shopping.yahoo.com/deals/articles/pok-mon-tcg-30th-celebration-105657858.html",
-     "was": "Einen kurzen Beitrag oder ein Video erstellen, das den Preisverlauf des Booster Bundles zeigt: Vorbestellung bei fast 100 $, heute etwa 61 $ Marktpreis.",
-     "warum": "Das Beispiel zeigt gut, warum Sealed-Käufe zum Hype-Preis riskant sind und warum man Marge und Gebühren vorher rechnen sollte. Der Beitrag kostet kein Kapital und bringt dem Besitzer Lerneffekt und Kanal-Inhalt. Den deutschen Preisverlauf vorher prüfen, die Zahlen stammen aus den USA.",
-     "zeitfenster": "sofort, solange die News aktuell ist",
+     "news": "Fälschungs-Ratgeber: 8 Tests für Einzelkarten und Slabs",
+     "quelle": "https://elbenwald.com/blogs/gaming/how-to-spot-fake-pokemon-cards",
+     "was": "Aus dem Elbenwald-Ratgeber (8 Tests) und dem Preisvergleich Cardmarket/eBay eine kurze Pflicht-Checkliste für jeden Ankauf erstellen und als Content-Beitrag aufbereiten.",
+     "warum": "Ein vermiedener Fake-Kauf spart mehr, als ein Schnäppchen bringt, und macht Gewinne wiederholbar. Der neue eBay Price Guide ist eine zusätzliche Preisquelle, ersetzt aber nicht den Vergleich mit Cardmarket. Der Besitzer lernt dabei die Prüfschritte.",
+     "zeitfenster": "sofort, vor dem nächsten Ankauf",
      "kapital_eur": 0.0,
-     "urteil": "PRÜFEN",
-     "risiko": 2,
-     "gegenargument": "Die Zahlen sind US-Preise (Vorbestellung ca. 100 $, jetzt ca. 61 $). Ohne deutschen Verlauf wäre die Aussage für deutsche Zuschauer nur halb belegt. Außerdem kostet der Beitrag Zeit und ist nur kurz aktuell.",
-     "muss_stimmen": "Der Preisverlauf muss belegbar sein, z. B. mit Screenshots von TCGplayer oder Cardmarket. Es muss ein Lerninhalt für das Publikum sein und kein Kaufaufruf. Der Beitrag darf nur wenig Zeit kosten.",
-     "naechster_schritt": "Höchstens 30–45 Minuten einplanen. Zuerst den deutschen Preisverlauf aus Cardmarket und einem Händler holen, dann eine kurze Grafik oder einen Post machen. Als Lernbeitrag formulieren, ohne Kaufempfehlung und ohne Kanalumsatz zu versprechen. Wenn der deutsche Verlauf nicht belegbar ist, lassen.",
-     "lernpunkt": "Ein Beitrag ist wiederholbar und kostet kein Kapital. Der Wert für das Monatsziel entsteht aber erst, wenn der Kanal Reichweite oder Einnahmen aufbaut. Das ist kurzfristig unsicher."
+     "urteil": "GO",
+     "risiko": 1,
+     "gegenargument": "Eine Checkliste bringt allein keinen Gewinn, und ein Content-Beitrag zu Fake-Karten ist wenig besonders, weil es viele ähnliche Ratgeber gibt. Der Aufwand lohnt sich nur, wenn die Liste kurz bleibt und für den eigenen Ankauf gedacht ist. Die eBay-Price-Guide-Meldung konnte ich im Web nicht bestätige",
+     "muss_stimmen": "",
+     "naechster_schritt": "",
+     "lernpunkt": ""
     }
    ],
    "archiv": [
@@ -670,73 +1462,70 @@
      "muss_stimmen": "Der Preisverlauf muss belegbar sein, z. B. mit Screenshots von TCGplayer oder Cardmarket. Es muss ein Lerninhalt für das Publikum sein und kein Kaufaufruf. Der Beitrag darf nur wenig Zeit kosten.",
      "naechster_schritt": "Höchstens 30–45 Minuten einplanen. Zuerst den deutschen Preisverlauf aus Cardmarket und einem Händler holen, dann eine kurze Grafik oder einen Post machen. Als Lernbeitrag formulieren, ohne Kaufempfehlung und ohne Kanalumsatz zu versprechen. Wenn der deutsche Verlauf nicht belegbar ist, lassen.",
      "lernpunkt": "Ein Beitrag ist wiederholbar und kostet kein Kapital. Der Wert für das Monatsziel entsteht aber erst, wenn der Kanal Reichweite oder Einnahmen aufbaut. Das ist kurzfristig unsicher."
+    },
+    {
+     "datum": "2026-12-22",
+     "titel": "Classic Collection: Preis-Spread beobachten",
+     "art": "beobachten",
+     "news": "Cardmarket: 30th Celebration Classic Collection bei rund 149 €",
+     "quelle": "https://otakura.com/en/blogs/la-tana-del-nerd/how-to-spot-fake-pokemon-cards",
+     "was": "Die 30th Celebration Classic Collection auf die Merkliste setzen und Trendpreis sowie günstigstes Angebot einige Wochen verfolgen.",
+     "warum": "Trend (149,20 €) und günstigstes Angebot (119,99 €) liegen etwa 20 % auseinander. Ob ein Flip nach Gebühren lohnt, zeigt erst der real erzielte Verkaufspreis, nicht der Trend. Das Produkt bindet viel Kapital. Die Quelle der Meldung wirkt thematisch unpassend, deshalb die Zahlen auf Cardmarket selbst gegenprüfen.",
+     "zeitfenster": "Wochen, vor jedem Kauf",
+     "kapital_eur": 0.0,
+     "urteil": "PRÜFEN",
+     "risiko": 2,
+     "gegenargument": "Die 149,20 € passen nicht zu dem, was ich auf Cardmarket finde. Das 30th Celebration Classic Collection Booster hat dort einen Trendpreis von 72,08 €. Die Zahl stammt zudem aus einem Blog über Fake-Karten, nicht aus einem Preisguide. Vermutlich ist ein anderes Produkt oder eine Einzelkarte gemeint, ",
+     "muss_stimmen": "Es gibt ein klar benanntes Cardmarket-Produkt mit Trend um 149 € und günstigstem Angebot um 120 €. Der Abstand von etwa 20 % muss mehrere Wochen bestehen bleiben. Der Verkaufspreis nach Gebühren und Versand muss deutlich über dem Einkaufspreis liegen. Außerdem muss das Produkt tatsächlich verkauft w",
+     "naechster_schritt": "Nichts kaufen. Öffne Cardmarket selbst und suche das genaue Produkt. Prüfe, ob es überhaupt eines mit rund 149 € gibt, und schaue dir den 30-Tage- und 7-Tage-Schnitt an. Wenn du es nicht findest, streiche den Eintrag von der Merkliste. Wenn du es findest, notiere dir 2 bis 3 Wochen lang Trend, günst",
+     "lernpunkt": "Der Name eines Produkts allein reicht nicht. Eine Zahl aus einer unpassenden Quelle kann sich auf ein ganz anderes Produkt beziehen, und erst der Abgleich mit der Originalseite zeigt, was gemeint ist.",
+     "merkliste": {
+      "name": "30th Celebration Classic Collection",
+      "suchbegriff": "30th Celebration Classic Collection",
+      "muss_enthalten": [
+       "Classic Collection"
+      ]
+     }
+    },
+    {
+     "datum": "2026-12-22",
+     "titel": "Feste Ankauf-Checkliste: Fake-Check plus Preisquellen",
+     "art": "idee",
+     "news": "Fälschungs-Ratgeber: 8 Tests für Einzelkarten und Slabs",
+     "quelle": "https://elbenwald.com/blogs/gaming/how-to-spot-fake-pokemon-cards",
+     "was": "Aus dem Elbenwald-Ratgeber (8 Tests) und dem Preisvergleich Cardmarket/eBay eine kurze Pflicht-Checkliste für jeden Ankauf erstellen und als Content-Beitrag aufbereiten.",
+     "warum": "Ein vermiedener Fake-Kauf spart mehr, als ein Schnäppchen bringt, und macht Gewinne wiederholbar. Der neue eBay Price Guide ist eine zusätzliche Preisquelle, ersetzt aber nicht den Vergleich mit Cardmarket. Der Besitzer lernt dabei die Prüfschritte.",
+     "zeitfenster": "sofort, vor dem nächsten Ankauf",
+     "kapital_eur": 0.0,
+     "urteil": "GO",
+     "risiko": 1,
+     "gegenargument": "Eine Checkliste bringt allein keinen Gewinn, und ein Content-Beitrag zu Fake-Karten ist wenig besonders, weil es viele ähnliche Ratgeber gibt. Der Aufwand lohnt sich nur, wenn die Liste kurz bleibt und für den eigenen Ankauf gedacht ist. Die eBay-Price-Guide-Meldung konnte ich im Web nicht bestätige",
+     "muss_stimmen": "",
+     "naechster_schritt": "",
+     "lernpunkt": ""
     }
    ]
   }
  },
  "sealed": {
-  "angebote": [
-   {
-    "id": "S-d9173a689c",
-    "karte": "Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina)",
-    "titel": "Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina)",
-    "sprache": "de",
-    "haendler": "Amazon.de",
-    "domain": "pcgames.de",
-    "url": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
-    "gesamt": 52.99,
-    "uvp": 54.99,
-    "art": "einladung",
-    "hinweis": "PC Games hat am 5.12. berichtet, dass man bei Amazon eine Kaufeinladung anfordern kann. Das ist 17 Tage her, also Verfügbarkeit selbst prüfen. Der Link führt zum Artikel, nicht zur Amazon-Seite. Die A",
-    "quelle": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
-    "bekannter_haendler": false,
-    "urteil": "PRÜFEN",
-    "strategie": "halten",
-    "risiko": 4,
-    "begruendung": "⚠️ Unbekannter Shop (pcgames.de) – Fake-Shop-Gefahr, erst prüfen. Gilt für die Box Delta-Herrschaft (die ID ist doppelt vergeben). Beim Flippen bleibt fast nichts übrig: 66 € × 0,89 − 5 € − 52,99 € ≈ +0,7 €. Bei einem realistischen Verkaufspreis um 60 € wäre es ein Verlust von etwa 4–5 €. Das hilft dem Monatsziel nicht. Als Langfrist-Position zur UVP ist sie vertretbar: Das Set ist beliebt (Mega-Rayquaza), und der Preis ist seit Wochen stabil. Mega-Entwicklung steht ein Jahr nach Release bei etwa 96–101 € (opasladen.de), das ist aber keine Garantie. Dazu gilt dieselbe Einschränkung wie oben: kein verifizierter Amazon-Link, Einladung nicht garantiert. Nur kaufen, wenn sie zur UVP ohne Aufwand kommt, und dann einlagern statt flippen. Einladung musst du selbst auf der Amazon-Seite anfragen.",
-    "marktpreis": 66.0,
-    "marktpreis_quelle": "Cardmarket-Trend der Delta-Herrschaft Top-Trainer-Box: 65,91 €, 30-Tage-Schnitt 67,48 €. Die Cardmarket-Seite mischt Sprachen, und opasladen.de nennt für die Standardbox etwa 66 € (Stand 9.12.). Die UVP von 54,99 € stammt von tcgcheck.de.",
-    "gewinn_erwartet": 0.7,
-    "vergleichspreis": 66.0,
-    "rabatt_prozent": 20
-   },
-   {
-    "id": "S-d9173a689c",
-    "karte": "Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza)",
-    "titel": "Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza)",
-    "sprache": "de",
-    "haendler": "Amazon.de",
-    "domain": "pcgames.de",
-    "url": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
-    "gesamt": 52.99,
-    "uvp": 54.99,
-    "art": "einladung",
-    "hinweis": "Laut demselben PC-Games-Artikel vom 5.12. gilt auch hier eine Einladungsanfrage bei Amazon. Status selbst prüfen. Der Link führt zum Artikel, nicht zur Amazon-Seite. Die UVP von 54,99 € stammt von TCG",
-    "quelle": "https://www.tcgcheck.de/pokemon/set/de/delta-herrschaft/delta-herrschaft-top-trainer-box",
-    "bekannter_haendler": false,
-    "urteil": "PRÜFEN",
-    "strategie": "halten",
-    "risiko": 4,
-    "begruendung": "⚠️ Unbekannter Shop (pcgames.de) – Fake-Shop-Gefahr, erst prüfen. Gilt für die Box Delta-Herrschaft (die ID ist doppelt vergeben). Beim Flippen bleibt fast nichts übrig: 66 € × 0,89 − 5 € − 52,99 € ≈ +0,7 €. Bei einem realistischen Verkaufspreis um 60 € wäre es ein Verlust von etwa 4–5 €. Das hilft dem Monatsziel nicht. Als Langfrist-Position zur UVP ist sie vertretbar: Das Set ist beliebt (Mega-Rayquaza), und der Preis ist seit Wochen stabil. Mega-Entwicklung steht ein Jahr nach Release bei etwa 96–101 € (opasladen.de), das ist aber keine Garantie. Dazu gilt dieselbe Einschränkung wie oben: kein verifizierter Amazon-Link, Einladung nicht garantiert. Nur kaufen, wenn sie zur UVP ohne Aufwand kommt, und dann einlagern statt flippen. Einladung musst du selbst auf der Amazon-Seite anfragen.",
-    "marktpreis": 66.0,
-    "marktpreis_quelle": "Cardmarket-Trend der Delta-Herrschaft Top-Trainer-Box: 65,91 €, 30-Tage-Schnitt 67,48 €. Die Cardmarket-Seite mischt Sprachen, und opasladen.de nennt für die Standardbox etwa 66 € (Stand 9.12.). Die UVP von 54,99 € stammt von tcgcheck.de.",
-    "gewinn_erwartet": 0.7,
-    "vergleichspreis": 66.0,
-    "rabatt_prozent": 20
-   }
-  ],
-  "status": "2 neue Angebote gefunden",
+  "angebote": [],
+  "status": "0 neue Angebote gefunden",
   "termine": [
    {
-    "datum": "2027-01-15",
-    "was": "Pokémon Valentins-Box 2027: laut einem Schweizer Händler Versanddatum 15.01., Vorbestellstart war dort für den 18.12.2026 gemeldet. Das ist nicht offiziell bestätigt, es gibt keine offizielle UVP und keine deutschen Preise (Quelle: pokitrio.de). Nicht kaufen, solange das nicht offiziell ist."
+    "datum": "2027-02-06",
+    "was": "Release Mega-Entwicklung: Flinke Fäuste (DE). Das 36er-Display ist bei TCGViert vorbestellbar, Limit 1 pro Person, für 154,99 €. Das liegt über deinem Höchstpreis von 150 €, deshalb habe ich es nicht in die Angebote aufgenommen. Zum Vergleich: Die UVP des Delta-Herrschaft-Displays lag bei 179,64 €. Für Flinke Fäuste habe ich keine bestätigte UVP gefunden. Ob 154,99 € eine Ersparnis sind, ist also offen. Hier gilt: Ohne bestätigte UVP rechne ich keinen Deal schön. Ich würde auf Amazon-Einladungen für Top-Trainer-Box und Blister zum Set warten."
    },
    {
     "datum": "2027-01-29",
-    "was": "Wundervolle Gewässer Mini-Tin-Display (de): Vorverkauf bei Gate to the Games, Verfügbar ab 29.01.2027. Preis nicht in der Suche gefunden."
+    "was": "Laut gate-to-the-games ist das Wundervolle-Gewässer-Mini-Tin-Display ab dem 29.01.2027 verfügbar. Preise habe ich nicht verifiziert."
    },
    {
-    "datum": "2027-02-06"
+    "datum": "2027-02-13",
+    "was": "Die Pokémon Day 2027 Kollektion (DE) ist laut gate-to-the-games ab dem 13.02.2027 verfügbar. Es gibt noch keine bestätigte UVP in meinen Quellen, daher habe ich keinen Preis eingetragen."
+   },
+   {
+    "datum": "2027-01",
+    "was": "Zur Valentins-Box 2027 ist keine offizielle UVP bekannt. Schweizer Händlerpreise sind nur ein Hinweis. Bitte nicht als UVP behandeln."
    }
   ],
   "verlauf": [
@@ -864,8 +1653,8 @@
  },
  "werkstatt": {
   "projekt": "Amateurfußball – Print on Demand",
-  "status": "Fehler in der Werkstatt: Keine JSON-Antwort erhalten",
-  "konzept": "# Konzept: Erinnerungskarten für den Amateurfußball\n\n## Kurzfassung\nWir verkaufen Erinnerungskarten für einen konkreten Anlass im Amateurfußball (Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied). Gedruckt wird per Print on Demand, also ohne Lager. Einstiegsprodukt ist die **Meilenstein-Karte**, später folgen Mannschafts-Sets und eine Gegner-Karte. Die Spieldaten liefert der Besteller selbst, wir greifen nichts von fussball.de ab. Zuerst klären wir, wer wirklich zahlt und wer im Verein mitentscheidet, bevor wir etwas verkaufen.\n\n## Produkt\n**1. Einstieg: Meilenstein-Karte (eine Karte, ein Anlass)**\n- Anlässe: Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied.\n- Inhalt: Name, Datum, Ort, Ergebnis, Tore und ein kurzer Text zum besonderen Moment.\n- Das Design ist neutral, in frei wählbaren Vereinsfarben und ohne Wappen.\n- Warum das stärkste Einstiegsprodukt: Ein Anlass löst Gefühle und Geschenkkäufe aus, und jedes Wochenende entstehen neue Anlässe.\n\n**2. Ausbau: Mannschafts-Kartenset**\n- Kader plus Trainer, Betreuer und Platzwart, mit Rollen wie \"Kapitän\" oder \"Dauerbrenner\".\n- Trainer oder Kassenwart bestellen vorab für das Team. Das bedeutet kein Lagerrisiko und voraussichtlich mehr Umsatz pro Bestellung (Annahme, der Test muss sie prüfen).\n\n**3. Zusatz: Gegner-Karte**\n- Optionale Karte für den besten Gegenspieler. Sie braucht nur eine zusätzliche Vorlage und ist zunächst ein Test, ob die Geste ankommt.\n\n## Zielgruppe\nKäufer und Entscheider sind oft verschiedene Personen. Wer beide bedient, verkauft leichter.\n- **Eltern, Partner, Großeltern:** Sie zahlen die Einzelkarte. Das ist unser Startpunkt.\n- **Trainer, Kassenwart, Jugendleiter, Vorstand:** Sie bestellen Sets oder müssen etwas erlauben (z. B. Weiterleitung im Mannschaftschat, Wappen). Wer was entscheidet, ist noch eine Vermutung. Das prüfen wir.\n- Start mit einem kleinen, persönlich bekannten Umfeld.\n\n## Preise & Kosten\n- Es gibt noch keine belastbaren Zahlen. Druck- und Versandkosten der Anbieter müssen erst verglichen werden.\n- Regel: Verkaufspreis minus Druck, Versand, Gebühren und Steuern ergibt den Gewinn pro Karte. Erst damit lässt sich ausrechnen, wie viele Verkäufe das Stadtziel (1000 € Gewinn im Monat) braucht.\n- Kosten bis zum Test (Schätzung): niedrig, im Wesentlichen ein paar Musterdrucke plus Zeit.\n\n## Umsetzung\n- Ein einfaches Bestellformular fragt Anlass, Name, Datum, Ort, Ergebnis und Tore ab.\n- Eine Design-Vorlage pro Anlass, mit Claude als Hilfe beim Bauen. Programmieren ist nicht nötig.\n- Zuerst 2–3 Musterdrucke bestellen und Qualität prüfen. Erst danach wird etwas verkauft.\n- Zeitaufwand: Die erste Vorlage braucht einige Wochen bei 5–10 Std./Woche.\n\n## Recht\n- Keine Daten von fussball.de und keine Logos von DFB oder Ligen.\n- Vereinswappen nur mit schriftlicher Zustimmung des Vereins.\n- Bei Jugendlichen ist die Einwilligung der Eltern Pflicht. Ohne Einwilligung gibt es keine Karte, auch keine Gegner-Karte.\n- Namen und Fotos werden nur für den Auftrag genutzt. Datenschutzerklärung und Impressum sind nötig.\n- Offen vor dem ersten Verkauf: Gewerbeanmeldung, Steuern, Widerrufsrecht bei personalisierter Ware. Ich bin kein Rechtsberater, bitte fachlich prüfen lassen.\n\n## Marketing\n- Der Anlass steht im Mittelpunkt der Ansprache, nicht das Produkt.\n- **Weg über den Mannschaftschat:** Wir erstellen einen kurzen, teilbaren Text mit Bild, z. B. \"Wann war das erste Tor deines Kindes?\". Ein Trainer oder Elternteil leitet ihn freiwillig in die Elterngruppe weiter. Wer antwortet, bekommt einen kostenlosen digitalen Entwurf. Wir schreiben niemanden ungefragt an. Warum das gut ist: Die Gruppe trägt die Idee weiter, es kostet kaum etwas außer Zeit, und wir sehen schnell, ob Interesse besteht. Datenschutz: Antworten mit Kindernamen gehen privat an uns, nicht in die Gruppe. Entwürfe für Jugendliche gibt es nur mit Zustimmung der Eltern.\n- Die Gegner-Karte kann als Gesprächsanlass zwischen Vereinen dienen.\n- Social-Media-Grafiken kommen erst später.\n\n## Nächster Test\n1. **Mini-Umfrage** mit 5–8 Personen aus dem Bekanntenkreis (0 €): Wer entscheidet bei euch im Verein über so etwas? Wer würde zahlen, wer müsste erlauben? Daraus entsteht eine einfache Übersicht je Verein.\n2. Eine Vorlage \"Erstes Tor\" bauen, neutral, ohne Wappen und ohne Foto.\n3. 2–3 Musterdrucke bestellen, Qualität und echte Kosten notieren.\n4. Den Mannschaftschat-Aufruf über einen bekannten Trainer oder ein Elternteil testen. Gezählt wird, wie viele Personen antworten und ob jemand einen Preis nennt.\n5. Erst danach über Sets entscheiden. Eine Kaufzusage zählt mehr als freundliches Lob.\n\n## Offene Punkte\n- Echte Druck- und Versandkosten sowie ein Preisrahmen.\n- Auswahl des Print-on-Demand-Anbieters (Qualität, Versand, Datenschutz).\n- Einwilligung der Eltern bei Jugendspielern: Wie wird sie eingeholt und dokumentiert?\n- Foto oder kein Foto auf der Karte?\n- Gewerbeanmeldung und Steuerfragen.\n- Vereinsprovision für die Mannschaftskasse als Anreiz für Trainer: Das prüfen wir erst, wenn die echten Kosten bekannt sind. Dann muss die Marge danach noch positiv sein, und steuerliche und vereinsrechtliche Fragen müssen vorher geklärt werden.\n",
+  "status": "Tag 5: P0 Amateurfußball – Print on Demand · Preise und Kosten – 4 Ideen, 1 geparkt, 0 verworfen",
+  "konzept": "# Konzept: Erinnerungskarten für den Amateurfußball\n\n## Kurzfassung\nWir verkaufen Erinnerungskarten für einen konkreten Anlass im Amateurfußball (Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied). Gedruckt wird per Print on Demand, also ohne Lager. Einstiegsprodukt ist die **Meilenstein-Karte**. Mannschafts-Sets und eine Gegner-Karte folgen später. Die Spieldaten liefert der Besteller selbst, wir greifen nichts von fussball.de ab. Bevor wir Preise festlegen, klären wir die echten Stück- und Versandkosten, denn bei Einzelstücken entscheidet oft der Versand über die Marge.\n\n## Produkt\n**1. Einstieg: Meilenstein-Karte (eine Karte, ein Anlass)**\n- Anlässe: Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied.\n- Inhalt: Name, Datum, Ort, Ergebnis, Tore und ein kurzer Text zum besonderen Moment.\n- Das Design ist neutral, in frei wählbaren Vereinsfarben und ohne Wappen.\n- Im Test gibt es zwei Stufen:\n  - **Digitaler Entwurf** mit Wasserzeichen und niedriger Auflösung. Er ist kostenlos, damit man ihn nicht einfach als Screenshot nutzen kann.\n  - **Gedruckte Karte.**\n- Gezählt wird, wer vom Entwurf zur gedruckten Karte wechselt.\n- Ein Geschenkset (Umschlag, Mappe oder Rahmen) kommt erst, wenn jemand danach fragt oder der Kartenverkauf läuft. Es bringt sonst schon im Test neue Kosten und Aufwand.\n\n**2. Ausbau: Mannschafts-Kartenset**\n- Kader plus Trainer, Betreuer und Platzwart, mit Rollen wie \"Kapitän\" oder \"Dauerbrenner\".\n- Trainer oder Kassenwart bestellen vorab für das Team. Das bedeutet kein Lagerrisiko und voraussichtlich mehr Umsatz pro Bestellung (Annahme, der Test muss sie prüfen).\n\n**3. Zusatz: Gegner-Karte**\n- Optionale Karte für den besten Gegenspieler, zunächst nur als Test, ob die Geste ankommt.\n\n## Zielgruppe\nKäufer und Entscheider sind oft verschiedene Personen.\n- **Eltern, Partner, Großeltern:** Sie zahlen die Einzelkarte. Das ist unser Startpunkt.\n- **Trainer, Kassenwart, Jugendleiter, Vorstand:** Sie bestellen Sets oder müssen etwas erlauben (z. B. Weiterleitung im Mannschaftschat, Wappen). Wer was entscheidet, ist noch eine Vermutung, die wir prüfen.\n- Start mit einem kleinen, persönlich bekannten Umfeld.\n\n## Preise & Kosten\n- Es gibt noch keine belastbaren Zahlen. Preise werden erst festgelegt, wenn die echten Stückkosten feststehen. Vorher wirkt auch keine Preisstaffelung.\n- Regel: Verkaufspreis minus Druck, Versand, Gebühren und Steuern ergibt den Gewinn pro Karte. Daraus rechnen wir aus, wie viele Verkäufe das Stadtziel (1000 € Gewinn im Monat) braucht.\n- **Versand zuerst klären:** Bei Einzelstücken ist er oft ein großer Kostenblock. Bei 2–3 Anbietern fragen wir an:\n  - Druck- und Versandkosten pro Karte,\n  - ob eine Sammellieferung an eine Adresse möglich ist und was sie kostet,\n  - Datenschutz und Qualität.\n- **Versandmodell:**\n  - Einzelversand an den Käufer ist der Standard. Er ist einfacher, aber voraussichtlich teurer, vielleicht mit Aufpreis.\n  - Sammelversand an Trainer oder Kassenwart (z. B. Bestellschluss Mittwoch nach dem Spieltag) ist nur eine Option, wenn die Anbieter ihn erlauben und er wirklich spart.\n  - Nachteil des Sammelns: Wer auf ein Geschenk wartet, ist weniger begeistert.\n- **Preismodell:** Zuerst nur Einzelkarten pro Stück. Saisonpakete und Abos prüfen wir erst, wenn Einzelkäufe laufen und die Kosten bekannt sind.\n- Kosten bis zum Test (Schätzung): niedrig, im Wesentlichen ein paar Musterdrucke plus Zeit.\n\n## Umsetzung\n- Ein einfaches Bestellformular fragt Anlass, Name, Datum, Ort, Ergebnis und Tore ab.\n- Eine Design-Vorlage pro Anlass, mit Claude als Hilfe beim Bauen. Programmieren ist nicht nötig.\n- Zuerst 2–3 Musterdrucke bestellen und Qualität prüfen. Erst danach wird etwas verkauft.\n- Bei Übergabe über den Trainer wird jede Karte einzeln im Umschlag verpackt, damit niemand fremde Bestellungen sieht.\n- Zeitaufwand: Die erste Vorlage braucht einige Wochen bei 5–10 Std./Woche.\n\n## Recht\n- Keine Daten von fussball.de und keine Logos von DFB oder Ligen.\n- Vereinswappen nur mit schriftlicher Zustimmung des Vereins.\n- Bei Jugendlichen ist die Einwilligung der Eltern Pflicht. Ohne Einwilligung gibt es keine Karte, auch keine Gegner-Karte.\n- Namen und Fotos werden nur für den Auftrag genutzt. Datenschutzerklärung und Impressum sind nötig.\n- Beim Sammelversand sieht der Trainer sonst, wer was bestellt hat. Das ist bei Jugendlichen datenschutzrelevant, daher die Einzelverpackung.\n- Offen vor dem ersten Verkauf: Gewerbeanmeldung, Steuern, Widerrufsrecht bei personalisierter Ware. Ich bin kein Rechtsberater, bitte fachlich prüfen lassen.\n\n## Marketing\n- Der Anlass steht im Mittelpunkt der Ansprache, nicht das Produkt.\n- **Weg über den Mannschaftschat:** Wir erstellen einen kurzen, teilbaren Text mit Bild, z. B. \"Wann war das erste Tor deines Kindes?\". Ein Trainer oder Elternteil leitet ihn freiwillig in die Elterngruppe weiter. Wer antwortet, bekommt einen kostenlosen digitalen Entwurf mit Wasserzeichen. Wir schreiben niemanden ungefragt an. Warum das gut ist: Die Gruppe trägt die Idee weiter, es kostet kaum etwas außer Zeit, und wir sehen schnell, ob Interesse besteht. Antworten mit Kindernamen gehen privat an uns, nicht in die Gruppe. Entwürfe für Jugendliche gibt es nur mit Zustimmung der Eltern.\n- Die Gegner-Karte kann als Gesprächsanlass zwischen Vereinen dienen.\n- Social-Media-Grafiken kommen erst später.\n\n## Nächster Test\n1. **Anbieteranfrage** (0 €): 2–3 Print-on-Demand-Anbieter nach Stückpreis, Versand und Sammellieferung fragen und alles in einer Tabelle festhalten.\n2. **Mini-Umfrage** mit 5–8 Personen aus dem Bekanntenkreis (0 €): Wer entscheidet im Verein, wer zahlt, wer müsste erlauben?\n3. Vorlage \"Erstes Tor\" bauen, neutral, ohne Wappen und ohne Foto.\n4. 2–3 Musterdrucke bestellen, Qualität und echte Kosten notieren.\n5. Mannschaftschat-Aufruf über einen bekannten Trainer oder ein Elternteil testen. Gezählt wird, wie viele antworten, wie viele vom Entwurf zur gedruckten Karte wechseln und ob jemand einen Preis nennt.\n6. Erst danach über Preise, Sets und Geschenkset entscheiden. Eine Kaufzusage zählt mehr als freundliches Lob.\n\n## Offene Punkte\n- Echte Druck- und Versandkosten, Sammellieferung ja oder nein, danach ein Preisrahmen.\n- Auswahl des Print-on-Demand-Anbieters (Qualität, Versand, Datenschutz).\n- Einwilligung der Eltern bei Jugendspielern: Wie wird sie eingeholt und dokumentiert?\n- Foto oder kein Foto auf der Karte?\n- Gewerbeanmeldung und Steuerfragen.\n- Vereinsprovision für die Mannschaftskasse als Anreiz für Trainer: Das prüfen wir erst, wenn die echten Kosten bekannt sind. Die Marge muss danach noch positiv sein, und steuerliche und vereinsrechtliche Fragen müssen vorher geklärt werden.\n",
   "entscheidungen": "# Deine Entscheidungen\n\nHier sammelt die Werkstatt deine Antworten auf die Berichte. Sie gelten für alle weiteren Ideen.\nDu kannst hier auch selbst etwas dazuschreiben.\n\n",
   "tage": [
    {
@@ -1022,8 +1811,109 @@
     "kurzfassung": "Heute sind keine neuen Ideen und kein Kritiker-Urteil eingegangen. Zum Blickwinkel \"Was Leute nervt\" gibt es also nichts zusammenzufassen, und ich erfinde nichts dazu. Da keine Idee vorliegt, entsteht heute auch kein neues Projekt. Das kostet nichts, und bis zum nächsten Durchlauf bleibt alles, wie es ist.",
     "fragen": [],
     "neues_projekt": ""
+   },
+   {
+    "datum": "2026-12-22",
+    "projekt": "P0",
+    "projekt_titel": "Amateurfußball – Print on Demand",
+    "thema": "Preise und Kosten",
+    "frei": false,
+    "ideen": [
+     {
+      "titel": "Spieltags-Sammelversand an den Trainer",
+      "beschreibung": "Bestellungen einer Mannschaft werden gesammelt (z. B. bis Mittwoch nach dem Spieltag) und als eine Sendung an den Trainer oder Kassenwart geliefert. Der Versand wird so auf mehrere Karten verteilt, und die Karten können im Vereinsheim übergeben werden. Warum das lehrreich ist: Beim Print on Demand ist der Versand bei Einzelstücken oft ein großer Kostenblock. Sammeln ist einer der wenigen Hebel dagegen. Ob Anbieter Sammellieferungen an eine Adresse erlauben und was das spart, ist ungeprüft und muss erst bei den Anbietern erfragt werden.",
+      "aufwand": "klein",
+      "kosten": "0 € zum Ausprobieren. Es zählt nur, was die Anbieter für den Versand berechnen (noch unbekannt).",
+      "wild": false,
+      "id": "I3"
+     },
+     {
+      "titel": "Dreistufen-Preisleiter: Entwurf, Karte, Geschenkset",
+      "beschreibung": "Stufe 1 ist der kostenlose digitale Entwurf (steht schon im Konzept) und dient als Köder. Stufe 2 ist die gedruckte Karte. Stufe 3 ist ein Geschenkset mit Karte, Umschlag und Rahmen oder Mappe. Viele Käufer greifen zur mittleren Stufe, wenn daneben eine teurere steht (Ankereffekt). Im Test kannst du nur zählen, wer welche Stufe wählt. Preise setzt du erst, wenn die echten Stückkosten feststehen.",
+      "aufwand": "mittel",
+      "kosten": "Nur Zeit. Für das Geschenkset kommen Musterkosten für Rahmen oder Mappe dazu (noch unbekannt).",
+      "wild": false,
+      "id": "I4"
+     },
+     {
+      "titel": "Gutschein 'Dein erstes Tor': Weihnachtstest ohne Anlass",
+      "beschreibung": "Großeltern oder Eltern kaufen jetzt einen Gutschein für eine Karte, die erst nach dem echten Anlass erstellt wird, z. B. dem ersten Tor. Der Gutschein ist selbst ein kleiner Papierumschlag zum Verschenken. Das testet, ob jemand überhaupt Geld für die Idee ausgibt, bevor du Stückkosten kennst. Vorher klären: Gutscheine haben steuerliche und rechtliche Besonderheiten, Verfallsfristen und Rückerstattung. Das bitte fachlich prüfen lassen. Jugendliche brauchen dabei weiterhin die Einwilligung der Eltern.",
+      "aufwand": "mittel",
+      "kosten": "Gering (Gutscheinvorlage, evtl. Druck von wenigen Stück). Rechtsprüfung offen.",
+      "wild": false,
+      "id": "I5"
+     },
+     {
+      "titel": "Saison-Album: Sammelmappe mit Nachschub-Abo",
+      "beschreibung": "Jede Mannschaft bekommt eine schöne Sammelmappe oder ein Album im Stil von Sammelbildern. Während der Saison kommen Meilenstein-Karten dazu, wenn sie passieren, z. B. als Saisonpaket mit 3 oder 5 Karten, das man vorab bucht. Der Sammeltrieb und der Lokalstolz tragen die Idee: Die Lücke im Album ist die Verkaufsstrategie. Das ist für heute zu groß, weil Vorauszahlung, Abo-Recht und Planung der Anlässe geklärt werden müssen. Der Funke ist aber, aus Einzelkäufen wiederkehrende Umsätze zu machen. Das ist der sicherste Weg zu einem festen Monatsgewinn.",
+      "aufwand": "groß",
+      "kosten": "Unbekannt. Mappen oder Alben müssten erst bei Anbietern angefragt werden. Vorläufig nur als Papiermodell zeigen und Interesse abfragen.",
+      "wild": true,
+      "id": "I6"
+     }
+    ],
+    "bewertungen": [
+     {
+      "titel": "Spieltags-Sammelversand an den Trainer",
+      "urteil": "verbessern",
+      "einwand": "Sammeln kann Versandkosten senken, aber Meilensteine passieren zu unterschiedlichen Zeiten. Wer eine Woche auf ein Geschenk warten muss, ist weniger begeistert. Außerdem sieht der Trainer, wer was bestellt hat, und bei Jugendlichen ist das datenschutzrelevant.",
+      "verbesserung": "Zuerst bei 2-3 Anbietern fragen, ob eine Sammellieferung an eine Adresse möglich ist und was sie kostet. Danach Sammelversand nur als Option anbieten, neben Einzelversand mit Aufpreis. Zum Datenschutz: Karten einzeln verpackt und mit Umschlag übergeben, damit niemand fremde Bestellungen sieht. Warum das lehrreich ist: Die Marge pro Karte entscheidet sich oft beim Versand. Das sollte vor dem Preis geklärt sein.",
+      "id": "I3"
+     },
+     {
+      "titel": "Dreistufen-Preisleiter: Entwurf, Karte, Geschenkset",
+      "urteil": "verbessern",
+      "einwand": "Der Ankereffekt wirkt nur mit echten Preisen, und die kennen wir noch nicht. Ein kostenloser Entwurf kann außerdem als Screenshot reichen, dann kauft niemand die Karte. Ein Geschenkset mit Rahmen oder Mappe bringt schon in der Testphase neue Kosten und Aufwand.",
+      "verbesserung": "Im Test nur zwei Stufen: digitaler Entwurf mit Wasserzeichen und niedriger Auflösung, dazu die gedruckte Karte. Das Geschenkset kommt erst, wenn jemand danach fragt oder der Kartenverkauf läuft. Preise erst nach den echten Stückkosten festlegen. Im Test zählen, wer vom Entwurf zur gedruckten Karte wechselt.",
+      "id": "I4"
+     },
+     {
+      "titel": "Gutschein 'Dein erstes Tor': Weihnachtstest ohne Anlass",
+      "urteil": "parken",
+      "einwand": "Das ist ein Verkauf von Geld gegen ein Versprechen, bevor Produkt, Kosten, Gewerbeanmeldung und Steuerfragen geklärt sind. Gutscheine haben eigene rechtliche Regeln (Verfall, Rückerstattung, Umsatzsteuer). Bis Weihnachten bleiben nur etwa 10 Tage, das ist zu knapp für saubere Klärung.",
+      "verbesserung": "Gut ist die Frage, ob jemand wirklich Geld ausgibt. Das lässt sich risikoärmer prüfen: Eine unverbindliche Interessenliste (",
+      "id": "I5"
+     }
+    ],
+    "kurzfassung": "Das Konzept bleibt bei der Meilenstein-Karte per Print on Demand. Neu ist, dass wir zuerst die echten Stück- und Versandkosten bei 2–3 Anbietern klären und erst danach Preise festlegen. Im Test gibt es nur zwei Stufen: einen digitalen Entwurf mit Wasserzeichen und die gedruckte Karte. Sammelversand an den Trainer bleibt eine Option neben dem Einzelversand, mit Einzelverpackung wegen des Datenschutzes. Geschenkset, Gutschein und Abo-Modelle warten, bis Kosten und Nachfrage bekannt sind.",
+    "fragen": [
+     "Soll der erste Test nur mit erwachsenen Spielern (ohne Jugendliche) starten, um die Einwilligung der Eltern zunächst auszuklammern?",
+     "Soll der Test zuerst nur mit Einzelversand an die Käufer laufen und Sammelversand an den Trainer erst später dazukommen?",
+     "Bist du bereit, für 2–3 Musterdrucke etwa 30 € (Schätzung, Anbieter noch ungeprüft) auszugeben?"
+    ],
+    "neues_projekt": ""
    }
   ],
+  "parkplatz": [
+   {
+    "id": "I1",
+    "titel": "Content: Warum Vorbestellpreise oft Hype-Preise sind",
+    "beschreibung": "Einen kurzen Beitrag oder ein Video erstellen, das den Preisverlauf des Booster Bundles zeigt: Vorbestellung bei fast 100 $, heute etwa 61 $ Marktpreis. _Kritiker (PRÜFEN): Die Zahlen sind US-Preise (Vorbestellung ca. 100 $, jetzt ca. 61 $). Ohne deutschen Verlauf wäre die Aussage für deutsche Zuschauer nur halb belegt. Außerdem kostet der Beitrag Zeit und ist nur kurz aktuell._",
+    "datum": "2026-12-22",
+    "potenzial": null,
+    "einwand": "",
+    "wild": false
+   },
+   {
+    "id": "I2",
+    "titel": "Feste Ankauf-Checkliste: Fake-Check plus Preisquellen",
+    "beschreibung": "Aus dem Elbenwald-Ratgeber (8 Tests) und dem Preisvergleich Cardmarket/eBay eine kurze Pflicht-Checkliste für jeden Ankauf erstellen und als Content-Beitrag aufbereiten. _Kritiker (GO): Eine Checkliste bringt allein keinen Gewinn, und ein Content-Beitrag zu Fake-Karten ist wenig besonders, weil es viele ähnliche Ratgeber gibt. Der Aufwand lohnt sich nur, wenn die Liste kurz bleibt und für den eigenen Ankauf gedacht ist. Die eBay-Price-Guide-Meldung konnte ich im Web nicht bestätige_",
+    "datum": "2026-12-22",
+    "potenzial": null,
+    "einwand": "",
+    "wild": false
+   },
+   {
+    "id": "I5",
+    "titel": "Gutschein 'Dein erstes Tor': Weihnachtstest ohne Anlass",
+    "beschreibung": "Großeltern oder Eltern kaufen jetzt einen Gutschein für eine Karte, die erst nach dem echten Anlass erstellt wird, z. B. dem ersten Tor. Der Gutschein ist selbst ein kleiner Papierumschlag zum Verschenken. Das testet, ob jemand überhaupt Geld für die Idee ausgibt, bevor du Stückkosten kennst. Vorher klären: Gutscheine haben steuerliche und rechtliche Besonderheiten, Verfallsfristen und Rückerstattung. Das bitte fachlich prüfen lassen. Jugendliche brauchen dabei weiterhin die Einwilligung der Elt",
+    "datum": "2026-12-22",
+    "potenzial": null,
+    "einwand": "Das ist ein Verkauf von Geld gegen ein Versprechen, bevor Produkt, Kosten, Gewerbeanmeldung und Steuerfragen geklärt sind. Gutscheine haben eigene rechtliche Regeln (Verfall, Rückerstattung, Umsatzsteuer). Bis Weihnachten bleiben nur etwa 1",
+    "wild": false
+   }
+  ],
+  "stimmen": {},
   "bericht_url": "",
   "offen": false,
   "projekte": [
@@ -1038,7 +1928,7 @@
     "haupt": true,
     "zuletzt": "2026-12-22",
     "herkunft": null,
-    "steckbrief": "# Konzept: Erinnerungskarten für den Amateurfußball\n\n## Kurzfassung\nWir verkaufen Erinnerungskarten für einen konkreten Anlass im Amateurfußball (Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied). Gedruckt wird per Print on Demand, also ohne Lager. Einstiegsprodukt ist die **Meilenstein-Karte**, später folgen Mannschafts-Sets und eine Gegner-Karte. Die Spieldaten liefert der Besteller selbst, wir greifen nichts von fussball.de ab. Zuerst klären wir, wer wirklich zahlt und wer im Verein mitentscheidet, bevor wir etwas verkaufen.\n\n## Produkt\n**1. Einstieg: Meilenstein-Karte (eine Karte, ein Anlass)**\n- Anlässe: Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied.\n- Inhalt: Name, Datum, Ort, Ergebnis, Tore und ein kurzer Text zum besonderen Moment.\n- Das Design ist neutral, in frei wählbaren Vereinsfarben und ohne Wappen.\n- Warum das stärkste Einstiegsprodukt: Ein Anlass löst Gefühle und Geschenkkäufe aus, und jedes Wochenende entstehen neue Anlässe.\n\n**2. Ausbau: Mannschafts-Kartenset**\n- Kader plus Trainer, Betreuer und Platzwart, mit Rollen wie \"Kapitän\" oder \"Dauerbrenner\".\n- Trainer oder Kassenwart bestellen vorab für das Team. Das bedeutet kein Lagerrisiko und voraussichtlich mehr Umsatz pro Bestellung (Annahme, der Test muss sie prüfen).\n\n**3. Zusatz: Gegner-Karte**\n- Optionale Karte für den besten Gegenspieler. Sie braucht nur eine zusätzliche Vorlage und ist zunächst ein Test, ob die Geste ankommt.\n\n## Zielgruppe\nKäufer und Entscheider sind oft verschiedene Personen. Wer beide bedient, verkauft leichter.\n- **Eltern, Partner, Großeltern:** Sie zahlen die Einzelkarte. Das ist unser Startpunkt.\n- **Trainer, Kassenwart, Jugendleiter, Vorstand:** Sie bestellen Sets oder müssen etwas erlauben (z. B. Weiterleitung im Mannschaftschat, Wappen). Wer was entscheidet, ist noch eine Vermutung. Das prüfen wir.\n- Start mit einem kleinen, persönlich bekannten Umfeld.\n\n## Preise & Kosten\n- Es gibt noch keine belastbaren Zahlen. Druck- und Versandkosten der Anbieter müssen erst verglichen werden.\n- Regel: Verkaufspreis minus Druck, Versand, Gebühren und Steuern ergibt den Gewinn pro Karte. Erst damit lässt sich ausrechnen, wie viele Verkäufe das Stadtziel (1000 € Gewinn im Monat) braucht.\n- Kosten bis zum Test (Schätzung): niedrig, im Wesentlichen ein paar Musterdrucke plus Zeit.\n\n## Umsetzung\n- Ein einfaches Bestellformular fragt Anlass, Name, Datum, Ort, Ergebnis und Tore ab.\n- Eine Design-Vorlage pro Anlass, mit Claude als Hilfe beim Bauen. Programmieren ist nicht nötig.\n- Zuerst 2–3 Musterdrucke bestellen und Qualität prüfen. Erst danach wird etwas verkauft.\n- Zeitaufwand: Die erste Vorlage braucht einige Wochen bei 5–10 Std./Woche.\n\n## Recht\n- Keine Daten von fussball.de und keine Logos von DFB oder Ligen.\n- Vereinswappen nur mit schriftlicher Zustimmung des Vereins.\n- Bei Jugendlichen ist die Einwilligung der Eltern Pflicht. Ohne Einwilligung gibt es keine Karte, auch keine Gegner-Karte.\n- Namen und Fotos werden nur für den Auftrag genutzt. Datenschutzerklärung und Impressum sind nötig.\n- Offen vor dem ersten Verkauf: Gewerbeanmeldung, Steuern, Widerrufsrecht bei personalisierter Ware. Ich bin kein Rechtsberater, bitte fachlich prüfen lassen.\n\n## Marketing\n- Der Anlass steht im Mittelpunkt der Ansprache, nicht das Produkt.\n- **Weg über den Mannschaftschat:** Wir erstellen einen kurzen, teilbaren Text mit Bild, z. B. \"Wann war das erste Tor deines Kindes?\". Ein Trainer oder Elternteil leitet ihn freiwillig in die Elterngruppe weiter. Wer antwortet, bekommt einen kostenlosen digitalen Entwurf. Wir schreiben niemanden ungefragt an. Warum das gut ist: Die Gruppe trägt die Idee weiter, es kostet kaum etwas außer Zeit, und wir sehen schnell, ob Interesse besteht. Datenschutz: Antworten mit Kindernamen gehen privat an uns, nicht in die Gruppe. Entwürfe für Jugendliche gibt es nur mit Zustimmung der Eltern.\n- Die Gegner-Karte kann als Gesprächsanlass zwischen Vereinen dienen.\n- Social-Media-Grafiken kommen erst später.\n\n## Nächster Test\n1. **Mini-Umfrage** mit 5–8 Personen aus dem Bekanntenkreis (0 €): Wer entscheidet bei euch im Verein über so etwas? Wer würde zahlen, wer müsste erlauben? Daraus entsteht eine einfache Übersicht je Verein.\n2. Eine Vorlage \"Erstes Tor\" bauen, neutral, ohne Wappen und ohne Foto.\n3. 2–3 Musterdrucke bestellen, Qualität und echte Kosten notieren.\n4. Den Mannschaftschat-Aufruf über einen bekannten Trainer oder ein Elternteil testen. Gezählt wird, wie viele Personen antworten und ob jemand einen Preis nennt.\n5. Erst danach über Sets entscheiden. Eine Kaufzusage zählt mehr als freundliches Lob.\n\n## Offene Punkte\n- Echte Druck- und Versandkosten sowie ein Preisrahmen.\n- Auswahl des Print-on-Demand-Anbieters (Qualität, Versand, Datenschutz).\n- Einwilligung der Eltern bei Jugendspielern: Wie wird sie eingeholt und dokumentiert?\n- Foto oder kein Foto auf der Karte?\n- Gewerbeanmeldung und Steuerfragen.\n- Vereinsprovision für die Mannschaftskasse als Anreiz für Trainer: Das prüfen wir erst, wenn die echten Kosten bekannt sind. Dann muss die Marge danach noch positiv sein, und steuerliche und vereinsrechtliche Fragen müssen vorher geklärt werden.\n"
+    "steckbrief": "# Konzept: Erinnerungskarten für den Amateurfußball\n\n## Kurzfassung\nWir verkaufen Erinnerungskarten für einen konkreten Anlass im Amateurfußball (Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied). Gedruckt wird per Print on Demand, also ohne Lager. Einstiegsprodukt ist die **Meilenstein-Karte**. Mannschafts-Sets und eine Gegner-Karte folgen später. Die Spieldaten liefert der Besteller selbst, wir greifen nichts von fussball.de ab. Bevor wir Preise festlegen, klären wir die echten Stück- und Versandkosten, denn bei Einzelstücken entscheidet oft der Versand über die Marge.\n\n## Produkt\n**1. Einstieg: Meilenstein-Karte (eine Karte, ein Anlass)**\n- Anlässe: Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied.\n- Inhalt: Name, Datum, Ort, Ergebnis, Tore und ein kurzer Text zum besonderen Moment.\n- Das Design ist neutral, in frei wählbaren Vereinsfarben und ohne Wappen.\n- Im Test gibt es zwei Stufen:\n  - **Digitaler Entwurf** mit Wasserzeichen und niedriger Auflösung. Er ist kostenlos, damit man ihn nicht einfach als Screenshot nutzen kann.\n  - **Gedruckte Karte.**\n- Gezählt wird, wer vom Entwurf zur gedruckten Karte wechselt.\n- Ein Geschenkset (Umschlag, Mappe oder Rahmen) kommt erst, wenn jemand danach fragt oder der Kartenverkauf läuft. Es bringt sonst schon im Test neue Kosten und Aufwand.\n\n**2. Ausbau: Mannschafts-Kartenset**\n- Kader plus Trainer, Betreuer und Platzwart, mit Rollen wie \"Kapitän\" oder \"Dauerbrenner\".\n- Trainer oder Kassenwart bestellen vorab für das Team. Das bedeutet kein Lagerrisiko und voraussichtlich mehr Umsatz pro Bestellung (Annahme, der Test muss sie prüfen).\n\n**3. Zusatz: Gegner-Karte**\n- Optionale Karte für den besten Gegenspieler, zunächst nur als Test, ob die Geste ankommt.\n\n## Zielgruppe\nKäufer und Entscheider sind oft verschiedene Personen.\n- **Eltern, Partner, Großeltern:** Sie zahlen die Einzelkarte. Das ist unser Startpunkt.\n- **Trainer, Kassenwart, Jugendleiter, Vorstand:** Sie bestellen Sets oder müssen etwas erlauben (z. B. Weiterleitung im Mannschaftschat, Wappen). Wer was entscheidet, ist noch eine Vermutung, die wir prüfen.\n- Start mit einem kleinen, persönlich bekannten Umfeld.\n\n## Preise & Kosten\n- Es gibt noch keine belastbaren Zahlen. Preise werden erst festgelegt, wenn die echten Stückkosten feststehen. Vorher wirkt auch keine Preisstaffelung.\n- Regel: Verkaufspreis minus Druck, Versand, Gebühren und Steuern ergibt den Gewinn pro Karte. Daraus rechnen wir aus, wie viele Verkäufe das Stadtziel (1000 € Gewinn im Monat) braucht.\n- **Versand zuerst klären:** Bei Einzelstücken ist er oft ein großer Kostenblock. Bei 2–3 Anbietern fragen wir an:\n  - Druck- und Versandkosten pro Karte,\n  - ob eine Sammellieferung an eine Adresse möglich ist und was sie kostet,\n  - Datenschutz und Qualität.\n- **Versandmodell:**\n  - Einzelversand an den Käufer ist der Standard. Er ist einfacher, aber voraussichtlich teurer, vielleicht mit Aufpreis.\n  - Sammelversand an Trainer oder Kassenwart (z. B. Bestellschluss Mittwoch nach dem Spieltag) ist nur eine Option, wenn die Anbieter ihn erlauben und er wirklich spart.\n  - Nachteil des Sammelns: Wer auf ein Geschenk wartet, ist weniger begeistert.\n- **Preismodell:** Zuerst nur Einzelkarten pro Stück. Saisonpakete und Abos prüfen wir erst, wenn Einzelkäufe laufen und die Kosten bekannt sind.\n- Kosten bis zum Test (Schätzung): niedrig, im Wesentlichen ein paar Musterdrucke plus Zeit.\n\n## Umsetzung\n- Ein einfaches Bestellformular fragt Anlass, Name, Datum, Ort, Ergebnis und Tore ab.\n- Eine Design-Vorlage pro Anlass, mit Claude als Hilfe beim Bauen. Programmieren ist nicht nötig.\n- Zuerst 2–3 Musterdrucke bestellen und Qualität prüfen. Erst danach wird etwas verkauft.\n- Bei Übergabe über den Trainer wird jede Karte einzeln im Umschlag verpackt, damit niemand fremde Bestellungen sieht.\n- Zeitaufwand: Die erste Vorlage braucht einige Wochen bei 5–10 Std./Woche.\n\n## Recht\n- Keine Daten von fussball.de und keine Logos von DFB oder Ligen.\n- Vereinswappen nur mit schriftlicher Zustimmung des Vereins.\n- Bei Jugendlichen ist die Einwilligung der Eltern Pflicht. Ohne Einwilligung gibt es keine Karte, auch keine Gegner-Karte.\n- Namen und Fotos werden nur für den Auftrag genutzt. Datenschutzerklärung und Impressum sind nötig.\n- Beim Sammelversand sieht der Trainer sonst, wer was bestellt hat. Das ist bei Jugendlichen datenschutzrelevant, daher die Einzelverpackung.\n- Offen vor dem ersten Verkauf: Gewerbeanmeldung, Steuern, Widerrufsrecht bei personalisierter Ware. Ich bin kein Rechtsberater, bitte fachlich prüfen lassen.\n\n## Marketing\n- Der Anlass steht im Mittelpunkt der Ansprache, nicht das Produkt.\n- **Weg über den Mannschaftschat:** Wir erstellen einen kurzen, teilbaren Text mit Bild, z. B. \"Wann war das erste Tor deines Kindes?\". Ein Trainer oder Elternteil leitet ihn freiwillig in die Elterngruppe weiter. Wer antwortet, bekommt einen kostenlosen digitalen Entwurf mit Wasserzeichen. Wir schreiben niemanden ungefragt an. Warum das gut ist: Die Gruppe trägt die Idee weiter, es kostet kaum etwas außer Zeit, und wir sehen schnell, ob Interesse besteht. Antworten mit Kindernamen gehen privat an uns, nicht in die Gruppe. Entwürfe für Jugendliche gibt es nur mit Zustimmung der Eltern.\n- Die Gegner-Karte kann als Gesprächsanlass zwischen Vereinen dienen.\n- Social-Media-Grafiken kommen erst später.\n\n## Nächster Test\n1. **Anbieteranfrage** (0 €): 2–3 Print-on-Demand-Anbieter nach Stückpreis, Versand und Sammellieferung fragen und alles in einer Tabelle festhalten.\n2. **Mini-Umfrage** mit 5–8 Personen aus dem Bekanntenkreis (0 €): Wer entscheidet im Verein, wer zahlt, wer müsste erlauben?\n3. Vorlage \"Erstes Tor\" bauen, neutral, ohne Wappen und ohne Foto.\n4. 2–3 Musterdrucke bestellen, Qualität und echte Kosten notieren.\n5. Mannschaftschat-Aufruf über einen bekannten Trainer oder ein Elternteil testen. Gezählt wird, wie viele antworten, wie viele vom Entwurf zur gedruckten Karte wechseln und ob jemand einen Preis nennt.\n6. Erst danach über Preise, Sets und Geschenkset entscheiden. Eine Kaufzusage zählt mehr als freundliches Lob.\n\n## Offene Punkte\n- Echte Druck- und Versandkosten, Sammellieferung ja oder nein, danach ein Preisrahmen.\n- Auswahl des Print-on-Demand-Anbieters (Qualität, Versand, Datenschutz).\n- Einwilligung der Eltern bei Jugendspielern: Wie wird sie eingeholt und dokumentiert?\n- Foto oder kein Foto auf der Karte?\n- Gewerbeanmeldung und Steuerfragen.\n- Vereinsprovision für die Mannschaftskasse als Anreiz für Trainer: Das prüfen wir erst, wenn die echten Kosten bekannt sind. Die Marge muss danach noch positiv sein, und steuerliche und vereinsrechtliche Fragen müssen vorher geklärt werden.\n"
    }
   ]
  },
@@ -1058,10 +1948,10 @@
   },
   {
    "datum": "2026-12-22",
-   "deals": 1,
+   "deals": 9,
    "go": 0,
-   "gewinn": 0,
-   "kasse": 247.36
+   "gewinn": 60.61,
+   "kasse": 246.74
   }
  ],
  "github": {

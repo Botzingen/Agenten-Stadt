@@ -140,6 +140,47 @@
    "muss_stimmen": "Der Preisverlauf muss belegbar sein, z. B. mit Screenshots von TCGplayer oder Cardmarket. Es muss ein Lerninhalt für das Publikum sein und kein Kaufaufruf. Der Beitrag darf nur wenig Zeit kosten.",
    "naechster_schritt": "Höchstens 30–45 Minuten einplanen. Zuerst den deutschen Preisverlauf aus Cardmarket und einem Händler holen, dann eine kurze Grafik oder einen Post machen. Als Lernbeitrag formulieren, ohne Kaufempfehlung und ohne Kanalumsatz zu versprechen. Wenn der deutsche Verlauf nicht belegbar ist, lassen.",
    "lernpunkt": "Ein Beitrag ist wiederholbar und kostet kein Kapital. Der Wert für das Monatsziel entsteht aber erst, wenn der Kanal Reichweite oder Einnahmen aufbaut. Das ist kurzfristig unsicher."
+  },
+  {
+   "datum": "2026-12-22",
+   "titel": "Classic Collection: Preis-Spread beobachten",
+   "art": "beobachten",
+   "news": "Cardmarket: 30th Celebration Classic Collection bei rund 149 €",
+   "quelle": "https://otakura.com/en/blogs/la-tana-del-nerd/how-to-spot-fake-pokemon-cards",
+   "was": "Die 30th Celebration Classic Collection auf die Merkliste setzen und Trendpreis sowie günstigstes Angebot einige Wochen verfolgen.",
+   "warum": "Trend (149,20 €) und günstigstes Angebot (119,99 €) liegen etwa 20 % auseinander. Ob ein Flip nach Gebühren lohnt, zeigt erst der real erzielte Verkaufspreis, nicht der Trend. Das Produkt bindet viel Kapital. Die Quelle der Meldung wirkt thematisch unpassend, deshalb die Zahlen auf Cardmarket selbst gegenprüfen.",
+   "zeitfenster": "Wochen, vor jedem Kauf",
+   "kapital_eur": 0.0,
+   "urteil": "PRÜFEN",
+   "risiko": 2,
+   "gegenargument": "Die 149,20 € passen nicht zu dem, was ich auf Cardmarket finde. Das 30th Celebration Classic Collection Booster hat dort einen Trendpreis von 72,08 €. Die Zahl stammt zudem aus einem Blog über Fake-Karten, nicht aus einem Preisguide. Vermutlich ist ein anderes Produkt oder eine Einzelkarte gemeint, ",
+   "muss_stimmen": "Es gibt ein klar benanntes Cardmarket-Produkt mit Trend um 149 € und günstigstem Angebot um 120 €. Der Abstand von etwa 20 % muss mehrere Wochen bestehen bleiben. Der Verkaufspreis nach Gebühren und Versand muss deutlich über dem Einkaufspreis liegen. Außerdem muss das Produkt tatsächlich verkauft w",
+   "naechster_schritt": "Nichts kaufen. Öffne Cardmarket selbst und suche das genaue Produkt. Prüfe, ob es überhaupt eines mit rund 149 € gibt, und schaue dir den 30-Tage- und 7-Tage-Schnitt an. Wenn du es nicht findest, streiche den Eintrag von der Merkliste. Wenn du es findest, notiere dir 2 bis 3 Wochen lang Trend, günst",
+   "lernpunkt": "Der Name eines Produkts allein reicht nicht. Eine Zahl aus einer unpassenden Quelle kann sich auf ein ganz anderes Produkt beziehen, und erst der Abgleich mit der Originalseite zeigt, was gemeint ist.",
+   "merkliste": {
+    "name": "30th Celebration Classic Collection",
+    "suchbegriff": "30th Celebration Classic Collection",
+    "muss_enthalten": [
+     "Classic Collection"
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-22",
+   "titel": "Feste Ankauf-Checkliste: Fake-Check plus Preisquellen",
+   "art": "idee",
+   "news": "Fälschungs-Ratgeber: 8 Tests für Einzelkarten und Slabs",
+   "quelle": "https://elbenwald.com/blogs/gaming/how-to-spot-fake-pokemon-cards",
+   "was": "Aus dem Elbenwald-Ratgeber (8 Tests) und dem Preisvergleich Cardmarket/eBay eine kurze Pflicht-Checkliste für jeden Ankauf erstellen und als Content-Beitrag aufbereiten.",
+   "warum": "Ein vermiedener Fake-Kauf spart mehr, als ein Schnäppchen bringt, und macht Gewinne wiederholbar. Der neue eBay Price Guide ist eine zusätzliche Preisquelle, ersetzt aber nicht den Vergleich mit Cardmarket. Der Besitzer lernt dabei die Prüfschritte.",
+   "zeitfenster": "sofort, vor dem nächsten Ankauf",
+   "kapital_eur": 0.0,
+   "urteil": "GO",
+   "risiko": 1,
+   "gegenargument": "Eine Checkliste bringt allein keinen Gewinn, und ein Content-Beitrag zu Fake-Karten ist wenig besonders, weil es viele ähnliche Ratgeber gibt. Der Aufwand lohnt sich nur, wenn die Liste kurz bleibt und für den eigenen Ankauf gedacht ist. Die eBay-Price-Guide-Meldung konnte ich im Web nicht bestätige",
+   "muss_stimmen": "",
+   "naechster_schritt": "",
+   "lernpunkt": ""
   }
  ]
 }

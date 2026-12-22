@@ -1,7 +1,15 @@
-[hook] Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen. Tag 2 in Botzingen – und es ist einiges passiert.
+[hook] Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen. Tag 0 in Botzingen – und es ist einiges passiert.
 
-[news] Neues vom Kiosk: Markt: 30th Celebration Booster Bundle fast auf Marktpreis. Promo: 30th Celebration ex Tins mit Sylveon-/Greninja-ex-Promo.
+[update] Das Tagesupdate: Heute wurde nichts gekauft und nichts verkauft. Lieber warten, als einen schlechten Deal zu machen. Der Researcher hat 0 neue Deals mit grünem Licht gefunden.
 
-[geschichte] Und heute schauen wir hinter die Kulissen: Kiosk. Hier arbeitet der Zeitungsjunge mit Schiebermütze. Die Aufgabe: sammelt jeden Morgen die Pokémon-News: neue Sets, Reprints, Promos.
+[news] Neues vom Kiosk: Markt: Cardmarket: 30th Celebration Classic Collection bei rund 149 €. Markt: eBay führt Price Guide gegen Preismanipulation bei Pokémon-Karten ein.
+
+[researcher] In der Bibliothek hat der Researcher heute 3793 Angebote durchsucht und 629 Karten erkannt.
+
+[kritiker] Vor Gericht: 0 Mal grünes Licht, 9 Mal genauer hinsehen. Lieber kein Deal als ein schlechter.
+
+[deal] Der Deal des Tages: Glumanda 101/100 (Sturmtief). Einkauf 26,10 Euro, sicher verkaufbar für etwa 50,50 Euro.
+
+[geschichte] Und heute schauen wir hinter die Kulissen: Bibliothek. Hier arbeitet der Researcher mit Lupe und Buch. Die Aufgabe: sucht jeden Morgen hunderte Angebote durch und vergleicht sie mit echten Verkaufspreisen.
 
 [outro] Morgen sucht die Stadt weiter – und wer weiß, was dann im Kassenbuch steht. Folg der Stadt, damit du es nicht verpasst.

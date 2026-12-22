@@ -154,6 +154,77 @@
    "kurzfassung": "Heute sind keine neuen Ideen und kein Kritiker-Urteil eingegangen. Zum Blickwinkel \"Was Leute nervt\" gibt es also nichts zusammenzufassen, und ich erfinde nichts dazu. Da keine Idee vorliegt, entsteht heute auch kein neues Projekt. Das kostet nichts, und bis zum nächsten Durchlauf bleibt alles, wie es ist.",
    "fragen": [],
    "neues_projekt": ""
+  },
+  {
+   "datum": "2026-12-22",
+   "projekt": "P0",
+   "projekt_titel": "Amateurfußball – Print on Demand",
+   "thema": "Preise und Kosten",
+   "frei": false,
+   "ideen": [
+    {
+     "titel": "Spieltags-Sammelversand an den Trainer",
+     "beschreibung": "Bestellungen einer Mannschaft werden gesammelt (z. B. bis Mittwoch nach dem Spieltag) und als eine Sendung an den Trainer oder Kassenwart geliefert. Der Versand wird so auf mehrere Karten verteilt, und die Karten können im Vereinsheim übergeben werden. Warum das lehrreich ist: Beim Print on Demand ist der Versand bei Einzelstücken oft ein großer Kostenblock. Sammeln ist einer der wenigen Hebel dagegen. Ob Anbieter Sammellieferungen an eine Adresse erlauben und was das spart, ist ungeprüft und muss erst bei den Anbietern erfragt werden.",
+     "aufwand": "klein",
+     "kosten": "0 € zum Ausprobieren. Es zählt nur, was die Anbieter für den Versand berechnen (noch unbekannt).",
+     "wild": false,
+     "id": "I3"
+    },
+    {
+     "titel": "Dreistufen-Preisleiter: Entwurf, Karte, Geschenkset",
+     "beschreibung": "Stufe 1 ist der kostenlose digitale Entwurf (steht schon im Konzept) und dient als Köder. Stufe 2 ist die gedruckte Karte. Stufe 3 ist ein Geschenkset mit Karte, Umschlag und Rahmen oder Mappe. Viele Käufer greifen zur mittleren Stufe, wenn daneben eine teurere steht (Ankereffekt). Im Test kannst du nur zählen, wer welche Stufe wählt. Preise setzt du erst, wenn die echten Stückkosten feststehen.",
+     "aufwand": "mittel",
+     "kosten": "Nur Zeit. Für das Geschenkset kommen Musterkosten für Rahmen oder Mappe dazu (noch unbekannt).",
+     "wild": false,
+     "id": "I4"
+    },
+    {
+     "titel": "Gutschein 'Dein erstes Tor': Weihnachtstest ohne Anlass",
+     "beschreibung": "Großeltern oder Eltern kaufen jetzt einen Gutschein für eine Karte, die erst nach dem echten Anlass erstellt wird, z. B. dem ersten Tor. Der Gutschein ist selbst ein kleiner Papierumschlag zum Verschenken. Das testet, ob jemand überhaupt Geld für die Idee ausgibt, bevor du Stückkosten kennst. Vorher klären: Gutscheine haben steuerliche und rechtliche Besonderheiten, Verfallsfristen und Rückerstattung. Das bitte fachlich prüfen lassen. Jugendliche brauchen dabei weiterhin die Einwilligung der Eltern.",
+     "aufwand": "mittel",
+     "kosten": "Gering (Gutscheinvorlage, evtl. Druck von wenigen Stück). Rechtsprüfung offen.",
+     "wild": false,
+     "id": "I5"
+    },
+    {
+     "titel": "Saison-Album: Sammelmappe mit Nachschub-Abo",
+     "beschreibung": "Jede Mannschaft bekommt eine schöne Sammelmappe oder ein Album im Stil von Sammelbildern. Während der Saison kommen Meilenstein-Karten dazu, wenn sie passieren, z. B. als Saisonpaket mit 3 oder 5 Karten, das man vorab bucht. Der Sammeltrieb und der Lokalstolz tragen die Idee: Die Lücke im Album ist die Verkaufsstrategie. Das ist für heute zu groß, weil Vorauszahlung, Abo-Recht und Planung der Anlässe geklärt werden müssen. Der Funke ist aber, aus Einzelkäufen wiederkehrende Umsätze zu machen. Das ist der sicherste Weg zu einem festen Monatsgewinn.",
+     "aufwand": "groß",
+     "kosten": "Unbekannt. Mappen oder Alben müssten erst bei Anbietern angefragt werden. Vorläufig nur als Papiermodell zeigen und Interesse abfragen.",
+     "wild": true,
+     "id": "I6"
+    }
+   ],
+   "bewertungen": [
+    {
+     "titel": "Spieltags-Sammelversand an den Trainer",
+     "urteil": "verbessern",
+     "einwand": "Sammeln kann Versandkosten senken, aber Meilensteine passieren zu unterschiedlichen Zeiten. Wer eine Woche auf ein Geschenk warten muss, ist weniger begeistert. Außerdem sieht der Trainer, wer was bestellt hat, und bei Jugendlichen ist das datenschutzrelevant.",
+     "verbesserung": "Zuerst bei 2-3 Anbietern fragen, ob eine Sammellieferung an eine Adresse möglich ist und was sie kostet. Danach Sammelversand nur als Option anbieten, neben Einzelversand mit Aufpreis. Zum Datenschutz: Karten einzeln verpackt und mit Umschlag übergeben, damit niemand fremde Bestellungen sieht. Warum das lehrreich ist: Die Marge pro Karte entscheidet sich oft beim Versand. Das sollte vor dem Preis geklärt sein.",
+     "id": "I3"
+    },
+    {
+     "titel": "Dreistufen-Preisleiter: Entwurf, Karte, Geschenkset",
+     "urteil": "verbessern",
+     "einwand": "Der Ankereffekt wirkt nur mit echten Preisen, und die kennen wir noch nicht. Ein kostenloser Entwurf kann außerdem als Screenshot reichen, dann kauft niemand die Karte. Ein Geschenkset mit Rahmen oder Mappe bringt schon in der Testphase neue Kosten und Aufwand.",
+     "verbesserung": "Im Test nur zwei Stufen: digitaler Entwurf mit Wasserzeichen und niedriger Auflösung, dazu die gedruckte Karte. Das Geschenkset kommt erst, wenn jemand danach fragt oder der Kartenverkauf läuft. Preise erst nach den echten Stückkosten festlegen. Im Test zählen, wer vom Entwurf zur gedruckten Karte wechselt.",
+     "id": "I4"
+    },
+    {
+     "titel": "Gutschein 'Dein erstes Tor': Weihnachtstest ohne Anlass",
+     "urteil": "parken",
+     "einwand": "Das ist ein Verkauf von Geld gegen ein Versprechen, bevor Produkt, Kosten, Gewerbeanmeldung und Steuerfragen geklärt sind. Gutscheine haben eigene rechtliche Regeln (Verfall, Rückerstattung, Umsatzsteuer). Bis Weihnachten bleiben nur etwa 10 Tage, das ist zu knapp für saubere Klärung.",
+     "verbesserung": "Gut ist die Frage, ob jemand wirklich Geld ausgibt. Das lässt sich risikoärmer prüfen: Eine unverbindliche Interessenliste (",
+     "id": "I5"
+    }
+   ],
+   "kurzfassung": "Das Konzept bleibt bei der Meilenstein-Karte per Print on Demand. Neu ist, dass wir zuerst die echten Stück- und Versandkosten bei 2–3 Anbietern klären und erst danach Preise festlegen. Im Test gibt es nur zwei Stufen: einen digitalen Entwurf mit Wasserzeichen und die gedruckte Karte. Sammelversand an den Trainer bleibt eine Option neben dem Einzelversand, mit Einzelverpackung wegen des Datenschutzes. Geschenkset, Gutschein und Abo-Modelle warten, bis Kosten und Nachfrage bekannt sind.",
+   "fragen": [
+    "Soll der erste Test nur mit erwachsenen Spielern (ohne Jugendliche) starten, um die Einwilligung der Eltern zunächst auszuklammern?",
+    "Soll der Test zuerst nur mit Einzelversand an die Käufer laufen und Sammelversand an den Trainer erst später dazukommen?",
+    "Bist du bereit, für 2–3 Musterdrucke etwa 30 € (Schätzung, Anbieter noch ungeprüft) auszugeben?"
+   ],
+   "neues_projekt": ""
   }
  ],
  "berichte": {},
@@ -165,11 +236,41 @@
    "haupt": true,
    "status": "aktiv",
    "konzept": "ideen/konzept.md",
-   "themen_nr": 2,
+   "themen_nr": 3,
    "zuletzt": "2026-12-22"
   }
  ],
  "briefkasten_issue": 1,
- "zeiger": 3,
- "blick_nr": 2
+ "zeiger": 4,
+ "blick_nr": 2,
+ "parkplatz": [
+  {
+   "id": "I1",
+   "titel": "Content: Warum Vorbestellpreise oft Hype-Preise sind",
+   "beschreibung": "Einen kurzen Beitrag oder ein Video erstellen, das den Preisverlauf des Booster Bundles zeigt: Vorbestellung bei fast 100 $, heute etwa 61 $ Marktpreis. _Kritiker (PRÜFEN): Die Zahlen sind US-Preise (Vorbestellung ca. 100 $, jetzt ca. 61 $). Ohne deutschen Verlauf wäre die Aussage für deutsche Zuschauer nur halb belegt. Außerdem kostet der Beitrag Zeit und ist nur kurz aktuell._",
+   "datum": "2026-12-22",
+   "potenzial": null,
+   "einwand": "",
+   "wild": false
+  },
+  {
+   "id": "I2",
+   "titel": "Feste Ankauf-Checkliste: Fake-Check plus Preisquellen",
+   "beschreibung": "Aus dem Elbenwald-Ratgeber (8 Tests) und dem Preisvergleich Cardmarket/eBay eine kurze Pflicht-Checkliste für jeden Ankauf erstellen und als Content-Beitrag aufbereiten. _Kritiker (GO): Eine Checkliste bringt allein keinen Gewinn, und ein Content-Beitrag zu Fake-Karten ist wenig besonders, weil es viele ähnliche Ratgeber gibt. Der Aufwand lohnt sich nur, wenn die Liste kurz bleibt und für den eigenen Ankauf gedacht ist. Die eBay-Price-Guide-Meldung konnte ich im Web nicht bestätige_",
+   "datum": "2026-12-22",
+   "potenzial": null,
+   "einwand": "",
+   "wild": false
+  },
+  {
+   "id": "I5",
+   "titel": "Gutschein 'Dein erstes Tor': Weihnachtstest ohne Anlass",
+   "beschreibung": "Großeltern oder Eltern kaufen jetzt einen Gutschein für eine Karte, die erst nach dem echten Anlass erstellt wird, z. B. dem ersten Tor. Der Gutschein ist selbst ein kleiner Papierumschlag zum Verschenken. Das testet, ob jemand überhaupt Geld für die Idee ausgibt, bevor du Stückkosten kennst. Vorher klären: Gutscheine haben steuerliche und rechtliche Besonderheiten, Verfallsfristen und Rückerstattung. Das bitte fachlich prüfen lassen. Jugendliche brauchen dabei weiterhin die Einwilligung der Elt",
+   "datum": "2026-12-22",
+   "potenzial": null,
+   "einwand": "Das ist ein Verkauf von Geld gegen ein Versprechen, bevor Produkt, Kosten, Gewerbeanmeldung und Steuerfragen geklärt sind. Gutscheine haben eigene rechtliche Regeln (Verfall, Rückerstattung, Umsatzsteuer). Bis Weihnachten bleiben nur etwa 1",
+   "wild": false
+  }
+ ],
+ "idee_nr": 6
 }

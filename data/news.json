@@ -14,7 +14,10 @@
   "httpspokemonblogcom20261201pokemontcgdecember2026releasesinclude30thcelebrationtinsmegagreninjaexdeck": "2026-12-22",
   "httpswwwrk9ggtournamenteu001y2ixd46vei0ml2": "2026-12-22",
   "httpspokezentrumdepokemonkartennewsneuepokemonsetsmagmaheartbeatlightningimpactundaurorarippleserscheinenimmai2027": "2026-12-22",
-  "httpspokezentrumdepokemonkartennewsjapanischespokemonsetmegaxmegaparadeerscheint2027": "2026-12-22"
+  "httpspokezentrumdepokemonkartennewsjapanischespokemonsetmegaxmegaparadeerscheint2027": "2026-12-22",
+  "httpsotakuracomenblogslatanadelnerdhowtospotfakepokemoncards": "2026-12-22",
+  "httpswwwkantopostcompokemontcgfakepokemoncards": "2026-12-22",
+  "httpselbenwaldcomblogsgaminghowtospotfakepokemoncards": "2026-12-22"
  },
  "archiv": [
   {
@@ -164,6 +167,36 @@
    "datum": "2026-08-25",
    "quelle": "https://pokezentrum.de/pokemon-karten-news/japanisches-pokemon-set-mega-x-mega-parade-erscheint-2027/",
    "auswirkung": "Japanische High-Class-Sets sind oft Import-Chancen. Erst nach Bekanntwerden der Chase-Karten und Preise prüfen und keine Vorabkäufe auf Spekulation.",
+   "wichtig": false,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "Cardmarket: 30th Celebration Classic Collection bei rund 149 €",
+   "kurz": "Cardmarket zeigte laut Preisguide vom 12.12.2026 einen Trendpreis von 149,20 € für die 30th Celebration Classic Collection. Das günstigste Angebot lag bei 119,99 €.",
+   "kategorie": "Markt",
+   "datum": "2026-12-12",
+   "quelle": "https://otakura.com/en/blogs/la-tana-del-nerd/how-to-spot-fake-pokemon-cards",
+   "auswirkung": "Zwischen Trend und günstigstem Angebot liegen etwa 20 %. Rechne deshalb mit dem tatsächlich erzielbaren Verkaufspreis nach Gebühren, nicht mit dem Trend. Das Produkt ist teuer und bindet viel Kapital.",
+   "wichtig": true,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "eBay führt Price Guide gegen Preismanipulation bei Pokémon-Karten ein",
+   "kurz": "Laut Kanto Post will eBay mit seinem neuen Price Guide die Auswirkungen von Preismanipulation bei Pokémon-Karten verringern. Die Meldung erschien am 7. Dezember.",
+   "kategorie": "Markt",
+   "datum": "2026-12-07",
+   "quelle": "https://www.kantopost.com/pokemon-tcg/fake-pokemon-cards/",
+   "auswirkung": "eBay-Verkaufspreise könnten künftig verlässlicher sein. Prüfe Preise trotzdem mit mehreren Quellen (Cardmarket, eBay-Verkäufe), bevor du einkaufst.",
+   "wichtig": false,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "Fälschungs-Ratgeber: 8 Tests für Einzelkarten und Slabs",
+   "kurz": "Elbenwald hat am 19.12.2026 einen Ratgeber mit 8 Tests aktualisiert. Er behandelt Einzelkarten und gradete Karten (Slabs). Das ist ein allgemeiner Ratgeber und keine konkrete Fälschungswarnung.",
+   "kategorie": "Markt",
+   "datum": "2026-12-19",
+   "quelle": "https://elbenwald.com/blogs/gaming/how-to-spot-fake-pokemon-cards",
+   "auswirkung": "Prüfe Karten vor jedem Ankauf mit einer festen Checkliste. Ein vermiedener Fake-Kauf ist für die Stadt mehr wert als ein riskanter Schnäppchen-Deal.",
    "wichtig": false,
    "gefunden": "2026-12-22"
   }

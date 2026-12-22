@@ -7,7 +7,7 @@
    "preis": 52.99,
    "url": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
    "datum": "2026-12-22",
-   "status": "offen",
+   "status": "nicht gekauft",
    "art": "sealed",
    "deal": {
     "sprache": "de",
@@ -24,7 +24,7 @@
    "preis": 52.99,
    "url": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
    "datum": "2026-12-22",
-   "status": "offen",
+   "status": "nicht gekauft",
    "art": "sealed",
    "deal": {
     "sprache": "de",
@@ -36,5 +36,6 @@
   }
  },
  "naechste_nr": 3,
- "fixkosten_gebucht": "2026-12"
+ "fixkosten_gebucht": "2026-12",
+ "letzter_kommentar": 7961810327
 }

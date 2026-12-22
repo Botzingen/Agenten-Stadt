@@ -72,8 +72,16 @@
    "format": "Das Siegel-Rätsel",
    "titel": "",
    "vorschlag_id": "V2"
+  },
+  {
+   "datum": "2026-12-22",
+   "art": "standard",
+   "format": "",
+   "titel": ""
   }
  ],
  "antworten": [],
- "clips": []
+ "clips": [],
+ "tag_eins": "2026-12-23",
+ "plan": []
 }
