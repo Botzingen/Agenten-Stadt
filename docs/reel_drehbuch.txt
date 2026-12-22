@@ -1,7 +1,7 @@
 [hook] Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen. Tag 2 in Botzingen – und es ist einiges passiert.
 
-[researcher] In der Bibliothek hat der Researcher heute 1124 Angebote durchsucht und 357 Karten erkannt.
+[news] Neues vom Kiosk: Markt: 30th Celebration Booster Bundle fast auf Marktpreis. Promo: 30th Celebration ex Tins mit Sylveon-/Greninja-ex-Promo.
 
-[kritiker] Vor Gericht: 0 Mal grünes Licht, 0 Mal genauer hinsehen. Lieber kein Deal als ein schlechter.
+[geschichte] Und heute schauen wir hinter die Kulissen: Kiosk. Hier arbeitet der Zeitungsjunge mit Schiebermütze. Die Aufgabe: sammelt jeden Morgen die Pokémon-News: neue Sets, Reprints, Promos.
 
 [outro] Morgen sucht die Stadt weiter – und wer weiß, was dann im Kassenbuch steht. Folg der Stadt, damit du es nicht verpasst.

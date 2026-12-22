@@ -9,7 +9,12 @@
   "httpswwwgatetothegamesdepokemonkartenpokemonsammelkarten": "2026-12-22",
   "httpsgemcardsdeblogsnewspokemonreleasekalender": "2026-12-22",
   "httpsxcompokemonrestocksstatus2131101868688359683": "2026-12-22",
-  "httpspokezentrumdekategoriepokemonkartennews": "2026-12-22"
+  "httpspokezentrumdekategoriepokemonkartennews": "2026-12-22",
+  "httpsshoppingyahoocomdealsarticlespokmontcg30thcelebration105657858html": "2026-12-22",
+  "httpspokemonblogcom20261201pokemontcgdecember2026releasesinclude30thcelebrationtinsmegagreninjaexdeck": "2026-12-22",
+  "httpswwwrk9ggtournamenteu001y2ixd46vei0ml2": "2026-12-22",
+  "httpspokezentrumdepokemonkartennewsneuepokemonsetsmagmaheartbeatlightningimpactundaurorarippleserscheinenimmai2027": "2026-12-22",
+  "httpspokezentrumdepokemonkartennewsjapanischespokemonsetmegaxmegaparadeerscheint2027": "2026-12-22"
  },
  "archiv": [
   {
@@ -109,6 +114,56 @@
    "datum": "2026-12-17",
    "quelle": "https://pokezentrum.de/kategorie/pokemon-karten-news/",
    "auswirkung": "Premium-Kollektionen werden oft in großer Menge gedruckt. Mehr Angebot im Q1 kann die Preise für Mega-Lucario-Z-Karten und Sealed drücken. Den Termin in der Planung für Einkäufe berücksichtigen.",
+   "wichtig": false,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "30th Celebration Booster Bundle fast auf Marktpreis",
+   "kurz": "Walmart (USA) verkauft das 30th Celebration Booster Bundle seit dem 18.12. für 63,97 $. Das liegt nur etwa 3 $ über dem TCGplayer-Marktpreis von 60,97 $. Zur Release-Zeit kostete es als Vorbestellung fast 100 $.",
+   "kategorie": "Markt",
+   "datum": "2026-12-18",
+   "quelle": "https://shopping.yahoo.com/deals/articles/pok-mon-tcg-30th-celebration-105657858.html",
+   "auswirkung": "Wenn der Händlerpreis fast so hoch ist wie der Marktpreis, bleibt für Sealed-Flipping keine Marge. Deshalb nur kaufen, wenn nach Gebühren und Versand noch Gewinn übrig ist. Das ist eine US-Quelle, die Lage in Deutschland vorher prüfen.",
+   "wichtig": true,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "30th Celebration ex Tins mit Sylveon-/Greninja-ex-Promo",
+   "kurz": "Seit dem 4. Dezember gibt es zwei 30th Celebration ex Tins. Jede enthält eine Folien-Promo (Sylveon ex oder Greninja ex) und Booster aus dem Set. Am 11. Dezember folgte das Mega Greninja ex League Battle Deck.",
+   "kategorie": "Promo",
+   "datum": "2026-12-01",
+   "quelle": "https://pokemonblog.com/2026/12/01/pokemon-tcg-december-2026-releases-include-30th-celebration-tins-mega-greninja-ex-deck/",
+   "auswirkung": "Tin-Promos sind meist Massenware und selten Flipping-Material. Nur beobachten, ob eine der beiden Promos deutlich teurer gehandelt wird als die andere.",
+   "wichtig": false,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "Europe International Championships: London, 19.–21. Februar 2027",
+   "kurz": "Die EUIC 2027 findet im ExCeL London statt, mit Junior-, Senior- und Masters-Turnier. Die Anmeldung schließt am 14. Februar 2027.",
+   "kategorie": "Termin",
+   "datum": "",
+   "quelle": "https://www.rk9.gg/tournament/EU001-y2IXD46VeI0Ml2",
+   "auswirkung": "Die Woche nach Flinke Fäuste (Release 6.2.) ist ein Meta-Event. Preise für spielbare Karten können sich danach schnell bewegen, deshalb Einzelkarten-Bestände nicht zu lange halten.",
+   "wichtig": false,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "Japan: Drei „ex Star“-Sets erscheinen am 21. Mai 2027",
+   "kurz": "„Magma Heartbeat“, „Lightning Impact“ und „Aurora Ripples“ erscheinen am selben Tag, am 21. Mai 2027. Es sind die ersten Sets der neuen Serie „Pokémon ex Star“. Pokezentrum.de schreibt, die Preise für japanische Boosterpacks würden ab Mai steigen.",
+   "kategorie": "Neues Set",
+   "datum": "2026-11-17",
+   "quelle": "https://pokezentrum.de/pokemon-karten-news/neue-pokemon-sets-magma-heartbeat-lightning-impact-und-aurora-ripples-erscheinen-im-mai-2027/",
+   "auswirkung": "Das betrifft zunächst nur Japan und Import-Sealed. Ein Einfluss auf deutsche Preise ist noch nicht belegt. Bis Mai besteht kein Handlungsbedarf, nur beobachten.",
+   "wichtig": false,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "Japan: „MEGA x MEGA Parade“ High Class Pack am 19. Februar",
+   "kurz": "Das japanische High Class Pack für Sammler erscheint laut Pokezentrum.de am 19. Februar 2027. Es verschiebt sich wegen des 30th-Celebration-Sets ins Jahr 2027. Laut Release-Kalender folgt am 19. März ein „Mega Attack Special Set“. Die Inhalte sind noch offen, Spekulationen über neue Mega-ex sind ein Gerücht.",
+   "kategorie": "Neues Set",
+   "datum": "2026-08-25",
+   "quelle": "https://pokezentrum.de/pokemon-karten-news/japanisches-pokemon-set-mega-x-mega-parade-erscheint-2027/",
+   "auswirkung": "Japanische High-Class-Sets sind oft Import-Chancen. Erst nach Bekanntwerden der Chase-Karten und Preise prüfen und keine Vorabkäufe auf Spekulation.",
    "wichtig": false,
    "gefunden": "2026-12-22"
   }

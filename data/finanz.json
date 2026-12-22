@@ -1,5 +1,40 @@
 {
- "fragen": {},
- "naechste_nr": 1,
+ "fragen": {
+  "K1": {
+   "deal_id": "S-d9173a689c",
+   "karte": "Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina)",
+   "titel": "Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina)",
+   "preis": 52.99,
+   "url": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
+   "datum": "2026-12-22",
+   "status": "offen",
+   "art": "sealed",
+   "deal": {
+    "sprache": "de",
+    "strategie": "halten",
+    "marktpreis": 66.0,
+    "titel": "Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina)",
+    "haendler": "Amazon.de"
+   }
+  },
+  "K2": {
+   "deal_id": "S-d9173a689c",
+   "karte": "Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza)",
+   "titel": "Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza)",
+   "preis": 52.99,
+   "url": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
+   "datum": "2026-12-22",
+   "status": "offen",
+   "art": "sealed",
+   "deal": {
+    "sprache": "de",
+    "strategie": "halten",
+    "marktpreis": 66.0,
+    "titel": "Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza)",
+    "haendler": "Amazon.de"
+   }
+  }
+ },
+ "naechste_nr": 3,
  "fixkosten_gebucht": "2026-12"
 }

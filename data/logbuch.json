@@ -225,13 +225,104 @@
  },
  {
   "datum": "2026-12-22",
-  "zeit": "07:56",
-  "deals": [],
+  "zeit": "18:45",
+  "deals": [
+   {
+    "id": "v1|128262025260|0",
+    "titel": "Mauzi ex 121/088 SIR / Pokemon Optimale Ordnung / Deutsch / NM",
+    "preis": 45.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-20T23:44:13.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/128262025260?_skw=pokemon+illustration+rare&hash=item1ddd03302c:g:RfkAAeSwlhNrKGfJ",
+    "bild": "https://i.ebayimg.com/images/g/RfkAAeSwlhNrKGfJ/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/RfkAAeSwlhNrKGfJ/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/lCYAAeSwCLZrKGfG/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "jayemmm",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 31,
+    "gesamt": 46.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 65.24,
+    "gewinn_sicher": 11.02,
+    "einstellen_fuer": 68.99,
+    "nicht_unter": 57.0,
+    "vk_rechnung": {
+     "preis": 68.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 8.53,
+     "porto": 4.5,
+     "netto": 60.46
+    },
+    "vk_rechnung_sicher": {
+     "preis": 65.24,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 8.12,
+     "porto": 4.5,
+     "netto": 57.12
+    },
+    "gewinn_bei_einstellpreis": 14.36,
+    "rabatt_prozent": 29,
+    "preisquellen": {
+     "avg7": 65.24,
+     "avg30": 70.53,
+     "trend": 66.59
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Mauzi-ex 121/088 (Optimale Ordnung)",
+    "karten_id": "me03-121",
+    "set": "Optimale Ordnung",
+    "set_bestaetigt": true,
+    "bild_referenz": "https://assets.tcgdex.net/de/me/me03/121/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 85.0,
+     "avg7": 65.24,
+     "avg30": 70.53,
+     "trend": 66.59,
+     "low": 47.0,
+     "stand": "2026-12-21"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 65.24,
+    "gewinn_erwartet": 11.02,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mauzi-ex+121%2F088+Optimale+Ordnung+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mauzi-ex+121%2F088+Optimale+Ordnung",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mauzi-ex-121-088-optimale-ordnung/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Mauzi-ex+121%2F088+Optimale+Ordnung&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mauzi-ex+121%2F088+Optimale+Ordnung+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 64,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 18,
+     "markt": 16
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "K5260",
+    "urteil_score": "PRÜFEN",
+    "urteil": "NOGO",
+    "risiko": 4,
+    "begruendung": "Qualitäts-Score 64 liegt unter der Grenze von 80, es gibt keinen deutschen eBay-Vergleich, und der Zustand ist nicht bewertet. Der Gewinn von etwa 11 € hängt an einem Cardmarket-Schnitt, der über alle Sprachen mischt und stark schwankt (avg1 85 €, avg7 65 €).",
+    "bild_befund": "Das Angebotsbild zeigt die Karte offenbar in einer Schutzhülle mit Etikett, eventuell eine gegradete Slab. Das ist auf dem kleinen Bild nicht sicher zu erkennen. Set-Symbol und Nummer sind nicht lesbar, Schäden sind nicht erkennbar, die Sprache lässt sich nicht prüfen. Der Vergleich mit der Referenzkarte ist deshalb nicht belegbar.",
+    "grund_billig": ""
+   }
+  ],
   "bericht": [
    {
     "karte": "Glurak ex 199/165 (151)",
-    "gefunden": 57,
-    "vergleichbar": 21,
+    "gefunden": 59,
+    "vergleichbar": 22,
     "links": {
      "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
      "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glurak+ex+199%2F165",
@@ -247,7 +338,7 @@
      "low": 150.0,
      "stand": "2026-12-21"
     },
-    "vergleichspreis": 405.69
+    "vergleichspreis": 406.19
    },
    {
     "karte": "Pikachu ex 238/191 (Stürmische Funken)",
@@ -272,8 +363,8 @@
    },
    {
     "karte": "Mew ex 205/165 (151)",
-    "gefunden": 146,
-    "vergleichbar": 28,
+    "gefunden": 142,
+    "vergleichbar": 26,
     "links": {
      "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
      "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mew+ex+205%2F165",
@@ -289,41 +380,90 @@
      "low": 8.0,
      "stand": "2026-12-21"
     },
-    "vergleichspreis": 41.0
+    "vergleichspreis": 39.99
    },
    {
     "karte": "Entdecken: „pokemon karte deutsch“",
     "gefunden": 200,
-    "vergleichbar": 43,
-    "hinweis": "43 Karten erkannt"
+    "vergleichbar": 44,
+    "hinweis": "44 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon holo deutsch“",
     "gefunden": 200,
-    "vergleichbar": 68,
-    "hinweis": "68 Karten erkannt"
+    "vergleichbar": 85,
+    "hinweis": "85 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon ex deutsch“",
     "gefunden": 200,
-    "vergleichbar": 74,
-    "hinweis": "74 Karten erkannt"
+    "vergleichbar": 67,
+    "hinweis": "67 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon illustration rare“",
     "gefunden": 200,
-    "vergleichbar": 94,
-    "hinweis": "94 Karten erkannt"
+    "vergleichbar": 114,
+    "hinweis": "114 Karten erkannt"
    },
    {
     "karte": "Aussortiert (Sicherheit)",
-    "gefunden": 48,
+    "gefunden": 53,
     "vergleichbar": 0,
-    "hinweis": "gegradet: 18 · Sonderset/Nachdruck im Titel: 17 · anderes Set im Titel: 13"
+    "hinweis": "gegradet: 22 · Sonderset/Nachdruck im Titel: 18 · anderes Set im Titel: 12 · zu gut, um wahr zu sein: 1"
    }
   ],
-  "kritiker": "nichts zu prüfen",
-  "kasse": 248.01,
-  "sealed": []
+  "kritiker": "Claude hat geprüft",
+  "kasse": 247.36,
+  "sealed": [
+   {
+    "id": "S-d9173a689c",
+    "karte": "Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina)",
+    "titel": "Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina)",
+    "sprache": "de",
+    "haendler": "Amazon.de",
+    "domain": "pcgames.de",
+    "url": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
+    "gesamt": 52.99,
+    "uvp": 54.99,
+    "art": "einladung",
+    "hinweis": "PC Games hat am 5.12. berichtet, dass man bei Amazon eine Kaufeinladung anfordern kann. Das ist 17 Tage her, also Verfügbarkeit selbst prüfen. Der Link führt zum Artikel, nicht zur Amazon-Seite. Die A",
+    "quelle": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
+    "bekannter_haendler": false,
+    "urteil": "PRÜFEN",
+    "strategie": "halten",
+    "risiko": 4,
+    "begruendung": "⚠️ Unbekannter Shop (pcgames.de) – Fake-Shop-Gefahr, erst prüfen. Gilt für die Box Delta-Herrschaft (die ID ist doppelt vergeben). Beim Flippen bleibt fast nichts übrig: 66 € × 0,89 − 5 € − 52,99 € ≈ +0,7 €. Bei einem realistischen Verkaufspreis um 60 € wäre es ein Verlust von etwa 4–5 €. Das hilft dem Monatsziel nicht. Als Langfrist-Position zur UVP ist sie vertretbar: Das Set ist beliebt (Mega-Rayquaza), und der Preis ist seit Wochen stabil. Mega-Entwicklung steht ein Jahr nach Release bei etwa 96–101 € (opasladen.de), das ist aber keine Garantie. Dazu gilt dieselbe Einschränkung wie oben: kein verifizierter Amazon-Link, Einladung nicht garantiert. Nur kaufen, wenn sie zur UVP ohne Aufwand kommt, und dann einlagern statt flippen. Einladung musst du selbst auf der Amazon-Seite anfragen.",
+    "marktpreis": 66.0,
+    "marktpreis_quelle": "Cardmarket-Trend der Delta-Herrschaft Top-Trainer-Box: 65,91 €, 30-Tage-Schnitt 67,48 €. Die Cardmarket-Seite mischt Sprachen, und opasladen.de nennt für die Standardbox etwa 66 € (Stand 9.12.). Die UVP von 54,99 € stammt von tcgcheck.de.",
+    "gewinn_erwartet": 0.7,
+    "vergleichspreis": 66.0,
+    "rabatt_prozent": 20
+   },
+   {
+    "id": "S-d9173a689c",
+    "karte": "Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza)",
+    "titel": "Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza)",
+    "sprache": "de",
+    "haendler": "Amazon.de",
+    "domain": "pcgames.de",
+    "url": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
+    "gesamt": 52.99,
+    "uvp": 54.99,
+    "art": "einladung",
+    "hinweis": "Laut demselben PC-Games-Artikel vom 5.12. gilt auch hier eine Einladungsanfrage bei Amazon. Status selbst prüfen. Der Link führt zum Artikel, nicht zur Amazon-Seite. Die UVP von 54,99 € stammt von TCG",
+    "quelle": "https://www.tcgcheck.de/pokemon/set/de/delta-herrschaft/delta-herrschaft-top-trainer-box",
+    "bekannter_haendler": false,
+    "urteil": "PRÜFEN",
+    "strategie": "halten",
+    "risiko": 4,
+    "begruendung": "⚠️ Unbekannter Shop (pcgames.de) – Fake-Shop-Gefahr, erst prüfen. Gilt für die Box Delta-Herrschaft (die ID ist doppelt vergeben). Beim Flippen bleibt fast nichts übrig: 66 € × 0,89 − 5 € − 52,99 € ≈ +0,7 €. Bei einem realistischen Verkaufspreis um 60 € wäre es ein Verlust von etwa 4–5 €. Das hilft dem Monatsziel nicht. Als Langfrist-Position zur UVP ist sie vertretbar: Das Set ist beliebt (Mega-Rayquaza), und der Preis ist seit Wochen stabil. Mega-Entwicklung steht ein Jahr nach Release bei etwa 96–101 € (opasladen.de), das ist aber keine Garantie. Dazu gilt dieselbe Einschränkung wie oben: kein verifizierter Amazon-Link, Einladung nicht garantiert. Nur kaufen, wenn sie zur UVP ohne Aufwand kommt, und dann einlagern statt flippen. Einladung musst du selbst auf der Amazon-Seite anfragen.",
+    "marktpreis": 66.0,
+    "marktpreis_quelle": "Cardmarket-Trend der Delta-Herrschaft Top-Trainer-Box: 65,91 €, 30-Tage-Schnitt 67,48 €. Die Cardmarket-Seite mischt Sprachen, und opasladen.de nennt für die Standardbox etwa 66 € (Stand 9.12.). Die UVP von 54,99 € stammt von tcgcheck.de.",
+    "gewinn_erwartet": 0.7,
+    "vergleichspreis": 66.0,
+    "rabatt_prozent": 20
+   }
+  ]
  }
 ]
