@@ -2,7 +2,7 @@ name: Agenten-Stadt Tageslauf
 
 on:
   schedule:
-    - cron: "0 6 * * *"     # jeden Morgen 07:00 Uhr (Winterzeit) / 08:00 Uhr (Sommerzeit)
+    - cron: "37 5 * * *"     # jeden Morgen 07:00 Uhr (Winterzeit) / 08:00 Uhr (Sommerzeit)
   workflow_dispatch:        # Knopf "Run workflow" – oder der Knopf in der Stadtansicht
     inputs:
       modus:
