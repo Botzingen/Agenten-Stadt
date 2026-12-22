@@ -1,11 +1,11 @@
 {
  "stadt": "Botzingen",
- "stand": "21.12.2026 20:42",
+ "stand": "22.12.2026 07:40",
  "deals": [],
  "bericht": [
   {
    "karte": "Glurak ex 199/165 (151)",
-   "gefunden": 59,
+   "gefunden": 57,
    "vergleichbar": 21,
    "links": {
     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
@@ -26,7 +26,7 @@
   },
   {
    "karte": "Pikachu ex 238/191 (Stürmische Funken)",
-   "gefunden": 72,
+   "gefunden": 73,
    "vergleichbar": 29,
    "links": {
     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
@@ -47,7 +47,7 @@
   },
   {
    "karte": "Mew ex 205/165 (151)",
-   "gefunden": 147,
+   "gefunden": 146,
    "vergleichbar": 28,
    "links": {
     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
@@ -69,20 +69,20 @@
   {
    "karte": "Entdecken: „pokemon karte deutsch“",
    "gefunden": 200,
-   "vergleichbar": 43,
-   "hinweis": "43 Karten erkannt"
+   "vergleichbar": 42,
+   "hinweis": "42 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon holo deutsch“",
    "gefunden": 200,
-   "vergleichbar": 35,
-   "hinweis": "35 Karten erkannt"
+   "vergleichbar": 67,
+   "hinweis": "67 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon ex deutsch“",
    "gefunden": 200,
-   "vergleichbar": 0,
-   "hinweis": "0 Karten erkannt"
+   "vergleichbar": 25,
+   "hinweis": "25 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon illustration rare“",
@@ -92,9 +92,9 @@
   },
   {
    "karte": "Aussortiert (Sicherheit)",
-   "gefunden": 11,
+   "gefunden": 20,
    "vergleichbar": 0,
-   "hinweis": "Sonderset/Nachdruck im Titel: 7 · anderes Set im Titel: 3 · zu gut, um wahr zu sein: 1"
+   "hinweis": "Sonderset/Nachdruck im Titel: 12 · anderes Set im Titel: 6 · gegradet: 2"
   }
  ],
  "kritiker": "nichts zu prüfen",
@@ -105,19 +105,19 @@
   "kosten": 0.0,
   "gewinn": 0.0,
   "einnahmen": 0.0,
-  "stadtkosten_gesamt": 1.09,
-  "stadtkosten_monat": 1.09,
+  "stadtkosten_gesamt": 1.46,
+  "stadtkosten_monat": 1.46,
   "stadtkosten_posten": {
-   "Claude API": 1.09,
+   "Claude API": 1.46,
    "GitHub (kostenlos)": 0.0
   },
-  "kasse": 248.91,
+  "kasse": 248.54,
   "karten_im_lager": 0,
   "lager": [],
   "letzte_buchungen": [],
   "sealed_bestand": [],
   "sealed_einkauf": 0,
-  "stadtkosten_heute": 0.5551,
+  "stadtkosten_heute": 0.3759,
   "rueckfragen": {
    "eingetragen": [],
    "unklar": [],
@@ -127,7 +127,7 @@
   },
   "prognose": {
    "monat": "Januar 2027",
-   "tage_daten": 1,
+   "tage_daten": 2,
    "gute_deals_pro_tag": 0.0,
    "erwartete_kaeufe": 0.0,
    "gewinn_pro_deal": 0,
@@ -136,21 +136,21 @@
    "szenarien": {
     "vorsichtig": {
      "gewinn_handel": 0.0,
-     "stadtkosten": 40.45,
-     "ergebnis": -40.45,
-     "kasse_ende": 208.46
+     "stadtkosten": 27.22,
+     "ergebnis": -27.22,
+     "kasse_ende": 221.32
     },
     "wie bisher": {
      "gewinn_handel": 0.0,
-     "stadtkosten": 33.71,
-     "ergebnis": -33.71,
-     "kasse_ende": 215.2
+     "stadtkosten": 22.68,
+     "ergebnis": -22.68,
+     "kasse_ende": 225.86
     },
     "gut": {
      "gewinn_handel": 0.0,
-     "stadtkosten": 33.71,
-     "ergebnis": -33.71,
-     "kasse_ende": 215.2
+     "stadtkosten": 22.68,
+     "ergebnis": -22.68,
+     "kasse_ende": 225.86
     }
    },
    "annahmen": [
@@ -158,7 +158,7 @@
     "Von jedem erwarteten Gewinn kommen 70 % wirklich an (Preise schwanken, nicht alles verkauft sich sofort)"
    ],
    "warnungen": [
-    "Erst 1 Tage Daten – die Prognose ist noch sehr unsicher.",
+    "Erst 2 Tage Daten – die Prognose ist noch sehr unsicher.",
     "Im normalen Fall kostet die Stadt mehr, als sie einbringt."
    ]
   },
@@ -171,14 +171,14 @@
     "kanal": 0.0,
     "ideen": 0.0,
     "sonstiges": 0.0,
-    "stadtkosten": 1.09,
+    "stadtkosten": 1.46,
     "verkaeufe": 0,
-    "gesamt": -1.09
+    "gesamt": -1.46
    },
    "prozent": 0,
-   "fehlt": 1001.09,
-   "rest_tage": 11,
-   "pro_tag_noetig": 91.01,
+   "fehlt": 1001.46,
+   "rest_tage": 10,
+   "pro_tag_noetig": 100.15,
    "erreicht_diesen_monat": false,
    "neu_erreicht": null,
    "geschafft": [],
@@ -186,17 +186,17 @@
    "verlauf": [
     {
      "monat": "2026-12",
-     "ergebnis": -1.09
+     "ergebnis": -1.46
     }
    ],
    "prognose": {
     "monat": "Januar 2027",
-    "ergebnis": -33.71,
+    "ergebnis": -22.68,
     "prozent": 0
    }
   }
  },
- "briefing": "🏛️ **Tagesbriefing aus Botzingen**\n🔎 Researcher: 3 Karten beobachtet, 0 neue Deals gefunden\n⚖️ Kritiker: 0× GO · 0× PRÜFEN · 0× NOGO\n💶 Kasse: 248.91 € (Startkapital 250.00 €) · Lager: 0 Karten\n🧾 Ausgaben der Stadt: heute 0.56 € · diesen Monat 1.09 €\n🎯 Ziel 1000 €/Monat: ░░░░░░░░░░ 0 % · -1.09 € (Flipping 0.00 · Kanal 0.00 · Ideen 0.00 · Kosten −1.09) · fehlen 1001.09 € in 11 Tagen · Prognose Januar 2027: 0 %\n🔮 Prognose Januar 2027: Ergebnis ca. -33.71 € (Spanne -40.45 bis -33.71 €), Stadtkosten ca. 33.71 € ⚠️\n📦 Markthalle: 5 Sealed-Angebote geprüft, 0 interessant\n💡 Ideenwerkstatt: Tag 2: Freier Tag – 5 Ideen, 0 geparkt, 0 verworfen\n🗺️ Stadtansicht: https://botzingen.github.io/Agenten-Stadt/\n👉 Dein Go: Deal öffnen und selbst kaufen. Gekauft? Ins Kassenbuch eintragen.",
+ "briefing": "🏛️ **Tagesbriefing aus Botzingen**\n🔎 Researcher: 3 Karten beobachtet, 0 neue Deals gefunden\n⚖️ Kritiker: 0× GO · 0× PRÜFEN · 0× NOGO\n💶 Kasse: 248.54 € (Startkapital 250.00 €) · Lager: 0 Karten\n🧾 Ausgaben der Stadt: heute 0.38 € · diesen Monat 1.46 €\n🎯 Ziel 1000 €/Monat: ░░░░░░░░░░ 0 % · -1.46 € (Flipping 0.00 · Kanal 0.00 · Ideen 0.00 · Kosten −1.46) · fehlen 1001.46 € in 10 Tagen · Prognose Januar 2027: 0 %\n🔮 Prognose Januar 2027: Ergebnis ca. -22.68 € (Spanne -27.22 bis -22.68 €), Stadtkosten ca. 22.68 € ⚠️\n💡 Ideenwerkstatt: Tag 3: P0 Amateurfußball – Print on Demand · Zielgruppe und Verkauf – 4 Ideen, 0 geparkt, 0 verworfen\n🗺️ Stadtansicht: https://botzingen.github.io/Agenten-Stadt/\n👉 Dein Go: Deal öffnen und selbst kaufen. Gekauft? Ins Kassenbuch eintragen.",
  "lernrunde": "",
  "regeln": "# Regeln des Kritikers\n\nDiese Datei ist das Gedächtnis der Stadt. Der Kritiker liest sie bei jeder Prüfung.\nJeden Sonntag schlägt die Lernrunde neue Regeln vor (im Discord und in `data/regel_vorschlaege.md`).\nWas du davon übernehmen willst, schreibst du einfach hier unten dazu.\n\n## Grundregeln\n- Sicherheit vor Gewinn: Im Zweifel lieber \"PRÜFEN\" oder \"NOGO\".\n- Verkäufer mit weniger als 98 % positiver Bewertung oder unter 20 Bewertungen sind ein Risiko.\n- Titel mit \"beschädigt\", \"damaged\", \"Knick\", \"played\", \"Kratzer\" sind kein Flip, außer zum Restaurieren.\n- Wenn die Sprache im Titel nicht klar ist, nicht als sicher einstufen.\n- Ein extrem niedriger Preis (unter 30 % des Vergleichspreises) ist eher verdächtig als ein Schnäppchen.\n- Fremdsprachige Karten, die als deutsch verkauft werden, sind ein Warnsignal.\n\n## Gelernte Regeln\n(hier kommen deine übernommenen Regeln hin)\n",
  "merkliste": [
@@ -214,8 +214,8 @@
   "artikel": []
  },
  "studio": {
-  "status": "Reel fertig: 62 s, 15.4 MB · Stimme: OpenAI (marin) · Drehbuch aus Vorlage · Regie: Standard-Tagesvideo · an Discord gesendet",
-  "bildunterschrift": "Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen.\nHeute: 1089 Angebote durchsucht, 0 Deals mit GO – entscheiden tue am Ende ich.\nWelche Karte sollen die Agenten als Nächstes jagen?\n#pokemon #pokemonkarten #tcg #sammelkarten #ki #kiagenten #nebenbusiness #flipping #pokemontcg #cardcollector\n\nStimme: KI-generiert.",
+  "status": "Reel fertig: 62 s, 16.0 MB · Stimme: OpenAI (marin) · Drehbuch aus Vorlage · Regie: Standard-Tagesvideo · an Discord gesendet",
+  "bildunterschrift": "Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen.\nHeute: 1096 Angebote durchsucht, 0 Deals mit GO – entscheiden tue am Ende ich.\nWelche Karte sollen die Agenten als Nächstes jagen?\n#pokemon #pokemonkarten #tcg #sammelkarten #ki #kiagenten #nebenbusiness #flipping #pokemontcg #cardcollector\n\nStimme: KI-generiert.",
   "datei": "reel.mp4",
   "regie": "Standard-Tagesvideo",
   "regiebuch": {
@@ -233,6 +233,12 @@
     },
     {
      "datum": "2026-12-21",
+     "art": "standard",
+     "format": "",
+     "titel": ""
+    },
+    {
+     "datum": "2026-12-22",
      "art": "standard",
      "format": "",
      "titel": ""
@@ -305,7 +311,10 @@
   }
  },
  "sealed": {
-  "angebote": [
+  "angebote": [],
+  "status": "0 neue Angebote gefunden",
+  "termine": [],
+  "verlauf": [
    {
     "id": "S-c432ac6a77",
     "karte": "Pokémon Top-Trainer-Box 30 Jahre (Jubiläum)",
@@ -426,32 +435,12 @@
     "vergleichspreis": 27.99,
     "rabatt_prozent": 0
    }
-  ],
-  "status": "5 neue Angebote gefunden",
-  "termine": [
-   {
-    "datum": "2027-01-29",
-    "was": "Wundervolle Gewässer Mini Tin (Display, deutsch): Release laut Gate to the Games, dort ist der Vorverkauf möglich. Preis nicht geprüft."
-   },
-   {
-    "datum": "2027-02-06",
-    "was": "Mega-Entwicklung Flinke Fäuste (deutsch): Release. Booster Bundle und 36er-Display sind im Pokémon Center vorbestellbar, mit Einkaufslimit."
-   },
-   {
-    "datum": "2027-02-13",
-    "was": "Pokémon Day 2027 Kollektion (deutsch): Release laut Gate to the Games, im Vorverkauf. Preis nicht geprüft."
-   },
-   {
-    "datum": "2027-01-15",
-    "was": "Valentins-Box 2027: Ein Schweizer Händler nennt diesen Versandtermin, die Box ist nicht offiziell bestätigt und eine UVP ist unbekannt. Vorsicht, nicht vorbestellen, solange nichts offiziell ist."
-   }
-  ],
-  "verlauf": []
+  ]
  },
  "werkstatt": {
   "projekt": "Amateurfußball – Print on Demand",
-  "status": "Tag 2: Freier Tag – 5 Ideen, 0 geparkt, 0 verworfen",
-  "konzept": "# Konzept: Erinnerungskarten für den Amateurfußball\n\n## Kurzfassung\nWir verkaufen Erinnerungskarten für einen konkreten Anlass im Amateurfußball (Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied). Die Karten werden per Print on Demand gedruckt, also ohne Lager. Das stärkste Einstiegsprodukt ist die **Meilenstein-Karte**. Später kommen Mannschafts-Sets und eine Gegner-Karte dazu. Alle Spieldaten liefert der Besteller selbst, wir greifen nichts von fussball.de ab.\n\n## Produkt\n**1. Einstieg: Meilenstein-Karte (eine Karte, ein Anlass)**\n- Anlässe: Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied.\n- Inhalt: Name, Datum, Ort, Ergebnis, Tore und ein kurzer Text zum besonderen Moment.\n- Das Design ist neutral, in frei wählbaren Vereinsfarben und ohne Wappen.\n- Warum das stärkste Einstiegsprodukt: Ein Anlass löst Gefühle und Geschenkkäufe aus. Die Ansprache ist einfach (\"Dein Sohn hat sein erstes Tor gemacht – mach es zur Karte\"). Und jedes Wochenende entstehen neue Anlässe.\n\n**2. Ausbau: Mannschafts-Kartenset**\n- Kader plus Trainer, Betreuer und Platzwart, mit Rollen wie \"Kapitän\", \"Dauerbrenner\" oder \"Joker-Held\".\n- Der Trainer oder Kassenwart bestellt im Voraus für das ganze Team. Das heißt kein Lagerrisiko und mehr Umsatz pro Bestellung.\n- Gut als Saisonabschluss-Geschenk.\n\n**3. Zusatz: Gegner-Karte (\"Gegner des Tages\")**\n- Eine optionale Karte für den besten Gegenspieler, als Geste des Heimvereins.\n- Es braucht nur eine zusätzliche Vorlage. Sie bringt vielleicht neue Vereine als Kunden und ist zunächst ein Test, ob die Geste ankommt.\n\n## Zielgruppe\n- Käufer sind oft Eltern, Partnerinnen oder Großeltern, nicht die Spieler selbst.\n- Trainer und Kassenwarte sind Käufer für Sets.\n- Gestartet wird mit einem kleinen, persönlich bekannten Umfeld (Teams aus dem eigenen Bekanntenkreis).\n\n## Preise & Kosten\n- Es gibt noch keine belastbaren Zahlen. Druck- und Versandkosten der Print-on-Demand-Anbieter müssen erst verglichen werden.\n- Regel: Verkaufspreis minus Druck, Versand, Gebühren und Steuern ergibt den Gewinn pro Karte. Erst damit lässt sich ausrechnen, wie viele Verkäufe für das Stadtziel (1000 € Gewinn pro Monat) nötig wären.\n- Kosten bis zum Test (Schätzung): niedrig, im Wesentlichen ein paar Musterdrucke.\n- Sets bringen voraussichtlich mehr Umsatz pro Bestellung. Das ist eine Annahme, die der Test prüfen muss.\n\n## Umsetzung\n- Ein einfaches Bestellformular fragt Anlass, Name, Datum, Ort, Ergebnis und Tore ab.\n- Eine Design-Vorlage pro Anlass, mit Claude als Hilfe beim Bauen. Programmieren ist nicht nötig.\n- Zuerst 2–3 Musterdrucke bestellen und Qualität prüfen. Erst danach wird etwas verkauft.\n- Zeitaufwand: Das Design der ersten Vorlage passt in einige Wochen mit 5–10 Std./Woche.\n\n## Recht\n- Keine Daten von fussball.de und keine Logos von DFB oder Ligen.\n- Vereinswappen nur mit schriftlicher Zustimmung des Vereins.\n- Bei Jugendlichen ist die Einwilligung der Eltern Pflicht. Ohne Einwilligung gibt es keine Karte, und das gilt auch für die Gegner-Karte.\n- Personenbezogene Daten (Namen, Fotos) werden nur für den Auftrag genutzt. Datenschutzerklärung und Impressum sind nötig.\n- Offen und vor dem ersten Verkauf zu klären: Gewerbeanmeldung, Steuern und Widerrufsrecht bei personalisierter Ware. Ich bin kein Rechtsberater, bitte vorher fachlich prüfen lassen.\n\n## Marketing\n- Der Anlass steht im Mittelpunkt der Ansprache, nicht das Produkt.\n- Erste Kontakte laufen über Trainer und Mannschaftschats im eigenen Umfeld.\n- Die Gegner-Karte kann als Gesprächsanlass zwischen Vereinen dienen.\n- Social-Media-Grafiken kommen erst später als Ergänzung.\n\n## Nächster Test\n1. Eine Vorlage \"Erstes Tor\" bauen, neutral und ohne Wappen und ohne Foto.\n2. 2–3 Musterdrucke bestellen und Qualität und echte Kosten notieren.\n3. Mit 3–5 Personen aus dem Bekanntenkreis fragen: Würdest du das kaufen, und zu welchem Preis?\n4. Erst danach über Sets entscheiden. Eine Zusage zum Kauf zählt mehr als freundliches Lob.\n\n## Offene Punkte\n- Echte Druck- und Versandkosten sowie ein Preisrahmen.\n- Auswahl des Print-on-Demand-Anbieters (Qualität, Versand, Datenschutz).\n- Umgang mit Jugendspielern: Wie wird die Einwilligung der Eltern eingeholt und dokumentiert?\n- Foto oder kein Foto auf der Karte?\n- Gewerbeanmeldung und Steuerfragen.\n",
+  "status": "Tag 3: P0 Amateurfußball – Print on Demand · Zielgruppe und Verkauf – 4 Ideen, 0 geparkt, 0 verworfen",
+  "konzept": "# Konzept: Erinnerungskarten für den Amateurfußball\n\n## Kurzfassung\nWir verkaufen Erinnerungskarten für einen konkreten Anlass im Amateurfußball (Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied). Gedruckt wird per Print on Demand, also ohne Lager. Einstiegsprodukt ist die **Meilenstein-Karte**, später folgen Mannschafts-Sets und eine Gegner-Karte. Die Spieldaten liefert der Besteller selbst, wir greifen nichts von fussball.de ab. Zuerst klären wir, wer wirklich zahlt und wer im Verein mitentscheidet, bevor wir etwas verkaufen.\n\n## Produkt\n**1. Einstieg: Meilenstein-Karte (eine Karte, ein Anlass)**\n- Anlässe: Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied.\n- Inhalt: Name, Datum, Ort, Ergebnis, Tore und ein kurzer Text zum besonderen Moment.\n- Das Design ist neutral, in frei wählbaren Vereinsfarben und ohne Wappen.\n- Warum das stärkste Einstiegsprodukt: Ein Anlass löst Gefühle und Geschenkkäufe aus, und jedes Wochenende entstehen neue Anlässe.\n\n**2. Ausbau: Mannschafts-Kartenset**\n- Kader plus Trainer, Betreuer und Platzwart, mit Rollen wie \"Kapitän\" oder \"Dauerbrenner\".\n- Trainer oder Kassenwart bestellen vorab für das Team. Das bedeutet kein Lagerrisiko und voraussichtlich mehr Umsatz pro Bestellung (Annahme, der Test muss sie prüfen).\n\n**3. Zusatz: Gegner-Karte**\n- Optionale Karte für den besten Gegenspieler. Sie braucht nur eine zusätzliche Vorlage und ist zunächst ein Test, ob die Geste ankommt.\n\n## Zielgruppe\nKäufer und Entscheider sind oft verschiedene Personen. Wer beide bedient, verkauft leichter.\n- **Eltern, Partner, Großeltern:** Sie zahlen die Einzelkarte. Das ist unser Startpunkt.\n- **Trainer, Kassenwart, Jugendleiter, Vorstand:** Sie bestellen Sets oder müssen etwas erlauben (z. B. Weiterleitung im Mannschaftschat, Wappen). Wer was entscheidet, ist noch eine Vermutung. Das prüfen wir.\n- Start mit einem kleinen, persönlich bekannten Umfeld.\n\n## Preise & Kosten\n- Es gibt noch keine belastbaren Zahlen. Druck- und Versandkosten der Anbieter müssen erst verglichen werden.\n- Regel: Verkaufspreis minus Druck, Versand, Gebühren und Steuern ergibt den Gewinn pro Karte. Erst damit lässt sich ausrechnen, wie viele Verkäufe das Stadtziel (1000 € Gewinn im Monat) braucht.\n- Kosten bis zum Test (Schätzung): niedrig, im Wesentlichen ein paar Musterdrucke plus Zeit.\n\n## Umsetzung\n- Ein einfaches Bestellformular fragt Anlass, Name, Datum, Ort, Ergebnis und Tore ab.\n- Eine Design-Vorlage pro Anlass, mit Claude als Hilfe beim Bauen. Programmieren ist nicht nötig.\n- Zuerst 2–3 Musterdrucke bestellen und Qualität prüfen. Erst danach wird etwas verkauft.\n- Zeitaufwand: Die erste Vorlage braucht einige Wochen bei 5–10 Std./Woche.\n\n## Recht\n- Keine Daten von fussball.de und keine Logos von DFB oder Ligen.\n- Vereinswappen nur mit schriftlicher Zustimmung des Vereins.\n- Bei Jugendlichen ist die Einwilligung der Eltern Pflicht. Ohne Einwilligung gibt es keine Karte, auch keine Gegner-Karte.\n- Namen und Fotos werden nur für den Auftrag genutzt. Datenschutzerklärung und Impressum sind nötig.\n- Offen vor dem ersten Verkauf: Gewerbeanmeldung, Steuern, Widerrufsrecht bei personalisierter Ware. Ich bin kein Rechtsberater, bitte fachlich prüfen lassen.\n\n## Marketing\n- Der Anlass steht im Mittelpunkt der Ansprache, nicht das Produkt.\n- **Weg über den Mannschaftschat:** Wir erstellen einen kurzen, teilbaren Text mit Bild, z. B. \"Wann war das erste Tor deines Kindes?\". Ein Trainer oder Elternteil leitet ihn freiwillig in die Elterngruppe weiter. Wer antwortet, bekommt einen kostenlosen digitalen Entwurf. Wir schreiben niemanden ungefragt an. Warum das gut ist: Die Gruppe trägt die Idee weiter, es kostet kaum etwas außer Zeit, und wir sehen schnell, ob Interesse besteht. Datenschutz: Antworten mit Kindernamen gehen privat an uns, nicht in die Gruppe. Entwürfe für Jugendliche gibt es nur mit Zustimmung der Eltern.\n- Die Gegner-Karte kann als Gesprächsanlass zwischen Vereinen dienen.\n- Social-Media-Grafiken kommen erst später.\n\n## Nächster Test\n1. **Mini-Umfrage** mit 5–8 Personen aus dem Bekanntenkreis (0 €): Wer entscheidet bei euch im Verein über so etwas? Wer würde zahlen, wer müsste erlauben? Daraus entsteht eine einfache Übersicht je Verein.\n2. Eine Vorlage \"Erstes Tor\" bauen, neutral, ohne Wappen und ohne Foto.\n3. 2–3 Musterdrucke bestellen, Qualität und echte Kosten notieren.\n4. Den Mannschaftschat-Aufruf über einen bekannten Trainer oder ein Elternteil testen. Gezählt wird, wie viele Personen antworten und ob jemand einen Preis nennt.\n5. Erst danach über Sets entscheiden. Eine Kaufzusage zählt mehr als freundliches Lob.\n\n## Offene Punkte\n- Echte Druck- und Versandkosten sowie ein Preisrahmen.\n- Auswahl des Print-on-Demand-Anbieters (Qualität, Versand, Datenschutz).\n- Einwilligung der Eltern bei Jugendspielern: Wie wird sie eingeholt und dokumentiert?\n- Foto oder kein Foto auf der Karte?\n- Gewerbeanmeldung und Steuerfragen.\n- Vereinsprovision für die Mannschaftskasse als Anreiz für Trainer: Das prüfen wir erst, wenn die echten Kosten bekannt sind. Dann muss die Marge danach noch positiv sein, und steuerliche und vereinsrechtliche Fragen müssen vorher geklärt werden.\n",
   "entscheidungen": "# Deine Entscheidungen\n\nHier sammelt die Werkstatt deine Antworten auf die Berichte. Sie gelten für alle weiteren Ideen.\nDu kannst hier auch selbst etwas dazuschreiben.\n\n",
   "tage": [
    {
@@ -551,6 +540,51 @@
     "kurzfassung": "Fünf neue Ideen zu aktuellen Trends: KI-lesbar-Check für Händler, KI-Abo-Kassensturz, Kauf-Votum-Link, Hintergrund-Entfernung für Gelegenheitsverkäufer und 2016-Handy-Vermietung (die wilde Idee). Der Kritiker hat diesmal kein Urteil geliefert, daher ist alles ungeprüft; die Zahlen (z. B. +687 % Suchinteresse, +175 % KI-Abo-Ausgaben) stammen nur aus den Quellen und sind noch nicht verifiziert. Mein vorläufiger Eindruck als Schätzung: Die Hintergrund-Entfernung passt am besten zu deinem Profil (kleiner Aufwand, sehr geringe Kosten, kein Programmieren nötig), das Risiko liegt in der starken Konkurrenz durch kostenlose Tools. Die Alt-Handy-Vermietung bindet 800–2.000 € Kapital und ist für den Start zu riskant.",
     "fragen": [],
     "neues_projekt": ""
+   },
+   {
+    "datum": "2026-12-22",
+    "projekt": "P0",
+    "projekt_titel": "Amateurfußball – Print on Demand",
+    "thema": "Zielgruppe und Verkauf",
+    "frei": false,
+    "ideen": [
+     {
+      "titel": "Der Spielberichts-Sammler: Eltern-Kontakt über die WhatsApp-Gruppe",
+      "beschreibung": "In fast jeder Jugend- und Amateurmannschaft gibt es eine Elterngruppe oder einen Mannschaftschat. Wir erstellen einen kurzen, teilbaren Text und ein Bild (\"Wann war das erste Tor deines Kindes?\"), das der Trainer oder ein Elternteil dort weiterleiten kann. Wer antwortet, bekommt einen kostenlosen digitalen Entwurf. Der Gedanke dahinter: Nicht wir suchen Käufer, sondern die Gruppe trägt die Idee weiter. Wichtig ist, dass der Trainer den Beitrag freiwillig teilt, wir schreiben niemanden ungefragt an.",
+      "aufwand": "klein",
+      "kosten": "ca. 0 €, nur Zeit für Text und Bild",
+      "wild": false
+     },
+     {
+      "titel": "Der \"Kartenpate\": Verein bekommt Provision statt Werbung",
+      "beschreibung": "Ein Verein oder eine Mannschaft erhält pro Bestellung über einen persönlichen Code einen kleinen Betrag in die Mannschaftskasse. Das beantwortet die Frage, warum ein Vorstand oder Trainer mitmachen sollte: Er hat keine Arbeit, aber die Kasse profitiert. Die Höhe müsste erst nach Kalkulation der echten Druckkosten festgelegt werden. Ob das den Gewinn zu stark schmälert, ist offen und muss rechnerisch geprüft werden. Zudem sollte das steuerlich und vereinsrechtlich kurz geklärt werden, bevor es angeboten wird.",
+      "aufwand": "mittel",
+      "kosten": "Provision pro Bestellung, Höhe noch zu berechnen (Marge muss danach noch positiv bleiben)",
+      "wild": false
+     },
+     {
+      "titel": "Mini-Umfrage als Entscheider-Landkarte",
+      "beschreibung": "Bevor wir verkaufen, fragen wir 5-8 Personen im Bekanntenkreis kurz ab: Wer hat bei euch im Verein das Sagen für so etwas (Trainer, Kassenwart, Jugendleiter, Vorstand)? Wer würde bezahlen, wer müsste erlauben? Daraus entsteht eine einfache Übersicht je Verein. Der Lerneffekt für den Besitzer: Käufer (Eltern) und Entscheider (Verein) sind oft verschiedene Personen, und Verkaufen heißt, beide zu bedienen. Es kostet nur Zeit und liefert echte Antworten statt Vermutungen.",
+      "aufwand": "klein",
+      "kosten": "0 €",
+      "wild": false
+     },
+     {
+      "titel": "Die \"Karte zum Abschied\": Vereinsstadt-Kampagne mit Lokalstolz",
+      "beschreibung": "Wilde Idee: Ein ganzer Verein oder Stadtteil bekommt eine Saison-Edition mit einer gemeinsamen Sammelkartenreihe, bei der Fans, Eltern, Omas und Ehemalige Karten für ihre Helden, aber auch für Platzwart, Kioskfrau und Dauer-Zuschauer bestellen. Zum Saisonende gibt es ein kleines Vereinsfest-Event, bei dem die Karten getauscht werden wie früher Panini-Bilder. Der Funke: Sammeltrieb plus Lokalstolz plus Gemeinschaft, die weit über die Spieler hinausgeht. Heute zu groß, aber ein kleiner Probelauf mit einer Mannschaft wäre denkbar. Für Jugendliche braucht es zwingend die Einwilligung der Eltern, und Wappen nur mit Zustimmung des Vereins.",
+      "aufwand": "groß",
+      "kosten": "Schätzung: gering im Testlauf (Musterdrucke), bei einem ganzen Verein deutlich höher, erst nach Preisvergleich seriös einschätzbar",
+      "wild": true
+     }
+    ],
+    "bewertungen": [],
+    "kurzfassung": "Wir verkaufen Meilenstein-Karten (z. B. erstes Tor) für den Amateurfußball per Print on Demand, ohne Lager und ohne Daten von fussball.de. Käufer sind meist Eltern, Entscheider im Verein sind oft Trainer oder Kassenwart. Zuerst kommt eine Mini-Umfrage im Bekanntenkreis, dann Musterdrucke und ein freiwillig geteilter Aufruf im Mannschaftschat. Sets, Vereinsprovision und größere Vereinsaktionen folgen erst, wenn echte Kosten und Kaufzusagen vorliegen.",
+    "fragen": [
+     "Sollen wir zuerst nur Eltern als Käufer ansprechen und Vereine und Sets erst nach dem ersten Test angehen?",
+     "Bist du bereit, 5–8 Personen aus deinem Bekanntenkreis für die Mini-Umfrage zu den Entscheidern im Verein zu fragen?",
+     "Soll die Vereinsprovision (Geld für die Mannschaftskasse) erst nach den ersten echten Verkäufen und der Kostenrechnung geprüft werden?"
+    ],
+    "neues_projekt": ""
    }
   ],
   "bericht_url": "",
@@ -565,9 +599,9 @@
     "kurzfassung": null,
     "eingang": null,
     "haupt": true,
-    "zuletzt": "2026-12-21",
+    "zuletzt": "2026-12-22",
     "herkunft": null,
-    "steckbrief": "# Konzept: Erinnerungskarten für den Amateurfußball\n\n## Kurzfassung\nWir verkaufen Erinnerungskarten für einen konkreten Anlass im Amateurfußball (Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied). Die Karten werden per Print on Demand gedruckt, also ohne Lager. Das stärkste Einstiegsprodukt ist die **Meilenstein-Karte**. Später kommen Mannschafts-Sets und eine Gegner-Karte dazu. Alle Spieldaten liefert der Besteller selbst, wir greifen nichts von fussball.de ab.\n\n## Produkt\n**1. Einstieg: Meilenstein-Karte (eine Karte, ein Anlass)**\n- Anlässe: Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied.\n- Inhalt: Name, Datum, Ort, Ergebnis, Tore und ein kurzer Text zum besonderen Moment.\n- Das Design ist neutral, in frei wählbaren Vereinsfarben und ohne Wappen.\n- Warum das stärkste Einstiegsprodukt: Ein Anlass löst Gefühle und Geschenkkäufe aus. Die Ansprache ist einfach (\"Dein Sohn hat sein erstes Tor gemacht – mach es zur Karte\"). Und jedes Wochenende entstehen neue Anlässe.\n\n**2. Ausbau: Mannschafts-Kartenset**\n- Kader plus Trainer, Betreuer und Platzwart, mit Rollen wie \"Kapitän\", \"Dauerbrenner\" oder \"Joker-Held\".\n- Der Trainer oder Kassenwart bestellt im Voraus für das ganze Team. Das heißt kein Lagerrisiko und mehr Umsatz pro Bestellung.\n- Gut als Saisonabschluss-Geschenk.\n\n**3. Zusatz: Gegner-Karte (\"Gegner des Tages\")**\n- Eine optionale Karte für den besten Gegenspieler, als Geste des Heimvereins.\n- Es braucht nur eine zusätzliche Vorlage. Sie bringt vielleicht neue Vereine als Kunden und ist zunächst ein Test, ob die Geste ankommt.\n\n## Zielgruppe\n- Käufer sind oft Eltern, Partnerinnen oder Großeltern, nicht die Spieler selbst.\n- Trainer und Kassenwarte sind Käufer für Sets.\n- Gestartet wird mit einem kleinen, persönlich bekannten Umfeld (Teams aus dem eigenen Bekanntenkreis).\n\n## Preise & Kosten\n- Es gibt noch keine belastbaren Zahlen. Druck- und Versandkosten der Print-on-Demand-Anbieter müssen erst verglichen werden.\n- Regel: Verkaufspreis minus Druck, Versand, Gebühren und Steuern ergibt den Gewinn pro Karte. Erst damit lässt sich ausrechnen, wie viele Verkäufe für das Stadtziel (1000 € Gewinn pro Monat) nötig wären.\n- Kosten bis zum Test (Schätzung): niedrig, im Wesentlichen ein paar Musterdrucke.\n- Sets bringen voraussichtlich mehr Umsatz pro Bestellung. Das ist eine Annahme, die der Test prüfen muss.\n\n## Umsetzung\n- Ein einfaches Bestellformular fragt Anlass, Name, Datum, Ort, Ergebnis und Tore ab.\n- Eine Design-Vorlage pro Anlass, mit Claude als Hilfe beim Bauen. Programmieren ist nicht nötig.\n- Zuerst 2–3 Musterdrucke bestellen und Qualität prüfen. Erst danach wird etwas verkauft.\n- Zeitaufwand: Das Design der ersten Vorlage passt in einige Wochen mit 5–10 Std./Woche.\n\n## Recht\n- Keine Daten von fussball.de und keine Logos von DFB oder Ligen.\n- Vereinswappen nur mit schriftlicher Zustimmung des Vereins.\n- Bei Jugendlichen ist die Einwilligung der Eltern Pflicht. Ohne Einwilligung gibt es keine Karte, und das gilt auch für die Gegner-Karte.\n- Personenbezogene Daten (Namen, Fotos) werden nur für den Auftrag genutzt. Datenschutzerklärung und Impressum sind nötig.\n- Offen und vor dem ersten Verkauf zu klären: Gewerbeanmeldung, Steuern und Widerrufsrecht bei personalisierter Ware. Ich bin kein Rechtsberater, bitte vorher fachlich prüfen lassen.\n\n## Marketing\n- Der Anlass steht im Mittelpunkt der Ansprache, nicht das Produkt.\n- Erste Kontakte laufen über Trainer und Mannschaftschats im eigenen Umfeld.\n- Die Gegner-Karte kann als Gesprächsanlass zwischen Vereinen dienen.\n- Social-Media-Grafiken kommen erst später als Ergänzung.\n\n## Nächster Test\n1. Eine Vorlage \"Erstes Tor\" bauen, neutral und ohne Wappen und ohne Foto.\n2. 2–3 Musterdrucke bestellen und Qualität und echte Kosten notieren.\n3. Mit 3–5 Personen aus dem Bekanntenkreis fragen: Würdest du das kaufen, und zu welchem Preis?\n4. Erst danach über Sets entscheiden. Eine Zusage zum Kauf zählt mehr als freundliches Lob.\n\n## Offene Punkte\n- Echte Druck- und Versandkosten sowie ein Preisrahmen.\n- Auswahl des Print-on-Demand-Anbieters (Qualität, Versand, Datenschutz).\n- Umgang mit Jugendspielern: Wie wird die Einwilligung der Eltern eingeholt und dokumentiert?\n- Foto oder kein Foto auf der Karte?\n- Gewerbeanmeldung und Steuerfragen.\n"
+    "steckbrief": "# Konzept: Erinnerungskarten für den Amateurfußball\n\n## Kurzfassung\nWir verkaufen Erinnerungskarten für einen konkreten Anlass im Amateurfußball (Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied). Gedruckt wird per Print on Demand, also ohne Lager. Einstiegsprodukt ist die **Meilenstein-Karte**, später folgen Mannschafts-Sets und eine Gegner-Karte. Die Spieldaten liefert der Besteller selbst, wir greifen nichts von fussball.de ab. Zuerst klären wir, wer wirklich zahlt und wer im Verein mitentscheidet, bevor wir etwas verkaufen.\n\n## Produkt\n**1. Einstieg: Meilenstein-Karte (eine Karte, ein Anlass)**\n- Anlässe: Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied.\n- Inhalt: Name, Datum, Ort, Ergebnis, Tore und ein kurzer Text zum besonderen Moment.\n- Das Design ist neutral, in frei wählbaren Vereinsfarben und ohne Wappen.\n- Warum das stärkste Einstiegsprodukt: Ein Anlass löst Gefühle und Geschenkkäufe aus, und jedes Wochenende entstehen neue Anlässe.\n\n**2. Ausbau: Mannschafts-Kartenset**\n- Kader plus Trainer, Betreuer und Platzwart, mit Rollen wie \"Kapitän\" oder \"Dauerbrenner\".\n- Trainer oder Kassenwart bestellen vorab für das Team. Das bedeutet kein Lagerrisiko und voraussichtlich mehr Umsatz pro Bestellung (Annahme, der Test muss sie prüfen).\n\n**3. Zusatz: Gegner-Karte**\n- Optionale Karte für den besten Gegenspieler. Sie braucht nur eine zusätzliche Vorlage und ist zunächst ein Test, ob die Geste ankommt.\n\n## Zielgruppe\nKäufer und Entscheider sind oft verschiedene Personen. Wer beide bedient, verkauft leichter.\n- **Eltern, Partner, Großeltern:** Sie zahlen die Einzelkarte. Das ist unser Startpunkt.\n- **Trainer, Kassenwart, Jugendleiter, Vorstand:** Sie bestellen Sets oder müssen etwas erlauben (z. B. Weiterleitung im Mannschaftschat, Wappen). Wer was entscheidet, ist noch eine Vermutung. Das prüfen wir.\n- Start mit einem kleinen, persönlich bekannten Umfeld.\n\n## Preise & Kosten\n- Es gibt noch keine belastbaren Zahlen. Druck- und Versandkosten der Anbieter müssen erst verglichen werden.\n- Regel: Verkaufspreis minus Druck, Versand, Gebühren und Steuern ergibt den Gewinn pro Karte. Erst damit lässt sich ausrechnen, wie viele Verkäufe das Stadtziel (1000 € Gewinn im Monat) braucht.\n- Kosten bis zum Test (Schätzung): niedrig, im Wesentlichen ein paar Musterdrucke plus Zeit.\n\n## Umsetzung\n- Ein einfaches Bestellformular fragt Anlass, Name, Datum, Ort, Ergebnis und Tore ab.\n- Eine Design-Vorlage pro Anlass, mit Claude als Hilfe beim Bauen. Programmieren ist nicht nötig.\n- Zuerst 2–3 Musterdrucke bestellen und Qualität prüfen. Erst danach wird etwas verkauft.\n- Zeitaufwand: Die erste Vorlage braucht einige Wochen bei 5–10 Std./Woche.\n\n## Recht\n- Keine Daten von fussball.de und keine Logos von DFB oder Ligen.\n- Vereinswappen nur mit schriftlicher Zustimmung des Vereins.\n- Bei Jugendlichen ist die Einwilligung der Eltern Pflicht. Ohne Einwilligung gibt es keine Karte, auch keine Gegner-Karte.\n- Namen und Fotos werden nur für den Auftrag genutzt. Datenschutzerklärung und Impressum sind nötig.\n- Offen vor dem ersten Verkauf: Gewerbeanmeldung, Steuern, Widerrufsrecht bei personalisierter Ware. Ich bin kein Rechtsberater, bitte fachlich prüfen lassen.\n\n## Marketing\n- Der Anlass steht im Mittelpunkt der Ansprache, nicht das Produkt.\n- **Weg über den Mannschaftschat:** Wir erstellen einen kurzen, teilbaren Text mit Bild, z. B. \"Wann war das erste Tor deines Kindes?\". Ein Trainer oder Elternteil leitet ihn freiwillig in die Elterngruppe weiter. Wer antwortet, bekommt einen kostenlosen digitalen Entwurf. Wir schreiben niemanden ungefragt an. Warum das gut ist: Die Gruppe trägt die Idee weiter, es kostet kaum etwas außer Zeit, und wir sehen schnell, ob Interesse besteht. Datenschutz: Antworten mit Kindernamen gehen privat an uns, nicht in die Gruppe. Entwürfe für Jugendliche gibt es nur mit Zustimmung der Eltern.\n- Die Gegner-Karte kann als Gesprächsanlass zwischen Vereinen dienen.\n- Social-Media-Grafiken kommen erst später.\n\n## Nächster Test\n1. **Mini-Umfrage** mit 5–8 Personen aus dem Bekanntenkreis (0 €): Wer entscheidet bei euch im Verein über so etwas? Wer würde zahlen, wer müsste erlauben? Daraus entsteht eine einfache Übersicht je Verein.\n2. Eine Vorlage \"Erstes Tor\" bauen, neutral, ohne Wappen und ohne Foto.\n3. 2–3 Musterdrucke bestellen, Qualität und echte Kosten notieren.\n4. Den Mannschaftschat-Aufruf über einen bekannten Trainer oder ein Elternteil testen. Gezählt wird, wie viele Personen antworten und ob jemand einen Preis nennt.\n5. Erst danach über Sets entscheiden. Eine Kaufzusage zählt mehr als freundliches Lob.\n\n## Offene Punkte\n- Echte Druck- und Versandkosten sowie ein Preisrahmen.\n- Auswahl des Print-on-Demand-Anbieters (Qualität, Versand, Datenschutz).\n- Einwilligung der Eltern bei Jugendspielern: Wie wird sie eingeholt und dokumentiert?\n- Foto oder kein Foto auf der Karte?\n- Gewerbeanmeldung und Steuerfragen.\n- Vereinsprovision für die Mannschaftskasse als Anreiz für Trainer: Das prüfen wir erst, wenn die echten Kosten bekannt sind. Dann muss die Marge danach noch positiv sein, und steuerliche und vereinsrechtliche Fragen müssen vorher geklärt werden.\n"
    }
   ]
  },
@@ -584,6 +618,13 @@
    "go": 0,
    "gewinn": 0,
    "kasse": 248.91
+  },
+  {
+   "datum": "2026-12-22",
+   "deals": 0,
+   "go": 0,
+   "gewinn": 0,
+   "kasse": 248.54
   }
  ],
  "github": {

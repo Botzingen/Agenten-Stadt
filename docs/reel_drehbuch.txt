@@ -1,11 +1,11 @@
-[hook] Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen. Tag 1 in Botzingen – und es ist einiges passiert.
+[hook] Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen. Tag 2 in Botzingen – und es ist einiges passiert.
 
 [update] Das Tagesupdate: Heute wurde nichts gekauft und nichts verkauft. Lieber warten, als einen schlechten Deal zu machen. Der Researcher hat 0 neue Deals mit grünem Licht gefunden.
 
-[researcher] In der Bibliothek hat der Researcher heute 1089 Angebote durchsucht und 156 Karten erkannt.
+[researcher] In der Bibliothek hat der Researcher heute 1096 Angebote durchsucht und 212 Karten erkannt.
 
 [kritiker] Vor Gericht: 0 Mal grünes Licht, 0 Mal genauer hinsehen. Lieber kein Deal als ein schlechter.
 
-[geschichte] Und heute schauen wir hinter die Kulissen: Gericht. Hier arbeitet der Richter mit Hammer und Barett. Die Aufgabe: prüft jeden Deal auf Fälschungen, falsche Sprache, Schäden und schwache Verkäufer.
+[geschichte] Und heute schauen wir hinter die Kulissen: Rathaus. Hier arbeitet der Bürgermeister mit Amtskette. Die Aufgabe: bündelt jeden Morgen alles zum Briefing für den Besitzer.
 
 [outro] Morgen sucht die Stadt weiter – und wer weiß, was dann im Kassenbuch steht. Folg der Stadt, damit du es nicht verpasst.

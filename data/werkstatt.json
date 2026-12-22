@@ -97,6 +97,51 @@
    "kurzfassung": "Fünf neue Ideen zu aktuellen Trends: KI-lesbar-Check für Händler, KI-Abo-Kassensturz, Kauf-Votum-Link, Hintergrund-Entfernung für Gelegenheitsverkäufer und 2016-Handy-Vermietung (die wilde Idee). Der Kritiker hat diesmal kein Urteil geliefert, daher ist alles ungeprüft; die Zahlen (z. B. +687 % Suchinteresse, +175 % KI-Abo-Ausgaben) stammen nur aus den Quellen und sind noch nicht verifiziert. Mein vorläufiger Eindruck als Schätzung: Die Hintergrund-Entfernung passt am besten zu deinem Profil (kleiner Aufwand, sehr geringe Kosten, kein Programmieren nötig), das Risiko liegt in der starken Konkurrenz durch kostenlose Tools. Die Alt-Handy-Vermietung bindet 800–2.000 € Kapital und ist für den Start zu riskant.",
    "fragen": [],
    "neues_projekt": ""
+  },
+  {
+   "datum": "2026-12-22",
+   "projekt": "P0",
+   "projekt_titel": "Amateurfußball – Print on Demand",
+   "thema": "Zielgruppe und Verkauf",
+   "frei": false,
+   "ideen": [
+    {
+     "titel": "Der Spielberichts-Sammler: Eltern-Kontakt über die WhatsApp-Gruppe",
+     "beschreibung": "In fast jeder Jugend- und Amateurmannschaft gibt es eine Elterngruppe oder einen Mannschaftschat. Wir erstellen einen kurzen, teilbaren Text und ein Bild (\"Wann war das erste Tor deines Kindes?\"), das der Trainer oder ein Elternteil dort weiterleiten kann. Wer antwortet, bekommt einen kostenlosen digitalen Entwurf. Der Gedanke dahinter: Nicht wir suchen Käufer, sondern die Gruppe trägt die Idee weiter. Wichtig ist, dass der Trainer den Beitrag freiwillig teilt, wir schreiben niemanden ungefragt an.",
+     "aufwand": "klein",
+     "kosten": "ca. 0 €, nur Zeit für Text und Bild",
+     "wild": false
+    },
+    {
+     "titel": "Der \"Kartenpate\": Verein bekommt Provision statt Werbung",
+     "beschreibung": "Ein Verein oder eine Mannschaft erhält pro Bestellung über einen persönlichen Code einen kleinen Betrag in die Mannschaftskasse. Das beantwortet die Frage, warum ein Vorstand oder Trainer mitmachen sollte: Er hat keine Arbeit, aber die Kasse profitiert. Die Höhe müsste erst nach Kalkulation der echten Druckkosten festgelegt werden. Ob das den Gewinn zu stark schmälert, ist offen und muss rechnerisch geprüft werden. Zudem sollte das steuerlich und vereinsrechtlich kurz geklärt werden, bevor es angeboten wird.",
+     "aufwand": "mittel",
+     "kosten": "Provision pro Bestellung, Höhe noch zu berechnen (Marge muss danach noch positiv bleiben)",
+     "wild": false
+    },
+    {
+     "titel": "Mini-Umfrage als Entscheider-Landkarte",
+     "beschreibung": "Bevor wir verkaufen, fragen wir 5-8 Personen im Bekanntenkreis kurz ab: Wer hat bei euch im Verein das Sagen für so etwas (Trainer, Kassenwart, Jugendleiter, Vorstand)? Wer würde bezahlen, wer müsste erlauben? Daraus entsteht eine einfache Übersicht je Verein. Der Lerneffekt für den Besitzer: Käufer (Eltern) und Entscheider (Verein) sind oft verschiedene Personen, und Verkaufen heißt, beide zu bedienen. Es kostet nur Zeit und liefert echte Antworten statt Vermutungen.",
+     "aufwand": "klein",
+     "kosten": "0 €",
+     "wild": false
+    },
+    {
+     "titel": "Die \"Karte zum Abschied\": Vereinsstadt-Kampagne mit Lokalstolz",
+     "beschreibung": "Wilde Idee: Ein ganzer Verein oder Stadtteil bekommt eine Saison-Edition mit einer gemeinsamen Sammelkartenreihe, bei der Fans, Eltern, Omas und Ehemalige Karten für ihre Helden, aber auch für Platzwart, Kioskfrau und Dauer-Zuschauer bestellen. Zum Saisonende gibt es ein kleines Vereinsfest-Event, bei dem die Karten getauscht werden wie früher Panini-Bilder. Der Funke: Sammeltrieb plus Lokalstolz plus Gemeinschaft, die weit über die Spieler hinausgeht. Heute zu groß, aber ein kleiner Probelauf mit einer Mannschaft wäre denkbar. Für Jugendliche braucht es zwingend die Einwilligung der Eltern, und Wappen nur mit Zustimmung des Vereins.",
+     "aufwand": "groß",
+     "kosten": "Schätzung: gering im Testlauf (Musterdrucke), bei einem ganzen Verein deutlich höher, erst nach Preisvergleich seriös einschätzbar",
+     "wild": true
+    }
+   ],
+   "bewertungen": [],
+   "kurzfassung": "Wir verkaufen Meilenstein-Karten (z. B. erstes Tor) für den Amateurfußball per Print on Demand, ohne Lager und ohne Daten von fussball.de. Käufer sind meist Eltern, Entscheider im Verein sind oft Trainer oder Kassenwart. Zuerst kommt eine Mini-Umfrage im Bekanntenkreis, dann Musterdrucke und ein freiwillig geteilter Aufruf im Mannschaftschat. Sets, Vereinsprovision und größere Vereinsaktionen folgen erst, wenn echte Kosten und Kaufzusagen vorliegen.",
+   "fragen": [
+    "Sollen wir zuerst nur Eltern als Käufer ansprechen und Vereine und Sets erst nach dem ersten Test angehen?",
+    "Bist du bereit, 5–8 Personen aus deinem Bekanntenkreis für die Mini-Umfrage zu den Entscheidern im Verein zu fragen?",
+    "Soll die Vereinsprovision (Geld für die Mannschaftskasse) erst nach den ersten echten Verkäufen und der Kostenrechnung geprüft werden?"
+   ],
+   "neues_projekt": ""
   }
  ],
  "berichte": {},
@@ -108,11 +153,11 @@
    "haupt": true,
    "status": "aktiv",
    "konzept": "ideen/konzept.md",
-   "themen_nr": 1,
-   "zuletzt": "2026-12-21"
+   "themen_nr": 2,
+   "zuletzt": "2026-12-22"
   }
  ],
  "briefkasten_issue": 1,
- "zeiger": 1,
+ "zeiger": 2,
  "blick_nr": 1
 }
