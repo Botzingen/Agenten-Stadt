@@ -12,12 +12,13 @@ eine Regie-Anweisung mit. Einmal pro Woche entwickelt er eigene Format-Ideen (al
 Feste Regeln bleiben immer: Deine Ideen/Projekte sind geheim, keine erfundenen Zahlen, keine Gewinnversprechen.
 """
 import json
+import re
 from datetime import date
 from pathlib import Path
 
 from . import claude, clips as clipmod
 
-SZENEN_ERLAUBT = ["hook", "update", "news", "researcher", "kritiker", "deal", "geschichte", "sealed", "outro"]
+SZENEN_ERLAUBT = ["hook", "update", "news", "researcher", "kritiker", "deal", "verpasst", "geschichte", "sealed", "outro"]
 
 EINGANG = """Du bist der Regisseur im Studio einer KI-Agenten-Stadt (tägliche Hochkant-Reels, 3D-Stadt, Sprecherstimme).
 Der Besitzer schickt dir eine Nachricht. Mach daraus Änderungen an deinem Regiebuch. Eine Nachricht kann mehrere Dinge enthalten.
@@ -34,13 +35,19 @@ Arten:
   "sekunden":3 (wie lange am Anfang der Szene, 0 = ganze Szene),"wann":"naechstes|immer|format","format":"Name (nur bei wann=format)","beschreibung":"was man sieht, falls genannt"}
   Nimm nur Dateien, die es gibt. Fehlt eine Datei, sag das in der Antwort.
 - "clip_weg": Clip-Regel entfernen ({"datei":"..."})
+- "plan": Eintrag im Videoplan für einen bestimmten Tag: {"datum":"YYYY-MM-DD","text":"worum es gehen soll","format":"Name einer Reihe oder leer"}.
+  Wochentage ("Freitag") rechnest du mit HEUTE in ein Datum um. Bittet der Besitzer um einen Videoplan / Redaktionsplan,
+  erstelle für die genannten Tage (sonst die nächsten 7) je einen "plan"-Eintrag mit konkretem Thema, passend zu den Reihen.
+- "plan_weg": Plan-Eintrag eines Tages löschen ({"datum":"YYYY-MM-DD"})
+- "neustart": Die Serie startet neu bei Tag 1 ({"datum":"YYYY-MM-DD"}, Standard: morgen). Bis dahin sind alle Reels nur Probe.
 Gib eine kurze, freundliche Antwort als Regisseur (1-2 Sätze, du-Form). Wenn etwas gegen die festen Regeln verstößt
 (Ideen/Projekte des Besitzers verraten, Zahlen erfinden, Gewinne versprechen, reale Personen nachmachen), übernimm diesen Teil nicht
 und sag das kurz.
 Antworte NUR mit JSON:
 {"aenderungen":[{"art":"format","format":{"name":"...","idee":"...","regeln":"...","folgen":10,"rhythmus_tage":7,"szenen":[]}},
  {"art":"anweisung","text":"..."},{"art":"wunsch","text":"..."},{"art":"befehl","aktion":"pausieren","format":"..."},
- {"art":"uebernehmen","vorschlag":"V1"},{"art":"clip","datei":"hook_booster.mp4","szene":"hook","sekunden":3,"wann":"naechstes"}],
+ {"art":"uebernehmen","vorschlag":"V1"},{"art":"clip","datei":"hook_booster.mp4","szene":"hook","sekunden":3,"wann":"naechstes"},
+ {"art":"plan","datum":"2027-01-08","text":"Kritiker zerlegt den Deal der Woche","format":"Deal oder kein Deal"},{"art":"neustart","datum":"2027-01-01"}],
  "antwort":"..."}"""
 
 IDEEN = """Du bist der kreative Regisseur im Studio einer KI-Agenten-Stadt. Die Stadt macht täglich ein Hochkant-Reel
@@ -118,17 +125,29 @@ def verarbeiten(cfg, z, nachrichten, heute, basis=None):
                 text = text[len(p):].strip()
         if not text:
             continue
+        if re.match(r"^\s*neustart\b", text, re.I):   # Knopf in der Stadtansicht – ohne KI verstehen
+            m = re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", text)
+            try:
+                d = date(int(m.group(3)), int(m.group(2)), int(m.group(1))) if m else date.fromordinal(heute.toordinal() + 1)
+            except ValueError:
+                d = date.fromordinal(heute.toordinal() + 1)
+            z["tag_eins"] = max(d, date.fromordinal(heute.toordinal() + 1)).isoformat()
+            antworten.append(f"Neustart steht: Am {date.fromisoformat(z['tag_eins']):%d.%m.%Y} ist Tag 1, alle Reihen beginnen bei Folge 1. "
+                             "Bis dahin sind die Reels Probe.")
+            continue
         if not claude.verfuegbar():
             z["wuensche"].append({"datum": heute.isoformat(), "text": text[:600]})
             antworten.append("Notiert als Wunsch fürs nächste Video (ohne Claude kann ich es nicht genauer einordnen).")
             continue
         try:
             a, _ = claude.frage(rcfg.get("modell", "claude-sonnet-5-5"), EINGANG,
-                                f"REGIEBUCH JETZT:\n{json.dumps(ansicht(z), ensure_ascii=False)[:6000]}\n\n"
+                                f"HEUTE: {heute.isoformat()} ({WOCHENTAGE[heute.weekday()]})\n"
+                                f"REGIEBUCH JETZT:\n{json.dumps(ansicht(z, heute), ensure_ascii=False)[:6000]}\n\n"
                                 f"VERFÜGBARE CLIPS: {json.dumps(clipmod.liste(basis) if basis else [], ensure_ascii=False)}\n\n"
                                 f"NACHRICHT DES BESITZERS:\n{text[:3000]}",
                                 max_tokens=1500, ziel=None)
             erg = claude.json_aus(a)
+            erg = erg if isinstance(erg, dict) else {"aenderungen": erg}
         except Exception as e:
             z["wuensche"].append({"datum": heute.isoformat(), "text": text[:600]})
             antworten.append(f"Als Wunsch notiert (Regisseur nicht erreichbar: {e}).")
@@ -171,6 +190,24 @@ def verarbeiten(cfg, z, nachrichten, heute, basis=None):
             elif art == "clip_weg" and ae.get("datei"):
                 z["clips"] = [r for r in z["clips"] if r["datei"].lower() != str(ae["datei"]).lower()
                               and Path(r["datei"]).stem.lower() != Path(str(ae["datei"])).stem.lower()]
+            elif art == "plan" and ae.get("datum") and ae.get("text"):
+                try:
+                    d = date.fromisoformat(str(ae["datum"])[:10])
+                except ValueError:
+                    continue
+                if d >= heute:
+                    z["plan"] = [p for p in z.get("plan", []) if p["datum"] != d.isoformat()]
+                    z["plan"].append({"datum": d.isoformat(), "text": str(ae["text"])[:300], "format": str(ae.get("format") or "")[:60]})
+                    z["plan"].sort(key=lambda p: p["datum"])
+            elif art == "plan_weg" and ae.get("datum"):
+                z["plan"] = [p for p in z.get("plan", []) if p["datum"] != str(ae["datum"])[:10]]
+            elif art == "neustart":
+                try:
+                    d = date.fromisoformat(str(ae.get("datum") or "")[:10])
+                except ValueError:
+                    d = date.fromordinal(heute.toordinal() + 1)
+                z["tag_eins"] = max(d, heute).isoformat()
+                antworten.append(f"Neustart steht: Am {date.fromisoformat(z['tag_eins']):%d.%m.%Y} ist Tag 1. Bis dahin sind alle Reels Probe.")
             elif art == "uebernehmen":
                 v = next((v for v in z["vorschlaege"] if v["id"] == str(ae.get("vorschlag", "")).upper()), None)
                 if v:
@@ -208,9 +245,34 @@ def eigene_ideen(cfg, z, heute):
     return len(neu)
 
 
+WOCHENTAGE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
+
+
+def tag_nummer(z, heute, standard):
+    """Folgen-Tag fürs Video. Mit Neustart: Tag 1 = tag_eins. Vorher (oder ohne Neustart): Probe."""
+    if z.get("tag_eins"):
+        t1 = date.fromisoformat(z["tag_eins"])
+        if heute >= t1:
+            return (heute - t1).days + 1, False
+        return max(0, (heute - t1).days + 1), True   # vor dem Start: Tag 0 (Probe)
+    return standard, True
+
+
 def planen(z, heute):
-    """Heutige Regie: Wunsch > fällige Reihe (deine zuerst) > Pilotfolge > Standard."""
+    """Heutige Regie: Videoplan für heute > Wunsch > fällige Reihe (deine zuerst) > Pilotfolge > Standard."""
     regie = {"anweisungen": z["anweisungen"][-12:]}
+    eintrag = next((p for p in z.get("plan", []) if p["datum"] == heute.isoformat()), None)
+    if eintrag:
+        f = _finde(z, eintrag.get("format")) if eintrag.get("format") else None
+        if f:
+            regie.update({"art": "format", "format_id": f["id"], "format": f["name"], "idee": f["idee"], "regeln": f["regeln"],
+                          "folge": f["gesendet"] + 1, "folgen_gesamt": f["folgen"] or None, "szenen": f["szenen"],
+                          "thema_heute": eintrag["text"],
+                          "bisherige_folgen": [v.get("titel") for v in z["verlauf"] if v.get("format_id") == f["id"]][-6:]})
+        else:
+            regie.update({"art": "wunsch", "wunsch": eintrag["text"]})
+        regie["aus_plan"] = True
+        return regie
     if z["wuensche"]:
         w = z["wuensche"].pop(0)
         regie.update({"art": "wunsch", "wunsch": w["text"]})
@@ -241,8 +303,11 @@ def ausfuehren(cfg, basis, heute: date, nachrichten=(), nur_eingang=False):
     """Nachrichten verarbeiten, ggf. eigene Ideen, und die Regie für heute planen."""
     pfad = Path(basis) / "data" / "regie.json"
     z = _laden(pfad)
-    for k in ("formate", "anweisungen", "wuensche", "vorschlaege", "verlauf", "antworten", "clips"):
+    for k in ("formate", "anweisungen", "wuensche", "vorschlaege", "verlauf", "antworten", "clips", "plan"):
         z.setdefault(k, [])
+    if z.get("tag_eins") == heute.isoformat() and z.get("neustart_erledigt") != heute.isoformat():
+        _neustart_anwenden(z)   # Tag 1: Reihen fangen wieder bei Folge 1 an, Probe-Verlauf wird archiviert
+        z["neustart_erledigt"] = heute.isoformat()
     nachrichten = list(nachrichten) + eingang_lesen(basis)
     antworten = verarbeiten(cfg, z, nachrichten, heute, basis) if nachrichten else []
     info = {"antworten": antworten, "neue_vorschlaege": 0, "regie": None}
@@ -250,8 +315,10 @@ def ausfuehren(cfg, basis, heute: date, nachrichten=(), nur_eingang=False):
         info["neue_vorschlaege"] = eigene_ideen(cfg, z, heute)
         info["regie"] = planen(z, heute)
         info["regie"]["clips"] = clips_fuer(z, info["regie"], basis)
+    z["plan"] = [p for p in z.get("plan", []) if p["datum"] >= heute.isoformat()]
     _speichern(pfad, z)
-    info["regiebuch"] = ansicht(z)
+    info["regiebuch"] = ansicht(z, heute)
+    info["tag_eins"] = z.get("tag_eins")
     return info
 
 
@@ -299,10 +366,53 @@ def gesendet(basis, regie, titel, heute):
     _speichern(pfad, z)
 
 
-def ansicht(z):
+def _neustart_anwenden(z):
+    for f in z.get("formate", []):
+        f["gesendet"], f["zuletzt"] = 0, ""
+    z["probe_verlauf"] = (z.get("probe_verlauf", []) + z.get("verlauf", []))[-60:]
+    z["verlauf"] = []
+
+
+def videoplan(z, heute, tage=7):
+    """Vorschau der nächsten Tage: was der Regisseur nach heutigem Stand drehen würde."""
+    import copy
+    sim = copy.deepcopy({k: z.get(k, []) for k in ("formate", "wuensche", "vorschlaege", "plan", "verlauf", "anweisungen")})
+    out = []
+    for n in range(tage):
+        d = date.fromordinal(heute.toordinal() + n)
+        if z.get("tag_eins") == d.isoformat() and n > 0:
+            _neustart_anwenden(sim)
+        r = planen(sim, d)
+        if r.get("aus_plan"):
+            was = (f"{r['format']} – Folge {r['folge']}: " if r.get("art") == "format" else "") + (r.get("thema_heute") or r.get("wunsch", ""))
+            art = "geplant"
+        elif r["art"] == "wunsch":
+            was, art = r["wunsch"], "Wunsch"
+        elif r["art"] == "format":
+            was, art = f"{r['format']} – Folge {r['folge']}" + (f" von {r['folgen_gesamt']}" if r.get("folgen_gesamt") else ""), "Reihe"
+            f = next(f for f in sim["formate"] if f["id"] == r["format_id"])
+            f["gesendet"] += 1
+            f["zuletzt"] = d.isoformat()
+        elif r["art"] == "pilot":
+            was, art = f"Pilot: {r['format']}", "Pilot"
+            for v in sim["vorschlaege"]:
+                if v["id"] == r["vorschlag_id"]:
+                    v["status"] = "pilot gesendet"
+        else:
+            was, art = "Tagesvideo: was heute in der Stadt passiert", "Standard"
+        tag, probe = tag_nummer(z, d, None)
+        out.append({"datum": d.isoformat(), "wochentag": WOCHENTAGE[d.weekday()][:2], "art": art, "was": was[:160],
+                    "tag": tag if not probe else None})
+    return out
+
+
+def ansicht(z, heute=None):
+    heute = heute or date.today()
     return {"formate": z["formate"], "anweisungen": z["anweisungen"], "wuensche": z["wuensche"], "clips": z.get("clips", []),
             "vorschlaege": [v for v in z["vorschlaege"] if v["status"] != "übernommen"][-6:],
-            "verlauf": z["verlauf"][-10:], "antworten": z.get("antworten", [])[-5:]}
+            "verlauf": z["verlauf"][-10:], "antworten": z.get("antworten", [])[-5:],
+            "videoplan": videoplan(z, heute), "tag_eins": z.get("tag_eins"),
+            "probe": tag_nummer(z, heute, 0)[1]}
 
 
 def drehbuch_text(regie):
@@ -315,6 +425,8 @@ def drehbuch_text(regie):
                                  "art": c.get("art"), "sekunden": c.get("sekunden") or "ganze Szene"} for c in regie["clips"]]
         t["hinweis_aufnahmen"] = ("In diesen Szenen sieht man echte Aufnahmen statt der 3D-Stadt. Lass den Text dazu passen "
                                   "(z. B. 'Und so sieht sie in echt aus'), aber beschreibe nichts, was du nicht weißt.")
+    if regie.get("thema_heute"):
+        t["thema_heute_aus_dem_videoplan"] = regie["thema_heute"]
     if regie["art"] == "wunsch":
         t["wunsch_fuer_heute"] = regie["wunsch"]
     elif regie["art"] in ("format", "pilot"):

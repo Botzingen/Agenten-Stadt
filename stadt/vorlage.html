@@ -360,6 +360,10 @@ if (!D) {
       if (ST.bildunterschrift) h += `\n<b>Bildunterschrift</b> <button class="copy" data-copy="st-cap">Kopieren</button><span hidden id="st-cap">${esc(ST.bildunterschrift)}</span>\n${esc(ST.bildunterschrift)}\n`;
       if (ST.regie) h += `🎬 Heute: ${esc(ST.regie)}\n`;
       const RB = ST.regiebuch || {};
+      h += RB.probe ? `\n🧪 <b>Probephase</b> – die Reels sind Tests, noch nicht posten.` + (RB.tag_eins ? ` Tag 1 ist am <b>${esc(RB.tag_eins.split('-').reverse().join('.'))}</b>.` : ' Wenn dir alles gefällt: unten „Neustart: morgen ist Tag 1“.') + '\n'
+                    : (RB.tag_eins ? `\n🎬 Serie läuft seit ${esc(RB.tag_eins.split('-').reverse().join('.'))}\n` : '');
+      const VP = RB.videoplan || [];
+      if (VP.length) h += `\n<b>🗓️ Videoplan</b>\n` + VP.map(v => `<b>${esc(v.wochentag)} ${esc(v.datum.slice(8, 10) + '.' + v.datum.slice(5, 7) + '.')}</b>${v.tag ? ' · Tag ' + esc(v.tag) : ''} · ${esc({geplant: '📌', Wunsch: '💬', Reihe: '📺', Pilot: '🧪', Standard: '•'}[v.art] || '•')} ${esc(v.was)}`).join('\n') + '\n';
       h += `\n<b>🎬 Regiebuch des Regisseurs</b>\n`;
       if ((ST.antworten || []).length) h += ST.antworten.map(a => `💬 ${esc(a)}`).join('\n') + '\n';
       const F = RB.formate || [];
@@ -419,7 +423,7 @@ if (!D) {
       if (tag) {
         const bw = Object.fromEntries((tag.bewertungen || []).map(b => [b.titel, b]));
         if (tag.analyse) h += `\n<b>Erstanalyse ${esc(tag.projekt)} „${esc(tag.projekt_titel)}“</b>\n🔬 Umsetzbarkeit ${esc(tag.analyse.umsetzbarkeit)}/10 – ${esc(tag.analyse.grund)}\n⚖️ Kritiker: ${esc(tag.analyse.urteil)} – ${esc(tag.analyse.einwand)}\n⚠️ ${esc(tag.analyse.risiko)}\n✔️ Test muss zeigen: ${esc(tag.analyse.bedingung)}\n`;
-        else h += `\n<b>Ideen von heute (${esc(tag.projekt_titel ? tag.projekt_titel + ' · ' : '')}${esc(tag.thema)}):</b>\n` + (tag.ideen || []).map(i => `${sym[bw[i.titel]?.urteil] || '•'} <b>${esc(i.titel)}</b> – ${esc(i.beschreibung)}` + (bw[i.titel]?.einwand ? `\n   <i>Kritiker: ${esc(bw[i.titel].einwand)}</i>` : '')).join('\n') + '\n';
+        else h += `\n<b>Ideen von heute (${esc(tag.projekt_titel ? tag.projekt_titel + ' · ' : '')}${esc(tag.thema)}):</b>\n` + (tag.ideen || []).map(i => `${sym[bw[i.titel]?.urteil] || '•'} ${i.id ? '<code>' + esc(i.id) + '</code> ' : ''}<b>${esc(i.titel)}</b> – ${esc(i.beschreibung)}` + (bw[i.titel]?.einwand ? `\n   <i>Kritiker: ${esc(bw[i.titel].einwand)}</i>` : '')).join('\n') + '\n';
         if ((tag.fragen || []).length) h += `\n<b>Fragen an dich:</b>\n` + tag.fragen.map((f, n) => `${n + 1}. ${esc(f)}`).join('\n') + '\n';
       }
       const PR = W.projekte || [];
@@ -432,6 +436,11 @@ if (!D) {
           (p.kurzfassung ? `<i>${esc(p.kurzfassung)}</i>\n\n` : '') + esc(p.steckbrief || 'Noch kein Steckbrief – kommt mit der Erstanalyse.') + `</details>`).join('');
       }
       else h += `\n<b>Aktuelles Konzept:</b>\n${esc(W.konzept)}`;
+      const PP = (W.parkplatz || []).slice().reverse();
+      h += `\n<b>🅿️ Ideen-Parkplatz</b> (${PP.length}) – gute Ideen für später. Unten im Arbeitsbereich startest du eine als Projekt.\n` +
+        (PP.length ? PP.map(i => `<details class="proj"><summary>${(W.stimmen || {})[i.id] ? ((W.stimmen[i.id].plus) ? '👍 ' : '👎 ') : ''}<b>${esc(i.id)} ${esc(i.titel)}</b>` +
+          `${i.potenzial ? ' · Potenzial ' + esc(i.potenzial) + '/10' : ''}${i.wild ? ' · 🌀 wild' : ''} · ${esc((i.datum || '').split('-').reverse().join('.'))}</summary>` +
+          `${esc(i.beschreibung)}${i.einwand ? '\n\n<i>Kritiker: ' + esc(i.einwand) + '</i>' : ''}</details>`).join('') : 'Noch leer – die Werkstatt parkt hier ihre guten Ideen.\n');
       h += `\n<b>Deine bisherigen Entscheidungen:</b>\n${esc(W.entscheidungen)}`;
       return h;
     }
@@ -515,6 +524,24 @@ if (!D) {
           <p><label for="idee-neu"><b>Deine Idee</b> – schreib ruhig alles, was du dir schon überlegt hast. Die Werkstatt recherchiert Markt, Wettbewerb, was man braucht, Kosten und Recht, bewertet die Umsetzbarkeit und verfolgt sie dann weiter.</label></p>
           <textarea id="idee-neu" placeholder="z. B. Grading-Service-Vergleich als Website mit Affiliate-Links …"></textarea>
           <p><button class="btn" data-a="idee">💡 Idee einwerfen</button> <span id="idee-st"></span></p>` +
+          (() => {   // 👍/👎 für die Ideen von heute + Richtung fürs aktuelle Projekt
+            const tg = (W.tage || []).slice(-1)[0] || {};
+            const ideen = (tg.ideen || []).filter(i => i.id);
+            let x = ideen.length ? `<p style="margin-top:10px"><b>Ideen von heute bewerten</b> – damit die Werkstatt weiß, was dir gefällt</p>` + ideen.map(i =>
+              `<div class="zeile"><span class="was"><b>${esc(i.id)}</b> ${esc(i.titel)}</span>` +
+              `<button class="btn gruen" data-a="stimme" data-b="👍" data-id="${esc(i.id)}" aria-label="Gefällt mir: ${esc(i.titel)}">👍</button>` +
+              `<button class="btn rot" data-a="stimme" data-b="👎" data-id="${esc(i.id)}" aria-label="Gefällt mir nicht: ${esc(i.titel)}">👎</button><span class="st"></span></div>`).join('') : '';
+            const PPx = (W.parkplatz || []).slice().reverse().filter(i => i.id && !erledigt['pp' + i.id]).slice(0, 15);
+            if (PPx.length) x += `<p style="margin-top:10px"><b>🅿️ Ideen-Parkplatz</b> – als Projekt starten, bewerten oder wegwerfen</p>` + PPx.map(i =>
+              `<div class="zeile"><span class="was"><b>${esc(i.id)}</b> ${esc(i.titel)}${i.potenzial ? ' · ' + esc(i.potenzial) + '/10' : ''}</span>` +
+              `<button class="btn" data-a="park-start" data-id="${esc(i.id)}">🚀 Projekt</button>` +
+              `<button class="btn gruen" data-a="stimme" data-b="👍" data-id="${esc(i.id)}" aria-label="Gefällt mir: ${esc(i.titel)}">👍</button>` +
+              `<button class="btn hell" data-a="park-weg" data-id="${esc(i.id)}" aria-label="Wegwerfen: ${esc(i.titel)}">🗑️</button><span class="st"></span></div>`).join('');
+            if (tg.projekt) x += `<p style="margin-top:10px"><label for="richtung-neu"><b>Richtung für ${esc(tg.projekt)} „${esc(tg.projekt_titel)}“</b> – wohin soll es weitergehen?</label></p>
+              <textarea id="richtung-neu" placeholder="z. B. Mehr Richtung Vereine statt einzelne Spieler, Preis unter 20 €"></textarea>
+              <p><button class="btn" data-a="richtung" data-p="${esc(tg.projekt)}">🧭 Richtung senden</button> <span id="richtung-st"></span></p>`;
+            return x;
+          })() +
           (PR.length ? `<p style="margin-top:10px"><b>Projekte steuern</b></p>` + PR.map(p => `<div class="zeile"><span class="was"><b>${esc(p.id)}</b> ${esc(p.titel)} · ${esc(p.status)}</span>` +
             (p.status === 'aktiv' ? `<button class="btn" data-a="proj" data-b="umsetzen" data-p="${esc(p.id)}">🏗️ Umsetzen</button>` : '') +
             (['aktiv', 'umsetzen'].includes(p.status) ? `<button class="btn hell" data-a="proj" data-b="pause" data-p="${esc(p.id)}">Pausieren</button>` : `<button class="btn gruen" data-a="proj" data-b="weiter" data-p="${esc(p.id)}">Weiter</button>`) +
@@ -533,7 +560,11 @@ if (!D) {
           <p><label for="regie-neu">Formate, Reel-Reihen, Daueranweisungen oder Wünsche fürs nächste Video – einfach drauflosschreiben.</label></p>
           <textarea id="regie-neu" placeholder="z. B. Neue Reihe „Deal oder kein Deal“: jeden Freitag zerlegt der Kritiker einen Deal, 10 Folgen. Und: Hook immer als Frage."></textarea>
           <p><button class="btn" data-a="regie">🎬 An den Regisseur</button> <span id="regie-st"></span></p>
-          <p style="margin-top:14px"><b>Clip hochladen</b> – Foto oder kurzes Video (bis 25 MB). Achtung, das Projekt ist öffentlich: keine Adressen, Namen oder Versandlabels im Bild.</p>
+          <p style="margin-top:14px"><b>Videoplan</b> – für bestimmte Tage festlegen, z. B. „Freitag: Ben zerlegt den Deal der Woche“, oder planen lassen:</p>
+          <p><button class="btn hell" data-a="plan">🗓️ Plan für die nächsten 7 Tage erstellen</button> <span id="plan-st"></span></p>` +
+          (RB.probe ? `<p style="margin-top:14px"><b>Neustart</b> – gefällt dir alles? Dann startet die Serie neu: Tag 1, alle Reihen ab Folge 1, ab dann echte Reels.</p>
+          <p><button class="btn gruen" data-a="neustart">🎬 Neustart: morgen ist Tag 1</button> <span class="st"></span></p>` : '') +
+          `<p style="margin-top:14px"><b>Clip hochladen</b> – Foto oder kurzes Video (bis 25 MB). Achtung, das Projekt ist öffentlich: keine Adressen, Namen oder Versandlabels im Bild.</p>
           <p><input type="file" id="clip-datei" accept="image/jpeg,image/png,image/webp,video/mp4,video/quicktime,video/webm" aria-label="Clip-Datei wählen"></p>
           <p><label for="clip-name">Name (für den Regisseur):</label> <input id="clip-name" placeholder="z. B. hook_booster" style="width:60%"></p>
           <p><button class="btn" data-a="clip-hoch">⬆️ Hochladen</button> <span id="clip-st"></span></p>` +
@@ -585,7 +616,7 @@ if (!D) {
       if (a === 'trennen') { token = null; ls.set('stadt_token', null); leiste(); zeigen(auswahl); return; }
       if (!verbunden()) return dialog(true);
       k.disabled = true;
-      const st = k.parentNode.querySelector('.st') || $(k.dataset.a === 'melden' ? 'melden-st' : k.dataset.a === 'ideen' ? 'ideen-st' : k.dataset.a === 'idee' ? 'idee-st' : k.dataset.a === 'regie' ? 'regie-st' : k.dataset.a === 'clip-hoch' ? 'clip-st' : a.startsWith('ml') ? 'ml-st' : 'lauf-meldung');
+      const st = k.parentNode.querySelector('.st') || $(k.dataset.a === 'melden' ? 'melden-st' : k.dataset.a === 'ideen' ? 'ideen-st' : k.dataset.a === 'idee' ? 'idee-st' : k.dataset.a === 'regie' ? 'regie-st' : k.dataset.a === 'richtung' ? 'richtung-st' : k.dataset.a === 'plan' ? 'plan-st' : k.dataset.a === 'clip-hoch' ? 'clip-st' : a.startsWith('ml') ? 'ml-st' : 'lauf-meldung');
       try {
         if (a === 'ja' || a === 'nein') {
           const preis = (document.getElementById('p-' + k.dataset.k) || {}).value || '';
@@ -612,6 +643,27 @@ if (!D) {
         } else if (a === 'proj') {
           await kommentar(`${k.dataset.b}: ${k.dataset.p}`, 'briefkasten');
           status(st, true, (k.dataset.b === 'pause' ? 'Pausiert' : k.dataset.b === 'weiter' ? 'Läuft wieder' : k.dataset.b === 'umsetzen' ? 'Go an den Bauhof' : 'Gestoppt') + ' ✓ (ab dem nächsten Lauf)');
+        } else if (a === 'plan') {
+          await kommentar('regie: Bitte erstelle einen Videoplan für die nächsten 7 Tage – je Tag ein konkretes Thema, passend zu meinen Reihen.', 'briefkasten');
+          status(st, true, 'Angekommen ✓ – der Plan steht nach dem nächsten Lauf hier (⚡ Kurzlauf genügt)');
+        } else if (a === 'neustart') {
+          if (!confirm('Serie neu starten? Morgen ist Tag 1, alle Reihen beginnen wieder bei Folge 1.')) return;
+          await kommentar('regie: Neustart – morgen ist Tag 1.', 'briefkasten');
+          status(st, true, 'Neustart ist bestellt ✓ – ab morgen zählt die Serie');
+        } else if (a === 'park-start') {
+          await kommentar(`projekt: ${k.dataset.id}`, 'briefkasten'); merke('pp' + k.dataset.id, 1);
+          status(st, true, 'Wird Projekt ✓ – die Erstanalyse kommt im nächsten Tageslauf');
+        } else if (a === 'park-weg') {
+          await kommentar(`parkplatz weg: ${k.dataset.id}`, 'briefkasten'); merke('pp' + k.dataset.id, 1);
+          status(st, true, 'Weg ✓');
+        } else if (a === 'stimme') {
+          const grund = (prompt(`${k.dataset.b} ${k.dataset.id} – kurzer Grund? (optional)`) || '').trim();
+          await kommentar(`${k.dataset.b} ${k.dataset.id} ${grund}`.trim(), 'briefkasten'); merke('s' + k.dataset.id, 1);
+          status(st, true, 'Gemerkt ✓ – fließt ab dem nächsten Lauf ein');
+        } else if (a === 'richtung') {
+          const t = $('richtung-neu').value.trim(); if (t.length < 4) throw new Error('Bitte schreib kurz, wohin es gehen soll');
+          await kommentar(`richtung ${k.dataset.p}: ${t}`, 'briefkasten'); $('richtung-neu').value = '';
+          status(st, true, 'Angekommen ✓ – die Werkstatt richtet sich ab dem nächsten Lauf danach');
         } else if (a === 'regie') {
           const t = $('regie-neu').value.trim(); if (t.length < 4) throw new Error('Bitte schreib dem Regisseur etwas');
           await kommentar('regie: ' + t, 'briefkasten'); $('regie-neu').value = '';
@@ -660,7 +712,7 @@ if (!D) {
           await lauf(a); status($('lauf-meldung'), true, a === 'kurz' ? 'Kurzlauf gestartet – in 1–2 Minuten neu laden' : 'Tageslauf gestartet – dauert einige Minuten');
         }
       } catch (err) { status(st, false, err.message); k.disabled = false; return; }
-      if (!['kurz', 'voll', 'melden', 'idee', 'regie', 'clip-hoch'].includes(a)) k.closest('.zeile')?.querySelectorAll('button,input').forEach(x => x.disabled = true); else k.disabled = false;
+      if (!['kurz', 'voll', 'melden', 'idee', 'regie', 'clip-hoch', 'richtung', 'plan', 'neustart'].includes(a)) k.closest('.zeile')?.querySelectorAll('button,input').forEach(x => x.disabled = true); else k.disabled = false;
     };
 
     const dialog = auf => {

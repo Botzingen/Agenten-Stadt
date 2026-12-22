@@ -26,8 +26,9 @@ def briefing_text(cfg, deals, finanzen, bericht, dashboard_url, werkstatt=None, 
                 f"{v['karte']} ({v['score']}/100, schwach: {v['grund']})" for v in jagd["verpasst"]))
         if jagd.get("lernbericht"):
             zeilen.append("🧠 Lernbericht des Researchers – Details unten")
-        if jagd.get("feedback_link"):
-            zeilen.append(f"👍👎 Feedback zu Vorschlägen: {jagd['feedback_link']}")
+        vorschlaege = sum(1 for d in deals if d.get("urteil") in ("GO", "PRÜFEN")) + len(jagd.get("auktionen") or [])
+        if jagd.get("feedback_link") and vorschlaege:
+            zeilen.append(f"👍👎 Feedback zu den Vorschlägen (Codes stehen dabei): {jagd['feedback_link']}")
     zeilen += [
         f"💶 Kasse: {finanzen['kasse']:.2f} € (Startkapital {finanzen['startbudget']:.2f} €) · Lager: {finanzen['karten_im_lager']} Karten",
         f"🧾 Ausgaben der Stadt: heute {finanzen.get('stadtkosten_heute', 0):.2f} € · diesen Monat {finanzen['stadtkosten_monat']:.2f} €",
@@ -110,6 +111,10 @@ def senden(cfg, deals, finanzen, bericht, dashboard_url, lernrunde=None, werksta
         if str(d["id"]).startswith("S-"):
             art = {"einladung": "Amazon-Einladung", "vorbestellung": "Vorbestellung", "uvp": "zur UVP"}.get(d["art"], "Angebot")
             sealed_text = f"📦 {art} bei {d['haendler']} · Empfehlung: **{d['strategie']}**\n"
+            if d.get("art") == "einladung":
+                sealed_text += ("🎟️ **Nur auf Einladung – nicht direkt kaufbar.** Auf der Seite „Einladung anfordern“ tippen "
+                                "(kostet nichts). Erst wenn der Händler dich per Mail einlädt, kannst du kaufen – meist mit kurzer Frist. "
+                                "Danach in der Bank „Gekauft“ melden.\n")
         if sealed_text:
             text_preis = (f"**{d['gesamt']:.2f} €** · Markt ca. {d.get('vergleichspreis') or 0:.2f} €\n"
                           f"Gewinn ca. **{d['gewinn_erwartet']:.2f} €** · Risiko {d.get('risiko', '?')}/5")

@@ -26,6 +26,8 @@ from pathlib import Path
 
 MAX = {"erkennung": 30, "preisbasis": 30, "angebot": 20, "markt": 20}
 NAMEN = {"erkennung": "Kartenerkennung", "preisbasis": "Preisbasis", "angebot": "Angebot", "markt": "Markt"}
+GRUND_TEXT = {"Kartenerkennung": "Set nicht sicher erkannt", "Preisbasis": "zu wenige oder schwankende Vergleichspreise",
+              "Angebot": "Verkäufer oder Zustand unklar", "Markt": "verkauft sich selten"}
 ZUSTAND_GUT = ("nm", "near mint", "mint", "neuwertig", "top zustand", "sehr gut", "pack fresh", "frisch gezogen",
                "direkt aus", "ungespielt", "sleeve")
 # Stichworte im Feedback -> welcher Bereich zu nachsichtig war
@@ -35,6 +37,16 @@ FEEDBACK_BEREICHE = {
     "angebot": ("zustand", "knick", "kratzer", "foto", "bild", "verkäufer", "verkaeufer", "fake", "versand", "beschädigt"),
     "markt": ("langsam", "verkauft sich nicht", "keiner", "nachfrage", "liegt", "trend"),
 }
+
+
+# Zusätzliche breite Suchen (mehr Angebote = mehr Chancen auf kleine Deals). In der config unter
+# qualitaet.zusatz_suchen änderbar; [] schaltet sie aus.
+ZUSATZ_SUCHEN = [
+    "pokemon full art deutsch", "pokemon special illustration rare deutsch", "pokemon secret rare deutsch",
+    "pokemon vmax deutsch", "pokemon v karte deutsch", "pokemon trainer full art deutsch",
+    "pokemon gold karte deutsch", "pokemon karmesin purpur karte", "pokemon schwert schild karte",
+    "pokemon alternate art deutsch", "pokemon karte nm", "pokemon einzelkarte",
+]
 
 
 def _laden(pfad, standard):
@@ -49,9 +61,9 @@ def _speichern(pfad, daten):
 
 
 def code(angebot_id):
-    """Kurzer Code für Feedback, z. B. K4821 (aus der eBay-Artikelnummer)."""
+    """Kurzer Code für Feedback, z. B. F4821 (aus der eBay-Artikelnummer). F wie Feedback – K-Nummern gehören der Bank."""
     ziffern = re.sub(r"\D", "", str(angebot_id).split("|")[1] if "|" in str(angebot_id) else str(angebot_id))
-    return f"K{(ziffern or '0000')[-4:].zfill(4)}"
+    return f"F{(ziffern or '0000')[-4:].zfill(4)}"
 
 
 def _aera(set_id):
@@ -71,6 +83,7 @@ class Qualitaet:
         self.zustand.setdefault("abschlag_korrektur", 0.0)
         self.faktoren = _laden(self.data / "sprachfaktor.json", {})
         self.verpasst = []
+        self.verkauft = {}   # echte Auktions-Endpreise je Karte (aus der Schnellsuche), siehe jagd.verkauft_ref
 
     # ---------------------------------------------------------------- Einstellungen
     @property
@@ -78,10 +91,20 @@ class Qualitaet:
         return self.q.get("aktiv", True)
 
     def schwelle_go(self):
-        return self.q.get("schwelle_go", 80)
+        return self.q.get("schwelle_go", 75)
 
     def schwelle_zeigen(self):
-        return self.q.get("schwelle_pruefen", 55)
+        return self.q.get("schwelle_pruefen", 45)
+
+    def min_gewinn(self):
+        return self.q.get("min_gewinn_eur", 2)
+
+    def suchen(self, basis):
+        extra = self.q.get("zusatz_suchen", ZUSATZ_SUCHEN) if self.aktiv else []
+        return list(dict.fromkeys(list(basis) + list(extra or [])))
+
+    def max_abrufe(self, basis):
+        return max(basis, self.q.get("max_abrufe", 600)) if self.aktiv else basis
 
     # ---------------------------------------------------------------- Sprachfaktor
     def cm_faktor(self, set_id):
@@ -144,7 +167,10 @@ class Qualitaet:
         """Gibt (score 0–100, punkte je Bereich, schwächster Grund) zurück."""
         p = {}
         # Erkennung
-        p["erkennung"] = 30 if (karte or {}).get("set_bestaetigt") else 12
+        weg = (karte or {}).get("erkannt_ueber", "titel")
+        p["erkennung"] = (30 if (karte or {}).get("set_bestaetigt") else 12) - {"titel": 0, "merkmale": 3, "name+set": 8}.get(weg.split("+unscharf")[0], 0) \
+            - (6 if "unscharf" in weg else 0)
+        p["erkennung"] = max(0, p["erkennung"])
         # Preisbasis
         n = (ref_info or {}).get("n", 0)
         pb = 0 if n == 0 else 6 if n < 3 else 12 if n < 5 else 17 if n < 8 else 20
@@ -156,6 +182,8 @@ class Qualitaet:
             cm_de = cm["avg30"] * self.cm_faktor((karte or {}).get("id", "").rsplit("-", 1)[0])
             verh = max(cm_de, ref) / min(cm_de, ref)
             pb -= 0 if verh <= 1.3 else 8 if verh <= 1.6 else 15
+        if (ref_info or {}).get("verkauft_n", 0) >= 2:   # echte Verkaufspreise vorhanden
+            pb += 6
         p["preisbasis"] = max(0, min(30, pb))
         # Angebot
         ang = 0
@@ -184,14 +212,15 @@ class Qualitaet:
         return score, p, NAMEN[schwach]
 
     def urteil(self, score, d, ref_info):
-        if score >= self.schwelle_go() and (ref_info or {}).get("n", 0) >= self.cfg.get("min_vergleiche", 5) and d.get("set_bestaetigt"):
+        sicher_erkannt = d.get("erkannt_ueber", "titel") in ("titel", "merkmale")
+        if score >= self.schwelle_go() and (ref_info or {}).get("n", 0) >= self.q.get("go_min_vergleiche", 4) and d.get("set_bestaetigt") and sicher_erkannt:
             return "GO"
         return "PRÜFEN" if score >= self.schwelle_zeigen() else None
 
     def knapp_verpasst(self, d, score, grund):
-        if score >= self.q.get("verpasst_ab", 35):
-            self.verpasst.append({"karte": d.get("karte"), "titel": d.get("titel", "")[:80], "score": score, "grund": grund,
-                                  "gewinn": d.get("gewinn_sicher"), "preis": d.get("gesamt"), "url": d.get("url")})
+        if score >= self.q.get("verpasst_ab", 30):
+            self.verpasst.append({"karte": d.get("karte"), "titel": d.get("titel", "")[:80], "score": score, "grund": grund, "grund_text": GRUND_TEXT.get(grund, grund),
+                                  "gewinn": d.get("gewinn_sicher"), "preis": d.get("gesamt"), "url": d.get("url"), "bild": d.get("bild")})
 
     def verpasst_top(self, n=3):
         seen, out = set(), []
@@ -210,7 +239,7 @@ class Qualitaet:
         zusammen = []
         for k in kommentare:
             for zeile in k["text"].splitlines():
-                m = re.search(r"(👍|👎|\+1|-1|\bgut\b|\bschlecht\b)\s*#?\s*(K\d{4})?\s*(.*)", zeile, re.I)
+                m = re.search(r"(👍|👎|\+1|-1|\bgut\b|\bschlecht\b)\s*#?\s*([FK]\d{4})?\s*(.*)", zeile, re.I)
                 if not m:
                     continue
                 positiv = m.group(1) in ("👍", "+1") or m.group(1).lower() == "gut"
@@ -388,7 +417,7 @@ def feedback_verarbeiten(q, data):
             issue = gh.issue_anlegen(
                 "👍👎 Researcher-Feedback",
                 "Hier bewertest du Vorschläge des Researchers – ein Kommentar, gern mehrere Zeilen:\n\n"
-                "```\n👎 K4821 falsches Set\n👎 K1093 Zustand schlechter als beschrieben\n👍 K5510\n```\n"
+                "```\n👎 F4821 falsches Set\n👎 F1093 Zustand schlechter als beschrieben\n👍 F5510\n```\n"
                 "Der Code steht bei jedem Vorschlag in Discord. 👎 mit Grund macht den Researcher in diesem Bereich "
                 "strenger, 👍 bestätigt ihn. Dieses Issue bitte offen lassen.", "researcher-feedback")
         neu = gh.kommentare_besitzer(issue["number"], stand.get("letzte_id", 0))

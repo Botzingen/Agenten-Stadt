@@ -108,8 +108,8 @@ def auktionen(ebay, cfg, preise, referenz, gesehen, jetzt=None):
     jetzt = jetzt or datetime.now(timezone.utc)
     bis = (jetzt + timedelta(hours=jcfg.get("stunden", 30))).strftime("%Y-%m-%dT%H:%M:%SZ")
     suchen = jcfg.get("suchen") or cfg.get("entdecken", {}).get("suchen", [])
-    min_gewinn = jcfg.get("min_gewinn_eur", cfg["min_gewinn_eur"])
-    abstand = jcfg.get("min_abstand_eur", 3)
+    min_gewinn = jcfg.get("min_gewinn_eur", 3) if not cfg.get("_q") else min(jcfg.get("min_gewinn_eur", 3), 3)
+    abstand = min(jcfg.get("min_abstand_eur", 2), 2)
     treffer, aussortiert, gesehen_ids, geprueft = [], {}, set(), 0
     for such in suchen:
         try:
@@ -122,7 +122,7 @@ def auktionen(ebay, cfg, preise, referenz, gesehen, jetzt=None):
                 continue
             gesehen_ids.add(a["id"])
             geprueft += 1
-            if preise.abrufe >= cfg.get("entdecken", {}).get("max_abrufe_pro_lauf", 250) + jcfg.get("extra_abrufe", 150):
+            if preise.abrufe >= (cfg["_q"].max_abrufe(250) if cfg.get("_q") else cfg.get("entdecken", {}).get("max_abrufe_pro_lauf", 250)) + jcfg.get("extra_abrufe", 150):
                 break
             karte = erkennen(a, cfg, preise, aussortiert)
             if not karte:
@@ -134,7 +134,10 @@ def auktionen(ebay, cfg, preise, referenz, gesehen, jetzt=None):
             q = cfg.get("_q")
             if q and q.aktiv:
                 set_id = karte["id"].rsplit("-", 1)[0]
-                b = researcher.bewerten(0.01, cm, ref, cfg, q.abschlag(ri["n"], ri["streuung"], a.get("sprache_erkannt")), q.cm_faktor(set_id))
+                vk = q.verkauft.get(karte["id"])
+                if vk:
+                    ri = {**ri, "verkauft_n": vk["n"]}
+                b = researcher.bewerten(0.01, cm, ref, cfg, q.abschlag(ri["n"], ri["streuung"], a.get("sprache_erkannt")), q.cm_faktor(set_id), vk)
             else:
                 b = researcher.bewerten(0.01, cm, ref, cfg)
             if not b:
@@ -262,10 +265,10 @@ def cardmarket_liste(cfg, referenz):
             continue
         netto = versand.verkauf(cfg, vk)["netto"]
         gewinn = netto - ek - cm_versand(cfg, ek)
-        if gewinn < c.get("min_gewinn_eur", 4) or gewinn / (ek + cm_versand(cfg, ek)) < c.get("min_marge", 0.2):
+        if gewinn < min(c.get("min_gewinn_eur", 3), 3) or gewinn / (ek + cm_versand(cfg, ek)) < c.get("min_marge", 0.2):
             continue
         # Bis zu welchem Preis (ohne Versand) lohnt sich der Kauf auf Cardmarket noch?
-        max_ek = netto - c.get("min_gewinn_eur", 4) - cm_versand(cfg, ek)
+        max_ek = netto - min(c.get("min_gewinn_eur", 3), 3) - cm_versand(cfg, ek)
         karte = r["karte"]
         such = f"{karte['name']} {karte.get('set') or ''}".strip()
         liste.append({
@@ -319,3 +322,53 @@ def cardmarket_text(liste):
         z.append(f"• **{x['karte']}** – kaufen bis **{x['max_einkauf']:.2f} €** (ca. {x['cm_einkauf_ca']:.2f} €) → "
                  f"eBay ca. {x['verkauf_sicher']:.2f} € · Gewinn ca. {x['gewinn_ca']:.2f} € · [Cardmarket]({x['link_cardmarket']})")
     return "\n".join(z)[:2000]
+
+
+
+# ------------------------------------------------------------------ Echte Verkaufspreise aus Auktionen
+def auktions_endpreise_sammeln(ebay, cfg, preise, data, jetzt=None, minuten=35):
+    """Läuft in der Schnellsuche: Auktionen erkannter Karten, die in den nächsten ~30 Minuten enden und schon
+    mindestens 2 Gebote haben, werden mit ihrem aktuellen Preis notiert. Das ist fast der echte Endpreis
+    (eher etwas darunter, weil kurz vor Schluss oft noch geboten wird) – also eine vorsichtige, echte Verkaufsbasis."""
+    jetzt = jetzt or datetime.now(timezone.utc)
+    bis = (jetzt + timedelta(minutes=minuten)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    pfad = Path(data) / "schnell_auktion_endpreise.json"
+    db = _laden(pfad, {})
+    q = cfg.get("_q")
+    suchen = q.suchen(cfg.get("entdecken", {}).get("suchen", [])) if q else cfg.get("entdecken", {}).get("suchen", [])
+    neu, ids = 0, set()
+    for such in suchen:
+        try:
+            liste = ebay.suche(such, limit=100, art="auktion", sortierung="endingSoonest", ende_bis=bis)
+        except Exception:
+            continue
+        for a in liste:
+            if a["id"] in ids or a.get("gebote", 0) < 2:
+                continue
+            ids.add(a["id"])
+            if preise.abrufe >= (cfg.get("jagd", {}).get("schnellsuche", {}).get("max_abrufe", 120) + 80):
+                break
+            karte = erkennen(a, cfg, preise, {})
+            if not karte or karte.get("erkannt_ueber", "titel") not in ("titel",):
+                continue
+            versand.einkauf(a, cfg)
+            eintraege = [e for e in db.get(karte["id"], []) if e[3] != a["id"]]
+            eintraege.append([jetzt.date().isoformat(), round(a["gesamt"], 2), a.get("gebote", 0), a["id"]])
+            db[karte["id"]] = eintraege[-30:]
+            neu += 1
+    grenze = (jetzt - timedelta(days=60)).date().isoformat()
+    db = {k: [e for e in v if e[0] >= grenze] for k, v in db.items()}
+    db = {k: v for k, v in db.items() if v}
+    Path(pfad).write_text(json.dumps(db, ensure_ascii=False), encoding="utf-8")
+    return neu
+
+
+def verkauft_ref(data, tage=45):
+    """Pro Karte: Median der notierten Auktions-Endpreise (mind. 2) der letzten `tage` Tage."""
+    grenze = (datetime.now(timezone.utc) - timedelta(days=tage)).date().isoformat()
+    out = {}
+    for kid, eintraege in _laden(Path(data) / "schnell_auktion_endpreise.json", {}).items():
+        werte = [e[1] for e in eintraege if e[0] >= grenze]
+        if len(werte) >= 2:
+            out[kid] = {"median": round(statistics.median(werte), 2), "n": len(werte)}
+    return out

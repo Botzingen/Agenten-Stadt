@@ -78,6 +78,40 @@ def _auf_99(v):
     return math.floor(v) + 0.99 if v - math.floor(v) <= 0.99 else math.ceil(v) + 0.99
 
 
+GRADING_MERKMAL = ("professionell bewertet", "bewertet", "grader", "benotung", "grading-firma", "graded")
+
+
+def karte_ohne_nummer(a, ebay, preise, sprache, budget, aussortiert):
+    """Kein Kartennummer im Titel: 1) Name + Set aus dem Titel, 2) sonst eBay-Artikelmerkmale (Set, Kartennummer,
+    Sprache, bewertet?) abfragen – begrenzt pro Lauf. Gibt die Karte oder None zurück."""
+    karte = preise.karte_ohne_nummer(a["titel"], sprache)
+    if karte or budget["rest"] <= 0 or not hasattr(ebay, "merkmale"):
+        return karte
+    budget["rest"] -= 1
+    try:
+        m = ebay.merkmale(a["id"])
+    except Exception:
+        return None
+    if not m:
+        return None
+    for k, v in m.items():   # gegradete Karten raus
+        if any(g in k for g in GRADING_MERKMAL) and v.strip().lower() not in ("nein", "no", "ungraded", "nicht bewertet", ""):
+            aussortiert["gegradet (laut Merkmalen)"] = aussortiert.get("gegradet (laut Merkmalen)", 0) + 1
+            return None
+    sp = m.get("sprache", "").lower()
+    if sp:
+        a["sprache_erkannt"] = "de" if "deutsch" in sp else "en" if "englisch" in sp or "english" in sp else "jp" if "japan" in sp else "andere"
+        if a["sprache_erkannt"] not in ("de",):
+            return None
+    nr = m.get("kartennummer") or m.get("karten-nr.") or ""
+    if "/" in nr:   # Nummer wie 125/197 -> normaler, sicherster Weg
+        karte = preise.karte_aus_titel(f"{a['titel']} {nr} {m.get('set', '')}", sprache)
+        if karte:
+            karte["erkannt_ueber"] = "merkmale"
+            return karte
+    return preise.karte_ohne_nummer(a["titel"], sprache, m)
+
+
 def ref_stat(preise_liste):
     """Median, Anzahl und Streuung (relativer Quartilsabstand) der eBay-Vergleichspreise."""
     if not preise_liste:
@@ -91,7 +125,7 @@ def ref_stat(preise_liste):
     return {"median": round(m, 2), "n": len(preise_liste), "streuung": round(st, 3) if st is not None else None}
 
 
-def bewerten(einkauf, cm, ebay_ref, cfg, abschlag_prozent=None, cm_faktor=1.0):
+def bewerten(einkauf, cm, ebay_ref, cfg, abschlag_prozent=None, cm_faktor=1.0, verkauft=None):
     """Sichere Gewinnrechnung + Einstellpreis. Gibt None zurück, wenn keine Verkaufsdaten da sind.
     abschlag_prozent: Sicherheitsabschlag auf eBay-Angebotspreise (Standard: realismus_abschlag_prozent)
     cm_faktor: Sprachkorrektur für den sprachgemischten Cardmarket-Schnitt (≤ 1)."""
@@ -109,6 +143,9 @@ def bewerten(einkauf, cm, ebay_ref, cfg, abschlag_prozent=None, cm_faktor=1.0):
         werte.append(e)
         quellen["ebay_angebote_mit_abschlag"] = round(e, 2)
         quellen["abschlag_prozent"] = round(ab, 1)
+    if verkauft and verkauft.get("median"):   # echte Auktions-Endpreise (deutsche Rohkarten)
+        werte.append(verkauft["median"])
+        quellen["ebay_auktionen_verkauft"] = verkauft["median"]
     if not werte:
         return None
     if cfg.get("nur_mit_verkaufsdaten", True) and not (cm and (cm.get("avg7") or cm.get("avg30"))):
@@ -164,18 +201,23 @@ def plausibel(einkauf, cm, ebay_ref, cfg, max_faktor=None):
 def _deal(a, karte_name, karte, cm, ebay_ref, cfg, quelle, vergleichstitel, aussortiert=None, ref_info=None):
     q = cfg.get("_q")
     sprache = sprache_von(a["titel"])
+    if sprache == "unbekannt" and a.get("sprache_erkannt") in ("de", "en", "jp"):   # aus den eBay-Merkmalen
+        sprache = a["sprache_erkannt"]
     a["sprache_erkannt"] = sprache
     if ref_info is None:
         ref_info = {"median": ebay_ref, "n": 0 if not ebay_ref else cfg["min_vergleiche"], "streuung": None}
     set_id = ((karte or {}).get("id") or "").rsplit("-", 1)[0]
     if q and q.aktiv:
+        vk = getattr(q, "verkauft", {}).get((karte or {}).get("id"))
         b = bewerten(a["gesamt"], cm, ebay_ref, cfg, q.abschlag(ref_info.get("n", 0), ref_info.get("streuung"), sprache),
-                     q.cm_faktor(set_id))
-        min_rabatt, hart = q.q.get("min_rabatt_prozent", 10), q.q.get("max_abweichung_hart", 2.2)
+                     q.cm_faktor(set_id), vk)
+        if vk:
+            ref_info = {**ref_info, "verkauft_n": vk["n"]}
+        min_rabatt, hart, min_gewinn = q.q.get("min_rabatt_prozent", 5), q.q.get("max_abweichung_hart", 2.2), q.min_gewinn()
     else:
         b = bewerten(a["gesamt"], cm, ebay_ref, cfg)
-        min_rabatt, hart = cfg["min_rabatt_prozent"], None
-    if not b or b["gewinn_sicher"] < cfg["min_gewinn_eur"] or b["rabatt_prozent"] < min_rabatt:
+        min_rabatt, hart, min_gewinn = cfg["min_rabatt_prozent"], None, cfg["min_gewinn_eur"]
+    if not b or b["gewinn_sicher"] < min_gewinn or b["rabatt_prozent"] < min_rabatt:
         return None
     grund = plausibel(a["gesamt"], cm, ebay_ref, cfg, hart)
     if grund:
@@ -183,6 +225,12 @@ def _deal(a, karte_name, karte, cm, ebay_ref, cfg, quelle, vergleichstitel, auss
             kurz = "zu gut, um wahr zu sein" if grund.startswith("Preis nur") else "Cardmarket und eBay passen nicht zusammen"
             aussortiert[kurz] = aussortiert.get(kurz, 0) + 1
         return None
+    weg = (karte or {}).get("erkannt_ueber", "titel")
+    if weg not in ("titel",):
+        b["warnungen"] = b["warnungen"] + [{"merkmale": "Über die eBay-Artikelmerkmale erkannt – Nummer auf dem Foto prüfen",
+                                            "name+set": "Ohne Kartennummer über Name und Set erkannt – Nummer auf dem Foto prüfen"}.get(
+            weg.split("+unscharf")[0], "Name mit Tippfehler im Titel – Karte auf dem Foto prüfen")
+            + (" (Name mit Tippfehler)" if "unscharf" in weg and weg != "unscharf" else "")]
     if karte and not karte.get("set_bestaetigt"):
         b["warnungen"] = b["warnungen"] + [f"Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen"]
     if a.get("versand_unbekannt"):
@@ -194,6 +242,7 @@ def _deal(a, karte_name, karte, cm, ebay_ref, cfg, quelle, vergleichstitel, auss
         "karten_id": (karte or {}).get("id"),
         "set": (karte or {}).get("set"),
         "set_bestaetigt": (karte or {}).get("set_bestaetigt"),
+        "erkannt_ueber": (karte or {}).get("erkannt_ueber", "titel"),
         "bild_referenz": (karte or {}).get("bild"),
         "quelle_researcher": quelle,
         "sprache_erkannt": sprache,
@@ -262,7 +311,11 @@ def recherchieren(ebay, cfg, gesehen, preise, referenz=None):
         sprachen = ecfg.get("sprachen", ["de"])
         gruppen = {}  # karten_id -> Angebote (für eBay-Vergleich unter den Funden)
         gesehen_ids = set()
-        for such in ecfg.get("suchen", []):
+        q_ = cfg.get("_q")
+        merkmal_budget = {"rest": (q_.q.get("merkmale_max", 100) if q_ else 0)}
+        alle_suchen = q_.suchen(ecfg.get("suchen", [])) if q_ else ecfg.get("suchen", [])
+        max_abrufe = q_.max_abrufe(ecfg.get("max_abrufe_pro_lauf", 250)) if q_ else ecfg.get("max_abrufe_pro_lauf", 250)
+        for such in alle_suchen:
             try:
                 angebote = ebay.suche(such)
             except Exception as e:
@@ -283,9 +336,12 @@ def recherchieren(ebay, cfg, gesehen, preise, referenz=None):
                 q_unbekannt = (cfg.get("qualitaet") or {}).get("unbekannte_sprache", True) if cfg.get("_q") else False
                 if sprache not in sprachen and not (sprache == "unbekannt" and (ecfg.get("unbekannte_sprache", False) or q_unbekannt)):
                     continue
-                if preise.abrufe >= ecfg.get("max_abrufe_pro_lauf", 250):
+                if preise.abrufe >= max_abrufe:
                     break
-                karte = preise.karte_aus_titel(a["titel"], "de" if sprache in ("de", "unbekannt") else "en")
+                sp_tcg = "de" if sprache in ("de", "unbekannt") else "en"
+                karte = preise.karte_aus_titel(a["titel"], sp_tcg)
+                if not karte and preise.letzter_grund == "keine Nummer" and q_:
+                    karte = karte_ohne_nummer(a, ebay, preise, sp_tcg, merkmal_budget, aussortiert)
                 if not karte:
                     grund = getattr(preise, "letzter_grund", "") or "nicht erkannt"
                     if grund not in ("keine Nummer", "Karte nicht gefunden", "nicht erkannt"):

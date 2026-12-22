@@ -237,6 +237,36 @@ Nummern, die es in mehreren Sets gibt, werden aussortiert. Angebote unter 40 % v
 um wahr zu sein“. Im Bericht stehen „Erkannt als“, ein Link zur Referenzkarte und die Vergleichsangebote;
 was aussortiert wurde, steht unter „Aussortiert (Sicherheit)“. Ohne Set im Titel gibt es nie GO, nur PRÜFEN.
 
+**Echte Verkaufspreise ohne Freigabe:** Die Schnellsuche notiert Auktionen erkannter Karten kurz vor Schluss
+(mind. 2 Gebote) in `data/schnell_auktion_endpreise.json`. Ab 2 notierten Endpreisen fließen sie als echte
+Verkaufsbasis in die Rechnung ein (und geben Pluspunkte bei der Preisbasis).
+**Karten ohne Nummer im Titel:** Name + Set aus dem Titel (eindeutig), sonst bis zu 100 eBay-Artikelmerkmale pro Lauf
+(Set, Kartennummer, Sprache, „professionell bewertet“). Kleine Tippfehler im Namen werden verziehen. Solche Treffer
+bekommen Punktabzug; GO nur, wenn Nummer und Set eindeutig aus Titel oder Merkmalen stammen.
+**Neustart:** `data/neustart.json` (oder der Knopf im Studio) legt Tag 1 fest. Am Tag 1 werden Kassenbuch, Stadtkosten,
+Ziel, Logbuch und Verkaufs-Vorbereitungen archiviert (`data/archiv_probe_…`) und frisch begonnen. Ideen, Regiebuch und
+Lernwissen bleiben.
+**Ideen-Parkplatz:** In der Stadtansicht (Ideenwerkstatt) mit Nummern, Potenzial und Kritiker-Einwand; „🚀 Projekt“
+(`projekt: I12`) macht eine Idee zum Projekt, 🗑️ (`parkplatz weg: I12`) nimmt sie runter.
+
+**Videoplan, Reihen und Neustart (Studio in der Stadtansicht):** Dem Regisseur schreibst du Reihen, Daueranweisungen,
+Wünsche und Termine („Freitag: Ben zerlegt den Deal der Woche“). Mit „🗓️ Plan für die nächsten 7 Tage“ plant er selbst.
+Der Videoplan zeigt die nächsten 7 Tage. Bis zum „Neustart“ sind alle Reels Probe (Discord: 🧪 Probe-Reel). Ab dem
+Neustart-Tag zählt die Serie ab Tag 1, alle Reihen beginnen wieder bei Folge 1.
+Mia ist die Optimistin, Ben der Skeptiker („Ich glaub's erst, wenn's im Kassenbuch steht“). An Tagen ohne Deal zeigt
+das Reel die spannendste Karte unter „Knapp verpasst“ – mit Grund, warum sie nicht gekauft wurde.
+
+**Ideenwerkstatt mitsteuern:** Jede Idee hat eine Nummer (I12). In der Stadtansicht 👍/👎 tippen oder in den
+Briefkasten `👍 I12` / `👎 I13 zu teuer` schreiben; `richtung P2: mehr Richtung Vereine` gibt dem Projekt eine Richtung.
+Alles landet in `ideen/entscheidungen.md` und steuert die nächsten Tage.
+
+**Reel 2.0:** Zwei Hosts im Wechsel (Mia = OpenAI „marin“, Ben = „ash“), Namensschild über den Untertiteln.
+Stille am Anfang/Ende jeder Szene wird abgeschnitten, lange Pausen gekürzt, Sprechtempo +8 %. Ist der Text zu kurz,
+lässt die Stadt ihn einmal verlängern, statt Stille einzufügen. Findet der Researcher einen Deal, springt das
+Angebotsfoto mit „TREFFER!“ ins Bild. Jede Szene fährt in die Nahaufnahme der Person des Hauses (die sich zur
+Kamera dreht); jede Figur hat Haare, Augen und ein eigenes Merkmal (Researcher: Brille, Schal, Lupe, Buch).
+Cozy-Miniatur-Look: warmes Licht, weiche Schatten, Blumen an den Bäumen.
+
 **Stimme und Look:** Standard ist eine OpenAI-Stimme (`studio.stimme.art: openai`, Secret `OPENAI_API_KEY`): energiegeladen,
 warm, spricht englische Begriffe richtig, ca. 1–2 Cent pro Reel. Laut OpenAI-Nutzungsregeln muss erkennbar sein, dass die Stimme
 KI ist – das Reel zeigt dezent „KI-Stimme“ und die Bildunterschrift endet mit „Stimme: KI-generiert.“ Ohne Schlüssel oder bei

@@ -161,7 +161,7 @@ class Finish:
         d = ImageDraw.Draw(self.himmel)
         d.rectangle([0, 0, breite, hoehe], fill=tuple(gras))
         # Dunst oben (Ferne)
-        self.dunst = Image.new("RGB", (breite, hoehe), (205, 225, 240))
+        self.dunst = Image.new("RGB", (breite, hoehe), (250, 228, 200))   # warmer Abenddunst (Cozy-Miniatur)
         self.dunst_maske = Image.linear_gradient("L").rotate(180).resize((breite, hoehe)).point(lambda v: int(max(0, v - 150) * 0.85))
         # Tilt-Shift: oben und unten unscharf, Mitte scharf
         m = Image.linear_gradient("L").resize((1, hoehe))
@@ -170,12 +170,12 @@ class Finish:
         vg = Image.radial_gradient("L").resize((breite // 4, hoehe // 4))
         self.vignette = vg.point(lambda v: int(max(0, v - 120) * 0.7)).resize((breite, hoehe), Image.BILINEAR).filter(ImageFilter.GaussianBlur(6))
         self.schwarz = Image.new("RGB", (breite, hoehe), (8, 12, 24))
-        kurve = [min(255, max(0, int(128 + (i - 128) * 1.08 + 4))) for i in range(256)]
-        self.lut = kurve * 3
+        kurve = lambda off, k: [min(255, max(0, int(128 + (i - 128) * k + off))) for i in range(256)]
+        self.lut = kurve(9, 1.06) + kurve(4, 1.05) + kurve(-6, 1.03)   # warm: Rot etwas hoch, Blau etwas runter
 
     def anwenden(self, bild):
         bild = bild.point(self.lut)
-        bild = ImageEnhance.Color(bild).enhance(1.12)
+        bild = ImageEnhance.Color(bild).enhance(1.16)
         klein = bild.resize((self.B // 4, self.H // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(2.2))
         bild.paste(klein.resize((self.B, self.H), Image.BILINEAR), (0, 0), self.tilt_maske)
         bild.paste(self.dunst, (0, 0), self.dunst_maske)
@@ -227,3 +227,19 @@ def hook_text(bild, text, t, y=760):
                        stroke_width=11, stroke_fill=(0, 0, 0))
             x += d.textlength(w, font=schrift(118, 900)) + 26
             i += 1
+
+
+SPRECHER_FARBEN = {"Mia": (255, 111, 145), "Ben": (64, 156, 255)}
+
+
+def sprecher_chip(bild, name, t_lokal, y=1238):
+    """Kleines Namensschild über den Untertiteln: wer gerade spricht (Duo)."""
+    d = ImageDraw.Draw(bild, "RGBA")
+    ft = schrift(34, 800)
+    a = int(255 * min(1.0, t_lokal / 0.25))
+    w = d.textlength(name, font=ft)
+    x0 = (B - w) / 2 - 26
+    farbe = SPRECHER_FARBEN.get(name, (255, 203, 5))
+    d.rounded_rectangle([x0, y, x0 + w + 52, y + 52], radius=26, fill=farbe + (int(a * 0.92),))
+    d.ellipse([x0 + 12, y + 20, x0 + 24, y + 32], fill=(255, 255, 255, a))
+    d.text((x0 + 32, y + 6), name, font=ft, fill=(255, 255, 255, a))

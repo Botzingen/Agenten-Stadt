@@ -54,6 +54,7 @@ def main():
     gesehen = {**laden(DATA / "gesehen.json", {}), **laden(DATA / "schnell_gesehen.json", {})}
     preise = Preise(DATA, "tcgdex_schnell.json")
     cfg["_q"] = qualitaet.kontext(DATA, cfg)   # nur lesen: Gewichte, Sprachfaktor und Kalibrierung vom Tageslauf
+    cfg["_q"].verkauft = jagd.verkauft_ref(DATA)
     referenz = jagd.referenz_laden(DATA)
     try:
         deals, info = jagd.schnellsuche(EbayClient(), cfg, preise, referenz, gesehen, seit_iso)
@@ -61,6 +62,11 @@ def main():
         print(f"Schnellsuche: {e}")
         return
     print(f"Schnellsuche seit {seit_iso}: {info['status']}")
+    try:   # echte Verkaufspreise sammeln: Auktionen kurz vor Schluss
+        n = jagd.auktions_endpreise_sammeln(EbayClient(), cfg, preise, DATA)
+        print(f"Auktions-Endpreise notiert: {n}")
+    except Exception as e:
+        print(f"Auktions-Endpreise übersprungen: {e}")
     if info["aussortiert"]:
         print("Aussortiert: " + " · ".join(f"{k}: {v}" for k, v in info["aussortiert"].items()))
 

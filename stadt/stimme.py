@@ -86,12 +86,23 @@ class Stimme:
     def an(self):
         return self.art != "aus"
 
-    def sprechen(self, text, ziel: Path):
-        """Schreibt eine WAV-Datei (mono, 16 bit) und gibt die Dauer in Sekunden zurück."""
+    def sprechen(self, text, ziel: Path, stimme=None):
+        """Schreibt eine WAV-Datei (mono, 16 bit) und gibt die Dauer in Sekunden zurück.
+        stimme: OpenAI-Stimme für diese Szene (Duo: abwechselnd), sonst die Standardstimme.
+        Danach wird gestrafft: Stille am Anfang/Ende weg, lange Pausen kürzer, etwas schneller (tempo)."""
         ziel = Path(ziel)
+        dauer = self._sprechen_roh(text, ziel, stimme)
+        if ziel.exists():
+            try:
+                dauer = straffen(ziel, float(self.cfg.get("tempo_faktor", 1.08)), float(self.cfg.get("max_pause", 0.28)))
+            except Exception:
+                pass
+        return dauer
+
+    def _sprechen_roh(self, text, ziel, stimme=None):
         if self.art == "openai":
             try:
-                self.transkript[str(ziel)] = self._openai(text, ziel)
+                self.transkript[str(ziel)] = self._openai(text, ziel, stimme)
             except Exception as e:
                 # einmalig auf Piper/espeak ausweichen, damit das Reel trotzdem entsteht
                 self.status += f" – Fehler ({e.__class__.__name__}: {str(e)[:80]}), Ersatzstimme"
@@ -100,7 +111,7 @@ class Stimme:
                     self.piper = self._piper_laden()
                 except Exception:
                     self.art = "espeak" if shutil.which("espeak-ng") else "aus"
-                return self.sprechen(text, ziel)
+                return self._sprechen_roh(text, ziel)
         elif self.art == "piper":
             self._piper(_aussprache(text), ziel)
         elif self.art == "espeak":
@@ -113,10 +124,10 @@ class Stimme:
             return w.getnframes() / w.getframerate()
 
     # ------------------------------------------------------------------ OpenAI
-    def _openai(self, text, ziel):
+    def _openai(self, text, ziel, stimme=None):
         """Gibt das Transkript des tatsächlich Gesprochenen zurück (für exakte Untertitel)."""
         anweisung = self.cfg.get("anweisung") or ANWEISUNG
-        stimme = self.cfg.get("stimme_openai", "marin")
+        stimme = stimme or self.cfg.get("stimme_openai", "marin")
         fehler = None
         if self.cfg.get("openai_weg", "realtime") == "realtime":
             for _ in range(2):   # bei starker Abweichung vom Text einmal neu
@@ -221,6 +232,56 @@ def _realtime(text, anweisung, stimme, modell):
         return bytes(pcm), "".join(transkript).strip()
     finally:
         ws.close()
+
+
+def straffen(pfad, tempo=1.08, max_pause=0.28):
+    """Macht eine Sprachaufnahme knackiger: Stille vorn/hinten weg, Pausen über max_pause gekürzt,
+    dann per ffmpeg (atempo, Tonhöhe bleibt) etwas schneller. Gibt die neue Dauer zurück."""
+    import numpy as np
+    with wave.open(str(pfad)) as w:
+        rate, n = w.getframerate(), w.getnframes()
+        x = np.frombuffer(w.readframes(n), dtype=np.int16).astype(np.float32)
+    if len(x) < rate // 4:
+        return len(x) / rate
+    fenster = max(1, int(rate * 0.02))
+    m = len(x) // fenster
+    energie = np.sqrt((x[: m * fenster].reshape(m, fenster) ** 2).mean(axis=1))
+    schwelle = max(250.0, float(np.percentile(energie, 95)) * 0.06)
+    laut = energie > schwelle
+    if not laut.any():
+        return len(x) / rate
+    erst, letzt = int(np.argmax(laut)), int(len(laut) - np.argmax(laut[::-1]))
+    teile, i, max_f = [], erst, int(max_pause / 0.02)
+    while i < letzt:
+        if laut[i]:
+            j = i
+            while j < letzt and laut[j]:
+                j += 1
+        else:
+            j = i
+            while j < letzt and not laut[j]:
+                j += 1
+            if j - i > max_f:   # lange Pause -> auf max_pause kürzen (Mitte rausschneiden)
+                teile.append(x[i * fenster: (i + max_f // 2) * fenster])
+                teile.append(x[(j - max_f // 2) * fenster: j * fenster])
+                i = j
+                continue
+        teile.append(x[i * fenster: j * fenster])
+        i = j
+    rand = int(rate * 0.04)
+    y = np.concatenate([x[max(0, erst * fenster - rand): erst * fenster]] + teile + [x[letzt * fenster: letzt * fenster + rand]])
+    with wave.open(str(pfad), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(rate)
+        w.writeframes(np.clip(y, -32768, 32767).astype(np.int16).tobytes())
+    if abs(tempo - 1.0) > 0.01 and shutil.which("ffmpeg"):
+        tmp = Path(str(pfad) + ".t.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(pfad), "-filter:a", f"atempo={tempo}",
+                        "-ac", "1", "-ar", str(rate), str(tmp)], check=True)
+        tmp.replace(pfad)
+    with wave.open(str(pfad)) as w:
+        return w.getnframes() / w.getframerate()
 
 
 def tonspur_bauen(teile, ziel: Path):

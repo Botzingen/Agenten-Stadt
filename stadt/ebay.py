@@ -4,6 +4,7 @@ import os
 import random
 
 import requests
+from urllib.parse import quote
 
 TOKEN_URL = "https://api.ebay.com/identity/v1/oauth2/token"
 SEARCH_URL = "https://api.ebay.com/buy/browse/v1/item_summary/search"
@@ -67,6 +68,21 @@ class EbayClient:
         )
         r.raise_for_status()
         return [_vereinfachen(x) for x in r.json().get("itemSummaries", [])]
+
+
+    def merkmale(self, item_id):
+        """Artikelmerkmale eines Angebots (z. B. Set, Kartennummer, Sprache, Professionell bewertet)."""
+        if self.demo:
+            return {}
+        r = requests.get(
+            SEARCH_URL.rsplit("/item_summary", 1)[0] + f"/item/{quote(str(item_id), safe='')}",
+            headers={"Authorization": f"Bearer {self._get_token()}", "X-EBAY-C-MARKETPLACE-ID": "EBAY_DE",
+                     "Accept-Language": "de-DE"},
+            params={"fieldgroups": "PRODUCT"}, timeout=30)
+        if not r.ok:
+            return {}
+        return {str(a.get("name", "")).strip().lower(): str(a.get("value", "")).strip()
+                for a in (r.json().get("localizedAspects") or []) if a.get("name")}
 
 
 def _vereinfachen(x):

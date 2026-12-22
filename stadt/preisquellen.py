@@ -10,6 +10,7 @@
 import json
 import os
 import random
+import difflib
 import re
 from datetime import date
 from pathlib import Path
@@ -155,9 +156,74 @@ class Preise:
         bild = treffer.get("image")
         karte = {"id": treffer["id"], "name": treffer.get("name"), "set": (treffer.get("set") or {}).get("name"),
                  "nummer": f"{nr}/{gesamt}", "set_bestaetigt": treffer in bestaetigt,
-                 "bild": f"{bild}/high.webp" if bild else None}
+                 "bild": f"{bild}/high.webp" if bild else None,
+                 "erkannt_ueber": "titel" if _name_exakt(treffer.get("name", ""), titel) else "unscharf"}
         self.cache["preise"][treffer["id"]] = _cm(treffer)
         return self._merken(schluessel, karte, "")
+
+    # ---------- Erkennung ohne Nummer im Titel ----------
+    def _setkarten(self, set_id, sprache):
+        sk = self.cache.setdefault("setkarten", {})
+        k = f"{sprache}|{set_id}"
+        if k not in sk:
+            d = self._get(f"{sprache}/sets/{set_id}") or {}
+            sk[k] = {"anzahl": (d.get("cardCount") or {}).get("official"),
+                     "karten": [[c.get("localId"), c.get("name", "")] for c in d.get("cards", []) if isinstance(c, dict)]}
+        return sk[k]
+
+    def karte_ohne_nummer(self, titel, sprache="de", merkmale=None):
+        """Erkennt eine Karte über Name + Set (aus dem Titel oder den eBay-Artikelmerkmalen), optional mit
+        Kartennummer aus den Merkmalen. Nur eindeutige Treffer – gibt es den Namen mehrfach im Set
+        (z. B. normale Version und Illustration Rare), lieber None. Grund steht in self.letzter_grund."""
+        self.letzter_grund = ""
+        merkmale = merkmale or {}
+        t = f" {titel.lower()} "
+        set_text = (merkmale.get("set") or merkmale.get("serie") or "").lower()
+        nr_text = merkmale.get("kartennummer") or merkmale.get("karten-nr.") or merkmale.get("nummer") or ""
+        sonder = [w for w in SONDERSET_WOERTER if re.search(rf"(?<![\w]){re.escape(w)}(?![\w])", t + set_text)]
+        sets = []
+        for name, ids in self.alle_setnamen().items():
+            if (re.search(rf"(?<![\w]){re.escape(name)}(?![\w])", t) or (set_text and (name == set_text or name in set_text))):
+                sets += list(ids)
+        sets = list(dict.fromkeys(sets))
+        if not sets:
+            self.letzter_grund = "kein Set erkennbar"
+            return None
+        if len(sets) > 2:
+            self.letzter_grund = "mehrere Sets im Titel"
+            return None
+        if sonder and not any(any(w in n for n in self.set_namen(sid)) for w in sonder for sid in sets):
+            self.letzter_grund = f"Sonderset/Nachdruck im Titel ({sonder[0]})"
+            return None
+        kandidaten = []
+        m = re.match(r"\s*([A-Z]{0,3}\d{1,3})", nr_text.upper())
+        for sid in sets:
+            info = self._setkarten(sid, sprache)
+            for lid, name in info["karten"]:
+                if not name or not _name_passt(name, titel + " " + merkmale.get("kartenname", "") + " " + merkmale.get("charakter", "")):
+                    continue
+                if m and str(lid).lstrip("0") != m.group(1).lstrip("0"):
+                    continue
+                kandidaten.append((sid, lid, name, info["anzahl"]))
+        namen = {k[2] for k in kandidaten}
+        if not kandidaten:
+            self.letzter_grund = "Karte im Set nicht gefunden"
+            return None
+        if len(kandidaten) > 1:
+            self.letzter_grund = "mehrere Versionen im Set – Nummer fehlt"
+            return None
+        sid, lid, name, anzahl = kandidaten[0]
+        k = self._get(f"{sprache}/cards/{sid}-{lid}")
+        if not k:
+            self.letzter_grund = "Karte nicht gefunden"
+            return None
+        self.cache["preise"][k["id"]] = _cm(k)
+        bild = k.get("image")
+        exakt = _name_exakt(name, titel + " " + merkmale.get("kartenname", ""))
+        return {"id": k["id"], "name": k.get("name"), "set": (k.get("set") or {}).get("name"),
+                "nummer": f"{lid}/{anzahl}" if anzahl else str(lid), "set_bestaetigt": True,
+                "bild": f"{bild}/high.webp" if bild else None,
+                "erkannt_ueber": ("merkmale" if m else "name+set") + ("" if exakt else "+unscharf")}
 
     def _merken(self, schluessel, karte, grund):
         self.cache["titel"][schluessel] = karte
@@ -214,7 +280,20 @@ def _woerter(titel):
     return " ".join(sorted(set(re.findall(r"[a-zäöüß]{4,}", titel.lower())))[:6])
 
 
-def _name_passt(name, titel):
+def _name_passt(name, titel, unscharf=True):
+    """Passt der Kartenname zum Titel? Mit unscharf=True werden kleine Tippfehler verziehen (Glurack, Charizad)."""
+    t = titel.lower().replace("-", " ")
+    teile = [w for w in re.split(r"[\s\-]+", name.lower()) if len(w) >= 3 and w not in ("und", "ex", "gx", "vmax", "vstar")]
+    if not teile:
+        return False
+    if teile[0] in t:
+        return True
+    if unscharf and len(teile[0]) >= 5:
+        return bool(difflib.get_close_matches(teile[0], re.findall(r"[a-zäöüßé]{4,}", t), n=1, cutoff=0.82))
+    return False
+
+
+def _name_exakt(name, titel):
     t = titel.lower().replace("-", " ")
     teile = [w for w in re.split(r"[\s\-]+", name.lower()) if len(w) >= 3 and w not in ("und", "ex", "gx", "vmax", "vstar")]
     return bool(teile) and teile[0] in t

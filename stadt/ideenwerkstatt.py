@@ -191,6 +191,7 @@ def ausfuehren(cfg, basis, heute: date, dashboard_url="", nur_antworten=False):
     zustand.setdefault("letzter_bericht", date.fromordinal(heute.toordinal() - 1).isoformat())
     info = {"status": "", "neue_antworten": 0, "bericht_url": "", "offener_bericht": "", "neue_ideen": [], "befehle": []}
     projekte = _projekte(cfg, zustand)
+    parkplatz_migrieren(zustand, ordner)
 
     # 0) Ideen-Briefkasten: deine eigenen Ideen und Befehle
     try:
@@ -299,30 +300,34 @@ def ausfuehren(cfg, basis, heute: date, dashboard_url="", nur_antworten=False):
             # Losgelöst: kein Auftrag, kein Konzept – nur der Blickwinkel und was schon gedacht wurde (nicht wiederholen)
             schon = [i.get("titel") for t in zustand["tage"][-40:] for i in t.get("ideen", [])] + [p["titel"] for p in projekte]
             kontext = (f"BLICKWINKEL HEUTE: {thema.split(': ', 1)[1]}\n\nSCHON GEDACHT (nicht wiederholen): "
-                       + json.dumps(schon[-80:], ensure_ascii=False))
+                       + json.dumps(schon[-80:], ensure_ascii=False) + geschmack(zustand))
         else:
             konzept = _lesen(konzept_pfad)
             kontext = (
                 f"AUFTRAG:\n{auftrag}\n\nENTSCHEIDUNGEN DES BESITZERS:\n{entscheidungen}\n\n"
+                + (f"RICHTUNG, DIE DER BESITZER FÜR DIESES PROJEKT VORGIBT (hat Vorrang):\n"
+                   + "\n".join(f"- {r['datum']}: {r['text']}" for r in (projekt or {}).get("richtung", [])[-6:]) + "\n\n"
+                   if (projekt or {}).get("richtung") else "") +
                 f"AKTUELLES KONZEPT:\n{konzept}\n\nTAGESTHEMA: {thema}"
             )
         try:
             # 2) Ideengeber
-            a, _ = claude.frage(modell, IDEENGEBER_FREI if frei else IDEENGEBER, kontext, max_tokens=3000,
-                                websuche=wcfg.get("websuchen_frei", 5) if frei else wcfg.get("websuchen_pro_tag", 3),
-                                temperatur=float(wcfg.get("kreativitaet", 1.0)), ziel=None if frei else "voll")
-            ideen = claude.json_aus(a).get("ideen", [])
+            ideen = claude.frage_json(modell, IDEENGEBER_FREI if frei else IDEENGEBER, kontext, "ideen", max_tokens=4000,
+                                      websuche=wcfg.get("websuchen_frei", 5) if frei else wcfg.get("websuchen_pro_tag", 3),
+                                      temperatur=float(wcfg.get("kreativitaet", 1.0)), ziel=None if frei else "voll").get("ideen", [])
             # 3) Kritiker
-            a, _ = claude.frage(modell, KRITIKER_FREI if frei else KRITIKER, kontext + "\n\nNEUE IDEEN:\n" + json.dumps(ideen, ensure_ascii=False), max_tokens=2000)
-            bewertungen = claude.json_aus(a).get("bewertungen", [])
+            bewertungen = claude.frage_json(modell, KRITIKER_FREI if frei else KRITIKER,
+                                            kontext + "\n\nNEUE IDEEN:\n" + json.dumps(ideen, ensure_ascii=False),
+                                            "bewertungen", max_tokens=3000).get("bewertungen", [])
             # 4) Redakteur
-            a, _ = claude.frage(
+            red = claude.frage_json(
                 modell, REDAKTEUR_FREI if frei else REDAKTEUR if haupt else REDAKTEUR_EIGEN,
                 kontext + "\n\nIDEEN:\n" + json.dumps(ideen, ensure_ascii=False)
                 + "\n\nKRITIK:\n" + json.dumps(bewertungen, ensure_ascii=False),
-                max_tokens=4000,
+                None, max_tokens=8000,
             )
-            red = claude.json_aus(a)
+            if not isinstance(red, dict):
+                red = {}
         except Exception as e:
             info["status"] += f"Fehler in der Werkstatt: {e}"
             _speichern(zustand_pfad, zustand)
@@ -337,6 +342,12 @@ def ausfuehren(cfg, basis, heute: date, dashboard_url="", nur_antworten=False):
                     projekt["umsetzbarkeit"] = red["umsetzbarkeit"]
 
         urteile = {b.get("titel"): b for b in bewertungen}
+        for i in ideen:   # jede Idee bekommt eine Nummer (I12) – dafür gibt es 👍/👎 in der Stadtansicht
+            if isinstance(i, dict):
+                zustand["idee_nr"] = zustand.get("idee_nr", 0) + 1
+                i["id"] = f"I{zustand['idee_nr']}"
+                if i.get("titel") in urteile:
+                    urteile[i["titel"]]["id"] = i["id"]
         neues_projekt = None
         if frei and wcfg.get("beste_idee_wird_projekt", True):
             stark = [(urteile[i["titel"]], i) for i in ideen if i.get("titel") in urteile
@@ -362,6 +373,13 @@ def ausfuehren(cfg, basis, heute: date, dashboard_url="", nur_antworten=False):
             pp = ordner / "parkplatz.md"
             if not pp.exists():
                 pp.write_text("# Ideen-Parkplatz\n\nSpannende Ideen für später. Sag im Bericht Bescheid, wenn eine davon ein Projekt werden soll.\n", encoding="utf-8")
+            platz = zustand.setdefault("parkplatz", [])
+            for i in parken:   # strukturiert für die Stadtansicht (Projekt starten, bewerten, wegwerfen)
+                u = urteile.get(i.get("titel"), {})
+                platz.append({"id": i.get("id", ""), "titel": str(i.get("titel", ""))[:90], "beschreibung": str(i.get("beschreibung", ""))[:500],
+                              "datum": heute.isoformat(), "potenzial": u.get("potenzial"), "einwand": str(u.get("einwand", ""))[:240],
+                              "wild": bool(i.get("wild"))})
+            zustand["parkplatz"] = platz[-120:]
             with pp.open("a", encoding="utf-8") as f:
                 for i in parken:
                     u = urteile.get(i.get("titel"), {})
@@ -444,6 +462,107 @@ def _finde(projekte, name):
     return treffer[0] if len(treffer) == 1 else None
 
 
+STIMME = re.compile(r"^\s*(👍|👎|\+1|-1|\+|top|flop)\s*#?\s*(I\d+)\b[ :,-]*(.*?)\s*$", re.I | re.M)
+RICHTUNG = re.compile(r"^\s*(?:richtung|zu)\s+(P\d+|projekt)\s*[:–-]\s*(.+?)\s*$", re.I | re.M)
+
+
+def _idee_titel(zustand, iid):
+    for i in zustand.get("parkplatz", []):
+        if i.get("id") == iid:
+            return i.get("titel", "")
+    for t in reversed(zustand.get("tage", [])):
+        for i in t.get("ideen", []):
+            if i.get("id") == iid:
+                return i.get("titel", "")
+    return ""
+
+
+def stimmen_anwenden(text, zustand, projekte, ordner, heute):
+    """👍/👎 zu einzelnen Ideen (I12) und „richtung P2: …“ fürs Projekt. Landet in entscheidungen.md,
+    damit Ideengeber, Kritiker und Redakteur wissen, in welche Richtung es weitergeht. Gibt (rest, meldungen) zurück."""
+    zeilen, meldungen = [], []
+    stimmen = zustand.setdefault("stimmen", {})
+    for m in STIMME.finditer(text or ""):
+        plus = m.group(1).lower() in ("👍", "+1", "+", "top")
+        iid, grund = m.group(2).upper(), m.group(3).strip()
+        titel = _idee_titel(zustand, iid)
+        stimmen[iid] = {"plus": plus, "grund": grund, "titel": titel, "datum": heute.isoformat()}
+        zeilen.append(f"- {'👍 mehr davon' if plus else '👎 nicht weiterverfolgen'}: {iid} „{titel or '?'}“" + (f" – {grund}" if grund else ""))
+        meldungen.append(f"{'👍' if plus else '👎'} {iid}" + (f" „{titel}“" if titel else ""))
+    aktuelles = next((p for p in reversed(projekte) if p.get("status") == "aktiv" and p.get("zuletzt")), None)
+    for m in RICHTUNG.finditer(text or ""):
+        pid = m.group(1).upper()
+        p = aktuelles if pid == "PROJEKT" else _finde(projekte, pid)
+        if not p:
+            meldungen.append(f"Kein Projekt gefunden für „{m.group(1)}“")
+            continue
+        p.setdefault("richtung", []).append({"datum": heute.isoformat(), "text": m.group(2)[:500]})
+        zeilen.append(f"- 🧭 Richtung für {p['id']} „{p['titel']}“: {m.group(2)}")
+        meldungen.append(f"🧭 Richtung für {p['id']} übernommen")
+    if zeilen:
+        with (Path(ordner) / "entscheidungen.md").open("a", encoding="utf-8") as f:
+            f.write(f"\n## {heute.isoformat()} – Deine Bewertungen\n" + "\n".join(zeilen) + "\n")
+    rest = RICHTUNG.sub("", STIMME.sub("", text or "")).strip()
+    return rest, meldungen
+
+
+PARK_START = re.compile(r"^\s*(?:projekt|starten|als projekt)\s*:\s*(I\d+)\b.*$", re.I | re.M)
+PARK_WEG = re.compile(r"^\s*(?:parkplatz weg|wegwerfen|weg)\s*:\s*(I\d+)\b.*$", re.I | re.M)
+
+
+def parkplatz_befehle(text, zustand, projekte, heute):
+    """„projekt: I12“ macht eine geparkte Idee zum Projekt, „parkplatz weg: I12“ wirft sie raus."""
+    meldungen, neu = [], []
+    platz = zustand.setdefault("parkplatz", [])
+    for m in PARK_START.finditer(text or ""):
+        iid = m.group(1).upper()
+        i = next((x for x in platz if x.get("id") == iid), None)
+        if not i:
+            meldungen.append(f"{iid} liegt nicht auf dem Parkplatz")
+            continue
+        p = idee_aufnehmen(f"{i['titel']}\n{i.get('beschreibung', '')}", projekte, heute)
+        if p:
+            p["herkunft"] = "parkplatz"
+            p["titel"] = i["titel"][:60]
+            neu.append(p)
+            i["projekt"] = p["id"]
+            meldungen.append(f"🚀 {iid} „{i['titel']}“ ist jetzt Projekt {p['id']}")
+    for m in PARK_WEG.finditer(text or ""):
+        iid = m.group(1).upper()
+        vorher = len(platz)
+        platz[:] = [x for x in platz if x.get("id") != iid]
+        if len(platz) < vorher:
+            meldungen.append(f"🗑️ {iid} vom Parkplatz genommen")
+    return PARK_WEG.sub("", PARK_START.sub("", text or "")).strip(), neu, meldungen
+
+
+def parkplatz_migrieren(zustand, ordner):
+    """Alte Einträge aus parkplatz.md einmalig mit Nummern übernehmen."""
+    if "parkplatz" in zustand:
+        return
+    zustand["parkplatz"] = []
+    md = Path(ordner) / "parkplatz.md"
+    if not md.exists():
+        return
+    for m in re.finditer(r"^- \*\*(.+?)\*\* \(([\d-]+)([^)]*)\) – (.*)$", md.read_text(encoding="utf-8"), re.M):
+        zustand["idee_nr"] = zustand.get("idee_nr", 0) + 1
+        pot = re.search(r"Potenzial (\d+)", m.group(3))
+        zustand["parkplatz"].append({"id": f"I{zustand['idee_nr']}", "titel": m.group(1)[:90], "beschreibung": m.group(4)[:500],
+                                     "datum": m.group(2), "potenzial": int(pot.group(1)) if pot else None,
+                                     "einwand": "", "wild": "wild" in m.group(3)})
+
+
+def geschmack(zustand, n=12):
+    """Kurze Zusammenfassung deiner 👍/👎 – für freie Tage, damit die Werkstatt deinen Geschmack kennt."""
+    st = sorted(zustand.get("stimmen", {}).items(), key=lambda x: x[1].get("datum", ""))[-n:]
+    plus = [f"{v['titel']}" + (f" ({v['grund']})" if v.get("grund") else "") for _, v in st if v["plus"] and v.get("titel")]
+    minus = [f"{v['titel']}" + (f" ({v['grund']})" if v.get("grund") else "") for _, v in st if not v["plus"] and v.get("titel")]
+    if not plus and not minus:
+        return ""
+    return ("\n\nGESCHMACK DES BESITZERS (aus seinen Bewertungen):\n" + (f"Mag: {'; '.join(plus)}\n" if plus else "")
+            + (f"Mag nicht: {'; '.join(minus)}" if minus else ""))
+
+
 BEFEHL = re.compile(r"^\s*(pause|pausieren|weiter|fortsetzen|stopp|stop|stoppen|umsetzen)\s*:\s*(.+?)\s*$", re.I | re.M)
 
 
@@ -512,7 +631,12 @@ def briefkasten_lesen(cfg, ordner, zustand, heute):
             zustand.setdefault("bauhof_befehle", []).append(t.strip())
             meldungen.append("Bauhof: " + t.strip().splitlines()[0][:80])
             continue
-        rest, m = befehle_anwenden(t, projekte, heute)
+        rest, m0 = stimmen_anwenden(t, zustand, projekte, ordner, heute)
+        meldungen += m0
+        rest, neu_p, m1 = parkplatz_befehle(rest, zustand, projekte, heute)
+        neu += neu_p
+        meldungen += m1
+        rest, m = befehle_anwenden(rest, projekte, heute)
         meldungen += m
         p = idee_aufnehmen(rest, projekte, heute)
         if p:
@@ -592,7 +716,7 @@ def _bericht(cfg, tage, nummer, heute, dashboard_url, lokal=False, projekte=None
             for i in t.get("ideen", []):
                 b = behalten.get(i.get("titel"), {})
                 symbol = {"behalten": "✅", "verbessern": "🔧", "parken": "🅿️", "verwerfen": "❌"}.get(b.get("urteil"), "•")
-                zeilen.append(f"- {symbol} **{i.get('titel')}**{' 🌀' if i.get('wild') else ''} – {i.get('beschreibung', '')}")
+                zeilen.append(f"- {symbol} {('`' + i['id'] + '` ') if i.get('id') else ''}**{i.get('titel')}**{' 🌀' if i.get('wild') else ''} – {i.get('beschreibung', '')}")
                 if b.get("einwand"):
                     zeilen.append(f"  - Kritiker: _{b['einwand']}_")
             zeilen.append("")
@@ -619,6 +743,8 @@ def _bericht(cfg, tage, nummer, heute, dashboard_url, lokal=False, projekte=None
     ]
     if dashboard_url:
         zeilen.append(f"Stadtansicht: {dashboard_url}")
+    zeilen += ["", "_Tipp: Bewerte einzelne Ideen im Briefkasten oder in der Stadtansicht mit `👍 I12` oder `👎 I13 zu teuer`, "
+               "und gib dem aktuellen Projekt eine Richtung mit `richtung P2: mehr Richtung Vereine`._"]
     return titel, "\n".join(zeilen), fragen
 
 

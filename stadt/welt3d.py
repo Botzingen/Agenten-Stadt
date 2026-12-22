@@ -35,7 +35,7 @@ LATERNEN = [(12.6, 5), (12.6, 19), (12.6, 33), (29.4, 9), (29.4, 23), (29.4, 37)
 # Mitarbeiter: Gebäude, Hemdfarbe, Merkmal, Weg (Punkte x,z) oder fester Platz (x, z, Blickwinkel), Tempo
 LEUTE = [
     {"haus": "researcher", "hemd": "#3d7dd8", "merkmal": "lupe", "weg": [(3, 11.4), (10, 11.4), (10, 12.6), (3, 12.6)], "tempo": 0.9},
-    {"haus": "kritiker", "hemd": "#1d1d24", "merkmal": "hammer", "platz": (21, 10.6, 0)},
+    {"haus": "kritiker", "hemd": "#1d1d24", "merkmal": "hammer", "platz": (21, 12.3, 0)},
     {"haus": "werkstatt", "hemd": "#f08a24", "merkmal": "idee", "weg": [(32.5, 12.0), (38.5, 12.0)], "tempo": 0.7},
     {"haus": "bank", "hemd": "#1f8a4c", "merkmal": "geldsack", "weg": [(10.5, 24.8), (12.8, 24.8), (12.8, 33.5), (17.5, 33.5), (12.8, 33.5), (12.8, 24.8)], "tempo": 1.1},
     {"haus": "rathaus", "hemd": "#e3350d", "merkmal": "kette", "platz": (21, 24.4, 0)},
@@ -54,6 +54,20 @@ AUTOS = [
     {"farbe": "#e74c3c", "weg": [(0, 27.5), (42, 27.5), (42, 28.5), (0, 28.5)], "tempo": 3.2},
 ]
 HAUT = (241, 194, 160)
+HAARE = [(70, 45, 30), (150, 95, 50), (35, 30, 30), (230, 190, 110), (180, 80, 40), (120, 120, 125)]
+
+
+def person_pos(haus, t):
+    """Wo steht/läuft die Person eines Hauses zum Zeitpunkt t? (x, Brusthöhe, z) – für Nahaufnahmen."""
+    for p in LEUTE:
+        if p.get("haus") != haus:
+            continue
+        if "weg" in p:
+            x, z, w = _auf_weg(p["weg"], t * p["tempo"] + (zlib.crc32(p["hemd"].encode()) % 10))
+        else:
+            x, z, w = p["platz"]
+        return (x, 1.25 * GROESSE_FIGUR, z), w
+    return None, None
 
 
 def hex_rgb(h):
@@ -245,7 +259,7 @@ def modell(aktiv=None, licht=1.0):
 
     # ---------- Boden und Straßennetz (Reihenfolge = Zeichenreihenfolge der flachen Teile) ----------
     lo, hi = -16, GROESSE + 16
-    flaechen.append(([(lo, -0.02, lo), (hi, -0.02, lo), (hi, -0.02, hi), (lo, -0.02, hi)], (0, 1, 0), (120, 170, 95), "boden", None))
+    flaechen.append(([(lo, -0.02, lo), (hi, -0.02, lo), (hi, -0.02, hi), (lo, -0.02, hi)], (0, 1, 0), (132, 178, 96), "boden", None))
     GEH, FAHR = (196, 192, 182), (62, 68, 86)
     for v in STRASSEN:   # Gehwege
         flaechen.append(([(v - 2.0, 0, lo), (v + 2.0, 0, lo), (v + 2.0, 0, hi), (v - 2.0, 0, hi)], (0, 1, 0), GEH, "strasse", None))
@@ -449,7 +463,13 @@ def modell(aktiv=None, licht=1.0):
             continue
         groesse = 0.8 + (zlib.crc32(f"{bx}{bz}".encode()) % 50) / 100
         flaechen += _box(bx - 0.15, 0, bz - 0.15, bx + 0.15, 0.9, bz + 0.15, (110, 80, 50))
-        kugeln.append(((bx, 0.9 + groesse, bz), groesse, (60 + int(groesse * 20), 140, 70), None))
+        gruen = [(78, 150, 72), (98, 160, 70), (64, 135, 80)][zlib.crc32(f"{bz}".encode()) % 3]
+        kugeln.append(((bx, 0.9 + groesse, bz), groesse, (gruen[0] + int(groesse * 15), gruen[1], gruen[2]), None))
+        kugeln.append(((bx + 0.3, 1.25 + groesse * 1.3, bz - 0.2), groesse * 0.6, (gruen[0] + 25, gruen[1] + 20, gruen[2]), None))
+        for k_ in range(3):   # Blumen am Fuß
+            wk = (zlib.crc32(f"{bx}{bz}{k_}".encode()) % 628) / 100
+            kugeln.append(((bx + math.cos(wk) * 1.0, 0.12, bz + math.sin(wk) * 1.0), 0.14,
+                           [(255, 130, 160), (255, 214, 90), (250, 250, 245), (190, 140, 255)][k_ % 4], None))
     for lx, lz in LATERNEN:
         flaechen += _box(lx - 0.06, 0, lz - 0.06, lx + 0.06, 2.4, lz + 0.06, (60, 60, 70))
         kugeln.append(((lx, 2.55, lz), 0.2, (255, 236, 150), None))
@@ -498,9 +518,25 @@ def figur(x, z, winkel, hemd, merkmal, t, laeuft):
         teil(0.25 * sgn, 0.5, -schritt * sgn, 0.1, 0.38, 0.1, hc)                    # Arme
     teil(0, 0.45, 0, 0.38, 0.45, 0.22, hc)                                            # Körper
     kugel(0, 1.06, 0, 0.16, HAUT)                                                     # Kopf
+    haar = HAARE[zlib.crc32(hemd.encode()) % len(HAARE)]
+    if merkmal not in ("helm",):
+        kugel(0, 1.17, -0.075, 0.135, haar)                                           # Haare (oben/hinten)
+    for sgn in (-1, 1):
+        kugel(0.06 * sgn, 1.08, 0.145, 0.028, (35, 30, 40))                           # Augen
+    kugel(0, 1.0, 0.15, 0.03, (215, 120, 110))                                        # Mund/Lächeln
     if merkmal == "lupe":
-        kugel(0.25, 0.85, 0.3, 0.12, (255, 203, 5))
-        teil(-0.25, 0.62, 0.2, 0.22, 0.28, 0.08, (200, 60, 50))                     # Buch
+        # Der Researcher: Brille, roter Schal, großes Buch und eine dicke goldene Lupe
+        for sgn in (-1, 1):
+            kugel(0.065 * sgn, 1.08, 0.16, 0.05, (40, 40, 55))
+            kugel(0.065 * sgn, 1.08, 0.175, 0.032, (190, 225, 250))
+        teil(0, 0.86, 0.02, 0.36, 0.08, 0.26, (205, 45, 55))                          # Schal
+        teil(0.1, 0.7, 0.14, 0.08, 0.2, 0.04, (205, 45, 55))
+        lupe_y = 0.95 + math.sin(t * 2.2) * 0.06
+        teil(0.27, lupe_y - 0.22, 0.3, 0.05, 0.2, 0.05, (110, 70, 40))                # Griff
+        kugel(0.27, lupe_y, 0.32, 0.15, (255, 203, 5))
+        kugel(0.27, lupe_y, 0.36, 0.11, (200, 235, 255))
+        teil(-0.25, 0.62, 0.2, 0.26, 0.32, 0.1, (150, 60, 45))                      # Buch
+        teil(-0.25, 0.62, 0.26, 0.2, 0.26, 0.02, (245, 235, 210))
     elif merkmal == "hammer":
         teil(0.25, 0.85 + abs(math.sin(t * 3)) * 0.25, 0.3, 0.22, 0.1, 0.12, (120, 80, 40))
         teil(0, 1.18, 0, 0.3, 0.06, 0.3, (20, 20, 25))                               # Barett
@@ -509,6 +545,8 @@ def figur(x, z, winkel, hemd, merkmal, t, laeuft):
     elif merkmal == "geldsack":
         kugel(0.25, 0.55, 0.28, 0.18, (230, 185, 40))
     elif merkmal == "kette":
+        teil(0, 1.2, 0, 0.26, 0.26, 0.26, (30, 30, 36))                               # Zylinder
+        teil(0, 1.2, 0, 0.38, 0.03, 0.38, (30, 30, 36))
         teil(0, 0.72, 0.12, 0.26, 0.08, 0.02, (255, 203, 5))
         teil(-0.3, 0.95 + math.sin(t * 5) * 0.12, 0, 0.1, 0.35, 0.1, hc)             # winkt
     elif merkmal == "klemmbrett":
@@ -537,11 +575,16 @@ def figur(x, z, winkel, hemd, merkmal, t, laeuft):
     return f, k
 
 
-def leben(t):
-    """Alles, was sich bewegt, zum Zeitpunkt t (Sekunden): (Flächen, Kugeln)."""
+def leben(t, blick=None):
+    """Alles, was sich bewegt, zum Zeitpunkt t (Sekunden): (Flächen, Kugeln).
+    blick: {haus: winkel} – diese Person dreht sich zur Kamera (Nahaufnahme) und bleibt dafür stehen."""
     f, k = [], []
+    blick = blick or {}
     for p in LEUTE:
-        if "weg" in p:
+        if p.get("haus") in blick:
+            pos, _w = person_pos(p["haus"], t)
+            ff, kk = figur(pos[0], pos[2], blick[p["haus"]], p["hemd"], p["merkmal"], t, False)
+        elif "weg" in p:
             x, z, w = _auf_weg(p["weg"], t * p["tempo"] + (zlib.crc32(p["hemd"].encode()) % 10))
             ff, kk = figur(x, z, w, p["hemd"], p["merkmal"], t, True)
         else:
@@ -570,6 +613,7 @@ class Kamera:
         a, b = math.radians(yaw), math.radians(pitch)
         self.ca, self.sa, self.cb, self.sb = math.cos(a), math.sin(a), math.cos(b), math.sin(b)
         self.s = breite / 56 * zoom
+        self.vorn_grenze = None   # Nahaufnahme: alles, was näher an der Kamera liegt, weglassen (wie eine Nah-Ebene)
 
     def projiziere(self, p):
         x, y, z = p[0] - self.ziel[0], p[1] - self.ziel[1], p[2] - self.ziel[2]
@@ -590,8 +634,9 @@ def schattierung(farbe, n, art):
         return farbe
     l = math.sqrt(sum(c * c for c in LICHT))
     d = max(0.0, (n[0] * LICHT[0] + n[1] * LICHT[1] + n[2] * LICHT[2]) / l)
-    f = 0.55 + 0.45 * d
-    return tuple(min(255, int(c * f)) for c in farbe)
+    f = 0.64 + 0.40 * d
+    warm = (1.04, 1.0, 0.92) if d > 0.3 else (0.97, 0.98, 1.04)   # Sonne warm, Schatten leicht kühl
+    return tuple(min(255, int(c * f * w_)) for c, w_ in zip(farbe, warm))
 
 
 def _wippen(gid, t):
@@ -618,6 +663,8 @@ def zeichnen(draw, kamera, flaechen, kugeln, versatz=(0, 0), skal=1.0, t=0.0):
         tiefe = sum(p[2] for p in proj) / len(proj)
         if art in ("fenster", "fenster_an"):
             tiefe += 0.05
+        if kamera.vorn_grenze is not None and art not in ("boden", "strasse") and min(p[2] for p in proj) > kamera.vorn_grenze:
+            continue
         if art == "boden":
             tiefe = -1e9
         elif art == "strasse":
@@ -628,6 +675,8 @@ def zeichnen(draw, kamera, flaechen, kugeln, versatz=(0, 0), skal=1.0, t=0.0):
             gid = gid[:-2]
             p = _zur_kamera([p], (0, 0, 1), gid, kamera, t)[0][0]
         x, y, tf = kamera.projiziere(p)
+        if kamera.vorn_grenze is not None and tf - r > kamera.vorn_grenze:
+            continue
         liste.append((tf + r * 0.5, "kugel", ((x + versatz[0]) * skal, (y + versatz[1]) * skal, r * kamera.s * skal), farbe, gid))
     liste.sort(key=lambda e: e[0])
     umrisse = {}

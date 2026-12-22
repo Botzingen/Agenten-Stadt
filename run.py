@@ -6,10 +6,11 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import requests
 import yaml
 
 from stadt import bauhof, buergermeister, chancen, regisseur, dashboard, finanzen, ideenwerkstatt, kasse, kritiker, lernrunde, news, prognose, researcher, sealed, studio, verkaeufer
-from stadt import welt3d, ziel, claude, clips as clipmod, jagd, qualitaet
+from stadt import welt3d, ziel, claude, clips as clipmod, jagd, qualitaet, neustart
 from stadt.preisquellen import Preise
 from stadt.ebay import EbayClient
 
@@ -117,9 +118,17 @@ def projekte_ansicht(wz):
 
 
 def main():
+    DATA.mkdir(exist_ok=True)
+    neustart_text = neustart.anwenden(DATA, JETZT.date())   # Tag 1: frische Kasse, Ideen bleiben
+    if neustart_text:
+        print(f"Neustart: {neustart_text}")
+        if os.environ.get("DISCORD_WEBHOOK_URL"):
+            try:
+                requests.post(os.environ["DISCORD_WEBHOOK_URL"], json={"username": "Bürgermeister", "content": neustart_text[:1900]}, timeout=20)
+            except Exception:
+                pass
     if os.environ.get("STADT_MODUS") == "kurz":
         return kurzlauf()
-    DATA.mkdir(exist_ok=True)
     cfg = konfig()
     regeln = (BASIS / "regeln.md").read_text(encoding="utf-8")
 
@@ -141,6 +150,7 @@ def main():
 
     # 0b) Qualität: Feedback einlesen, mit echten Verkäufen kalibrieren
     q = qualitaet.kontext(DATA, cfg)
+    q.verkauft = jagd.verkauft_ref(DATA)   # echte Auktions-Endpreise aus der Schnellsuche
     cfg["_q"] = q
     fb = qualitaet.feedback_verarbeiten(q, DATA)
     try:
@@ -293,8 +303,12 @@ def main():
             pass
     if scfg.get("aktiv", True) and (scfg.get("taeglich", True) or JETZT.weekday() == scfg.get("wochentag", 6)):
         try:
+            tag_nr, probe = regisseur.tag_nummer(regisseur._laden(DATA / "regie.json"), JETZT.date(), len(logbuch))
             reel_daten = studio.daten_sammeln(cfg, deals, bericht, sealed_angebote, wz, fin, verkauf_info, JETZT.strftime("%d.%m.%Y"),
-                                              news_info, kasse_info, DATA, len(logbuch))
+                                              news_info, kasse_info, DATA, tag_nr,
+                                              verpasst=(jagd_info.get("verpasst") or [None])[0],
+                                              tag_eins=regisseur._laden(DATA / "regie.json").get("tag_eins"))
+            reel_daten["_probe"] = probe
             reel_daten["_data"] = DATA
             reel_daten["_regie"] = regie_info.get("regie")
             studio.regie_anwenden(reel_daten)
@@ -313,11 +327,11 @@ def main():
                 shutil.copy(pfad, BASIS / "studio" / f"reel_{JETZT.date().isoformat()}.mp4")
                 (BASIS / "studio" / f"reel_{JETZT.date().isoformat()}.txt").write_text(text, encoding="utf-8")
             if pfad and os.environ.get("DISCORD_WEBHOOK_URL"):
-                studio_info["status"] += " · " + studio.an_discord(os.environ["DISCORD_WEBHOOK_URL"], pfad, text)
+                studio_info["status"] += " · " + studio.an_discord(os.environ["DISCORD_WEBHOOK_URL"], pfad, text, reel_daten.get("_probe"))
         except Exception as e:
             studio_info = {"status": f"Studio-Fehler: {e}"}
     print(f"Studio: {studio_info['status']}")
-    studio_info["regiebuch"] = regisseur.ansicht(regisseur._laden(DATA / "regie.json"))
+    studio_info["regiebuch"] = regisseur.ansicht(regisseur._laden(DATA / "regie.json"), JETZT.date())
     clipmod.vorschau(BASIS, BASIS / "docs")
     studio_info["clips"] = clipmod.liste(BASIS)
     studio_info["antworten"] = regie_info.get("antworten", [])
@@ -348,6 +362,8 @@ def main():
             "konzept": (BASIS / "ideen" / "konzept.md").read_text(encoding="utf-8"),
             "entscheidungen": (BASIS / "ideen" / "entscheidungen.md").read_text(encoding="utf-8"),
             "tage": wz.get("tage", [])[-7:],
+            "parkplatz": [i for i in wz.get("parkplatz", []) if not i.get("projekt")][-60:],
+            "stimmen": wz.get("stimmen", {}),
             "bericht_url": werkstatt.get("bericht_url") or werkstatt.get("offener_bericht", ""),
             "offen": bool(werkstatt.get("offener_bericht")),
             "projekte": projekte_ansicht(wz),
@@ -406,7 +422,9 @@ def kurzlauf():
         "werkstatt": {**alt_werkstatt,
                       "entscheidungen": (BASIS / "ideen" / "entscheidungen.md").read_text(encoding="utf-8"),
                       "bericht_url": werkstatt.get("offener_bericht", ""), "offen": bool(werkstatt.get("offener_bericht")),
-                      "projekte": projekte_ansicht(wz)},
+                      "projekte": projekte_ansicht(wz),
+                      "parkplatz": [i for i in wz.get("parkplatz", []) if not i.get("projekt")][-60:],
+                      "stimmen": wz.get("stimmen", {})},
         "github": github_daten(kasse_info, werkstatt, wz),
         "bauhof": bau,
     })

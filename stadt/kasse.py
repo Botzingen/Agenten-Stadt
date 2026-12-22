@@ -95,7 +95,8 @@ def rueckfragen(cfg, basis, heute: date, neue_deals):
     karten = [d for d in neue_deals if not str(d["id"]).startswith("S-")][: cfg.get("max_deals_pro_tag", 10)]
     for d in karten + [d for d in neue_deals if str(d["id"]).startswith("S-")]:
         ist_sealed = str(d["id"]).startswith("S-")
-        relevant = (d.get("urteil") in ("GO", "PRÜFEN") and d.get("strategie") != "liegen lassen") if ist_sealed else d.get("urteil") == "GO"
+        relevant = (d.get("urteil") in ("GO", "PRÜFEN") and d.get("strategie") not in ("liegen lassen", "einladung anfragen")
+                    and d.get("art") != "einladung") if ist_sealed else d.get("urteil") == "GO"
         if relevant and d["id"] not in bekannt:
             k = f"K{z['naechste_nr']}"
             z["naechste_nr"] += 1

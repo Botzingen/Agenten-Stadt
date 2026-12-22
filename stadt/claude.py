@@ -57,6 +57,30 @@ def frage(modell, system, text, max_tokens=2000, websuche=0, temperatur=None, zi
     return antwort, nutzung
 
 
+def frage_json(modell, system, text, schluessel=None, max_tokens=2000, **kw):
+    """Wie frage(), gibt aber direkt das JSON zurück. Klappt das Auslesen nicht (abgeschnitten, Text drumherum),
+    wird EINMAL nachgefragt: dieselbe Antwort bitte als reines, gültiges JSON – ohne Websuche, mit mehr Platz.
+    schluessel: erwarteter Hauptschlüssel; kommt nur eine Liste zurück, wird sie darunter einsortiert."""
+    a, kosten = frage(modell, system, text, max_tokens=max_tokens, **kw)
+    try:
+        erg = json_aus(a)
+    except ValueError:
+        erg = None
+    unbrauchbar = erg is None or (schluessel and (
+        (isinstance(erg, dict) and schluessel not in erg) or
+        (isinstance(erg, list) and not all(isinstance(x, dict) for x in erg))))
+    if unbrauchbar:
+        a2, _ = frage(modell, "Du wandelst Text in gültiges JSON um. Antworte NUR mit dem JSON, ohne Erklärung, ohne ```.",
+                      "Gib diese Antwort als vollständiges, gültiges JSON im verlangten Format aus"
+                      + (f" (Hauptschlüssel \"{schluessel}\")" if schluessel else "") + ". Kürze lange Texte, falls nötig.\n\n"
+                      + "VERLANGTES FORMAT (aus der Aufgabe):\n" + system[-1500:] + "\n\nANTWORT:\n" + a[:12000],
+                      max_tokens=max(4000, max_tokens * 2), ziel=None)
+        erg = json_aus(a2)
+    if schluessel and isinstance(erg, list):
+        erg = {schluessel: erg}
+    return erg
+
+
 def json_aus(text):
     """Holt das JSON aus einer Antwort. Robust gegen Quellenangaben wie [1] vor dem eigentlichen JSON
     (nimmt das längste gültige Stück) und gegen abgeschnittene Antworten (schließt offene Klammern)."""
@@ -86,10 +110,10 @@ def json_aus(text):
 
 def _reparieren(text):
     """Abgeschnittenes JSON (max_tokens erreicht): bis zum letzten vollständigen Eintrag kürzen und Klammern schließen."""
-    start = min([p for p in (text.find("{"), text.find("[")) if p >= 0], default=-1)
-    if start < 0:
+    starts = [m.start() for m in re.finditer(r"[\[{]", text) if not re.match(r"\[\s*\d+\s*\]", text[m.start():])]
+    if not starts:
         return None
-    roh = text[start:]
+    roh = text[starts[0]:]
     for schnitt in range(len(roh), 0, -1):
         if roh[schnitt - 1] not in "}]\"0123456789el":
             continue

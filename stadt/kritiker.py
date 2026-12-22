@@ -27,7 +27,9 @@ Set-Prüfung (sehr wichtig): Vergleiche den Angebotstitel mit "erkannt_als" (Nam
 unter Marktwert liegt (z. B. Tippfehler oder fehlende Nummer im Titel, Privatverkäufer räumt Sammlung aus,
 neuer Verkäufer, schlechtes Foto, ungünstige Kategorie, Sofortkauf zu früh eingestellt). Findest du KEINEN
 plausiblen Grund, schreibe "" und gib höchstens "PRÜFEN" – dann ist oft etwas faul (falsche Version, Schaden, Fake).
-"qualitaet" ist der Qualitäts-Score der Stadt (0–100); unter 80 nie "GO".
+"qualitaet" ist der Qualitäts-Score der Stadt (0–100); unter 75 nie "GO".
+Kleine Gewinne ab 2 € sind ausdrücklich erwünscht (viele kleine sichere Flips) – kleiner Gewinn allein ist KEIN
+Grund für NOGO. NOGO nur bei echten Risiken (falsche Karte/Version, Fälschung, Schaden, unseriöser Verkäufer).
 
 Wichtig: Der Besitzer will nur Deals, bei denen der Flip SICHER Gewinn macht. "GO" nur, wenn auch der
 sichere Verkaufspreis noch Gewinn bringt und nichts auf eine falsche Karte, Sprache oder Schäden hindeutet.
