@@ -181,6 +181,47 @@
    "muss_stimmen": "",
    "naechster_schritt": "",
    "lernpunkt": ""
+  },
+  {
+   "datum": "2026-12-22",
+   "titel": "Katapuldra-ex bis zur Rotation beobachten",
+   "art": "beobachten",
+   "news": "Standard-Rotation 2027: Termin noch nicht offiziell",
+   "quelle": "https://pokezentrum.de/pokemon-karten-news/diese-pokemon-karten-sind-nach-der-standardformat-rotation-2027-verboten/",
+   "was": "Katapuldra-ex (Regelzeichen H) auf die Merkliste setzen und den deutschen Preisverlauf bis zur Rotation verfolgen.",
+   "warum": "Karten, die rotieren, verlieren oft an Nachfrage. Der Preisverlauf zeigt, wann die Stadt Rotationsverlierer meiden sollte und ob sich nach der Rotation ein günstiger Einstieg ergibt. Gekauft wird vorerst nichts, weil der Termin offen ist.",
+   "zeitfenster": "bis zur Rotation, voraussichtlich April 2027",
+   "kapital_eur": 0.0,
+   "urteil": "GO",
+   "risiko": 1,
+   "gegenargument": "Eine Merkliste bringt für sich keinen Gewinn, und der Suchbegriff „Katapuldra ex“ mischt günstige Standardkarten mit teuren Special Illustration Rares, sodass der Preisverlauf verfälscht wird.",
+   "muss_stimmen": "Die Rotation 2027 trifft das Zeichen H, und der Preisverlauf lässt sich pro Karte (Set und Nummer) sauber verfolgen. Beides ist nur Prognose, denn offiziell angekündigt ist noch nichts. Mehrere Quellen erwarten die Ankündigung im Januar und die Rotation im April, ein Datum gibt es aber nicht. Ein Re",
+   "naechster_schritt": "Merkliste anlegen, aber nach einer konkreten Version (Set und Kartennummer, z. B. die normale Rare und die SIR getrennt). Den Cardmarket-Preis wöchentlich notieren. Nichts kaufen. Nach der offiziellen Ankündigung im Januar prüfen, ob ein Reprint existiert.",
+   "lernpunkt": "Beobachten kostet nichts und liefert Daten. Eine Rotation ist erst nach der offiziellen Ankündigung ein Fakt, und Reprints können Rotationsverlierer retten.",
+   "merkliste": {
+    "name": "Katapuldra ex (Rotation 2027)",
+    "suchbegriff": "Katapuldra ex",
+    "muss_enthalten": [
+     "Katapuldra"
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-22",
+   "titel": "Content: Was die Rotation 2027 für Preise bedeutet",
+   "art": "idee",
+   "news": "Standard-Rotation 2027: Termin noch nicht offiziell",
+   "quelle": "https://pokezentrum.de/pokemon-karten-news/diese-pokemon-karten-sind-nach-der-standardformat-rotation-2027-verboten/",
+   "was": "Einen Beitrag erstellen, der erklärt, welche H-Karten voraussichtlich rotieren, warum Spielkarten dadurch oft an Nachfrage verlieren und warum man jetzt nicht auf Vorrat kauft.",
+   "warum": "Das Thema ist für Spieler und Sammler relevant und kostet kein Kapital. Der Beitrag bringt Reichweite und lehrt nebenbei, dass man Preise bei Rotationskarten nicht überschätzen sollte. Den Hinweis „Termin nicht offiziell“ unbedingt in den Beitrag aufnehmen.",
+   "zeitfenster": "in den nächsten Wochen, vor der offiziellen Terminbekanntgabe",
+   "kapital_eur": 0.0,
+   "urteil": "PRÜFEN",
+   "risiko": 2,
+   "gegenargument": "Ein Beitrag vor der offiziellen Ankündigung spekuliert nur, und viele Seiten haben das Thema schon behandelt. Das kostet die Zeit des Besitzers und bringt kurzfristig keinen messbaren Gewinn.",
+   "muss_stimmen": "Der Termin und das Zeichen H werden bestätigt, und der Beitrag bringt eigene Daten, etwa den echten deutschen Preisverlauf aus der Merkliste, statt allgemeiner Aussagen. „Rotierende Karten verlieren Nachfrage“ ist zu pauschal. Der Preisverlust ist teils schon eingepreist, und Reprints oder der Expan",
+   "naechster_schritt": "Jetzt nur eine kurze Gliederung (ca. 15 Minuten) anlegen und noch nicht veröffentlichen. Nach der offiziellen Ankündigung, voraussichtlich im Januar, den Beitrag mit echten Preisdaten und Reprint-Check ergänzen und dann erst veröffentlichen. Wenn die Ankündigung ausbleibt, den Beitrag verwerfen.",
+   "lernpunkt": "Content lohnt sich, wenn er zum bestätigten Ereignis passt und eigene Daten enthält. Die Wartezeit nimmt das Risiko und spart dem Besitzer Überarbeitungen."
   }
  ]
 }

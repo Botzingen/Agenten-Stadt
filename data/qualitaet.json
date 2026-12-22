@@ -1,16 +1,16 @@
 {
  "gewichte": {
-  "erkennung": 1.0,
-  "preisbasis": 1.0,
-  "angebot": 1.0,
-  "markt": 1.0
+  "erkennung": 0.98,
+  "preisbasis": 0.98,
+  "angebot": 0.98,
+  "markt": 0.98
  },
  "abschlag_korrektur": 0.0,
  "zaehler": {
   "go": 0,
-  "pruefen": 9,
-  "verpasst": 3,
-  "laeufe": 2
+  "pruefen": 12,
+  "verpasst": 7,
+  "laeufe": 3
  },
  "letzter_bericht": {
   "datum": "2026-12-22",
@@ -23,5 +23,16 @@
   "abschlag": 0.0,
   "feedback_n": 0,
   "faktoren": {}
- }
+ },
+ "feedback": [
+  {
+   "code": null,
+   "positiv": true,
+   "grund": ", f4317=schlecht weil karte beeschädigt, f9547= schlecht preislich und centering, f7579=mittel weil zu teuer für wenige verkäufe, f5511=schlecht weil bemalt und beschädigt,",
+   "bereiche": [
+    "preisbasis",
+    "angebot"
+   ]
+  }
+ ]
 }

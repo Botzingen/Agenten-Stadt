@@ -17,7 +17,12 @@
   "httpspokezentrumdepokemonkartennewsjapanischespokemonsetmegaxmegaparadeerscheint2027": "2026-12-22",
   "httpsotakuracomenblogslatanadelnerdhowtospotfakepokemoncards": "2026-12-22",
   "httpswwwkantopostcompokemontcgfakepokemoncards": "2026-12-22",
-  "httpselbenwaldcomblogsgaminghowtospotfakepokemoncards": "2026-12-22"
+  "httpselbenwaldcomblogsgaminghowtospotfakepokemoncards": "2026-12-22",
+  "httpspokezentrumdepokemonkartennewsdiesepokemonkartensindnachderstandardformatrotation2027verboten": "2026-12-22",
+  "httpswwwpokeguardiancomarticlesnewsarchive": "2026-12-22",
+  "httpsrestockdapppokemonnews": "2026-12-22",
+  "httpsnewsnowcomnglangensearch22pokemontcg22searchheadlines1": "2026-12-22",
+  "httpswwwmonsterdealzdemagazinmcdonaldspokemon": "2026-12-22"
  },
  "archiv": [
   {
@@ -197,6 +202,56 @@
    "datum": "2026-12-19",
    "quelle": "https://elbenwald.com/blogs/gaming/how-to-spot-fake-pokemon-cards",
    "auswirkung": "Prüfe Karten vor jedem Ankauf mit einer festen Checkliste. Ein vermiedener Fake-Kauf ist für die Stadt mehr wert als ein riskanter Schnäppchen-Deal.",
+   "wichtig": false,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "Standard-Rotation 2027: Termin noch nicht offiziell",
+   "kurz": "Laut PokéZentrum greift die nächste Rotation voraussichtlich im April 2027. Karten mit Regelzeichen „H“ fliegen dann aus dem Standardformat, darunter beliebte Karten aus Karmesin & Purpur wie Katapuldra-ex. Der genaue Termin ist noch nicht bekannt.",
+   "kategorie": "Termin",
+   "datum": "2026-12-21",
+   "quelle": "https://pokezentrum.de/pokemon-karten-news/diese-pokemon-karten-sind-nach-der-standardformat-rotation-2027-verboten/",
+   "auswirkung": "Reine Spielkarten, die rotieren, verlieren oft an Nachfrage. Deshalb sollte man keine Turnier-Staples mit H-Zeichen auf Vorrat kaufen, solange der Termin offen ist. Bestehende Bestände eher vor der Rotation verkaufen.",
+   "wichtig": true,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "Japan: Booster-Preiserhöhung ab Mai 2027",
+   "kurz": "PokeGuardian meldet, dass japanische Pokémon-Booster-Packs ab Mai 2027 teurer werden. Die Details aus der Meldung konnte ich nicht prüfen. Ob und wann das Europa betrifft, ist offen.",
+   "kategorie": "Markt",
+   "datum": "2026-11-06",
+   "quelle": "https://www.pokeguardian.com/articles/news-archive",
+   "auswirkung": "Steigende Listenpreise in Japan können japanische Sealed-Produkte langfristig stützen. Für Deutschland wäre das nur eine Vermutung, bis es dazu eine offizielle Meldung gibt. Vorerst nichts darauf aufbauen.",
+   "wichtig": true,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "Flinke Fäuste: Pokémon-Center-Warteschlange (US) war ausverkauft",
+   "kurz": "Laut Restockd war die Pokémon-Center-Queue für Flinke Fäuste am 14.12. als „SOLD OUT“ markiert. Das betrifft Elite Trainer Box, Booster Bundle und Booster Box im US-Shop. Zusätzlich meldet Polygon den Start der Vorbestellungen für das Lucario-Set 2027.",
+   "kategorie": "Markt",
+   "datum": "2026-12-14",
+   "quelle": "https://restockd.app/pokemon-news",
+   "auswirkung": "Das ist ein Hinweis auf hohe Nachfrage in den USA, kein Beleg für Deutschland. Vor dem Kauf von Vorbestellungen die Preise bei Cardmarket und den deutschen Händlern prüfen.",
+   "wichtig": false,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "PSA warnt vor veränderten Lugia-Karten",
+   "kurz": "Laut einer Schlagzeile bei NewsNow (War Gamer, 2.12.) kritisiert PSA Fans, die veränderte Lugia-Karten zur Bewertung einreichen. Den Artikel selbst konnte ich nicht lesen.",
+   "kategorie": "Markt",
+   "datum": "2026-12-02",
+   "quelle": "https://newsnow.com/ng/?lang=en&search=%22Pokemon+TCG%22&searchheadlines=1",
+   "auswirkung": "Bei Lugia-Karten und Slabs genau prüfen, besonders Ränder, Oberfläche und Zertifikatsnummer. Teure Käufe nur bei geprüften Verkäufern tätigen, damit man keinen Verlust durch Manipulation macht.",
+   "wichtig": false,
+   "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "McDonald's Deutschland: 15-Karten-Set läuft, Figurenwechsel am 22.12.",
+   "kurz": "Seit dem 3.12. gibt es in Deutschland und Österreich Happy-Meal-Karten, 15 Stück, davon 7 holografisch. Laut BisaBoard sind es Reprints früherer Karten. Laut Monsterdealz wechseln ab dem 22.12. die Figuren (Glumanda, Schiggy, Evoli).",
+   "kategorie": "Promo",
+   "datum": "2026-12-22",
+   "quelle": "https://www.monsterdealz.de/magazin/mcdonalds-pokemon",
+   "auswirkung": "Die Menge ist groß und die Karten sind Reprints. Das spricht eher für niedrige Preise und gegen Flipping-Potenzial, außer bei kurzfristigen Hypes.",
    "wichtig": false,
    "gefunden": "2026-12-22"
   }

@@ -225,6 +225,81 @@
     "Bist du bereit, für 2–3 Musterdrucke etwa 30 € (Schätzung, Anbieter noch ungeprüft) auszugeben?"
    ],
    "neues_projekt": ""
+  },
+  {
+   "datum": "2026-12-22",
+   "projekt": "",
+   "projekt_titel": "Freier Tag",
+   "thema": "Freier Tag",
+   "frei": true,
+   "ideen": [
+    {
+     "titel": "Remote-Wächter für Selbstbedienungs-Hofläden und 24/7-Automatenläden",
+     "beschreibung": "In Südkorea gibt es etwa 12.000 Läden ohne Personal. Mit ihnen ist eine Zweitbranche für Kameras, Zutrittskontrolle, Fernüberwachung und Wachdienst-Einsätze entstanden, weil die Diebstähle stark zugenommen haben. In Deutschland stehen Tausende Hofläden, Eier- und Kartoffelhäuschen und Automaten-Container im Land, meist mit Ehrlichkeitskasse. Man bietet Landwirten und Direktvermarktern ein Paket aus günstiger Kamera, KI-Auswertung und Alarm aufs Handy an, dazu einen Meldeweg an einen lokalen Partner. Das Geld kommt aus einer monatlichen Pauschale pro Standort.",
+     "aufwand": "mittel",
+     "kosten": "Etwa 500–1.500 € für Testgeräte (Kameras, Router, Sensoren). Dazu Datenschutz-Beratung (Hinweisschilder, Speicherfristen) und etwas Cloud-Speicher.",
+     "wild": false,
+     "gefunden": "https://www.seoulz.com/korea-unmanned-stores/",
+     "id": "I7"
+    },
+    {
+     "titel": "Haus-Kapitän: Sammelbestellung im Hausflur nach chinesischem Vorbild",
+     "beschreibung": "In China sammeln „Gruppenleiter“ per Chat die Bestellungen ihrer Nachbarn. Die Ware kommt am nächsten Tag an einen Abholpunkt, und der Leiter bekommt eine Provision von etwa 10–20 %. In Deutschland gibt es das als Alltagsmodell nicht, nur Food-Coops und Solawis mit viel Verwaltungsaufwand. Man baut eine einfache Bestell-Seite und einen Chat-Bot für Mehrfamilienhäuser und Straßenzüge. Regionale Bäcker, Obstbauern, Metzger oder Fischhändler liefern gebündelt an eine Adresse. Verdient wird mit einer Händlerprovision von etwa 8–12 %, wovon ein Teil an den „Kapitän“ geht.",
+     "aufwand": "mittel",
+     "kosten": "Gering: Domain, Bestell-Tool und Zahlungsabwicklung, etwa 100–300 €. Dazu ein Pilot mit 2–3 Erzeugern und ein bis zwei Häusern.",
+     "wild": false,
+     "gefunden": "https://cnbusinesshub.com/corporate_advisory/article-28-pinduoduo-duoduo-maicai-grocery-english-2026-0804.html",
+     "id": "I8"
+    },
+    {
+     "titel": "Fukubukuro: Glückstüten-Plattform für kleine Läden zum Jahresstart",
+     "beschreibung": "In Japan sind Glückstüten (Fukubukuro) zum Jahreswechsel ein riesiges Ritual. Die Tüten enthalten Waren, die zusammen mehr wert sind als der Preis, und die Beliebtheit wächst, bis hin zu Erlebnis-Tüten. In Deutschland kennt man das kaum, nur als Restposten-Kiste. Man bietet inhabergeführten Läden, Cafés, Buchhandlungen und Brauereien ein fertiges Kit an: Tütendesign, Inhaltsplaner, Bestell-Seite mit Verlosung und Abholcode. Gerade Tüten mit bekanntem Inhalt sind in Japan im Trend. Verdient wird mit einer Einrichtungsgebühr und einem Prozentanteil pro verkaufter Tüte. Der Start wäre jetzt schnell möglich, mit einem Test für Januar oder dem nächsten Jahreswechsel.",
+     "aufwand": "klein",
+     "kosten": "Fast nichts: Landingpage, Vorlagen und Zahlungsanbieter, rund 50–150 €. Dazu die Akquise von 5–10 Pilotläden.",
+     "wild": false,
+     "gefunden": "https://hiddenjapan-gems.com/fukubukuro-2027/",
+     "id": "I9"
+    },
+    {
+     "titel": "Der Abschieds-Agent: Kündigungs-Service nach japanischem Vorbild",
+     "beschreibung": "In Japan nutzen Menschen Dienste, die für sie die Kündigung beim Arbeitgeber übernehmen, wenn sie sich das selbst nicht zutrauen. Das Prinzip: Man bietet Menschen, die sich nicht trauen, eine formgerechte Kündigung samt Resturlaubs- und Zeugnis-Checkliste, Übergabe-Plan und Versand per Einschreiben. Die rechtlichen Grenzen sind klar: keine Rechtsberatung und keine Verhandlung, nur Vorlage, Fristenrechner und Versand mit Nachweis. Verdient wird mit einem Festpreis von etwa 49–99 € pro Fall. Ein Aufpreis wäre denkbar für das Prüfen des Zeugnisses oder der Abfindungsfrage durch einen Partneranwalt.",
+     "aufwand": "klein",
+     "kosten": "Gering: Einschreiben-Porto, Rechtsprüfung der Vorlagen (Rechtsdienstleistungsgesetz), Website. Etwa 300–800 € für einen Anwalts-Check.",
+     "wild": true,
+     "gefunden": "",
+     "id": "I10"
+    },
+    {
+     "titel": "Ein-Thema-Laden ohne Personal: Die Instant-Nudel-Bar",
+     "beschreibung": "In Südkorea haben Läden ohne Personal mit einem einzigen Thema Erfolg: Instant-Nudel-Cafés mit Kochstationen, zuckerfreie Süßigkeiten, 24-Stunden-Boutiquen. Dort ist das ein Trend, und Spezial-Läden vermehren sich schnell. Der wilde Dreh für Deutschland: eine selbstbedienbare „Nudel-Bar“ in einem leeren Kiosk oder einer Garage nahe Berufsschule, Uni oder Gewerbegebiet. Es gibt 60–80 Sorten Ramen aus aller Welt, Heißwasser-Stationen, Toppings per Automat und Bezahlung per App. Man verdient am Verkauf und an Hersteller-Sponsoring für Verkostungsregale. Ähnlich ließe sich ein anderes Einzelthema aufbauen, etwa Scharf-Saucen oder Tee.",
+     "aufwand": "groß",
+     "kosten": "Hoch: Miete, Kaution, Einbau von Wasser und Strom, Kamera, Kassensystem, Erstwarenlager. Etwa 8.000–25.000 €. Dazu Lebensmittelhygiene-Anmeldung.",
+     "wild": true,
+     "gefunden": "https://www.koreajoongangdaily.com/kjd-special/service-without-a-smile-the-popularity-and-problems-of-unstaffed-stores/12614154",
+     "id": "I11"
+    }
+   ],
+   "bewertungen": [
+    {
+     "titel": "Remote-Wächter für Selbstbedienungs-Hofläden und 24/7-Automatenläden",
+     "urteil": "parken",
+     "potenzial": 4,
+     "einwand": "Hofladen-Betreiber zahlen für Sicherheit selten mehr als 15–30 € im Monat. Für 1000 € bräuchte man 40 oder mehr Standorte, jeder mit Montage vor Ort, Support und strenger DSGVO-Pflicht bei Kameras an öffentlich zugänglichen Orten. Das passt nicht zu 5–10 Std./Woche. Die Kameras selbst gibt es günstig fertig (Reolink, Ring, SIM-Kameras), man verkauft also nur Einrichtung und Betreuung.",
+     "verbesserung": "Nicht mit Hardware starten, sondern mit einem kleinen digitalen Paket ohne Anfahrt: QR-Code-Bezahlung statt Ehrlichkeitskasse, Bestandsmeldung und ein Datenschutz-Schilder-Set zum Einmalpreis. Erst wenn 5 Betreiber das Problem bestätigen und bezahlen, kommt die Kamera als Aufpreis dazu. Bei den Gesprächen lernt man, wie hoch der Schaden durch Diebstahl wirklich ist.",
+     "staerke": "Das Problem (Diebstahl bei Ehrlichkeitskassen) ist real, und die Zielgruppe ist klar abgegrenzt und lokal erreichbar.",
+     "id": "I7"
+    },
+    {
+     "titel": "Haus-Kapitän: Sammelbestellung im Hausflur nach chinesischem Vorbild",
+     "urteil": "parken",
+     "potenzial": 3,
+     "einwand": "Das Modell gibt es in Deutschland schon: Marktschwärmer (aus Frankreich) und Food-Coops arbeiten genau so. Die Provision ist zu klein: 10 Haushalte à 30 € bei 10 % ergeben etwa 30 € pro Bestellrunde. Dazu kommt das Henne-Ei-Problem aus Erzeugern, Häusern und Abholpunkt.",
+     "id": "I8"
+    }
+   ],
+   "kurzfassung": "Aus dem Blickwinkel „Was es woanders schon gibt“ kamen 5 Ideen. Der Kritiker hat aber nur 2 geprüft und beide geparkt: Der Remote-Wächter für Hofläden bringt zu wenig pro Standort (ca. 15–30 € im Monat) und braucht Montage vor Ort. Der Haus-Kapitän existiert in Deutschland schon (Marktschwärmer) und bringt nur etwa 30 € pro Bestellrunde. Zu den anderen drei gibt es noch kein Urteil. Nach meiner Einschätzung passt die Fukubukuro-Glückstüte am besten zu Budget und Zeit (kleiner Aufwand, grob 50–150 €, Test zum Jahreswechsel möglich), aber das muss die Recherche morgen prüfen, vor allem ob 5–10 Pilotläden erreichbar sind. Der Kündigungs-Service hat ein rechtliches Risiko (Rechtsdienstleistungsgesetz), und die Nudel-Bar ist mit 8.000–25.000 € weit über dem kleinen Budget.",
+   "fragen": [],
+   "neues_projekt": ""
   }
  ],
  "berichte": {},
@@ -242,7 +317,7 @@
  ],
  "briefkasten_issue": 1,
  "zeiger": 4,
- "blick_nr": 2,
+ "blick_nr": 3,
  "parkplatz": [
   {
    "id": "I1",
@@ -270,7 +345,25 @@
    "potenzial": null,
    "einwand": "Das ist ein Verkauf von Geld gegen ein Versprechen, bevor Produkt, Kosten, Gewerbeanmeldung und Steuerfragen geklärt sind. Gutscheine haben eigene rechtliche Regeln (Verfall, Rückerstattung, Umsatzsteuer). Bis Weihnachten bleiben nur etwa 1",
    "wild": false
+  },
+  {
+   "id": "I7",
+   "titel": "Remote-Wächter für Selbstbedienungs-Hofläden und 24/7-Automatenläden",
+   "beschreibung": "In Südkorea gibt es etwa 12.000 Läden ohne Personal. Mit ihnen ist eine Zweitbranche für Kameras, Zutrittskontrolle, Fernüberwachung und Wachdienst-Einsätze entstanden, weil die Diebstähle stark zugenommen haben. In Deutschland stehen Tausende Hofläden, Eier- und Kartoffelhäuschen und Automaten-Container im Land, meist mit Ehrlichkeitskasse. Man bietet Landwirten und Direktvermarktern ein Paket aus günstiger Kamera, KI-Auswertung und Alarm aufs Handy an, dazu einen Meldeweg an einen lokalen Part",
+   "datum": "2026-12-22",
+   "potenzial": 4,
+   "einwand": "Hofladen-Betreiber zahlen für Sicherheit selten mehr als 15–30 € im Monat. Für 1000 € bräuchte man 40 oder mehr Standorte, jeder mit Montage vor Ort, Support und strenger DSGVO-Pflicht bei Kameras an öffentlich zugänglichen Orten. Das passt",
+   "wild": false
+  },
+  {
+   "id": "I8",
+   "titel": "Haus-Kapitän: Sammelbestellung im Hausflur nach chinesischem Vorbild",
+   "beschreibung": "In China sammeln „Gruppenleiter“ per Chat die Bestellungen ihrer Nachbarn. Die Ware kommt am nächsten Tag an einen Abholpunkt, und der Leiter bekommt eine Provision von etwa 10–20 %. In Deutschland gibt es das als Alltagsmodell nicht, nur Food-Coops und Solawis mit viel Verwaltungsaufwand. Man baut eine einfache Bestell-Seite und einen Chat-Bot für Mehrfamilienhäuser und Straßenzüge. Regionale Bäcker, Obstbauern, Metzger oder Fischhändler liefern gebündelt an eine Adresse. Verdient wird mit eine",
+   "datum": "2026-12-22",
+   "potenzial": 3,
+   "einwand": "Das Modell gibt es in Deutschland schon: Marktschwärmer (aus Frankreich) und Food-Coops arbeiten genau so. Die Provision ist zu klein: 10 Haushalte à 30 € bei 10 % ergeben etwa 30 € pro Bestellrunde. Dazu kommt das Henne-Ei-Problem aus Erze",
+   "wild": false
   }
  ],
- "idee_nr": 6
+ "idee_nr": 11
 }

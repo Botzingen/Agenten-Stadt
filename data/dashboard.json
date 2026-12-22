@@ -1,352 +1,173 @@
 {
  "stadt": "Botzingen",
- "stand": "22.12.2026 20:47",
+ "stand": "22.12.2026 21:56",
  "deals": [
   {
-   "id": "v1|287793068649|0",
-   "titel": "Pokémon TCG Glumanda 101/100 Sturmtief Secret Rare Holo Deutsch 2009",
+   "id": "v1|257907331994|0",
+   "titel": "Pokémon Karte Pikachu & Zekrom GX 33/181* Holo Secret Rare Deutsch Tag Team ",
    "preis": 25.0,
    "auktion": false,
    "gebote": 0,
    "ende": "",
-   "start": "2026-12-11T12:51:23.000Z",
-   "versand": 1.1,
-   "url": "https://www.ebay.de/itm/287793068649?_skw=pokemon+secret+rare+deutsch&hash=item4301cdba69:g:h4kAAeSw5mFrG~GV",
-   "bild": "https://i.ebayimg.com/images/g/h4kAAeSw5mFrG~GV/s-l225.jpg",
+   "start": "2026-12-20T15:08:53.000Z",
+   "versand": 3.3,
+   "url": "https://www.ebay.de/itm/257907331994?_skw=pokemon+secret+rare+deutsch&hash=item3c0c79939a:g:ciMAAeSwqTFrJ-eH",
+   "bild": "https://i.ebayimg.com/images/g/ciMAAeSwqTFrJ-eH/s-l225.jpg",
    "bilder": [
-    "https://i.ebayimg.com/images/g/h4kAAeSw5mFrG~GV/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/H0YAAeSwzdlrG~GO/s-l225.jpg"
+    "https://i.ebayimg.com/images/g/ciMAAeSwqTFrJ-eH/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/cbkAAeSwl1BrJ-eH/s-l225.jpg"
    ],
    "zustand": "Nicht bewertet",
-   "verkaeufer": "samnae-59",
+   "verkaeufer": "bringsler",
    "bewertung_prozent": 100.0,
-   "bewertung_anzahl": 36,
-   "gesamt": 26.1,
+   "bewertung_anzahl": 1469,
+   "gesamt": 28.3,
    "sprache_erkannt": "de",
-   "verkauf_sicher": 50.5,
-   "gewinn_sicher": 17.9,
-   "einstellen_fuer": 55.99,
-   "nicht_unter": 34.5,
+   "verkauf_sicher": 48.78,
+   "gewinn_sicher": 14.17,
+   "einstellen_fuer": 49.99,
+   "nicht_unter": 36.5,
    "vk_rechnung": {
-    "preis": 55.99,
+    "preis": 49.99,
     "versand_kaeufer": 4.5,
-    "gebuehren": 7.1,
+    "gebuehren": 6.44,
     "porto": 4.5,
-    "netto": 48.89
+    "netto": 43.55
    },
    "vk_rechnung_sicher": {
-    "preis": 50.5,
+    "preis": 48.78,
     "versand_kaeufer": 4.5,
-    "gebuehren": 6.5,
+    "gebuehren": 6.31,
     "porto": 4.5,
-    "netto": 44.0
+    "netto": 42.47
    },
-   "gewinn_bei_einstellpreis": 22.79,
-   "rabatt_prozent": 48,
+   "gewinn_bei_einstellpreis": 15.25,
+   "rabatt_prozent": 42,
    "preisquellen": {
-    "avg7": 50.5,
-    "avg30": 56.78,
-    "trend": 58.43
-   },
-   "warnungen": [
-    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-   ],
-   "karte": "Glumanda 101/100 (Sturmtief)",
-   "karten_id": "dp7-101",
-   "set": "Sturmtief",
-   "set_bestaetigt": true,
-   "erkannt_ueber": "titel",
-   "bild_referenz": null,
-   "quelle_researcher": "Entdeckt",
-   "cardmarket": {
-    "avg1": 54.0,
-    "avg7": 50.5,
-    "avg30": 56.78,
-    "trend": 58.43,
-    "low": 18.0,
-    "stand": "2026-12-22"
-   },
-   "vergleich_ebay": null,
-   "vergleichspreis": 50.5,
-   "gewinn_erwartet": 17.9,
-   "links": {
-    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glumanda+101%2F100+Sturmtief+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glumanda+101%2F100+Sturmtief",
-    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-glumanda-101-100-sturmtief/k0",
-    "Vinted": "https://www.vinted.de/catalog?search_text=Glumanda+101%2F100+Sturmtief&price_to=50",
-    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Glumanda+101%2F100+Sturmtief+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
-   },
-   "vergleich_anzahl": 0,
-   "qualitaet": 66,
-   "qualitaet_punkte": {
-    "erkennung": 30,
-    "preisbasis": 0,
-    "angebot": 16,
-    "markt": 20
-   },
-   "qualitaet_schwach": "Preisbasis",
-   "code": "F8649",
-   "urteil_score": "PRÜFEN",
-   "urteil": "PRÜFEN",
-   "risiko": 3,
-   "begruendung": "Qualität 66/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-  },
-  {
-   "id": "v1|336955954317|0",
-   "titel": "Pokémon TCG Aerodactyl Fossil 1/62 Holo Rare Deutsch Unlimited",
-   "preis": 15.9,
-   "auktion": false,
-   "gebote": 0,
-   "ende": "",
-   "start": "2026-12-22T19:09:44.000Z",
-   "versand": 1.1,
-   "url": "https://www.ebay.de/itm/336955954317?_skw=pokemon+holo+deutsch&hash=item4e7423d48d:g:TdoAAeSwhFVrKspO",
-   "bild": "https://i.ebayimg.com/images/g/TdoAAeSwhFVrKspO/s-l225.jpg",
-   "bilder": [
-    "https://i.ebayimg.com/images/g/TdoAAeSwhFVrKspO/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/86sAAeSwV5ZrKso9/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/8xEAAeSw~59rKspG/s-l225.jpg"
-   ],
-   "zustand": "Nicht bewertet",
-   "verkaeufer": "painremains",
-   "bewertung_prozent": 100.0,
-   "bewertung_anzahl": 7,
-   "gesamt": 17.0,
-   "sprache_erkannt": "de",
-   "verkauf_sicher": 39.86,
-   "gewinn_sicher": 17.53,
-   "einstellen_fuer": 40.99,
-   "nicht_unter": 23.5,
-   "vk_rechnung": {
-    "preis": 40.99,
-    "versand_kaeufer": 4.5,
-    "gebuehren": 5.45,
-    "porto": 4.5,
-    "netto": 35.54
-   },
-   "vk_rechnung_sicher": {
-    "preis": 39.86,
-    "versand_kaeufer": 4.5,
-    "gebuehren": 5.33,
-    "porto": 4.5,
-    "netto": 34.53
-   },
-   "gewinn_bei_einstellpreis": 18.54,
-   "rabatt_prozent": 57,
-   "preisquellen": {
-    "avg7": 39.86,
-    "avg30": 45.84,
-    "trend": 41.09
-   },
-   "warnungen": [
-    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-   ],
-   "karte": "Aerodactyl 1/62 (Fossil)",
-   "karten_id": "base3-1",
-   "set": "Fossil",
-   "set_bestaetigt": true,
-   "erkannt_ueber": "titel",
-   "bild_referenz": null,
-   "quelle_researcher": "Entdeckt",
-   "cardmarket": {
-    "avg1": 20.5,
-    "avg7": 39.86,
-    "avg30": 45.84,
-    "trend": 41.09,
-    "low": 6.9,
-    "stand": "2026-12-22"
-   },
-   "vergleich_ebay": null,
-   "vergleichspreis": 39.86,
-   "gewinn_erwartet": 17.53,
-   "links": {
-    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Aerodactyl+1%2F62+Fossil+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Aerodactyl+1%2F62+Fossil",
-    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-aerodactyl-1-62-fossil/k0",
-    "Vinted": "https://www.vinted.de/catalog?search_text=Aerodactyl+1%2F62+Fossil&price_to=50",
-    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Aerodactyl+1%2F62+Fossil+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
-   },
-   "vergleich_anzahl": 0,
-   "qualitaet": 55,
-   "qualitaet_punkte": {
-    "erkennung": 30,
-    "preisbasis": 0,
-    "angebot": 13,
-    "markt": 12
-   },
-   "qualitaet_schwach": "Preisbasis",
-   "code": "F4317",
-   "urteil_score": "PRÜFEN",
-   "urteil": "PRÜFEN",
-   "risiko": 5,
-   "begruendung": "Qualität 55/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-  },
-  {
-   "id": "v1|327512529547|0",
-   "titel": "Pokémon TCG Brutalanda ex 187/159 Reisegefährten Deutsch Holo Special Illus.",
-   "preis": 40.0,
-   "auktion": false,
-   "gebote": 0,
-   "ende": "",
-   "start": "2026-12-17T09:55:42.000Z",
-   "versand": 1.1,
-   "url": "https://www.ebay.de/itm/327512529547?_skw=pokemon+special+illustration+rare+deutsch&hash=item4c41449a8b:g:uH4AAeSw7AprI7Fu",
-   "bild": "https://i.ebayimg.com/images/g/uH4AAeSw7AprI7Fu/s-l225.jpg",
-   "bilder": [
-    "https://i.ebayimg.com/images/g/uH4AAeSw7AprI7Fu/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/YE4AAeSwKMBrI7Fs/s-l225.jpg"
-   ],
-   "zustand": "Nicht bewertet",
-   "verkaeufer": "ke_glk_90",
-   "bewertung_prozent": 100.0,
-   "bewertung_anzahl": 97,
-   "gesamt": 41.1,
-   "sprache_erkannt": "de",
-   "verkauf_sicher": 53.74,
-   "gewinn_sicher": 5.78,
-   "einstellen_fuer": 54.99,
-   "nicht_unter": 51.5,
-   "vk_rechnung": {
-    "preis": 54.99,
-    "versand_kaeufer": 4.5,
-    "gebuehren": 6.99,
-    "porto": 4.5,
-    "netto": 48.0
-   },
-   "vk_rechnung_sicher": {
-    "preis": 53.74,
-    "versand_kaeufer": 4.5,
-    "gebuehren": 6.86,
-    "porto": 4.5,
-    "netto": 46.88
-   },
-   "gewinn_bei_einstellpreis": 6.9,
-   "rabatt_prozent": 24,
-   "preisquellen": {
-    "avg7": 55.4,
-    "avg30": 53.74,
-    "trend": 56.21
-   },
-   "warnungen": [
-    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-   ],
-   "karte": "Brutalanda-ex 187/159 (Reisegefährten)",
-   "karten_id": "sv09-187",
-   "set": "Reisegefährten",
-   "set_bestaetigt": true,
-   "erkannt_ueber": "titel",
-   "bild_referenz": "https://assets.tcgdex.net/de/sv/sv09/187/high.webp",
-   "quelle_researcher": "Entdeckt",
-   "cardmarket": {
-    "avg1": 43.72,
-    "avg7": 55.4,
-    "avg30": 53.74,
-    "trend": 56.21,
-    "low": 29.99,
-    "stand": "2026-12-22"
-   },
-   "vergleich_ebay": null,
-   "vergleichspreis": 53.74,
-   "gewinn_erwartet": 5.78,
-   "links": {
-    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Brutalanda-ex+187%2F159+Reisegef%C3%A4hrten+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Brutalanda-ex+187%2F159+Reisegef%C3%A4hrten",
-    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-brutalanda-ex-187-159-reisegef%C3%A4hrten/k0",
-    "Vinted": "https://www.vinted.de/catalog?search_text=Brutalanda-ex+187%2F159+Reisegef%C3%A4hrten&price_to=50",
-    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Brutalanda-ex+187%2F159+Reisegef%C3%A4hrten+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
-   },
-   "vergleich_anzahl": 0,
-   "qualitaet": 66,
-   "qualitaet_punkte": {
-    "erkennung": 30,
-    "preisbasis": 0,
-    "angebot": 16,
-    "markt": 20
-   },
-   "qualitaet_schwach": "Preisbasis",
-   "code": "F9547",
-   "urteil_score": "PRÜFEN",
-   "urteil": "PRÜFEN",
-   "risiko": 3,
-   "begruendung": "Qualität 66/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-  },
-  {
-   "id": "v1|407450617579|0",
-   "titel": "Pokémon Bells Hingabe 209/162 Deutsch Special Illustration Rare Trainer",
-   "preis": 9.99,
-   "auktion": false,
-   "gebote": 0,
-   "ende": "",
-   "start": "2026-12-22T16:08:36.000Z",
-   "versand": 1.8,
-   "url": "https://www.ebay.de/itm/407450617579?_skw=pokemon+illustration+rare&hash=item5eddf306eb:g:1ZAAAeSwAdZrKojI",
-   "bild": "https://i.ebayimg.com/images/g/1ZAAAeSwAdZrKojI/s-l225.jpg",
-   "bilder": [
-    "https://i.ebayimg.com/images/g/1ZAAAeSwAdZrKojI/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/ZNcAAeSwjDZrKojI/s-l225.jpg"
-   ],
-   "zustand": "Nicht bewertet",
-   "verkaeufer": "marwar-8204",
-   "bewertung_prozent": 100.0,
-   "bewertung_anzahl": 483,
-   "gesamt": 11.79,
-   "sprache_erkannt": "de",
-   "verkauf_sicher": 21.4,
-   "gewinn_sicher": 6.61,
-   "einstellen_fuer": 21.99,
-   "nicht_unter": 18.0,
-   "vk_rechnung": {
-    "preis": 21.99,
-    "versand_kaeufer": 1.8,
-    "gebuehren": 3.07,
-    "porto": 1.8,
-    "netto": 18.92
-   },
-   "vk_rechnung_sicher": {
-    "preis": 21.4,
-    "versand_kaeufer": 1.8,
-    "gebuehren": 3.0,
-    "porto": 1.8,
-    "netto": 18.4
-   },
-   "gewinn_bei_einstellpreis": 7.13,
-   "rabatt_prozent": 45,
-   "preisquellen": {
-    "avg7": 21.93,
-    "avg30": 21.72,
-    "trend": 21.4
+    "avg7": 51.18,
+    "avg30": 51.81,
+    "trend": 48.78
    },
    "warnungen": [
     "Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen",
     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
    ],
-   "karte": "Bells Hingabe 209/162 (Gewalten der Zeit)",
-   "karten_id": "sv05-209",
-   "set": "Gewalten der Zeit",
+   "karte": "Pikachu & Zekrom GX 33/181 (Teams Sind Trumpf)",
+   "karten_id": "sm9-33",
+   "set": "Teams Sind Trumpf",
    "set_bestaetigt": false,
    "erkannt_ueber": "titel",
-   "bild_referenz": "https://assets.tcgdex.net/de/sv/sv05/209/high.webp",
+   "bild_referenz": "https://assets.tcgdex.net/de/sm/sm9/33/high.webp",
    "quelle_researcher": "Entdeckt",
    "cardmarket": {
-    "avg1": 21.0,
-    "avg7": 21.93,
-    "avg30": 21.72,
-    "trend": 21.4,
-    "low": 13.87,
+    "avg1": 39.99,
+    "avg7": 51.18,
+    "avg30": 51.81,
+    "trend": 48.78,
+    "low": 12.99,
     "stand": "2026-12-22"
    },
    "vergleich_ebay": null,
-   "vergleichspreis": 21.4,
-   "gewinn_erwartet": 6.61,
+   "vergleichspreis": 48.78,
+   "gewinn_erwartet": 14.17,
    "links": {
-    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Bells+Hingabe+209%2F162+Gewalten+der+Zeit+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Bells+Hingabe+209%2F162+Gewalten+der+Zeit",
-    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-bells-hingabe-209-162-gewalten-der-zeit/k0",
-    "Vinted": "https://www.vinted.de/catalog?search_text=Bells+Hingabe+209%2F162+Gewalten+der+Zeit&price_to=50",
-    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Bells+Hingabe+209%2F162+Gewalten+der+Zeit+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+%26+Zekrom+GX+33%2F181+Teams+Sind+Trumpf+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu+%26+Zekrom+GX+33%2F181+Teams+Sind+Trumpf",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-pikachu--zekrom-gx-33-181-teams-sind-trumpf/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Pikachu+%26+Zekrom+GX+33%2F181+Teams+Sind+Trumpf&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+%26+Zekrom+GX+33%2F181+Teams+Sind+Trumpf+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
    },
    "vergleich_anzahl": 0,
-   "qualitaet": 50,
+   "qualitaet": 47,
+   "qualitaet_punkte": {
+    "erkennung": 12,
+    "preisbasis": 0,
+    "angebot": 18,
+    "markt": 16
+   },
+   "qualitaet_schwach": "Preisbasis",
+   "code": "F1994",
+   "urteil_score": "PRÜFEN",
+   "urteil": "PRÜFEN",
+   "risiko": 4,
+   "begruendung": "Qualität 47/100, Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+  },
+  {
+   "id": "v1|374349176874|0",
+   "titel": "Lohgock-VMAX TG15/TG30 Silberne Sturmwinde Pokemon Karte Deutsch",
+   "preis": 16.99,
+   "auktion": false,
+   "gebote": 0,
+   "ende": "",
+   "start": "2022-11-11T10:55:07.000Z",
+   "versand": 1.49,
+   "url": "https://www.ebay.de/itm/374349176874?_skw=pokemon+karte+deutsch&hash=item5728f3202a:g:JI4AAOSwhBJljcRx",
+   "bild": "https://i.ebayimg.com/images/g/JI4AAOSwhBJljcRx/s-l225.jpg",
+   "bilder": [
+    "https://i.ebayimg.com/images/g/JI4AAOSwhBJljcRx/s-l225.jpg"
+   ],
+   "zustand": "Nicht bewertet",
+   "verkaeufer": "gate-to-the-games",
+   "bewertung_prozent": 99.9,
+   "bewertung_anzahl": 70911,
+   "gesamt": 18.48,
+   "sprache_erkannt": "de",
+   "verkauf_sicher": 27.92,
+   "gewinn_sicher": 5.42,
+   "einstellen_fuer": 35.99,
+   "nicht_unter": 25.0,
+   "vk_rechnung": {
+    "preis": 35.99,
+    "versand_kaeufer": 4.5,
+    "gebuehren": 4.9,
+    "porto": 4.5,
+    "netto": 31.09
+   },
+   "vk_rechnung_sicher": {
+    "preis": 27.92,
+    "versand_kaeufer": 4.5,
+    "gebuehren": 4.02,
+    "porto": 4.5,
+    "netto": 23.9
+   },
+   "gewinn_bei_einstellpreis": 12.61,
+   "rabatt_prozent": 34,
+   "preisquellen": {
+    "avg7": 32.26,
+    "avg30": 27.92,
+    "trend": 38.25
+   },
+   "warnungen": [
+    "Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen",
+    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   ],
+   "karte": "Lohgock VMAX TG15/TG30 (Silberne Sturmwinde Trainer-Galerie)",
+   "karten_id": "swsh12tg-TG15",
+   "set": "Silberne Sturmwinde Trainer-Galerie",
+   "set_bestaetigt": false,
+   "erkannt_ueber": "titel",
+   "bild_referenz": null,
+   "quelle_researcher": "Entdeckt",
+   "cardmarket": {
+    "avg1": 42.0,
+    "avg7": 32.26,
+    "avg30": 27.92,
+    "trend": 38.25,
+    "low": 9.0,
+    "stand": "2026-12-22"
+   },
+   "vergleich_ebay": null,
+   "vergleichspreis": 27.92,
+   "gewinn_erwartet": 5.42,
+   "links": {
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Lohgock+VMAX+TG15%2FTG30+Silberne+Sturmwinde+Trainer-Galerie+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Lohgock+VMAX+TG15%2FTG30+Silberne+Sturmwinde+Trainer-Galerie",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-lohgock-vmax-tg15-tg30-silberne-sturmwinde-trainer-galerie/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Lohgock+VMAX+TG15%2FTG30+Silberne+Sturmwinde+Trainer-Galerie&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Lohgock+VMAX+TG15%2FTG30+Silberne+Sturmwinde+Trainer-Galerie+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+   },
+   "vergleich_anzahl": 0,
+   "qualitaet": 51,
    "qualitaet_punkte": {
     "erkennung": 12,
     "preisbasis": 0,
@@ -354,468 +175,106 @@
     "markt": 20
    },
    "qualitaet_schwach": "Preisbasis",
-   "code": "F7579",
+   "code": "F6874",
    "urteil_score": "PRÜFEN",
    "urteil": "PRÜFEN",
    "risiko": 4,
-   "begruendung": "Qualität 50/100, Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   "begruendung": "Qualität 51/100, Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
   },
   {
-   "id": "v1|860227155511|0",
-   "titel": "Pokémon Karte Lusardin Full Art 240/236 Welten im Wandel Deutsch",
-   "preis": 5.0,
-   "auktion": false,
+   "id": "v1|138024802463|0",
+   "titel": "Pokemon Blitza VMAX Jolteon VMAX 051/203 Drachenwandel Holo Karte Deutsch NM",
+   "preis": 1.0,
+   "auktion": true,
    "gebote": 0,
-   "ende": "",
-   "start": "2026-12-12T10:49:59.000Z",
-   "versand": 1.1,
-   "url": "https://www.ebay.de/itm/860227155511?_skw=pokemon+full+art+deutsch&hash=itemc84988b637:g:lAkAAeSw4w9rHSZb",
-   "bild": "https://i.ebayimg.com/images/g/lAkAAeSw4w9rHSZb/s-l225.jpg",
+   "ende": "2026-12-27T20:17:01.000Z",
+   "start": "2026-12-22T20:17:01.000Z",
+   "versand": 1.49,
+   "url": "https://www.ebay.de/itm/138024802463?_skw=pokemon+vmax+deutsch&hash=item2022eb589f:g:JjkAAeSwUsdrEi3u",
+   "bild": "https://i.ebayimg.com/images/g/JjkAAeSwUsdrEi3u/s-l225.jpg",
    "bilder": [
-    "https://i.ebayimg.com/images/g/lAkAAeSw4w9rHSZb/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/I9oAAeSwnqprHSZb/s-l225.jpg"
+    "https://i.ebayimg.com/images/g/JjkAAeSwUsdrEi3u/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/QHAAAeSwlRRrEi3v/s-l225.jpg"
    ],
    "zustand": "Nicht bewertet",
-   "verkaeufer": "leeviolki",
+   "verkaeufer": "ema_lotus",
    "bewertung_prozent": 100.0,
-   "bewertung_anzahl": 81,
-   "gesamt": 6.1,
+   "bewertung_anzahl": 41,
+   "gesamt": 2.49,
    "sprache_erkannt": "de",
-   "verkauf_sicher": 10.86,
-   "gewinn_sicher": 2.92,
-   "einstellen_fuer": 11.99,
-   "nicht_unter": 11.5,
+   "verkauf_sicher": 6.08,
+   "gewinn_sicher": 2.37,
+   "einstellen_fuer": 6.99,
+   "nicht_unter": 7.0,
    "vk_rechnung": {
-    "preis": 11.99,
+    "preis": 6.99,
     "versand_kaeufer": 1.8,
-    "gebuehren": 1.97,
+    "gebuehren": 1.32,
     "porto": 1.8,
-    "netto": 10.02
+    "netto": 5.67
    },
    "vk_rechnung_sicher": {
-    "preis": 10.86,
+    "preis": 6.08,
     "versand_kaeufer": 1.8,
-    "gebuehren": 1.84,
+    "gebuehren": 1.22,
     "porto": 1.8,
-    "netto": 9.02
+    "netto": 4.86
    },
-   "gewinn_bei_einstellpreis": 3.92,
-   "rabatt_prozent": 44,
+   "gewinn_bei_einstellpreis": 3.18,
+   "rabatt_prozent": 59,
    "preisquellen": {
-    "avg7": 10.86,
-    "avg30": 11.16,
-    "trend": 11.08
+    "avg7": 7.13,
+    "avg30": 8.14,
+    "trend": 6.08
    },
    "warnungen": [
     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
    ],
-   "karte": "Lusardin 240/236 (Welten im Wandel)",
-   "karten_id": "sm12-240",
-   "set": "Welten im Wandel",
+   "karte": "Blitza VMAX 051/203 (Drachenwandel)",
+   "karten_id": "swsh7-51",
+   "set": "Drachenwandel",
    "set_bestaetigt": true,
    "erkannt_ueber": "titel",
-   "bild_referenz": "https://assets.tcgdex.net/de/sm/sm12/240/high.webp",
+   "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh7/51/high.webp",
    "quelle_researcher": "Entdeckt",
    "cardmarket": {
-    "avg1": 14.0,
-    "avg7": 10.86,
-    "avg30": 11.16,
-    "trend": 11.08,
-    "low": 4.98,
+    "avg1": 6.0,
+    "avg7": 7.13,
+    "avg30": 8.14,
+    "trend": 6.08,
+    "low": 2.99,
     "stand": "2026-12-22"
    },
    "vergleich_ebay": null,
-   "vergleichspreis": 10.86,
-   "gewinn_erwartet": 2.92,
+   "vergleichspreis": 6.08,
+   "gewinn_erwartet": 2.37,
    "links": {
-    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Lusardin+240%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Lusardin+240%2F236+Welten+im+Wandel",
-    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-lusardin-240-236-welten-im-wandel/k0",
-    "Vinted": "https://www.vinted.de/catalog?search_text=Lusardin+240%2F236+Welten+im+Wandel&price_to=50",
-    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Lusardin+240%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
-   },
-   "vergleich_anzahl": 0,
-   "qualitaet": 66,
-   "qualitaet_punkte": {
-    "erkennung": 30,
-    "preisbasis": 0,
-    "angebot": 16,
-    "markt": 20
-   },
-   "qualitaet_schwach": "Preisbasis",
-   "code": "F5511",
-   "urteil_score": "PRÜFEN",
-   "urteil": "PRÜFEN",
-   "risiko": 3,
-   "begruendung": "Qualität 66/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-  },
-  {
-   "id": "v1|307341543716|0",
-   "titel": "Mary 200/202 Pokémon TCG Schwert & Schild Full Art Holo Ultra Rare Deutsch",
-   "preis": 24.0,
-   "auktion": false,
-   "gebote": 0,
-   "ende": "",
-   "start": "2026-12-18T11:01:01.000Z",
-   "versand": 1.8,
-   "url": "https://www.ebay.de/itm/307341543716?_skw=pokemon+full+art+deutsch&hash=item478efbc924:g:vH4AAeSwh35rJRIm",
-   "bild": "https://i.ebayimg.com/images/g/vH4AAeSwh35rJRIm/s-l225.jpg",
-   "bilder": [
-    "https://i.ebayimg.com/images/g/vH4AAeSwh35rJRIm/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/pKAAAeSwy85rJRIZ/s-l225.jpg"
-   ],
-   "zustand": "Nicht bewertet",
-   "verkaeufer": "luwohl_0",
-   "bewertung_prozent": 100.0,
-   "bewertung_anzahl": 6,
-   "gesamt": 25.8,
-   "sprache_erkannt": "de",
-   "verkauf_sicher": 33.29,
-   "gewinn_sicher": 2.88,
-   "einstellen_fuer": 36.99,
-   "nicht_unter": 34.0,
-   "vk_rechnung": {
-    "preis": 36.99,
-    "versand_kaeufer": 4.5,
-    "gebuehren": 5.01,
-    "porto": 4.5,
-    "netto": 31.98
-   },
-   "vk_rechnung_sicher": {
-    "preis": 33.29,
-    "versand_kaeufer": 4.5,
-    "gebuehren": 4.61,
-    "porto": 4.5,
-    "netto": 28.68
-   },
-   "gewinn_bei_einstellpreis": 6.18,
-   "rabatt_prozent": 22,
-   "preisquellen": {
-    "avg7": 37.77,
-    "avg30": 35.05,
-    "trend": 33.29
-   },
-   "warnungen": [
-    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-   ],
-   "karte": "Mary 200/202 (Schwert & Schild)",
-   "karten_id": "swsh1-200",
-   "set": "Schwert & Schild",
-   "set_bestaetigt": true,
-   "erkannt_ueber": "titel",
-   "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh1/200/high.webp",
-   "quelle_researcher": "Entdeckt",
-   "cardmarket": {
-    "avg1": 64.6,
-    "avg7": 37.77,
-    "avg30": 35.05,
-    "trend": 33.29,
-    "low": 15.0,
-    "stand": "2026-12-22"
-   },
-   "vergleich_ebay": null,
-   "vergleichspreis": 33.29,
-   "gewinn_erwartet": 2.88,
-   "links": {
-    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mary+200%2F202+Schwert+%26+Schild+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mary+200%2F202+Schwert+%26+Schild",
-    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mary-200-202-schwert--schild/k0",
-    "Vinted": "https://www.vinted.de/catalog?search_text=Mary+200%2F202+Schwert+%26+Schild&price_to=50",
-    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mary+200%2F202+Schwert+%26+Schild+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Blitza+VMAX+051%2F203+Drachenwandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Blitza+VMAX+051%2F203+Drachenwandel",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-blitza-vmax-051-203-drachenwandel/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Blitza+VMAX+051%2F203+Drachenwandel&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Blitza+VMAX+051%2F203+Drachenwandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
    },
    "vergleich_anzahl": 0,
    "qualitaet": 59,
    "qualitaet_punkte": {
     "erkennung": 30,
     "preisbasis": 0,
-    "angebot": 13,
-    "markt": 16
-   },
-   "qualitaet_schwach": "Preisbasis",
-   "code": "F3716",
-   "urteil_score": "PRÜFEN",
-   "urteil": "PRÜFEN",
-   "risiko": 5,
-   "begruendung": "Qualität 59/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-  },
-  {
-   "id": "v1|920217995758|0",
-   "titel": "Pokémon TCG Bissbark Welten im Wandel CEC 248/236 Deutsch Secret Rare",
-   "preis": 3.0,
-   "auktion": false,
-   "gebote": 0,
-   "ende": "",
-   "start": "2026-12-04T14:02:46.000Z",
-   "versand": 1.1,
-   "url": "https://www.ebay.de/itm/920217995758?_skw=pokemon+secret+rare+deutsch&hash=itemd6414449ee:g:JRoAAeSw3yxq1K0u",
-   "bild": "https://i.ebayimg.com/images/g/JRoAAeSw3yxq1K0u/s-l225.jpg",
-   "bilder": [
-    "https://i.ebayimg.com/images/g/JRoAAeSw3yxq1K0u/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/ix8AAeSwa~Rq1K0P/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/Kq0AAeSwb0pq1K0P/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/liwAAeSwlVVq1K0P/s-l225.jpg"
-   ],
-   "zustand": "Nicht bewertet",
-   "verkaeufer": "poketobi27",
-   "bewertung_prozent": 100.0,
-   "bewertung_anzahl": 419,
-   "gesamt": 4.1,
-   "sprache_erkannt": "de",
-   "verkauf_sicher": 7.95,
-   "gewinn_sicher": 2.43,
-   "einstellen_fuer": 8.99,
-   "nicht_unter": 9.5,
-   "vk_rechnung": {
-    "preis": 8.99,
-    "versand_kaeufer": 1.8,
-    "gebuehren": 1.64,
-    "porto": 1.8,
-    "netto": 7.35
-   },
-   "vk_rechnung_sicher": {
-    "preis": 7.95,
-    "versand_kaeufer": 1.8,
-    "gebuehren": 1.42,
-    "porto": 1.8,
-    "netto": 6.53
-   },
-   "gewinn_bei_einstellpreis": 3.25,
-   "rabatt_prozent": 48,
-   "preisquellen": {
-    "avg7": 8.57,
-    "avg30": 8.02,
-    "trend": 7.95
-   },
-   "warnungen": [
-    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-   ],
-   "karte": "Bissbark 248/236 (Welten im Wandel)",
-   "karten_id": "sm12-248",
-   "set": "Welten im Wandel",
-   "set_bestaetigt": true,
-   "erkannt_ueber": "titel",
-   "bild_referenz": "https://assets.tcgdex.net/de/sm/sm12/248/high.webp",
-   "quelle_researcher": "Entdeckt",
-   "cardmarket": {
-    "avg1": 9.23,
-    "avg7": 8.57,
-    "avg30": 8.02,
-    "trend": 7.95,
-    "low": 1.99,
-    "stand": "2026-12-22"
-   },
-   "vergleich_ebay": null,
-   "vergleichspreis": 7.95,
-   "gewinn_erwartet": 2.43,
-   "links": {
-    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Bissbark+248%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Bissbark+248%2F236+Welten+im+Wandel",
-    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-bissbark-248-236-welten-im-wandel/k0",
-    "Vinted": "https://www.vinted.de/catalog?search_text=Bissbark+248%2F236+Welten+im+Wandel&price_to=50",
-    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Bissbark+248%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
-   },
-   "vergleich_anzahl": 0,
-   "qualitaet": 68,
-   "qualitaet_punkte": {
-    "erkennung": 30,
-    "preisbasis": 0,
     "angebot": 18,
-    "markt": 20
-   },
-   "qualitaet_schwach": "Preisbasis",
-   "code": "F5758",
-   "urteil_score": "PRÜFEN",
-   "urteil": "PRÜFEN",
-   "risiko": 3,
-   "begruendung": "Qualität 68/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-  },
-  {
-   "id": "v1|117575805295|0",
-   "titel": "Pokémon TCG Feldgebläse Trainer 163/145 DE Secret Rare Reverse Holo",
-   "preis": 4.0,
-   "auktion": false,
-   "gebote": 0,
-   "ende": "",
-   "start": "2026-12-20T15:02:56.000Z",
-   "versand": 1.1,
-   "url": "https://www.ebay.de/itm/117575805295?_skw=pokemon+secret+rare+deutsch&hash=item1b6010696f:g:uLMAAeSwWSRrJ-4B",
-   "bild": "https://i.ebayimg.com/images/g/uLMAAeSwWSRrJ-4B/s-l225.jpg",
-   "bilder": [
-    "https://i.ebayimg.com/images/g/uLMAAeSwWSRrJ-4B/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/dT4AAeSwk2hrJ-3s/s-l225.jpg"
-   ],
-   "zustand": "Nicht bewertet",
-   "verkaeufer": "lifad10",
-   "bewertung_prozent": 100.0,
-   "bewertung_anzahl": 295,
-   "gesamt": 5.1,
-   "sprache_erkannt": "de",
-   "verkauf_sicher": 9.04,
-   "gewinn_sicher": 2.3,
-   "einstellen_fuer": 11.99,
-   "nicht_unter": 10.5,
-   "vk_rechnung": {
-    "preis": 11.99,
-    "versand_kaeufer": 1.8,
-    "gebuehren": 1.97,
-    "porto": 1.8,
-    "netto": 10.02
-   },
-   "vk_rechnung_sicher": {
-    "preis": 9.04,
-    "versand_kaeufer": 1.8,
-    "gebuehren": 1.64,
-    "porto": 1.8,
-    "netto": 7.4
-   },
-   "gewinn_bei_einstellpreis": 4.92,
-   "rabatt_prozent": 44,
-   "preisquellen": {
-    "avg7": 9.04,
-    "avg30": 9.99,
-    "trend": 13.03
-   },
-   "warnungen": [
-    "Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen",
-    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-   ],
-   "karte": "Feldgebläse 163/145 (Stunde der Wächter)",
-   "karten_id": "sm2-163",
-   "set": "Stunde der Wächter",
-   "set_bestaetigt": false,
-   "erkannt_ueber": "titel",
-   "bild_referenz": "https://assets.tcgdex.net/de/sm/sm2/163/high.webp",
-   "quelle_researcher": "Entdeckt",
-   "cardmarket": {
-    "avg1": 16.99,
-    "avg7": 9.04,
-    "avg30": 9.99,
-    "trend": 13.03,
-    "low": 3.8,
-    "stand": "2026-12-22"
-   },
-   "vergleich_ebay": null,
-   "vergleichspreis": 9.04,
-   "gewinn_erwartet": 2.3,
-   "links": {
-    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Feldgebl%C3%A4se+163%2F145+Stunde+der+W%C3%A4chter+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Feldgebl%C3%A4se+163%2F145+Stunde+der+W%C3%A4chter",
-    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-feldgebl%C3%A4se-163-145-stunde-der-w%C3%A4chter/k0",
-    "Vinted": "https://www.vinted.de/catalog?search_text=Feldgebl%C3%A4se+163%2F145+Stunde+der+W%C3%A4chter&price_to=50",
-    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Feldgebl%C3%A4se+163%2F145+Stunde+der+W%C3%A4chter+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
-   },
-   "vergleich_anzahl": 0,
-   "qualitaet": 50,
-   "qualitaet_punkte": {
-    "erkennung": 12,
-    "preisbasis": 0,
-    "angebot": 18,
-    "markt": 20
-   },
-   "qualitaet_schwach": "Preisbasis",
-   "code": "F5295",
-   "urteil_score": "PRÜFEN",
-   "urteil": "PRÜFEN",
-   "risiko": 4,
-   "begruendung": "Qualität 50/100, Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-  },
-  {
-   "id": "v1|198884878561|0",
-   "titel": "Arceus AR3 Holo Deutsch Pokémon TCG Karte KP 80 (Arceus, 2010)",
-   "preis": 6.0,
-   "auktion": false,
-   "gebote": 0,
-   "ende": "",
-   "start": "2026-12-22T07:58:58.000Z",
-   "versand": 1.1,
-   "url": "https://www.ebay.de/itm/198884878561?_skw=pokemon+karte+deutsch&hash=item2e4e7668e1:g:Fw8AAeSwLnFrKi2p",
-   "bild": "https://i.ebayimg.com/images/g/Fw8AAeSwLnFrKi2p/s-l225.jpg",
-   "bilder": [
-    "https://i.ebayimg.com/images/g/Fw8AAeSwLnFrKi2p/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/zWsAAeSwMcFrKi2X/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/zSAAAeSwVlVrKi2X/s-l225.jpg"
-   ],
-   "zustand": "Nicht bewertet",
-   "verkaeufer": "finn20095",
-   "bewertung_prozent": 0.0,
-   "bewertung_anzahl": 0,
-   "sprache_erkannt": "de",
-   "gesamt": 7.1,
-   "verkauf_sicher": 11.24,
-   "gewinn_sicher": 2.26,
-   "einstellen_fuer": 15.99,
-   "nicht_unter": 12.5,
-   "vk_rechnung": {
-    "preis": 15.99,
-    "versand_kaeufer": 1.8,
-    "gebuehren": 2.41,
-    "porto": 1.8,
-    "netto": 13.58
-   },
-   "vk_rechnung_sicher": {
-    "preis": 11.24,
-    "versand_kaeufer": 1.8,
-    "gebuehren": 1.88,
-    "porto": 1.8,
-    "netto": 9.36
-   },
-   "gewinn_bei_einstellpreis": 6.48,
-   "rabatt_prozent": 37,
-   "preisquellen": {
-    "avg7": 14.23,
-    "avg30": 17.28,
-    "trend": 12.49
-   },
-   "warnungen": [
-    "Preis fällt (7-Tage-Schnitt deutlich unter 30-Tage-Schnitt)",
-    "Über die eBay-Artikelmerkmale erkannt – Nummer auf dem Foto prüfen",
-    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-   ],
-   "karte": "Arceus AR3/99 (Arceus)",
-   "karten_id": "pl4-AR3",
-   "set": "Arceus",
-   "set_bestaetigt": true,
-   "erkannt_ueber": "merkmale",
-   "bild_referenz": null,
-   "quelle_researcher": "Entdeckt",
-   "cardmarket": {
-    "avg1": 20.0,
-    "avg7": 14.23,
-    "avg30": 17.28,
-    "trend": 12.49,
-    "low": 2.0,
-    "stand": "2026-12-22"
-   },
-   "vergleich_ebay": null,
-   "vergleichspreis": 11.24,
-   "gewinn_erwartet": 2.26,
-   "links": {
-    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Arceus+AR3%2F99+Arceus+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Arceus+AR3%2F99+Arceus",
-    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-arceus-ar3-99-arceus/k0",
-    "Vinted": "https://www.vinted.de/catalog?search_text=Arceus+AR3%2F99+Arceus&price_to=50",
-    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Arceus+AR3%2F99+Arceus+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
-   },
-   "vergleich_anzahl": 0,
-   "qualitaet": 47,
-   "qualitaet_punkte": {
-    "erkennung": 27,
-    "preisbasis": 0,
-    "angebot": 10,
     "markt": 10
    },
    "qualitaet_schwach": "Preisbasis",
-   "code": "F8561",
+   "code": "F2463",
    "urteil_score": "PRÜFEN",
    "urteil": "PRÜFEN",
-   "risiko": 5,
-   "begruendung": "Qualität 47/100, schwacher Verkäufer, Preis fällt (7-Tage-Schnitt deutlich unter 30-Tage-Schnitt), Über die eBay-Artikelmerkmale erkannt – Nummer auf dem Foto prüfen, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   "risiko": 3,
+   "begruendung": "Qualität 59/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
   }
  ],
  "bericht": [
   {
    "karte": "Glurak ex 199/165 (151)",
-   "gefunden": 59,
+   "gefunden": 58,
    "vergleichbar": 22,
    "links": {
     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
@@ -857,8 +316,8 @@
   },
   {
    "karte": "Mew ex 205/165 (151)",
-   "gefunden": 143,
-   "vergleichbar": 26,
+   "gefunden": 144,
+   "vergleichbar": 27,
    "links": {
     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mew+ex+205%2F165",
@@ -879,8 +338,8 @@
   {
    "karte": "Entdecken: „pokemon karte deutsch“",
    "gefunden": 200,
-   "vergleichbar": 51,
-   "hinweis": "51 Karten erkannt"
+   "vergleichbar": 53,
+   "hinweis": "53 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon holo deutsch“",
@@ -891,44 +350,44 @@
   {
    "karte": "Entdecken: „pokemon ex deutsch“",
    "gefunden": 200,
-   "vergleichbar": 69,
-   "hinweis": "69 Karten erkannt"
+   "vergleichbar": 74,
+   "hinweis": "74 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon illustration rare“",
    "gefunden": 200,
-   "vergleichbar": 119,
-   "hinweis": "119 Karten erkannt"
+   "vergleichbar": 122,
+   "hinweis": "122 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon full art deutsch“",
    "gefunden": 200,
-   "vergleichbar": 80,
-   "hinweis": "80 Karten erkannt"
+   "vergleichbar": 87,
+   "hinweis": "87 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon special illustration rare deutsch“",
    "gefunden": 200,
-   "vergleichbar": 84,
-   "hinweis": "84 Karten erkannt"
+   "vergleichbar": 87,
+   "hinweis": "87 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon secret rare deutsch“",
    "gefunden": 200,
-   "vergleichbar": 58,
-   "hinweis": "58 Karten erkannt"
+   "vergleichbar": 125,
+   "hinweis": "125 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon vmax deutsch“",
    "gefunden": 200,
-   "vergleichbar": 0,
-   "hinweis": "0 Karten erkannt"
+   "vergleichbar": 114,
+   "hinweis": "114 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon v karte deutsch“",
    "gefunden": 200,
-   "vergleichbar": 0,
-   "hinweis": "0 Karten erkannt"
+   "vergleichbar": 10,
+   "hinweis": "10 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon trainer full art deutsch“",
@@ -974,11 +433,53 @@
   },
   {
    "karte": "Aussortiert (Sicherheit)",
-   "gefunden": 318,
+   "gefunden": 392,
    "vergleichbar": 0,
-   "hinweis": "kein Set erkennbar: 133 · mehrere Versionen im Set: 47 · gegradet: 43 · Karte im Set nicht gefunden: 34 · Sonderset/Nachdruck im Titel: 28 · anderes Set im Titel: 27 · mehrere Sets im Titel: 3 · zu gut, um wahr zu sein: 3"
+   "hinweis": "kein Set erkennbar: 153 · mehrere Versionen im Set: 69 · gegradet: 48 · Sonderset/Nachdruck im Titel: 41 · Karte im Set nicht gefunden: 36 · anderes Set im Titel: 35 · zu gut, um wahr zu sein: 7 · mehrere Sets im Titel: 3"
   }
  ],
+ "jagd": {
+  "auktionen": [],
+  "cardmarket": [],
+  "verpasst": [
+   {
+    "karte": "Fließender-Angriff-Wulaosu VMAX 170/163 (Kampfstile)",
+    "titel": "Pokémon Fließender-Angriff-Wulaosu VMAX 170/163 ",
+    "score": 42,
+    "grund": "Preisbasis",
+    "grund_text": "zu wenige oder schwankende Vergleichspreise",
+    "gewinn": 22.44,
+    "preis": 31.1,
+    "url": "https://www.ebay.de/itm/327209380889?_skw=pokemon+vmax+deutsch&hash=item4c2f32ec19:g:qGQAAeSwag5qK-Vf",
+    "bild": "https://i.ebayimg.com/images/g/qGQAAeSwag5qK-Vf/s-l225.jpg"
+   },
+   {
+    "karte": "Enton 175/165 (151)",
+    "titel": "Pokemon TCG Enton 175/165 MEW",
+    "score": 38,
+    "grund": "Preisbasis",
+    "grund_text": "zu wenige oder schwankende Vergleichspreise",
+    "gewinn": 9.6,
+    "preis": 33.45,
+    "url": "https://www.ebay.de/itm/820513725572?_skw=pokemon+illustration+rare&hash=itembf0a6ddc84:g:sscAAeSw~LFrKtPr",
+    "bild": "https://i.ebayimg.com/images/g/sscAAeSw~LFrKtPr/s-l225.jpg"
+   },
+   {
+    "karte": "Jirachi 97/95 (EX Team Magma vs Team Aqua)",
+    "titel": "Pokémon TCG Jirachi 97/95 Secret Rare Holo Deutsch 2005",
+    "score": 33,
+    "grund": "Preisbasis",
+    "grund_text": "zu wenige oder schwankende Vergleichspreise",
+    "gewinn": 15.42,
+    "preis": 30.19,
+    "url": "https://www.ebay.de/itm/147677528428?_skw=pokemon+secret+rare+deutsch&hash=item226244416c:g:9TwAAeSwMbpq9afL",
+    "bild": "https://i.ebayimg.com/images/g/9TwAAeSwMbpq9afL/s-l225.jpg"
+   }
+  ],
+  "schnell": [],
+  "lernbericht": "",
+  "feedback_link": "https://github.com/Botzingen/Agenten-Stadt/issues/2"
+ },
  "kritiker": "Claude-Fehler, nur Regelprüfung: Keine JSON-Antwort erhalten",
  "finanzen": {
   "startbudget": 250.0,
@@ -987,52 +488,71 @@
   "kosten": 0.0,
   "gewinn": 0.0,
   "einnahmen": 0.0,
-  "stadtkosten_gesamt": 3.26,
-  "stadtkosten_monat": 3.26,
+  "stadtkosten_gesamt": 4.14,
+  "stadtkosten_monat": 4.14,
   "stadtkosten_posten": {
-   "Claude API": 3.26,
+   "Claude API": 4.14,
    "GitHub (kostenlos)": 0.0
   },
-  "kasse": 246.74,
+  "kasse": 245.86,
   "karten_im_lager": 0,
   "lager": [],
   "letzte_buchungen": [],
   "sealed_bestand": [],
   "sealed_einkauf": 0,
-  "stadtkosten_heute": 0.6172,
+  "stadtkosten_heute": 0.8856,
   "rueckfragen": {
    "eingetragen": [],
    "unklar": [],
-   "offen": [],
+   "offen": [
+    {
+     "nr": "K3",
+     "deal_id": "S-dd492e6fb4",
+     "karte": "Pokémon Mega-Entwicklung Flinke Fäuste (ME07) Top-Trainer-Box",
+     "titel": "Pokémon Mega-Entwicklung Flinke Fäuste (ME07) Top-Trainer-Box",
+     "preis": 54.99,
+     "url": "https://keepseven.de/product-category/expansions-pokemon/flinke-fauste-flowing-fists/",
+     "datum": "2026-12-22",
+     "status": "offen",
+     "art": "sealed",
+     "deal": {
+      "sprache": "de",
+      "strategie": "halten",
+      "marktpreis": 75.0,
+      "titel": "Pokémon Mega-Entwicklung Flinke Fäuste (ME07) Top-Trainer-Box",
+      "haendler": "Keepseven (Play! Pokémon Partner Store)"
+     }
+    }
+   ],
    "link": "https://github.com/Botzingen/Agenten-Stadt/issues/3",
    "fehler": ""
   },
   "prognose": {
    "monat": "Januar 2027",
    "tage_daten": 2,
-   "gute_deals_pro_tag": 4.5,
-   "erwartete_kaeufe": 34.9,
-   "gewinn_pro_deal": 6.73,
-   "kapitalbedarf": 558.74,
+   "gute_deals_pro_tag": 1.5,
+   "erwartete_kaeufe": 11.6,
+   "gewinn_pro_deal": 7.32,
+   "kapitalbedarf": 190.92,
    "kaufquote": 0.25,
    "szenarien": {
     "vorsichtig": {
-     "gewinn_handel": 82.2,
-     "stadtkosten": 60.55,
-     "ergebnis": 21.66,
-     "kasse_ende": 268.4
+     "gewinn_handel": 29.78,
+     "stadtkosten": 77.02,
+     "ergebnis": -47.24,
+     "kasse_ende": 198.62
     },
     "wie bisher": {
-     "gewinn_handel": 164.4,
-     "stadtkosten": 50.46,
-     "ergebnis": 113.95,
-     "kasse_ende": 360.69
+     "gewinn_handel": 59.57,
+     "stadtkosten": 64.18,
+     "ergebnis": -4.62,
+     "kasse_ende": 241.24
     },
     "gut": {
-     "gewinn_handel": 230.17,
-     "stadtkosten": 50.46,
-     "ergebnis": 179.71,
-     "kasse_ende": 426.45
+     "gewinn_handel": 83.39,
+     "stadtkosten": 64.18,
+     "ergebnis": 19.21,
+     "kasse_ende": 265.07
     }
    },
    "annahmen": [
@@ -1041,7 +561,7 @@
    ],
    "warnungen": [
     "Erst 2 Tage Daten – die Prognose ist noch sehr unsicher.",
-    "Für alle erwarteten Käufe bräuchtest du ca. 559 €, in der Kasse sind 247 €."
+    "Im normalen Fall kostet die Stadt mehr, als sie einbringt."
    ]
   },
   "ziel": {
@@ -1053,14 +573,14 @@
     "kanal": 0.0,
     "ideen": 0.0,
     "sonstiges": 0.0,
-    "stadtkosten": 3.26,
+    "stadtkosten": 4.14,
     "verkaeufe": 0,
-    "gesamt": -3.26
+    "gesamt": -4.14
    },
    "prozent": 0,
-   "fehlt": 1003.26,
+   "fehlt": 1004.14,
    "rest_tage": 10,
-   "pro_tag_noetig": 100.33,
+   "pro_tag_noetig": 100.41,
    "erreicht_diesen_monat": false,
    "neu_erreicht": null,
    "geschafft": [],
@@ -1068,17 +588,17 @@
    "verlauf": [
     {
      "monat": "2026-12",
-     "ergebnis": -3.26
+     "ergebnis": -4.14
     }
    ],
    "prognose": {
     "monat": "Januar 2027",
-    "ergebnis": 113.95,
-    "prozent": 11
+    "ergebnis": -4.62,
+    "prozent": 0
    }
   }
  },
- "briefing": "🏛️ **Tagesbriefing aus Botzingen**\n🔎 Researcher: 3 Karten beobachtet, 9 neue Deals gefunden\n⚖️ Kritiker: 0× GO · 9× PRÜFEN · 0× NOGO\n🔨 Auktionen: 2 mit Luft bis zum Maximalgebot · 🛒 Cardmarket-Liste: 0 Karten · ⚡ Schnellsuche seit gestern: 0 Treffer\n🤏 Knapp verpasst: Brutalanda-ex 187/159 (Reisegefährten) (37/100, schwach: Preisbasis)\n👍👎 Feedback zu den Vorschlägen (Codes stehen dabei): https://github.com/Botzingen/Agenten-Stadt/issues/2\n💶 Kasse: 246.74 € (Startkapital 250.00 €) · Lager: 0 Karten\n🧾 Ausgaben der Stadt: heute 0.62 € · diesen Monat 3.26 €\n📰 Kiosk: 3 neue Pokémon-News – wichtig: Cardmarket: 30th Celebration Classic Collection bei rund 149 €\n🔭 **Chancen aus den News:** Classic Collection: Preis-Spread beobachten (PRÜFEN) · Feste Ankauf-Checkliste: Fake-Check plus Preisquellen (GO) – Details unten\n🎯 Ziel 1000 €/Monat: ░░░░░░░░░░ 0 % · -3.26 € (Flipping 0.00 · Kanal 0.00 · Ideen 0.00 · Kosten −3.26) · fehlen 1003.26 € in 10 Tagen · Prognose Januar 2027: 11 %\n🔮 Prognose Januar 2027: Ergebnis ca. +113.95 € (Spanne +21.66 bis +179.71 €), Stadtkosten ca. 50.46 € ⚠️\n📈 Möglicher Gewinn der guten Deals: ~60.61 €\n💡 Ideenwerkstatt: Tag 5: P0 Amateurfußball – Print on Demand · Preise und Kosten – 4 Ideen, 1 geparkt, 0 verworfen\n🗺️ Stadtansicht: https://botzingen.github.io/Agenten-Stadt/\n👉 Dein Go: Deal öffnen und selbst kaufen. Gekauft? Ins Kassenbuch eintragen.",
+ "briefing": "🏛️ **Tagesbriefing aus Botzingen**\n🔎 Researcher: 3 Karten beobachtet, 3 neue Deals gefunden\n⚖️ Kritiker: 0× GO · 3× PRÜFEN · 0× NOGO\n🔨 Auktionen: 0 mit Luft bis zum Maximalgebot · 🛒 Cardmarket-Liste: 0 Karten · ⚡ Schnellsuche seit gestern: 0 Treffer\n🤏 Knapp verpasst: Fließender-Angriff-Wulaosu VMAX 170/163 (Kampfstile) (42/100, schwach: Preisbasis) · Enton 175/165 (151) (38/100, schwach: Preisbasis) · Jirachi 97/95 (EX Team Magma vs Team Aqua) (33/100, schwach: Preisbasis)\n👍👎 Feedback zu den Vorschlägen (Codes stehen dabei): https://github.com/Botzingen/Agenten-Stadt/issues/2\n💶 Kasse: 245.86 € (Startkapital 250.00 €) · Lager: 0 Karten\n🧾 Ausgaben der Stadt: heute 0.89 € · diesen Monat 4.14 €\n📰 Kiosk: 5 neue Pokémon-News – wichtig: Standard-Rotation 2027: Termin noch nicht offiziell\n🔭 **Chancen aus den News:** Katapuldra-ex bis zur Rotation beobachten (GO) · Content: Was die Rotation 2027 für Preise bedeutet (PRÜFEN) – Details unten\n🎯 Ziel 1000 €/Monat: ░░░░░░░░░░ 0 % · -4.14 € (Flipping 0.00 · Kanal 0.00 · Ideen 0.00 · Kosten −4.14) · fehlen 1004.14 € in 10 Tagen · Prognose Januar 2027: 0 %\n🔮 Prognose Januar 2027: Ergebnis ca. -4.62 € (Spanne -47.24 bis +19.21 €), Stadtkosten ca. 64.18 € ⚠️\n📦 Markthalle: 1 Sealed-Angebote geprüft, 1 interessant\n🏦 **Finanzchef fragt: Hast du gekauft?** K3 Pokémon Mega-Entwicklung Flinke Fäuste (ME07) Top-Trainer-Box (54.99 €) → antworten: https://github.com/Botzingen/Agenten-Stadt/issues/3\n📈 Möglicher Gewinn der guten Deals: ~21.96 €\n💡 Ideenwerkstatt: Tag 6: Freier Tag – 5 Ideen, 2 geparkt, 0 verworfen\n🗺️ Stadtansicht: https://botzingen.github.io/Agenten-Stadt/\n👉 Dein Go: Deal öffnen und selbst kaufen. Gekauft? Ins Kassenbuch eintragen.",
  "lernrunde": "",
  "regeln": "# Regeln des Kritikers\n\nDiese Datei ist das Gedächtnis der Stadt. Der Kritiker liest sie bei jeder Prüfung.\nJeden Sonntag schlägt die Lernrunde neue Regeln vor (im Discord und in `data/regel_vorschlaege.md`).\nWas du davon übernehmen willst, schreibst du einfach hier unten dazu.\n\n## Grundregeln\n- Sicherheit vor Gewinn: Im Zweifel lieber \"PRÜFEN\" oder \"NOGO\".\n- Verkäufer mit weniger als 98 % positiver Bewertung oder unter 20 Bewertungen sind ein Risiko.\n- Titel mit \"beschädigt\", \"damaged\", \"Knick\", \"played\", \"Kratzer\" sind kein Flip, außer zum Restaurieren.\n- Wenn die Sprache im Titel nicht klar ist, nicht als sicher einstufen.\n- Ein extrem niedriger Preis (unter 30 % des Vergleichspreises) ist eher verdächtig als ein Schnäppchen.\n- Fremdsprachige Karten, die als deutsch verkauft werden, sind ein Warnsignal.\n\n## Gelernte Regeln\n(hier kommen deine übernommenen Regeln hin)\n",
  "merkliste": [
@@ -1096,8 +616,8 @@
   "artikel": []
  },
  "studio": {
-  "status": "Reel fertig: 78 s, 17.2 MB · Stimme: OpenAI (marin) · Drehbuch aus Vorlage · Regie: Standard-Tagesvideo · an Discord gesendet",
-  "bildunterschrift": "Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen.\nHeute: 3793 Angebote durchsucht, 0 Deals mit GO – entscheiden tue am Ende ich.\nWelche Karte sollen die Agenten als Nächstes jagen?\n#pokemon #pokemonkarten #tcg #sammelkarten #ki #kiagenten #nebenbusiness #flipping #pokemontcg #cardcollector\n\nStimme: KI-generiert.",
+  "status": "Reel fertig: 71 s, 15.6 MB · Stimme: OpenAI (marin) · Drehbuch aus Vorlage · Regie: Standard-Tagesvideo · an Discord gesendet",
+  "bildunterschrift": "Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen.\nHeute: 3867 Angebote durchsucht, 0 Deals mit GO – entscheiden tue am Ende ich.\nWelche Karte sollen die Agenten als Nächstes jagen?\n#pokemon #pokemonkarten #tcg #sammelkarten #ki #kiagenten #nebenbusiness #flipping #pokemontcg #cardcollector\n\nStimme: KI-generiert.",
   "datei": "reel.mp4",
   "regie": "Standard-Tagesvideo",
   "regiebuch": {
@@ -1181,6 +701,12 @@
      "art": "standard",
      "format": "",
      "titel": ""
+    },
+    {
+     "datum": "2026-12-22",
+     "art": "standard",
+     "format": "",
+     "titel": ""
     }
    ],
    "antworten": [],
@@ -1243,35 +769,55 @@
   "neue_vorschlaege": 0
  },
  "news": {
-  "status": "3 neue Meldungen",
+  "status": "5 neue Meldungen",
   "meldungen": [
    {
-    "titel": "Cardmarket: 30th Celebration Classic Collection bei rund 149 €",
-    "kurz": "Cardmarket zeigte laut Preisguide vom 12.12.2026 einen Trendpreis von 149,20 € für die 30th Celebration Classic Collection. Das günstigste Angebot lag bei 119,99 €.",
-    "kategorie": "Markt",
-    "datum": "2026-12-12",
-    "quelle": "https://otakura.com/en/blogs/la-tana-del-nerd/how-to-spot-fake-pokemon-cards",
-    "auswirkung": "Zwischen Trend und günstigstem Angebot liegen etwa 20 %. Rechne deshalb mit dem tatsächlich erzielbaren Verkaufspreis nach Gebühren, nicht mit dem Trend. Das Produkt ist teuer und bindet viel Kapital.",
+    "titel": "Standard-Rotation 2027: Termin noch nicht offiziell",
+    "kurz": "Laut PokéZentrum greift die nächste Rotation voraussichtlich im April 2027. Karten mit Regelzeichen „H“ fliegen dann aus dem Standardformat, darunter beliebte Karten aus Karmesin & Purpur wie Katapuldra-ex. Der genaue Termin ist noch nicht bekannt.",
+    "kategorie": "Termin",
+    "datum": "2026-12-21",
+    "quelle": "https://pokezentrum.de/pokemon-karten-news/diese-pokemon-karten-sind-nach-der-standardformat-rotation-2027-verboten/",
+    "auswirkung": "Reine Spielkarten, die rotieren, verlieren oft an Nachfrage. Deshalb sollte man keine Turnier-Staples mit H-Zeichen auf Vorrat kaufen, solange der Termin offen ist. Bestehende Bestände eher vor der Rotation verkaufen.",
     "wichtig": true,
     "gefunden": "2026-12-22"
    },
    {
-    "titel": "eBay führt Price Guide gegen Preismanipulation bei Pokémon-Karten ein",
-    "kurz": "Laut Kanto Post will eBay mit seinem neuen Price Guide die Auswirkungen von Preismanipulation bei Pokémon-Karten verringern. Die Meldung erschien am 7. Dezember.",
+    "titel": "Japan: Booster-Preiserhöhung ab Mai 2027",
+    "kurz": "PokeGuardian meldet, dass japanische Pokémon-Booster-Packs ab Mai 2027 teurer werden. Die Details aus der Meldung konnte ich nicht prüfen. Ob und wann das Europa betrifft, ist offen.",
     "kategorie": "Markt",
-    "datum": "2026-12-07",
-    "quelle": "https://www.kantopost.com/pokemon-tcg/fake-pokemon-cards/",
-    "auswirkung": "eBay-Verkaufspreise könnten künftig verlässlicher sein. Prüfe Preise trotzdem mit mehreren Quellen (Cardmarket, eBay-Verkäufe), bevor du einkaufst.",
+    "datum": "2026-11-06",
+    "quelle": "https://www.pokeguardian.com/articles/news-archive",
+    "auswirkung": "Steigende Listenpreise in Japan können japanische Sealed-Produkte langfristig stützen. Für Deutschland wäre das nur eine Vermutung, bis es dazu eine offizielle Meldung gibt. Vorerst nichts darauf aufbauen.",
+    "wichtig": true,
+    "gefunden": "2026-12-22"
+   },
+   {
+    "titel": "Flinke Fäuste: Pokémon-Center-Warteschlange (US) war ausverkauft",
+    "kurz": "Laut Restockd war die Pokémon-Center-Queue für Flinke Fäuste am 14.12. als „SOLD OUT“ markiert. Das betrifft Elite Trainer Box, Booster Bundle und Booster Box im US-Shop. Zusätzlich meldet Polygon den Start der Vorbestellungen für das Lucario-Set 2027.",
+    "kategorie": "Markt",
+    "datum": "2026-12-14",
+    "quelle": "https://restockd.app/pokemon-news",
+    "auswirkung": "Das ist ein Hinweis auf hohe Nachfrage in den USA, kein Beleg für Deutschland. Vor dem Kauf von Vorbestellungen die Preise bei Cardmarket und den deutschen Händlern prüfen.",
     "wichtig": false,
     "gefunden": "2026-12-22"
    },
    {
-    "titel": "Fälschungs-Ratgeber: 8 Tests für Einzelkarten und Slabs",
-    "kurz": "Elbenwald hat am 19.12.2026 einen Ratgeber mit 8 Tests aktualisiert. Er behandelt Einzelkarten und gradete Karten (Slabs). Das ist ein allgemeiner Ratgeber und keine konkrete Fälschungswarnung.",
+    "titel": "PSA warnt vor veränderten Lugia-Karten",
+    "kurz": "Laut einer Schlagzeile bei NewsNow (War Gamer, 2.12.) kritisiert PSA Fans, die veränderte Lugia-Karten zur Bewertung einreichen. Den Artikel selbst konnte ich nicht lesen.",
     "kategorie": "Markt",
-    "datum": "2026-12-19",
-    "quelle": "https://elbenwald.com/blogs/gaming/how-to-spot-fake-pokemon-cards",
-    "auswirkung": "Prüfe Karten vor jedem Ankauf mit einer festen Checkliste. Ein vermiedener Fake-Kauf ist für die Stadt mehr wert als ein riskanter Schnäppchen-Deal.",
+    "datum": "2026-12-02",
+    "quelle": "https://newsnow.com/ng/?lang=en&search=%22Pokemon+TCG%22&searchheadlines=1",
+    "auswirkung": "Bei Lugia-Karten und Slabs genau prüfen, besonders Ränder, Oberfläche und Zertifikatsnummer. Teure Käufe nur bei geprüften Verkäufern tätigen, damit man keinen Verlust durch Manipulation macht.",
+    "wichtig": false,
+    "gefunden": "2026-12-22"
+   },
+   {
+    "titel": "McDonald's Deutschland: 15-Karten-Set läuft, Figurenwechsel am 22.12.",
+    "kurz": "Seit dem 3.12. gibt es in Deutschland und Österreich Happy-Meal-Karten, 15 Stück, davon 7 holografisch. Laut BisaBoard sind es Reprints früherer Karten. Laut Monsterdealz wechseln ab dem 22.12. die Figuren (Glumanda, Schiggy, Evoli).",
+    "kategorie": "Promo",
+    "datum": "2026-12-22",
+    "quelle": "https://www.monsterdealz.de/magazin/mcdonalds-pokemon",
+    "auswirkung": "Die Menge ist groß und die Karten sind Reprints. Das spricht eher für niedrige Preise und gegen Flipping-Potenzial, außer bei kurzfristigen Hypes.",
     "wichtig": false,
     "gefunden": "2026-12-22"
    }
@@ -1281,44 +827,44 @@
    "chancen": [
     {
      "datum": "2026-12-22",
-     "titel": "Classic Collection: Preis-Spread beobachten",
+     "titel": "Katapuldra-ex bis zur Rotation beobachten",
      "art": "beobachten",
-     "news": "Cardmarket: 30th Celebration Classic Collection bei rund 149 €",
-     "quelle": "https://otakura.com/en/blogs/la-tana-del-nerd/how-to-spot-fake-pokemon-cards",
-     "was": "Die 30th Celebration Classic Collection auf die Merkliste setzen und Trendpreis sowie günstigstes Angebot einige Wochen verfolgen.",
-     "warum": "Trend (149,20 €) und günstigstes Angebot (119,99 €) liegen etwa 20 % auseinander. Ob ein Flip nach Gebühren lohnt, zeigt erst der real erzielte Verkaufspreis, nicht der Trend. Das Produkt bindet viel Kapital. Die Quelle der Meldung wirkt thematisch unpassend, deshalb die Zahlen auf Cardmarket selbst gegenprüfen.",
-     "zeitfenster": "Wochen, vor jedem Kauf",
+     "news": "Standard-Rotation 2027: Termin noch nicht offiziell",
+     "quelle": "https://pokezentrum.de/pokemon-karten-news/diese-pokemon-karten-sind-nach-der-standardformat-rotation-2027-verboten/",
+     "was": "Katapuldra-ex (Regelzeichen H) auf die Merkliste setzen und den deutschen Preisverlauf bis zur Rotation verfolgen.",
+     "warum": "Karten, die rotieren, verlieren oft an Nachfrage. Der Preisverlauf zeigt, wann die Stadt Rotationsverlierer meiden sollte und ob sich nach der Rotation ein günstiger Einstieg ergibt. Gekauft wird vorerst nichts, weil der Termin offen ist.",
+     "zeitfenster": "bis zur Rotation, voraussichtlich April 2027",
      "kapital_eur": 0.0,
-     "urteil": "PRÜFEN",
-     "risiko": 2,
-     "gegenargument": "Die 149,20 € passen nicht zu dem, was ich auf Cardmarket finde. Das 30th Celebration Classic Collection Booster hat dort einen Trendpreis von 72,08 €. Die Zahl stammt zudem aus einem Blog über Fake-Karten, nicht aus einem Preisguide. Vermutlich ist ein anderes Produkt oder eine Einzelkarte gemeint, ",
-     "muss_stimmen": "Es gibt ein klar benanntes Cardmarket-Produkt mit Trend um 149 € und günstigstem Angebot um 120 €. Der Abstand von etwa 20 % muss mehrere Wochen bestehen bleiben. Der Verkaufspreis nach Gebühren und Versand muss deutlich über dem Einkaufspreis liegen. Außerdem muss das Produkt tatsächlich verkauft w",
-     "naechster_schritt": "Nichts kaufen. Öffne Cardmarket selbst und suche das genaue Produkt. Prüfe, ob es überhaupt eines mit rund 149 € gibt, und schaue dir den 30-Tage- und 7-Tage-Schnitt an. Wenn du es nicht findest, streiche den Eintrag von der Merkliste. Wenn du es findest, notiere dir 2 bis 3 Wochen lang Trend, günst",
-     "lernpunkt": "Der Name eines Produkts allein reicht nicht. Eine Zahl aus einer unpassenden Quelle kann sich auf ein ganz anderes Produkt beziehen, und erst der Abgleich mit der Originalseite zeigt, was gemeint ist.",
+     "urteil": "GO",
+     "risiko": 1,
+     "gegenargument": "Eine Merkliste bringt für sich keinen Gewinn, und der Suchbegriff „Katapuldra ex“ mischt günstige Standardkarten mit teuren Special Illustration Rares, sodass der Preisverlauf verfälscht wird.",
+     "muss_stimmen": "Die Rotation 2027 trifft das Zeichen H, und der Preisverlauf lässt sich pro Karte (Set und Nummer) sauber verfolgen. Beides ist nur Prognose, denn offiziell angekündigt ist noch nichts. Mehrere Quellen erwarten die Ankündigung im Januar und die Rotation im April, ein Datum gibt es aber nicht. Ein Re",
+     "naechster_schritt": "Merkliste anlegen, aber nach einer konkreten Version (Set und Kartennummer, z. B. die normale Rare und die SIR getrennt). Den Cardmarket-Preis wöchentlich notieren. Nichts kaufen. Nach der offiziellen Ankündigung im Januar prüfen, ob ein Reprint existiert.",
+     "lernpunkt": "Beobachten kostet nichts und liefert Daten. Eine Rotation ist erst nach der offiziellen Ankündigung ein Fakt, und Reprints können Rotationsverlierer retten.",
      "merkliste": {
-      "name": "30th Celebration Classic Collection",
-      "suchbegriff": "30th Celebration Classic Collection",
+      "name": "Katapuldra ex (Rotation 2027)",
+      "suchbegriff": "Katapuldra ex",
       "muss_enthalten": [
-       "Classic Collection"
+       "Katapuldra"
       ]
      }
     },
     {
      "datum": "2026-12-22",
-     "titel": "Feste Ankauf-Checkliste: Fake-Check plus Preisquellen",
+     "titel": "Content: Was die Rotation 2027 für Preise bedeutet",
      "art": "idee",
-     "news": "Fälschungs-Ratgeber: 8 Tests für Einzelkarten und Slabs",
-     "quelle": "https://elbenwald.com/blogs/gaming/how-to-spot-fake-pokemon-cards",
-     "was": "Aus dem Elbenwald-Ratgeber (8 Tests) und dem Preisvergleich Cardmarket/eBay eine kurze Pflicht-Checkliste für jeden Ankauf erstellen und als Content-Beitrag aufbereiten.",
-     "warum": "Ein vermiedener Fake-Kauf spart mehr, als ein Schnäppchen bringt, und macht Gewinne wiederholbar. Der neue eBay Price Guide ist eine zusätzliche Preisquelle, ersetzt aber nicht den Vergleich mit Cardmarket. Der Besitzer lernt dabei die Prüfschritte.",
-     "zeitfenster": "sofort, vor dem nächsten Ankauf",
+     "news": "Standard-Rotation 2027: Termin noch nicht offiziell",
+     "quelle": "https://pokezentrum.de/pokemon-karten-news/diese-pokemon-karten-sind-nach-der-standardformat-rotation-2027-verboten/",
+     "was": "Einen Beitrag erstellen, der erklärt, welche H-Karten voraussichtlich rotieren, warum Spielkarten dadurch oft an Nachfrage verlieren und warum man jetzt nicht auf Vorrat kauft.",
+     "warum": "Das Thema ist für Spieler und Sammler relevant und kostet kein Kapital. Der Beitrag bringt Reichweite und lehrt nebenbei, dass man Preise bei Rotationskarten nicht überschätzen sollte. Den Hinweis „Termin nicht offiziell“ unbedingt in den Beitrag aufnehmen.",
+     "zeitfenster": "in den nächsten Wochen, vor der offiziellen Terminbekanntgabe",
      "kapital_eur": 0.0,
-     "urteil": "GO",
-     "risiko": 1,
-     "gegenargument": "Eine Checkliste bringt allein keinen Gewinn, und ein Content-Beitrag zu Fake-Karten ist wenig besonders, weil es viele ähnliche Ratgeber gibt. Der Aufwand lohnt sich nur, wenn die Liste kurz bleibt und für den eigenen Ankauf gedacht ist. Die eBay-Price-Guide-Meldung konnte ich im Web nicht bestätige",
-     "muss_stimmen": "",
-     "naechster_schritt": "",
-     "lernpunkt": ""
+     "urteil": "PRÜFEN",
+     "risiko": 2,
+     "gegenargument": "Ein Beitrag vor der offiziellen Ankündigung spekuliert nur, und viele Seiten haben das Thema schon behandelt. Das kostet die Zeit des Besitzers und bringt kurzfristig keinen messbaren Gewinn.",
+     "muss_stimmen": "Der Termin und das Zeichen H werden bestätigt, und der Beitrag bringt eigene Daten, etwa den echten deutschen Preisverlauf aus der Merkliste, statt allgemeiner Aussagen. „Rotierende Karten verlieren Nachfrage“ ist zu pauschal. Der Preisverlust ist teils schon eingepreist, und Reprints oder der Expan",
+     "naechster_schritt": "Jetzt nur eine kurze Gliederung (ca. 15 Minuten) anlegen und noch nicht veröffentlichen. Nach der offiziellen Ankündigung, voraussichtlich im Januar, den Beitrag mit echten Preisdaten und Reprint-Check ergänzen und dann erst veröffentlichen. Wenn die Ankündigung ausbleibt, den Beitrag verwerfen.",
+     "lernpunkt": "Content lohnt sich, wenn er zum bestätigten Ereignis passt und eigene Daten enthält. Die Wartezeit nimmt das Risiko und spart dem Besitzer Überarbeitungen."
     }
    ],
    "archiv": [
@@ -1503,29 +1049,91 @@
      "muss_stimmen": "",
      "naechster_schritt": "",
      "lernpunkt": ""
+    },
+    {
+     "datum": "2026-12-22",
+     "titel": "Katapuldra-ex bis zur Rotation beobachten",
+     "art": "beobachten",
+     "news": "Standard-Rotation 2027: Termin noch nicht offiziell",
+     "quelle": "https://pokezentrum.de/pokemon-karten-news/diese-pokemon-karten-sind-nach-der-standardformat-rotation-2027-verboten/",
+     "was": "Katapuldra-ex (Regelzeichen H) auf die Merkliste setzen und den deutschen Preisverlauf bis zur Rotation verfolgen.",
+     "warum": "Karten, die rotieren, verlieren oft an Nachfrage. Der Preisverlauf zeigt, wann die Stadt Rotationsverlierer meiden sollte und ob sich nach der Rotation ein günstiger Einstieg ergibt. Gekauft wird vorerst nichts, weil der Termin offen ist.",
+     "zeitfenster": "bis zur Rotation, voraussichtlich April 2027",
+     "kapital_eur": 0.0,
+     "urteil": "GO",
+     "risiko": 1,
+     "gegenargument": "Eine Merkliste bringt für sich keinen Gewinn, und der Suchbegriff „Katapuldra ex“ mischt günstige Standardkarten mit teuren Special Illustration Rares, sodass der Preisverlauf verfälscht wird.",
+     "muss_stimmen": "Die Rotation 2027 trifft das Zeichen H, und der Preisverlauf lässt sich pro Karte (Set und Nummer) sauber verfolgen. Beides ist nur Prognose, denn offiziell angekündigt ist noch nichts. Mehrere Quellen erwarten die Ankündigung im Januar und die Rotation im April, ein Datum gibt es aber nicht. Ein Re",
+     "naechster_schritt": "Merkliste anlegen, aber nach einer konkreten Version (Set und Kartennummer, z. B. die normale Rare und die SIR getrennt). Den Cardmarket-Preis wöchentlich notieren. Nichts kaufen. Nach der offiziellen Ankündigung im Januar prüfen, ob ein Reprint existiert.",
+     "lernpunkt": "Beobachten kostet nichts und liefert Daten. Eine Rotation ist erst nach der offiziellen Ankündigung ein Fakt, und Reprints können Rotationsverlierer retten.",
+     "merkliste": {
+      "name": "Katapuldra ex (Rotation 2027)",
+      "suchbegriff": "Katapuldra ex",
+      "muss_enthalten": [
+       "Katapuldra"
+      ]
+     }
+    },
+    {
+     "datum": "2026-12-22",
+     "titel": "Content: Was die Rotation 2027 für Preise bedeutet",
+     "art": "idee",
+     "news": "Standard-Rotation 2027: Termin noch nicht offiziell",
+     "quelle": "https://pokezentrum.de/pokemon-karten-news/diese-pokemon-karten-sind-nach-der-standardformat-rotation-2027-verboten/",
+     "was": "Einen Beitrag erstellen, der erklärt, welche H-Karten voraussichtlich rotieren, warum Spielkarten dadurch oft an Nachfrage verlieren und warum man jetzt nicht auf Vorrat kauft.",
+     "warum": "Das Thema ist für Spieler und Sammler relevant und kostet kein Kapital. Der Beitrag bringt Reichweite und lehrt nebenbei, dass man Preise bei Rotationskarten nicht überschätzen sollte. Den Hinweis „Termin nicht offiziell“ unbedingt in den Beitrag aufnehmen.",
+     "zeitfenster": "in den nächsten Wochen, vor der offiziellen Terminbekanntgabe",
+     "kapital_eur": 0.0,
+     "urteil": "PRÜFEN",
+     "risiko": 2,
+     "gegenargument": "Ein Beitrag vor der offiziellen Ankündigung spekuliert nur, und viele Seiten haben das Thema schon behandelt. Das kostet die Zeit des Besitzers und bringt kurzfristig keinen messbaren Gewinn.",
+     "muss_stimmen": "Der Termin und das Zeichen H werden bestätigt, und der Beitrag bringt eigene Daten, etwa den echten deutschen Preisverlauf aus der Merkliste, statt allgemeiner Aussagen. „Rotierende Karten verlieren Nachfrage“ ist zu pauschal. Der Preisverlust ist teils schon eingepreist, und Reprints oder der Expan",
+     "naechster_schritt": "Jetzt nur eine kurze Gliederung (ca. 15 Minuten) anlegen und noch nicht veröffentlichen. Nach der offiziellen Ankündigung, voraussichtlich im Januar, den Beitrag mit echten Preisdaten und Reprint-Check ergänzen und dann erst veröffentlichen. Wenn die Ankündigung ausbleibt, den Beitrag verwerfen.",
+     "lernpunkt": "Content lohnt sich, wenn er zum bestätigten Ereignis passt und eigene Daten enthält. Die Wartezeit nimmt das Risiko und spart dem Besitzer Überarbeitungen."
     }
    ]
   }
  },
  "sealed": {
-  "angebote": [],
-  "status": "0 neue Angebote gefunden",
+  "angebote": [
+   {
+    "id": "S-dd492e6fb4",
+    "karte": "Pokémon Mega-Entwicklung Flinke Fäuste (ME07) Top-Trainer-Box",
+    "titel": "Pokémon Mega-Entwicklung Flinke Fäuste (ME07) Top-Trainer-Box",
+    "sprache": "de",
+    "haendler": "Keepseven (Play! Pokémon Partner Store)",
+    "domain": "keepseven.de",
+    "url": "https://keepseven.de/product-category/expansions-pokemon/flinke-fauste-flowing-fists/",
+    "gesamt": 54.99,
+    "uvp": 54.99,
+    "art": "vorbestellung",
+    "hinweis": "<cite index='31-3'>Vorbestellung zu 54,99 € inkl. MwSt.</cite> Das ist die UVP laut <cite index='35-2'>tcgcheck (Release 06.02.2027)</cite>. Der Shop zeigt \"nicht vorrätig\", die Bestellung läuft also ",
+    "quelle": "https://www.tcgcheck.de/pokemon/set/de/flinke-f%C3%A4uste/index",
+    "bekannter_haendler": false,
+    "urteil": "PRÜFEN",
+    "strategie": "halten",
+    "risiko": 4,
+    "begruendung": "⚠️ Unbekannter Shop (keepseven.de) – Fake-Shop-Gefahr, erst prüfen. Zum UVP von 54,99 € ist das ein fairer Preis. Weil keepseven in unserer Liste nicht als bekannter Händler steht, ist es nie ein GO. Beim Flippen bleiben bei 75 € nur etwa 6,80 € (75 × 0,89 − 5 € Versand − 54,99 €). Fällt der Preis zum Release auf 65 €, sind es nur noch etwa −2 €, ein Gewinn ist also nicht sicher. Deshalb gilt die Box eher als kleine Halte-Position (Lucario-Set, gute Nachfrage in den USA) und nicht als Flip, der die Stadt dem 1000-€-Ziel nennenswert näher bringt. Vor einem Kauf prüfen: 1) keepseven ist laut eigener Angabe offizieller Play! Pokémon Partner Store. Auf Cardmarket hat der Shop als Professional-Händler 99,9 % positive Bewertungen, auf shopvote und Trustami sind die Bewertungen überwiegend gut. Es gibt aber vereinzelte Negativberichte (u. a. ein Trustpilot-Vorwurf zu wieder verschweißten Boostern, falsche Sprache geliefert, keine Antwort auf Nachrichten) und Kritik an teils überhöhten Preisen. 2) Der Shop zeigt 'nicht vorrätig', also braucht man verbindliche Lieferzusage, Stornobedingungen und eine Zahlart mit Käuferschutz, nicht Vorkasse per Überweisung. 3) Eine Vorbestellung zum UVP ist bei Amazon, MediaMarkt oder im Pokémon Center vermutlich genauso zu bekommen, mit weniger Händlerrisiko. Die Box ist ein Hauptset-Produkt, das vermutlich in großer Menge gedruckt wird. Ein Nachdruck ist nicht angekündigt, aber bei so einer Auflage möglich. Ein Kauf lohnt höchstens als einzelne, kleine Position.",
+    "marktpreis": 75.0,
+    "marktpreis_quelle": "Grobe Schätzung, kein belegter DE-Cardmarket-Preis. Die Cardmarket-Seite zur englischen Flowing-Fists-ETB zeigt vor Release einen Trend von 81,66 € bei 69–90 € Angebotsspanne. tcgcheck führt für die DE-Version 79,89 € gegen 54,99 € UVP. ktcards verlangt 59,99 €. Für die deutsche Version gibt es noch keine echten Verkäufe, ich rechne daher vorsichtig mit 75 €.",
+    "gewinn_erwartet": 6.8,
+    "vergleichspreis": 75.0,
+    "rabatt_prozent": 27
+   }
+  ],
+  "status": "1 neue Angebote gefunden",
   "termine": [
    {
-    "datum": "2027-02-06",
-    "was": "Release Mega-Entwicklung: Flinke Fäuste (DE). Das 36er-Display ist bei TCGViert vorbestellbar, Limit 1 pro Person, für 154,99 €. Das liegt über deinem Höchstpreis von 150 €, deshalb habe ich es nicht in die Angebote aufgenommen. Zum Vergleich: Die UVP des Delta-Herrschaft-Displays lag bei 179,64 €. Für Flinke Fäuste habe ich keine bestätigte UVP gefunden. Ob 154,99 € eine Ersparnis sind, ist also offen. Hier gilt: Ohne bestätigte UVP rechne ich keinen Deal schön. Ich würde auf Amazon-Einladungen für Top-Trainer-Box und Blister zum Set warten."
+    "datum": "2027-01-15",
+    "was": "Valentinstag-Kollektion 2027 (DE/EN). Quelle: Man of Games und Gate to the Games Vorverkauf."
    },
    {
     "datum": "2027-01-29",
-    "was": "Laut gate-to-the-games ist das Wundervolle-Gewässer-Mini-Tin-Display ab dem 29.01.2027 verfügbar. Preise habe ich nicht verifiziert."
+    "was": "Pokémon Day 2027 Kollektion und Mini Tin \"Wundervolle Gewässer\" (DE/EN). Man of Games und Gate to the Games nennen den 29.01. Cardsrfun nennt dagegen den 15.01. Die Quellen widersprechen sich, das Datum ist also unsicher."
    },
    {
-    "datum": "2027-02-13",
-    "was": "Die Pokémon Day 2027 Kollektion (DE) ist laut gate-to-the-games ab dem 13.02.2027 verfügbar. Es gibt noch keine bestätigte UVP in meinen Quellen, daher habe ich keinen Preis eingetragen."
-   },
-   {
-    "datum": "2027-01",
-    "was": "Zur Valentins-Box 2027 ist keine offizielle UVP bekannt. Schweizer Händlerpreise sind nur ein Hinweis. Bitte nicht als UVP behandeln."
+    "datum": "2027-02-06",
+    "was": "Release Mega-Entwicklung Flinke Fäuste (ME07, DE/EN). Alle Displays liegen über deinem Limit von 150 €: <cite index='35-3'>DE-Display 179,99 € UVP, bestes Angebot 165,99 €</cite>. Deshalb habe ich keines gelistet. Beim 18er-Display (UVP 89,82 €) gab es noch keine Angebote. Es lohnt sich, auf einen Preisalarm bei tcgcheck zu setzen."
    }
   ],
   "verlauf": [
@@ -1653,7 +1261,7 @@
  },
  "werkstatt": {
   "projekt": "Amateurfußball – Print on Demand",
-  "status": "Tag 5: P0 Amateurfußball – Print on Demand · Preise und Kosten – 4 Ideen, 1 geparkt, 0 verworfen",
+  "status": "Tag 6: Freier Tag – 5 Ideen, 2 geparkt, 0 verworfen",
   "konzept": "# Konzept: Erinnerungskarten für den Amateurfußball\n\n## Kurzfassung\nWir verkaufen Erinnerungskarten für einen konkreten Anlass im Amateurfußball (Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied). Gedruckt wird per Print on Demand, also ohne Lager. Einstiegsprodukt ist die **Meilenstein-Karte**. Mannschafts-Sets und eine Gegner-Karte folgen später. Die Spieldaten liefert der Besteller selbst, wir greifen nichts von fussball.de ab. Bevor wir Preise festlegen, klären wir die echten Stück- und Versandkosten, denn bei Einzelstücken entscheidet oft der Versand über die Marge.\n\n## Produkt\n**1. Einstieg: Meilenstein-Karte (eine Karte, ein Anlass)**\n- Anlässe: Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied.\n- Inhalt: Name, Datum, Ort, Ergebnis, Tore und ein kurzer Text zum besonderen Moment.\n- Das Design ist neutral, in frei wählbaren Vereinsfarben und ohne Wappen.\n- Im Test gibt es zwei Stufen:\n  - **Digitaler Entwurf** mit Wasserzeichen und niedriger Auflösung. Er ist kostenlos, damit man ihn nicht einfach als Screenshot nutzen kann.\n  - **Gedruckte Karte.**\n- Gezählt wird, wer vom Entwurf zur gedruckten Karte wechselt.\n- Ein Geschenkset (Umschlag, Mappe oder Rahmen) kommt erst, wenn jemand danach fragt oder der Kartenverkauf läuft. Es bringt sonst schon im Test neue Kosten und Aufwand.\n\n**2. Ausbau: Mannschafts-Kartenset**\n- Kader plus Trainer, Betreuer und Platzwart, mit Rollen wie \"Kapitän\" oder \"Dauerbrenner\".\n- Trainer oder Kassenwart bestellen vorab für das Team. Das bedeutet kein Lagerrisiko und voraussichtlich mehr Umsatz pro Bestellung (Annahme, der Test muss sie prüfen).\n\n**3. Zusatz: Gegner-Karte**\n- Optionale Karte für den besten Gegenspieler, zunächst nur als Test, ob die Geste ankommt.\n\n## Zielgruppe\nKäufer und Entscheider sind oft verschiedene Personen.\n- **Eltern, Partner, Großeltern:** Sie zahlen die Einzelkarte. Das ist unser Startpunkt.\n- **Trainer, Kassenwart, Jugendleiter, Vorstand:** Sie bestellen Sets oder müssen etwas erlauben (z. B. Weiterleitung im Mannschaftschat, Wappen). Wer was entscheidet, ist noch eine Vermutung, die wir prüfen.\n- Start mit einem kleinen, persönlich bekannten Umfeld.\n\n## Preise & Kosten\n- Es gibt noch keine belastbaren Zahlen. Preise werden erst festgelegt, wenn die echten Stückkosten feststehen. Vorher wirkt auch keine Preisstaffelung.\n- Regel: Verkaufspreis minus Druck, Versand, Gebühren und Steuern ergibt den Gewinn pro Karte. Daraus rechnen wir aus, wie viele Verkäufe das Stadtziel (1000 € Gewinn im Monat) braucht.\n- **Versand zuerst klären:** Bei Einzelstücken ist er oft ein großer Kostenblock. Bei 2–3 Anbietern fragen wir an:\n  - Druck- und Versandkosten pro Karte,\n  - ob eine Sammellieferung an eine Adresse möglich ist und was sie kostet,\n  - Datenschutz und Qualität.\n- **Versandmodell:**\n  - Einzelversand an den Käufer ist der Standard. Er ist einfacher, aber voraussichtlich teurer, vielleicht mit Aufpreis.\n  - Sammelversand an Trainer oder Kassenwart (z. B. Bestellschluss Mittwoch nach dem Spieltag) ist nur eine Option, wenn die Anbieter ihn erlauben und er wirklich spart.\n  - Nachteil des Sammelns: Wer auf ein Geschenk wartet, ist weniger begeistert.\n- **Preismodell:** Zuerst nur Einzelkarten pro Stück. Saisonpakete und Abos prüfen wir erst, wenn Einzelkäufe laufen und die Kosten bekannt sind.\n- Kosten bis zum Test (Schätzung): niedrig, im Wesentlichen ein paar Musterdrucke plus Zeit.\n\n## Umsetzung\n- Ein einfaches Bestellformular fragt Anlass, Name, Datum, Ort, Ergebnis und Tore ab.\n- Eine Design-Vorlage pro Anlass, mit Claude als Hilfe beim Bauen. Programmieren ist nicht nötig.\n- Zuerst 2–3 Musterdrucke bestellen und Qualität prüfen. Erst danach wird etwas verkauft.\n- Bei Übergabe über den Trainer wird jede Karte einzeln im Umschlag verpackt, damit niemand fremde Bestellungen sieht.\n- Zeitaufwand: Die erste Vorlage braucht einige Wochen bei 5–10 Std./Woche.\n\n## Recht\n- Keine Daten von fussball.de und keine Logos von DFB oder Ligen.\n- Vereinswappen nur mit schriftlicher Zustimmung des Vereins.\n- Bei Jugendlichen ist die Einwilligung der Eltern Pflicht. Ohne Einwilligung gibt es keine Karte, auch keine Gegner-Karte.\n- Namen und Fotos werden nur für den Auftrag genutzt. Datenschutzerklärung und Impressum sind nötig.\n- Beim Sammelversand sieht der Trainer sonst, wer was bestellt hat. Das ist bei Jugendlichen datenschutzrelevant, daher die Einzelverpackung.\n- Offen vor dem ersten Verkauf: Gewerbeanmeldung, Steuern, Widerrufsrecht bei personalisierter Ware. Ich bin kein Rechtsberater, bitte fachlich prüfen lassen.\n\n## Marketing\n- Der Anlass steht im Mittelpunkt der Ansprache, nicht das Produkt.\n- **Weg über den Mannschaftschat:** Wir erstellen einen kurzen, teilbaren Text mit Bild, z. B. \"Wann war das erste Tor deines Kindes?\". Ein Trainer oder Elternteil leitet ihn freiwillig in die Elterngruppe weiter. Wer antwortet, bekommt einen kostenlosen digitalen Entwurf mit Wasserzeichen. Wir schreiben niemanden ungefragt an. Warum das gut ist: Die Gruppe trägt die Idee weiter, es kostet kaum etwas außer Zeit, und wir sehen schnell, ob Interesse besteht. Antworten mit Kindernamen gehen privat an uns, nicht in die Gruppe. Entwürfe für Jugendliche gibt es nur mit Zustimmung der Eltern.\n- Die Gegner-Karte kann als Gesprächsanlass zwischen Vereinen dienen.\n- Social-Media-Grafiken kommen erst später.\n\n## Nächster Test\n1. **Anbieteranfrage** (0 €): 2–3 Print-on-Demand-Anbieter nach Stückpreis, Versand und Sammellieferung fragen und alles in einer Tabelle festhalten.\n2. **Mini-Umfrage** mit 5–8 Personen aus dem Bekanntenkreis (0 €): Wer entscheidet im Verein, wer zahlt, wer müsste erlauben?\n3. Vorlage \"Erstes Tor\" bauen, neutral, ohne Wappen und ohne Foto.\n4. 2–3 Musterdrucke bestellen, Qualität und echte Kosten notieren.\n5. Mannschaftschat-Aufruf über einen bekannten Trainer oder ein Elternteil testen. Gezählt wird, wie viele antworten, wie viele vom Entwurf zur gedruckten Karte wechseln und ob jemand einen Preis nennt.\n6. Erst danach über Preise, Sets und Geschenkset entscheiden. Eine Kaufzusage zählt mehr als freundliches Lob.\n\n## Offene Punkte\n- Echte Druck- und Versandkosten, Sammellieferung ja oder nein, danach ein Preisrahmen.\n- Auswahl des Print-on-Demand-Anbieters (Qualität, Versand, Datenschutz).\n- Einwilligung der Eltern bei Jugendspielern: Wie wird sie eingeholt und dokumentiert?\n- Foto oder kein Foto auf der Karte?\n- Gewerbeanmeldung und Steuerfragen.\n- Vereinsprovision für die Mannschaftskasse als Anreiz für Trainer: Das prüfen wir erst, wenn die echten Kosten bekannt sind. Die Marge muss danach noch positiv sein, und steuerliche und vereinsrechtliche Fragen müssen vorher geklärt werden.\n",
   "entscheidungen": "# Deine Entscheidungen\n\nHier sammelt die Werkstatt deine Antworten auf die Berichte. Sie gelten für alle weiteren Ideen.\nDu kannst hier auch selbst etwas dazuschreiben.\n\n",
   "tage": [
@@ -1882,6 +1490,81 @@
      "Bist du bereit, für 2–3 Musterdrucke etwa 30 € (Schätzung, Anbieter noch ungeprüft) auszugeben?"
     ],
     "neues_projekt": ""
+   },
+   {
+    "datum": "2026-12-22",
+    "projekt": "",
+    "projekt_titel": "Freier Tag",
+    "thema": "Freier Tag",
+    "frei": true,
+    "ideen": [
+     {
+      "titel": "Remote-Wächter für Selbstbedienungs-Hofläden und 24/7-Automatenläden",
+      "beschreibung": "In Südkorea gibt es etwa 12.000 Läden ohne Personal. Mit ihnen ist eine Zweitbranche für Kameras, Zutrittskontrolle, Fernüberwachung und Wachdienst-Einsätze entstanden, weil die Diebstähle stark zugenommen haben. In Deutschland stehen Tausende Hofläden, Eier- und Kartoffelhäuschen und Automaten-Container im Land, meist mit Ehrlichkeitskasse. Man bietet Landwirten und Direktvermarktern ein Paket aus günstiger Kamera, KI-Auswertung und Alarm aufs Handy an, dazu einen Meldeweg an einen lokalen Partner. Das Geld kommt aus einer monatlichen Pauschale pro Standort.",
+      "aufwand": "mittel",
+      "kosten": "Etwa 500–1.500 € für Testgeräte (Kameras, Router, Sensoren). Dazu Datenschutz-Beratung (Hinweisschilder, Speicherfristen) und etwas Cloud-Speicher.",
+      "wild": false,
+      "gefunden": "https://www.seoulz.com/korea-unmanned-stores/",
+      "id": "I7"
+     },
+     {
+      "titel": "Haus-Kapitän: Sammelbestellung im Hausflur nach chinesischem Vorbild",
+      "beschreibung": "In China sammeln „Gruppenleiter“ per Chat die Bestellungen ihrer Nachbarn. Die Ware kommt am nächsten Tag an einen Abholpunkt, und der Leiter bekommt eine Provision von etwa 10–20 %. In Deutschland gibt es das als Alltagsmodell nicht, nur Food-Coops und Solawis mit viel Verwaltungsaufwand. Man baut eine einfache Bestell-Seite und einen Chat-Bot für Mehrfamilienhäuser und Straßenzüge. Regionale Bäcker, Obstbauern, Metzger oder Fischhändler liefern gebündelt an eine Adresse. Verdient wird mit einer Händlerprovision von etwa 8–12 %, wovon ein Teil an den „Kapitän“ geht.",
+      "aufwand": "mittel",
+      "kosten": "Gering: Domain, Bestell-Tool und Zahlungsabwicklung, etwa 100–300 €. Dazu ein Pilot mit 2–3 Erzeugern und ein bis zwei Häusern.",
+      "wild": false,
+      "gefunden": "https://cnbusinesshub.com/corporate_advisory/article-28-pinduoduo-duoduo-maicai-grocery-english-2026-0804.html",
+      "id": "I8"
+     },
+     {
+      "titel": "Fukubukuro: Glückstüten-Plattform für kleine Läden zum Jahresstart",
+      "beschreibung": "In Japan sind Glückstüten (Fukubukuro) zum Jahreswechsel ein riesiges Ritual. Die Tüten enthalten Waren, die zusammen mehr wert sind als der Preis, und die Beliebtheit wächst, bis hin zu Erlebnis-Tüten. In Deutschland kennt man das kaum, nur als Restposten-Kiste. Man bietet inhabergeführten Läden, Cafés, Buchhandlungen und Brauereien ein fertiges Kit an: Tütendesign, Inhaltsplaner, Bestell-Seite mit Verlosung und Abholcode. Gerade Tüten mit bekanntem Inhalt sind in Japan im Trend. Verdient wird mit einer Einrichtungsgebühr und einem Prozentanteil pro verkaufter Tüte. Der Start wäre jetzt schnell möglich, mit einem Test für Januar oder dem nächsten Jahreswechsel.",
+      "aufwand": "klein",
+      "kosten": "Fast nichts: Landingpage, Vorlagen und Zahlungsanbieter, rund 50–150 €. Dazu die Akquise von 5–10 Pilotläden.",
+      "wild": false,
+      "gefunden": "https://hiddenjapan-gems.com/fukubukuro-2027/",
+      "id": "I9"
+     },
+     {
+      "titel": "Der Abschieds-Agent: Kündigungs-Service nach japanischem Vorbild",
+      "beschreibung": "In Japan nutzen Menschen Dienste, die für sie die Kündigung beim Arbeitgeber übernehmen, wenn sie sich das selbst nicht zutrauen. Das Prinzip: Man bietet Menschen, die sich nicht trauen, eine formgerechte Kündigung samt Resturlaubs- und Zeugnis-Checkliste, Übergabe-Plan und Versand per Einschreiben. Die rechtlichen Grenzen sind klar: keine Rechtsberatung und keine Verhandlung, nur Vorlage, Fristenrechner und Versand mit Nachweis. Verdient wird mit einem Festpreis von etwa 49–99 € pro Fall. Ein Aufpreis wäre denkbar für das Prüfen des Zeugnisses oder der Abfindungsfrage durch einen Partneranwalt.",
+      "aufwand": "klein",
+      "kosten": "Gering: Einschreiben-Porto, Rechtsprüfung der Vorlagen (Rechtsdienstleistungsgesetz), Website. Etwa 300–800 € für einen Anwalts-Check.",
+      "wild": true,
+      "gefunden": "",
+      "id": "I10"
+     },
+     {
+      "titel": "Ein-Thema-Laden ohne Personal: Die Instant-Nudel-Bar",
+      "beschreibung": "In Südkorea haben Läden ohne Personal mit einem einzigen Thema Erfolg: Instant-Nudel-Cafés mit Kochstationen, zuckerfreie Süßigkeiten, 24-Stunden-Boutiquen. Dort ist das ein Trend, und Spezial-Läden vermehren sich schnell. Der wilde Dreh für Deutschland: eine selbstbedienbare „Nudel-Bar“ in einem leeren Kiosk oder einer Garage nahe Berufsschule, Uni oder Gewerbegebiet. Es gibt 60–80 Sorten Ramen aus aller Welt, Heißwasser-Stationen, Toppings per Automat und Bezahlung per App. Man verdient am Verkauf und an Hersteller-Sponsoring für Verkostungsregale. Ähnlich ließe sich ein anderes Einzelthema aufbauen, etwa Scharf-Saucen oder Tee.",
+      "aufwand": "groß",
+      "kosten": "Hoch: Miete, Kaution, Einbau von Wasser und Strom, Kamera, Kassensystem, Erstwarenlager. Etwa 8.000–25.000 €. Dazu Lebensmittelhygiene-Anmeldung.",
+      "wild": true,
+      "gefunden": "https://www.koreajoongangdaily.com/kjd-special/service-without-a-smile-the-popularity-and-problems-of-unstaffed-stores/12614154",
+      "id": "I11"
+     }
+    ],
+    "bewertungen": [
+     {
+      "titel": "Remote-Wächter für Selbstbedienungs-Hofläden und 24/7-Automatenläden",
+      "urteil": "parken",
+      "potenzial": 4,
+      "einwand": "Hofladen-Betreiber zahlen für Sicherheit selten mehr als 15–30 € im Monat. Für 1000 € bräuchte man 40 oder mehr Standorte, jeder mit Montage vor Ort, Support und strenger DSGVO-Pflicht bei Kameras an öffentlich zugänglichen Orten. Das passt nicht zu 5–10 Std./Woche. Die Kameras selbst gibt es günstig fertig (Reolink, Ring, SIM-Kameras), man verkauft also nur Einrichtung und Betreuung.",
+      "verbesserung": "Nicht mit Hardware starten, sondern mit einem kleinen digitalen Paket ohne Anfahrt: QR-Code-Bezahlung statt Ehrlichkeitskasse, Bestandsmeldung und ein Datenschutz-Schilder-Set zum Einmalpreis. Erst wenn 5 Betreiber das Problem bestätigen und bezahlen, kommt die Kamera als Aufpreis dazu. Bei den Gesprächen lernt man, wie hoch der Schaden durch Diebstahl wirklich ist.",
+      "staerke": "Das Problem (Diebstahl bei Ehrlichkeitskassen) ist real, und die Zielgruppe ist klar abgegrenzt und lokal erreichbar.",
+      "id": "I7"
+     },
+     {
+      "titel": "Haus-Kapitän: Sammelbestellung im Hausflur nach chinesischem Vorbild",
+      "urteil": "parken",
+      "potenzial": 3,
+      "einwand": "Das Modell gibt es in Deutschland schon: Marktschwärmer (aus Frankreich) und Food-Coops arbeiten genau so. Die Provision ist zu klein: 10 Haushalte à 30 € bei 10 % ergeben etwa 30 € pro Bestellrunde. Dazu kommt das Henne-Ei-Problem aus Erzeugern, Häusern und Abholpunkt.",
+      "id": "I8"
+     }
+    ],
+    "kurzfassung": "Aus dem Blickwinkel „Was es woanders schon gibt“ kamen 5 Ideen. Der Kritiker hat aber nur 2 geprüft und beide geparkt: Der Remote-Wächter für Hofläden bringt zu wenig pro Standort (ca. 15–30 € im Monat) und braucht Montage vor Ort. Der Haus-Kapitän existiert in Deutschland schon (Marktschwärmer) und bringt nur etwa 30 € pro Bestellrunde. Zu den anderen drei gibt es noch kein Urteil. Nach meiner Einschätzung passt die Fukubukuro-Glückstüte am besten zu Budget und Zeit (kleiner Aufwand, grob 50–150 €, Test zum Jahreswechsel möglich), aber das muss die Recherche morgen prüfen, vor allem ob 5–10 Pilotläden erreichbar sind. Der Kündigungs-Service hat ein rechtliches Risiko (Rechtsdienstleistungsgesetz), und die Nudel-Bar ist mit 8.000–25.000 € weit über dem kleinen Budget.",
+    "fragen": [],
+    "neues_projekt": ""
    }
   ],
   "parkplatz": [
@@ -1910,6 +1593,24 @@
     "datum": "2026-12-22",
     "potenzial": null,
     "einwand": "Das ist ein Verkauf von Geld gegen ein Versprechen, bevor Produkt, Kosten, Gewerbeanmeldung und Steuerfragen geklärt sind. Gutscheine haben eigene rechtliche Regeln (Verfall, Rückerstattung, Umsatzsteuer). Bis Weihnachten bleiben nur etwa 1",
+    "wild": false
+   },
+   {
+    "id": "I7",
+    "titel": "Remote-Wächter für Selbstbedienungs-Hofläden und 24/7-Automatenläden",
+    "beschreibung": "In Südkorea gibt es etwa 12.000 Läden ohne Personal. Mit ihnen ist eine Zweitbranche für Kameras, Zutrittskontrolle, Fernüberwachung und Wachdienst-Einsätze entstanden, weil die Diebstähle stark zugenommen haben. In Deutschland stehen Tausende Hofläden, Eier- und Kartoffelhäuschen und Automaten-Container im Land, meist mit Ehrlichkeitskasse. Man bietet Landwirten und Direktvermarktern ein Paket aus günstiger Kamera, KI-Auswertung und Alarm aufs Handy an, dazu einen Meldeweg an einen lokalen Part",
+    "datum": "2026-12-22",
+    "potenzial": 4,
+    "einwand": "Hofladen-Betreiber zahlen für Sicherheit selten mehr als 15–30 € im Monat. Für 1000 € bräuchte man 40 oder mehr Standorte, jeder mit Montage vor Ort, Support und strenger DSGVO-Pflicht bei Kameras an öffentlich zugänglichen Orten. Das passt",
+    "wild": false
+   },
+   {
+    "id": "I8",
+    "titel": "Haus-Kapitän: Sammelbestellung im Hausflur nach chinesischem Vorbild",
+    "beschreibung": "In China sammeln „Gruppenleiter“ per Chat die Bestellungen ihrer Nachbarn. Die Ware kommt am nächsten Tag an einen Abholpunkt, und der Leiter bekommt eine Provision von etwa 10–20 %. In Deutschland gibt es das als Alltagsmodell nicht, nur Food-Coops und Solawis mit viel Verwaltungsaufwand. Man baut eine einfache Bestell-Seite und einen Chat-Bot für Mehrfamilienhäuser und Straßenzüge. Regionale Bäcker, Obstbauern, Metzger oder Fischhändler liefern gebündelt an eine Adresse. Verdient wird mit eine",
+    "datum": "2026-12-22",
+    "potenzial": 3,
+    "einwand": "Das Modell gibt es in Deutschland schon: Marktschwärmer (aus Frankreich) und Food-Coops arbeiten genau so. Die Provision ist zu klein: 10 Haushalte à 30 € bei 10 % ergeben etwa 30 € pro Bestellrunde. Dazu kommt das Henne-Ei-Problem aus Erze",
     "wild": false
    }
   ],
@@ -1948,10 +1649,10 @@
   },
   {
    "datum": "2026-12-22",
-   "deals": 9,
+   "deals": 3,
    "go": 0,
-   "gewinn": 60.61,
-   "kasse": 246.74
+   "gewinn": 21.96,
+   "kasse": 245.86
   }
  ],
  "github": {

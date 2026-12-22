@@ -2,13 +2,13 @@
 
 [update] Das Tagesupdate: Heute wurde nichts gekauft und nichts verkauft. Lieber warten, als einen schlechten Deal zu machen. Der Researcher hat 0 neue Deals mit grünem Licht gefunden.
 
-[news] Neues vom Kiosk: Markt: Cardmarket: 30th Celebration Classic Collection bei rund 149 €. Markt: eBay führt Price Guide gegen Preismanipulation bei Pokémon-Karten ein.
+[news] Neues vom Kiosk: Termin: Standard-Rotation 2027: Termin noch nicht offiziell. Markt: Japan: Booster-Preiserhöhung ab Mai 2027.
 
-[researcher] In der Bibliothek hat der Researcher heute 3793 Angebote durchsucht und 629 Karten erkannt.
+[researcher] In der Bibliothek hat der Researcher heute 3867 Angebote durchsucht und 841 Karten erkannt.
 
-[kritiker] Vor Gericht: 0 Mal grünes Licht, 9 Mal genauer hinsehen. Lieber kein Deal als ein schlechter.
+[kritiker] Vor Gericht: 0 Mal grünes Licht, 3 Mal genauer hinsehen. Lieber kein Deal als ein schlechter.
 
-[deal] Der Deal des Tages: Glumanda 101/100 (Sturmtief). Einkauf 26,10 Euro, sicher verkaufbar für etwa 50,50 Euro.
+[deal] Der Deal des Tages: Pikachu & Zekrom GX 33/181 (Teams Sind Trumpf). Einkauf 28,30 Euro, sicher verkaufbar für etwa 48,78 Euro.
 
 [geschichte] Und heute schauen wir hinter die Kulissen: Bibliothek. Hier arbeitet der Researcher mit Lupe und Buch. Die Aufgabe: sucht jeden Morgen hunderte Angebote durch und vergleicht sie mit echten Verkaufspreisen.
 
