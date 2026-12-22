@@ -1,3 +1,5 @@
 requests>=2.31
+websocket-client>=1.7
+numpy>=1.26
 pyyaml>=6.0
 pillow>=10.1
