@@ -76,6 +76,8 @@ def scouten(cfg, gesehen):
     except Exception as e:
         info["status"] = f"Scout-Fehler: {e}"
         return [], info
+    if isinstance(roh, list):   # Claude hat nur die Liste geschickt
+        roh = {"angebote": roh}
 
     angebote = []
     for o in roh.get("angebote", [])[:15]:
@@ -112,7 +114,9 @@ def pruefen(cfg, angebote, news_text=""):
             a, _ = claude.frage(scfg.get("modell", "claude-sonnet-5-5"), KRITIKER,
                                 (f"AKTUELLE NEWS (Reprints/neue Sets beachten!):\n{news_text}\n\nANGEBOTE:\n" if news_text else "") + json.dumps([{k: o[k] for k in ("id", "karte", "sprache", "haendler", "domain", "gesamt", "uvp", "art", "hinweis", "bekannter_haendler")} for o in angebote], ensure_ascii=False),
                                 max_tokens=3000, websuche=scfg.get("websuchen_kritiker", 3))
-            urteile = {u["id"]: u for u in claude.json_aus(a).get("bewertungen", [])}
+            erg = claude.json_aus(a)
+            erg = {"bewertungen": erg} if isinstance(erg, list) else erg
+            urteile = {u["id"]: u for u in erg.get("bewertungen", []) if isinstance(u, dict) and "id" in u}
         except Exception:
             urteile = {}
     for o in angebote:

@@ -186,8 +186,11 @@ def main():
     print(f"Kritiker: {kritiker_info['status']}")
 
     # 2b) Markthalle: Sealed-Scout und Sealed-Kritiker
-    sealed_angebote, sealed_info = sealed.scouten(cfg, gesehen)
-    sealed_angebote = sealed.pruefen(cfg, sealed_angebote, news_text)
+    try:
+        sealed_angebote, sealed_info = sealed.scouten(cfg, gesehen)
+        sealed_angebote = sealed.pruefen(cfg, sealed_angebote, news_text)
+    except Exception as e:   # ein Gebäude darf nie den ganzen Tag lahmlegen
+        sealed_angebote, sealed_info = [], {"status": f"Fehler: {e}", "termine": []}
     print(f"Markthalle: {sealed_info['status']}")
 
     # 3) Finanzchef: Antworten einlesen, Rückfragen zu neuen Deals stellen, vorläufiger Stand

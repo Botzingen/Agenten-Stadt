@@ -58,14 +58,63 @@ def frage(modell, system, text, max_tokens=2000, websuche=0, temperatur=None, zi
 
 
 def json_aus(text):
-    """Holt das erste JSON-Objekt/-Array aus einer Antwort."""
-    text = re.sub(r"```(?:json)?", "", text)
+    """Holt das JSON aus einer Antwort. Robust gegen Quellenangaben wie [1] vor dem eigentlichen JSON
+    (nimmt das längste gültige Stück) und gegen abgeschnittene Antworten (schließt offene Klammern)."""
+    text = re.sub(r"```(?:json)?", "", text or "")
     dec = json.JSONDecoder()
-    for i, c in enumerate(text):
-        if c in "[{":
+    bestes, laenge = None, 0
+    i = 0
+    while i < len(text):
+        if text[i] in "[{":
             try:
-                obj, _ = dec.raw_decode(text[i:])
-                return obj
+                obj, ende = dec.raw_decode(text[i:])
+                if ende > laenge and (isinstance(obj, dict) or (isinstance(obj, list) and ende > 8)):
+                    bestes, laenge = obj, ende
+                if ende > 20:
+                    i += ende
+                    continue
             except json.JSONDecodeError:
-                continue
+                pass
+        i += 1
+    repariert = _reparieren(text)
+    if repariert is not None and (bestes is None or len(json.dumps(repariert)) > len(json.dumps(bestes)) + 10):
+        return repariert
+    if bestes is not None:
+        return bestes
     raise ValueError("Keine JSON-Antwort erhalten")
+
+
+def _reparieren(text):
+    """Abgeschnittenes JSON (max_tokens erreicht): bis zum letzten vollständigen Eintrag kürzen und Klammern schließen."""
+    start = min([p for p in (text.find("{"), text.find("[")) if p >= 0], default=-1)
+    if start < 0:
+        return None
+    roh = text[start:]
+    for schnitt in range(len(roh), 0, -1):
+        if roh[schnitt - 1] not in "}]\"0123456789el":
+            continue
+        stueck = roh[:schnitt]
+        stapel, in_text, esc = [], False, False
+        for c in stueck:
+            if in_text:
+                if esc:
+                    esc = False
+                elif c == "\\":
+                    esc = True
+                elif c == '"':
+                    in_text = False
+            elif c == '"':
+                in_text = True
+            elif c in "[{":
+                stapel.append("]" if c == "[" else "}")
+            elif c in "]}" and stapel:
+                stapel.pop()
+        if in_text:
+            continue
+        try:
+            return json.loads(stueck.rstrip().rstrip(",") + "".join(reversed(stapel)))
+        except json.JSONDecodeError:
+            continue
+        if len(roh) - schnitt > 4000:
+            break
+    return None

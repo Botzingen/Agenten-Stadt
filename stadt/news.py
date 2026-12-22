@@ -57,7 +57,7 @@ def holen(cfg, data, heute: date):
         a, _ = claude.frage(ncfg.get("modell", "claude-sonnet-5-5"), SYSTEM,
                             f"Heute ist der {heute.isoformat()}. Schon gemeldet (nicht wiederholen): {json.dumps(bekannt, ensure_ascii=False)}\n"
                             f"Höchstens {ncfg.get('max_meldungen', 5)} Meldungen, die wichtigsten zuerst.",
-                            max_tokens=2500, websuche=ncfg.get("websuchen", 4))
+                            max_tokens=4000, websuche=ncfg.get("websuchen", 4))
         roh = claude.json_aus(a).get("meldungen", [])
     except Exception as e:
         info["status"] = f"News-Fehler: {e}"
