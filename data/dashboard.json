@@ -1,6 +1,6 @@
 {
  "stadt": "Botzingen",
- "stand": "23.12.2026 20:39 (Kurzlauf)",
+ "stand": "23.12.2026 21:23 (Kurzlauf)",
  "deals": [
   {
    "id": "v1|820451484426|0",
@@ -508,13 +508,13 @@
   "kosten": 4.7,
   "gewinn": -79.19,
   "einnahmen": 0.0,
-  "stadtkosten_gesamt": 0.58,
-  "stadtkosten_monat": 0.58,
+  "stadtkosten_gesamt": 0.64,
+  "stadtkosten_monat": 0.64,
   "stadtkosten_posten": {
-   "Claude API": 0.58,
+   "Claude API": 0.64,
    "GitHub (kostenlos)": 0.0
   },
-  "kasse": 170.23,
+  "kasse": 170.17,
   "karten_im_lager": 3,
   "lager": [
    {
@@ -580,7 +580,7 @@
   ],
   "sealed_bestand": [],
   "sealed_einkauf": 0,
-  "stadtkosten_heute": 0,
+  "stadtkosten_heute": 0.0592,
   "rueckfragen": {
    "eingetragen": [],
    "unklar": [],
@@ -599,21 +599,21 @@
    "szenarien": {
     "vorsichtig": {
      "gewinn_handel": 35.13,
-     "stadtkosten": 21.74,
-     "ergebnis": 13.39,
-     "kasse_ende": 183.62
+     "stadtkosten": 23.94,
+     "ergebnis": 11.18,
+     "kasse_ende": 181.35
     },
     "wie bisher": {
      "gewinn_handel": 70.25,
-     "stadtkosten": 18.12,
-     "ergebnis": 52.14,
-     "kasse_ende": 222.37
+     "stadtkosten": 19.95,
+     "ergebnis": 50.3,
+     "kasse_ende": 220.47
     },
     "gut": {
      "gewinn_handel": 98.36,
-     "stadtkosten": 18.12,
-     "ergebnis": 80.24,
-     "kasse_ende": 250.47
+     "stadtkosten": 19.95,
+     "ergebnis": 78.4,
+     "kasse_ende": 248.57
     }
    },
    "annahmen": [
@@ -634,12 +634,12 @@
     "kanal": 0.0,
     "ideen": 0.0,
     "sonstiges": 0.0,
-    "stadtkosten": 0.58,
+    "stadtkosten": 0.64,
     "verkaeufe": 0,
-    "gesamt": -5.28
+    "gesamt": -5.34
    },
    "prozent": 0,
-   "fehlt": 1005.28,
+   "fehlt": 1005.34,
    "rest_tage": 9,
    "pro_tag_noetig": 111.7,
    "erreicht_diesen_monat": false,
@@ -649,12 +649,12 @@
    "verlauf": [
     {
      "monat": "2026-12",
-     "ergebnis": -5.28
+     "ergebnis": -5.34
     }
    ],
    "prognose": {
     "monat": "Januar 2027",
-    "ergebnis": 52.14,
+    "ergebnis": 50.3,
     "prozent": 5
    }
   }
@@ -831,14 +831,9 @@
   "datei": "reel.mp4",
   "regie": "Standard-Tagesvideo",
   "regiebuch": {
-   "formate": [],
-   "anweisungen": [],
-   "wuensche": [],
-   "clips": [],
-   "vorschlaege": [
+   "formate": [
     {
-     "id": "V1",
-     "datum": "2026-12-22",
+     "id": "F1",
      "name": "Der Stadtrat tagt",
      "idee": "Jede Woche liegt ein heikles Pokémon-Karten-Dilemma auf dem Tisch, zum Beispiel: Soll die Stadt eine überteuerte Karte kaufen, weil sie gerade hypet? Der Researcher liefert die Fakten, der Kritiker zerpflückt sie, und die Zuschauer stimmen in den Kommentaren mit 'JA' oder 'NEIN' ab. In der nächsten Folge fällt die Entscheidung, die Stadt handelt wirklich, und das Ergebnis wird gezeigt.",
      "regeln": "1) Hook: Das Dilemma als Frage in einem Satz. 2) Researcher: Zahlen und Fakten zur Karte, Preistrend, Seltenheit. 3) Kritiker: Gegenargumente und die Risiken. 4) Deal: Das konkrete Angebot mit Preis. 5) Outro: Abstimmungsaufruf 'JA oder NEIN in die Kommentare'. Ab Folge 2 beginnt der Hook mit dem Ergebnis der letzten Abstimmung (Prozentzahl der Kommentare) und dem Ausgang des Deals. Am Ende jeder Folge steht eine Stadtratsbilanz mit Gewinn und Verlust der Stadtkasse, die über die Serie mitläuft.",
@@ -851,12 +846,13 @@
       "deal",
       "outro"
      ],
-     "warum": "Abstimmungen machen Zuschauer zu Mitentscheidern, die in der nächsten Folge nachsehen, ob sie recht hatten, und die laufende Stadtkasse erzeugt Serienspannung.",
-     "status": "pilot gesendet"
+     "status": "aktiv",
+     "herkunft": "regisseur",
+     "gesendet": 0,
+     "zuletzt": ""
     },
     {
-     "id": "V2",
-     "datum": "2026-12-22",
+     "id": "F2",
      "name": "Das Siegel-Rätsel",
      "idee": "Jede Folge zeigt ein verschlossenes Sealed-Produkt, und die Stadt rätselt, was drinsteckt und ob sich das Öffnen lohnt. Die Zuschauer tippen in den Kommentaren auf die beste Karte oder den Wert des Inhalts. Die Auflösung kommt in der Folgewoche, und die besten Tipper werden namentlich im Reel genannt, sodass eine Rangliste der treuesten Rater entsteht.",
      "regeln": "1) Hook: 'Was steckt im Siegel?' mit einem Hinweis (Set, Preis, Jahr). 2) Sealed: Das Produkt in Szene gesetzt, mit drei Fakten dazu. 3) News: Ein aktueller Marktbezug, der den Wert beeinflussen könnte. 4) Geschichte: Eine kurze Anekdote aus der Stadt, wer das Siegel gefunden oder gekauft hat. 5) Outro: Tipp-Aufruf plus Hinweis auf die Auflösung. Ab Folge 2 beginnt der Hook mit der Auflösung der Vorwoche, den Namen der besten Tipper und dem Punktestand der Rater-Rangliste.",
@@ -869,10 +865,19 @@
       "geschichte",
       "outro"
      ],
-     "warum": "Das Raten mit namentlicher Nennung und Rangliste motiviert zum Kommentieren und bringt Zuschauer jede Woche zurück, um die Auflösung und ihre Platzierung zu sehen.",
-     "status": "pilot gesendet"
+     "status": "aktiv",
+     "herkunft": "regisseur",
+     "gesendet": 0,
+     "zuletzt": ""
     }
    ],
+   "anweisungen": [
+    "Die beiden Sprecherstimmen sind feste Charaktere mit eigener Persönlichkeit. Der Researcher ist der begeisterte Optimist und Daten-Nerd: Er liebt Karten und Zahlen, ist schnell Feuer und Flamme, schwärmt gern und übertreibt manchmal vor Eifer. Der Kritiker ist der trockene, leicht pessimistische Ske",
+    "Die beiden Charaktere reagieren aufeinander: Der Kritiker widerspricht dem Researcher oft, der Researcher lässt sich davon nicht entmutigen. Manchmal gibt es ein kurzes Wortgefecht, manchmal einigen sie sich überraschend, und selten gibt der Kritiker zu, dass der Researcher recht hat. Die Stimmung w"
+   ],
+   "wuensche": [],
+   "clips": [],
+   "vorschlaege": [],
    "verlauf": [
     {
      "datum": "2026-12-23",
@@ -881,55 +886,68 @@
      "titel": ""
     }
    ],
-   "antworten": [],
+   "antworten": [
+    {
+     "datum": "2026-12-23",
+     "text": "Alles klar, \"Der Stadtrat tagt\" ist übernommen: wöchentlich ein Dilemma, 8 Folgen, mit Abstimmung in den Kommentaren und laufender Stadtkasse."
+    },
+    {
+     "datum": "2026-12-23",
+     "text": "Einen Vorschlag V1 gibt es bei mir nicht, ich nehme an, du meinst V2, „Das Siegel-Rätsel“, und habe es übernommen. Es läuft wöchentlich zusätzlich zum Stadtrat, die erste Folge steht am Sonntag, 27.12. im Plan. Neue Ideen lege ich dir bei den nächsten Vorschlägen vor."
+    },
+    {
+     "datum": "2026-12-23",
+     "text": "Gute Idee, ab jetzt ist der Researcher der begeisterte Daten-Nerd und der Kritiker der trocken-pessimistische Skeptiker mit weichem Kern. Sie widersprechen sich, sticheln und einigen sich auch mal, nur Zahlen erfinden sie dafür nicht."
+    }
+   ],
    "videoplan": [
     {
      "datum": "2026-12-23",
      "wochentag": "Mi",
-     "art": "Standard",
-     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "art": "Reihe",
+     "was": "Der Stadtrat tagt – Folge 1 von 8",
      "tag": 1
     },
     {
      "datum": "2026-12-24",
      "wochentag": "Do",
-     "art": "Standard",
-     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "art": "geplant",
+     "was": "Heiligabend-Special: Jeder Agent der Stadt nennt seine Wunschkarte unterm Weihnachtsbaum, der Kritiker kommentiert trocken jede Wahl.",
      "tag": 2
     },
     {
      "datum": "2026-12-25",
      "wochentag": "Fr",
-     "art": "Standard",
-     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "art": "geplant",
+     "was": "Weihnachtsgeschichte aus der Stadt: Der Researcher erzählt, warum Sammler bei der ersten eigenen Karte nie vergessen, wie sie sich angefühlt hat. Ruhiges Reel, ",
      "tag": 3
     },
     {
      "datum": "2026-12-26",
      "wochentag": "Sa",
-     "art": "Standard",
-     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "art": "geplant",
+     "was": "Marktblick zwischen den Jahren: Was passiert nach Weihnachten typischerweise mit Karten-Preisen und Geschenke-Hype? Der Researcher ordnet ein, ohne konkrete Zah",
      "tag": 4
     },
     {
      "datum": "2026-12-27",
      "wochentag": "So",
-     "art": "Standard",
-     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "art": "geplant",
+     "was": "Das Siegel-Rätsel – Folge 1: Das Siegel-Rätsel, Folge 1: Ein verschlossenes Sealed-Produkt, Hinweis auf Set, Preis und Jahr. Die Zuschauer tippen in den Komment",
      "tag": 5
     },
     {
      "datum": "2026-12-28",
      "wochentag": "Mo",
-     "art": "Standard",
-     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "art": "geplant",
+     "was": "Der Kritiker zerlegt den größten Hype des Jahres: Welche Karte war überbewertet und welche Warnsignale gab es?",
      "tag": 6
     },
     {
      "datum": "2026-12-29",
      "wochentag": "Di",
-     "art": "Standard",
-     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "art": "geplant",
+     "was": "Jahresrückblick der Stadt: Die besten und schlechtesten Momente der Agenten, mit Teaser auf die Stadtrat-Entscheidung morgen.",
      "tag": 7
     }
    ],
@@ -937,7 +955,11 @@
    "probe": false
   },
   "clips": [],
-  "antworten": [],
+  "antworten": [
+   "Alles klar, \"Der Stadtrat tagt\" ist übernommen: wöchentlich ein Dilemma, 8 Folgen, mit Abstimmung in den Kommentaren und laufender Stadtkasse.",
+   "Einen Vorschlag V1 gibt es bei mir nicht, ich nehme an, du meinst V2, „Das Siegel-Rätsel“, und habe es übernommen. Es läuft wöchentlich zusätzlich zum Stadtrat, die erste Folge steht am Sonntag, 27.12. im Plan. Neue Ideen lege ich dir bei den nächsten Vorschlägen vor.",
+   "Gute Idee, ab jetzt ist der Researcher der begeisterte Daten-Nerd und der Kritiker der trocken-pessimistische Skeptiker mit weichem Kern. Sie widersprechen sich, sticheln und einigen sich auch mal, nur Zahlen erfinden sie dafür nicht."
+  ],
   "neue_vorschlaege": 0
  },
  "news": {
@@ -1263,7 +1285,7 @@
   "projekt": "Amateurfußball – Print on Demand",
   "status": "Tag 7: P0 Amateurfußball – Print on Demand · Umsetzung – 4 Ideen, 1 geparkt, 0 verworfen",
   "konzept": "# Konzept: Erinnerungskarten für den Amateurfußball\n\n## Kurzfassung\nWir verkaufen Erinnerungskarten für einen konkreten Anlass im Amateurfußball (Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied). Gedruckt wird per Print on Demand, also ohne Lager. Einstieg ist die **Meilenstein-Karte**. Mannschafts-Sets und eine Gegner-Karte folgen später. Die Spieldaten liefert der Besteller selbst, wir greifen nichts von fussball.de ab. Der erste Test läuft **ohne Foto und ohne Automatisierung**: Wir tippen die ersten 5–10 Karten von Hand und messen die Zeit pro Karte. Bevor wir Preise festlegen, klären wir Stück- und Versandkosten, denn bei Einzelstücken entscheidet oft der Versand über die Marge.\n\n## Produkt\n**1. Einstieg: Meilenstein-Karte (eine Karte, ein Anlass)**\n- Anlässe: Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied.\n- Inhalt: Name, Datum, Ort, Ergebnis, Tore und ein kurzer Text zum besonderen Moment.\n- Design: neutral, frei wählbare Vereinsfarben, ohne Wappen, im Test ohne Foto.\n- Zwei Stufen im Test:\n  - **Digitaler Entwurf** mit Wasserzeichen und niedriger Auflösung, kostenlos.\n  - **Gedruckte Karte.**\n- Gezählt wird, wer vom Entwurf zur gedruckten Karte wechselt.\n- Ein Geschenkset kommt erst, wenn jemand danach fragt oder der Kartenverkauf läuft.\n\n**2. Ausbau: Mannschafts-Kartenset**\n- Kader plus Trainer, Betreuer und Platzwart, mit Rollen wie \"Kapitän\" oder \"Dauerbrenner\".\n- Trainer oder Kassenwart bestellen vorab für das Team. Das bedeutet kein Lagerrisiko und voraussichtlich mehr Umsatz pro Bestellung (Annahme, der Test muss sie prüfen).\n\n**3. Zusatz: Gegner-Karte**\n- Optionale Karte für den besten Gegenspieler, zunächst nur als Test, ob die Geste ankommt.\n\n## Zielgruppe\nKäufer und Entscheider sind oft verschiedene Personen.\n- **Eltern, Partner, Großeltern:** Sie zahlen die Einzelkarte. Das ist unser Startpunkt.\n- **Trainer, Kassenwart, Jugendleiter, Vorstand:** Sie bestellen Sets oder müssen etwas erlauben (z. B. Weiterleitung im Mannschaftschat, Wappen). Wer was entscheidet, ist noch eine Vermutung, die wir prüfen.\n- Start mit einem kleinen, persönlich bekannten Umfeld.\n\n## Preise & Kosten\n- Es gibt noch keine belastbaren Zahlen. Preise legen wir erst fest, wenn die echten Stückkosten feststehen.\n- Regel: Verkaufspreis minus Druck, Versand, Gebühren und Steuern ergibt den Gewinn pro Karte. Daraus rechnen wir aus, wie viele Verkäufe das Stadtziel (1000 € Gewinn im Monat) braucht.\n- **Zeit zählt als Kostenfaktor:** Wir stoppen die Minuten pro Karte (Daten prüfen, Text, Vorlage befüllen, Export). Jede Minute Handarbeit frisst die Marge.\n- **Versand zuerst klären:** Bei 2–3 Anbietern fragen wir Druck- und Versandkosten pro Karte, Sammellieferung und Datenschutz/Qualität an.\n- **Versandmodell:** Einzelversand an den Käufer ist der Standard. Sammelversand an Trainer oder Kassenwart nur, wenn die Anbieter ihn erlauben und er wirklich spart.\n- **Preismodell:** Zuerst nur Einzelkarten. Pakete und Abos erst, wenn Einzelkäufe laufen.\n- Kosten bis zum Test (Schätzung): niedrig, im Wesentlichen ein paar Musterdrucke plus Zeit.\n\n## Umsetzung\n**Stufe 1 (Test, ohne Programmieren):**\n- Ein einfaches Online-Formular mit Tabelle als Ablage. Felder: Anlass, Vorname, Datum, Ort, Ergebnis, Tore, **\"Was ist passiert? 1–2 Stichworte\"** (mit Beispiel, z. B. \"Elfmeter in der 89. Minute\") und E-Mail-Adresse. Kein Foto-Upload.\n- Aus den Stichworten macht Claude 2–3 Textvorschläge, vom nüchternen bis zum humorvollen Ton. Der Besteller wählt einen. In Claude geben wir nur Stichworte ein, möglichst keine Nachnamen oder Details von Kindern.\n- Eine Design-Vorlage pro Anlass, mit Claude als Hilfe beim Bauen. Die ersten 5–10 Karten tippst du von Hand in die Vorlage und notierst, wo es hakt.\n- Vor dem Tool-Einsatz prüfen: Wo liegen die Daten (Anbieter, Serverstandort, Auftragsverarbeitung)?\n- 2–3 Musterdrucke bestellen und Qualität prüfen, bevor etwas verkauft wird.\n- Bei Übergabe über den Trainer wird jede Karte einzeln im Umschlag verpackt.\n\n**Stufe 2 (erst nach den ersten Bestellungen):**\n- Nur wenn die Zeit pro Karte zu hoch ist, prüfen wir eine Serienfunktion, die Tabellendaten in die Vorlage zieht (z. B. Canva Bulk Create, meines Wissens kostenpflichtig, bitte aktuell nachsehen). So automatisieren wir nur, was sich wirklich lohnt.\n- Foto-Upload bei Erwachsenen kann dann geprüft werden. Bei Jugendlichen bleibt er geparkt.\n\n**Warum so?** Wer vor dem ersten Verkauf Technik baut, zahlt für eine Nachfrage, die noch niemand bestätigt hat. Die Handarbeit im Test zeigt dir, was sich wirklich automatisieren lässt.\n\n## Recht\n- Keine Daten von fussball.de und keine Logos von DFB oder Ligen.\n- Vereinswappen nur mit schriftlicher Zustimmung des Vereins.\n- **Jugendliche:** Die Einwilligung der Eltern brauchen wir schon für Name und Spieldaten, nicht erst für ein Foto. Ein Pflicht-Haken im Formular beweist nicht, dass ein Elternteil ihn gesetzt hat. Deshalb bekommen die Eltern für jede Karte mit einem Jugendlichen eine kurze Bestätigungsmail (Textvorlage, zunächst manuell versendet). Die Antwort vermerken wir in der Tabelle. Ohne Bestätigung gibt es keine Karte, auch keine Gegner-Karte.\n- Der Text enthält auch Hinweise zu Widerruf und Löschung. Die Formulierung vor dem ersten Einsatz fachlich prüfen lassen (Kosten unbekannt).\n- Namen und Angaben werden nur für den Auftrag genutzt und danach gelöscht, soweit möglich. Datenschutzerklärung und Impressum sind nötig.\n- Beim Sammelversand sieht der Trainer sonst, wer was bestellt hat. Daher die Einzelverpackung.\n- Offen vor dem ersten Verkauf: Gewerbeanmeldung, Steuern, Widerrufsrecht bei personalisierter Ware. Ich bin kein Rechtsberater, bitte fachlich prüfen lassen.\n\n## Marketing\n- Der Anlass steht im Mittelpunkt der Ansprache, nicht das Produkt.\n- **Weg über den Mannschaftschat:** ein kurzer, teilbarer Text mit Bild, z. B. \"Wann war das erste Tor deines Kindes?\". Ein Trainer oder Elternteil leitet ihn freiwillig weiter. Wer antwortet, bekommt einen kostenlosen digitalen Entwurf mit Wasserzeichen. Wir schreiben niemanden ungefragt an. Antworten mit Kindernamen gehen privat an uns, nicht in die Gruppe. Entwürfe für Jugendliche gibt es nur mit Zustimmung der Eltern.\n- Die Gegner-Karte kann als Gesprächsanlass zwischen Vereinen dienen.\n- Social-Media-Grafiken kommen erst später.\n\n## Nächster Test\n1. **Anbieteranfrage** (0 €): 2–3 Print-on-Demand-Anbieter nach Stückpreis, Versand und Sammellieferung fragen, Ergebnisse in eine Tabelle.\n2. **Mini-Umfrage** mit 5–8 Personen aus dem Bekanntenkreis (0 €): Wer entscheidet, wer zahlt, wer müsste erlauben?\n3. Vorlage \"Erstes Tor\" bauen, neutral, ohne Wappen und ohne Foto. Einfaches Formular mit Tabelle dazu, inklusive Stichwortfeld.\n4. 2–3 Musterdrucke bestellen, Qualität und echte Kosten notieren.\n5. Mannschaftschat-Aufruf über einen bekannten Trainer oder ein Elternteil testen. Die ersten 5–10 Karten von Hand bauen und Minuten pro Karte notieren. Gezählt wird, wie viele antworten, wie viele vom Entwurf zur gedruckten Karte wechseln und ob jemand einen Preis nennt.\n6. Erst danach über Preise, Sets, Automatisierung und Geschenkset entscheiden. Eine Kaufzusage zählt mehr als freundliches Lob.\n\n## Offene Punkte\n- Echte Druck- und Versandkosten, Sammellieferung ja oder nein, danach ein Preisrahmen.\n- Auswahl des Print-on-Demand-Anbieters (Qualität, Versand, Datenschutz).\n- Formular-Tool: Datenschutz, Standort der Daten, Kosten.\n- Elternbestätigung: Textvorlage und rechtliche Prüfung.\n- Foto: im Test entfällt es. Später höchstens für Erwachsene, bei Jugendlichen geparkt.\n- Gewerbeanmeldung und Steuerfragen.\n- Vereinsprovision für die Mannschaftskasse: erst prüfen, wenn die echten Kosten bekannt sind. Die Marge muss danach noch positiv sein, steuerliche und vereinsrechtliche Fragen sind vorher zu klären.\n",
-  "entscheidungen": "# Deine Entscheidungen\n\nHier sammelt die Werkstatt deine Antworten auf die Berichte. Sie gelten für alle weiteren Ideen.\nDu kannst hier auch selbst etwas dazuschreiben.\n\n\n## 2026-12-22 – Deine Bewertungen\n- 👎 nicht weiterverfolgen: I5 „Gutschein 'Dein erstes Tor': Weihnachtstest ohne Anlass“\n",
+  "entscheidungen": "# Deine Entscheidungen\n\nHier sammelt die Werkstatt deine Antworten auf die Berichte. Sie gelten für alle weiteren Ideen.\nDu kannst hier auch selbst etwas dazuschreiben.\n\n\n## 2026-12-22 – Deine Bewertungen\n- 👎 nicht weiterverfolgen: I5 „Gutschein 'Dein erstes Tor': Weihnachtstest ohne Anlass“\n\n## 2026-12-23 – Deine Bewertungen\n- 👎 nicht weiterverfolgen: I15 „QR-Karte: Das Tor als Video hinter der Karte“ – Gibt es nicht im Amatuerbereich\n\n## 2026-12-23 – Deine Bewertungen\n- 👎 nicht weiterverfolgen: I14 „Sprachnachricht statt Textfeld: \"Erzähl den Moment\"“ – ne nicht gut wird keiner machen von kollegen\n\n## 2026-12-23 – Deine Bewertungen\n- 👎 nicht weiterverfolgen: I13 „Einwilligung als Tor zum Foto-Upload“\n\n## 2026-12-23 – Deine Bewertungen\n- 👍 mehr davon: I1 „Content: Warum Vorbestellpreise oft Hype-Preise sind“ – Content immer gut und auch eine gute content idee, abeer gerne auch bald dann andere Themen\n\n## 2026-12-23 – Deine Bewertungen\n- 👍 mehr davon: I12 „Ein-Link-Bestellung: Formular, Tabelle, Vorlage“ – foto soll doch direkt mit einbezihbar sein aber nur herren berich\n\n## 2026-12-23 – Deine Bewertungen\n- 🧭 Richtung für P0 „Amateurfußball – Print on Demand“: Sollte Vereine und Spieler sein, dann kreativ als geschenke oder als auszeichnungen für den spieler. Eventuell auch bezogen von spielernoten von Prematch der App\n\n## 2026-12-23 – Antwort auf Bericht #4\nFragen:\n1. Sollen die ersten Testkarten komplett ohne Foto laufen (nur Text, Daten und Vereinsfarben)?\n2. Sollen wir den ersten Test auf Erwachsenen- und Herrenteams beschränken und Jugendliche erst danach angehen, damit der Elternaufwand und das Datenschutzrisiko zu Beginn entfallen?\n3. Soll der erste Test nur mit erwachsenen Spielern (ohne Jugendliche) starten, um die Einwilligung der Eltern zunächst auszuklammern?\n4. Soll der Test zuerst nur mit Einzelversand an die Käufer laufen und Sammelversand an den Trainer erst später dazukommen?\n5. Bist du bereit, für 2–3 Musterdrucke etwa 30 € (Schätzung, Anbieter noch ungeprüft) auszugeben?\nDeine Antwort:\n> 1 nein, 2 ja, 3 ja, 4 ja, 5 ja\n> \n> Meinung: Geht schon in die Richtige Richtung.\n",
   "tage": [
    {
     "datum": "2026-12-21",
@@ -1653,51 +1675,6 @@
     "potenzial": null,
     "einwand": "",
     "wild": false
-   },
-   {
-    "id": "I2",
-    "titel": "Feste Ankauf-Checkliste: Fake-Check plus Preisquellen",
-    "beschreibung": "Aus dem Elbenwald-Ratgeber (8 Tests) und dem Preisvergleich Cardmarket/eBay eine kurze Pflicht-Checkliste für jeden Ankauf erstellen und als Content-Beitrag aufbereiten. _Kritiker (GO): Eine Checkliste bringt allein keinen Gewinn, und ein Content-Beitrag zu Fake-Karten ist wenig besonders, weil es viele ähnliche Ratgeber gibt. Der Aufwand lohnt sich nur, wenn die Liste kurz bleibt und für den eigenen Ankauf gedacht ist. Die eBay-Price-Guide-Meldung konnte ich im Web nicht bestätige_",
-    "datum": "2026-12-22",
-    "potenzial": null,
-    "einwand": "",
-    "wild": false
-   },
-   {
-    "id": "I5",
-    "titel": "Gutschein 'Dein erstes Tor': Weihnachtstest ohne Anlass",
-    "beschreibung": "Großeltern oder Eltern kaufen jetzt einen Gutschein für eine Karte, die erst nach dem echten Anlass erstellt wird, z. B. dem ersten Tor. Der Gutschein ist selbst ein kleiner Papierumschlag zum Verschenken. Das testet, ob jemand überhaupt Geld für die Idee ausgibt, bevor du Stückkosten kennst. Vorher klären: Gutscheine haben steuerliche und rechtliche Besonderheiten, Verfallsfristen und Rückerstattung. Das bitte fachlich prüfen lassen. Jugendliche brauchen dabei weiterhin die Einwilligung der Elt",
-    "datum": "2026-12-22",
-    "potenzial": null,
-    "einwand": "Das ist ein Verkauf von Geld gegen ein Versprechen, bevor Produkt, Kosten, Gewerbeanmeldung und Steuerfragen geklärt sind. Gutscheine haben eigene rechtliche Regeln (Verfall, Rückerstattung, Umsatzsteuer). Bis Weihnachten bleiben nur etwa 1",
-    "wild": false
-   },
-   {
-    "id": "I7",
-    "titel": "Remote-Wächter für Selbstbedienungs-Hofläden und 24/7-Automatenläden",
-    "beschreibung": "In Südkorea gibt es etwa 12.000 Läden ohne Personal. Mit ihnen ist eine Zweitbranche für Kameras, Zutrittskontrolle, Fernüberwachung und Wachdienst-Einsätze entstanden, weil die Diebstähle stark zugenommen haben. In Deutschland stehen Tausende Hofläden, Eier- und Kartoffelhäuschen und Automaten-Container im Land, meist mit Ehrlichkeitskasse. Man bietet Landwirten und Direktvermarktern ein Paket aus günstiger Kamera, KI-Auswertung und Alarm aufs Handy an, dazu einen Meldeweg an einen lokalen Part",
-    "datum": "2026-12-22",
-    "potenzial": 4,
-    "einwand": "Hofladen-Betreiber zahlen für Sicherheit selten mehr als 15–30 € im Monat. Für 1000 € bräuchte man 40 oder mehr Standorte, jeder mit Montage vor Ort, Support und strenger DSGVO-Pflicht bei Kameras an öffentlich zugänglichen Orten. Das passt",
-    "wild": false
-   },
-   {
-    "id": "I8",
-    "titel": "Haus-Kapitän: Sammelbestellung im Hausflur nach chinesischem Vorbild",
-    "beschreibung": "In China sammeln „Gruppenleiter“ per Chat die Bestellungen ihrer Nachbarn. Die Ware kommt am nächsten Tag an einen Abholpunkt, und der Leiter bekommt eine Provision von etwa 10–20 %. In Deutschland gibt es das als Alltagsmodell nicht, nur Food-Coops und Solawis mit viel Verwaltungsaufwand. Man baut eine einfache Bestell-Seite und einen Chat-Bot für Mehrfamilienhäuser und Straßenzüge. Regionale Bäcker, Obstbauern, Metzger oder Fischhändler liefern gebündelt an eine Adresse. Verdient wird mit eine",
-    "datum": "2026-12-22",
-    "potenzial": 3,
-    "einwand": "Das Modell gibt es in Deutschland schon: Marktschwärmer (aus Frankreich) und Food-Coops arbeiten genau so. Die Provision ist zu klein: 10 Haushalte à 30 € bei 10 % ergeben etwa 30 € pro Bestellrunde. Dazu kommt das Henne-Ei-Problem aus Erze",
-    "wild": false
-   },
-   {
-    "id": "I15",
-    "titel": "QR-Karte: Das Tor als Video hinter der Karte",
-    "beschreibung": "Auf die Rückseite der gedruckten Karte kommt ein QR-Code. Er führt zu einer privaten Mini-Seite mit dem Handyclip vom Tor, den die Eltern selbst hochladen, dazu Datum und Ergebnis. Die Karte wird so zum Erinnerungsstück zum Anfassen und Anschauen, und jede Karte ist ein kleiner Mehrwert gegenüber Standard-Postern. Wahrscheinlich ist das für heute zu groß: Es braucht Hosting, Datenschutz für Videos von Kindern und ein Löschkonzept. Für einen Mini-Test reicht ein privater Link auf einen Cloud-Ordn",
-    "datum": "2026-12-23",
-    "potenzial": null,
-    "einwand": "Ein schöner Mehrwert, aber heute zu groß: Videos von Kindern brauchen Hosting, Zugriffsschutz und ein Löschkonzept, und es ist unklar, ob jemand dafür mehr zahlt. Ein Cloud-Link mit Zugriff für alle, die ihn kennen, ist auf einer gedruckten",
-    "wild": true
    }
   ],
   "stimmen": {
@@ -1706,10 +1683,40 @@
     "grund": "",
     "titel": "Gutschein 'Dein erstes Tor': Weihnachtstest ohne Anlass",
     "datum": "2026-12-22"
+   },
+   "I15": {
+    "plus": false,
+    "grund": "Gibt es nicht im Amatuerbereich",
+    "titel": "QR-Karte: Das Tor als Video hinter der Karte",
+    "datum": "2026-12-23"
+   },
+   "I14": {
+    "plus": false,
+    "grund": "ne nicht gut wird keiner machen von kollegen",
+    "titel": "Sprachnachricht statt Textfeld: \"Erzähl den Moment\"",
+    "datum": "2026-12-23"
+   },
+   "I13": {
+    "plus": false,
+    "grund": "",
+    "titel": "Einwilligung als Tor zum Foto-Upload",
+    "datum": "2026-12-23"
+   },
+   "I1": {
+    "plus": true,
+    "grund": "Content immer gut und auch eine gute content idee, abeer gerne auch bald dann andere Themen",
+    "titel": "Content: Warum Vorbestellpreise oft Hype-Preise sind",
+    "datum": "2026-12-23"
+   },
+   "I12": {
+    "plus": true,
+    "grund": "foto soll doch direkt mit einbezihbar sein aber nur herren berich",
+    "titel": "Ein-Link-Bestellung: Formular, Tabelle, Vorlage",
+    "datum": "2026-12-23"
    }
   },
-  "bericht_url": "https://github.com/Botzingen/Agenten-Stadt/issues/4",
-  "offen": true,
+  "bericht_url": "",
+  "offen": false,
   "projekte": [
    {
     "id": "P0",
@@ -1744,14 +1751,8 @@
  "github": {
   "repo": "Botzingen/Agenten-Stadt",
   "kasse_issue": 3,
-  "ideen_issue": 4,
-  "ideen_fragen": [
-   "Sollen die ersten Testkarten komplett ohne Foto laufen (nur Text, Daten und Vereinsfarben)?",
-   "Sollen wir den ersten Test auf Erwachsenen- und Herrenteams beschränken und Jugendliche erst danach angehen, damit der Elternaufwand und das Datenschutzrisiko zu Beginn entfallen?",
-   "Soll der erste Test nur mit erwachsenen Spielern (ohne Jugendliche) starten, um die Einwilligung der Eltern zunächst auszuklammern?",
-   "Soll der Test zuerst nur mit Einzelversand an die Käufer laufen und Sammelversand an den Trainer erst später dazukommen?",
-   "Bist du bereit, für 2–3 Musterdrucke etwa 30 € (Schätzung, Anbieter noch ungeprüft) auszugeben?"
-  ],
+  "ideen_issue": null,
+  "ideen_fragen": [],
   "briefkasten_issue": 1
  }
 }

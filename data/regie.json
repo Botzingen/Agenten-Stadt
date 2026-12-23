@@ -1,6 +1,48 @@
 {
- "formate": [],
- "anweisungen": [],
+ "formate": [
+  {
+   "id": "F1",
+   "name": "Der Stadtrat tagt",
+   "idee": "Jede Woche liegt ein heikles Pokémon-Karten-Dilemma auf dem Tisch, zum Beispiel: Soll die Stadt eine überteuerte Karte kaufen, weil sie gerade hypet? Der Researcher liefert die Fakten, der Kritiker zerpflückt sie, und die Zuschauer stimmen in den Kommentaren mit 'JA' oder 'NEIN' ab. In der nächsten Folge fällt die Entscheidung, die Stadt handelt wirklich, und das Ergebnis wird gezeigt.",
+   "regeln": "1) Hook: Das Dilemma als Frage in einem Satz. 2) Researcher: Zahlen und Fakten zur Karte, Preistrend, Seltenheit. 3) Kritiker: Gegenargumente und die Risiken. 4) Deal: Das konkrete Angebot mit Preis. 5) Outro: Abstimmungsaufruf 'JA oder NEIN in die Kommentare'. Ab Folge 2 beginnt der Hook mit dem Ergebnis der letzten Abstimmung (Prozentzahl der Kommentare) und dem Ausgang des Deals. Am Ende jeder Folge steht eine Stadtratsbilanz mit Gewinn und Verlust der Stadtkasse, die über die Serie mitläuft.",
+   "folgen": 8,
+   "rhythmus_tage": 7,
+   "szenen": [
+    "hook",
+    "researcher",
+    "kritiker",
+    "deal",
+    "outro"
+   ],
+   "status": "aktiv",
+   "herkunft": "regisseur",
+   "gesendet": 0,
+   "zuletzt": ""
+  },
+  {
+   "id": "F2",
+   "name": "Das Siegel-Rätsel",
+   "idee": "Jede Folge zeigt ein verschlossenes Sealed-Produkt, und die Stadt rätselt, was drinsteckt und ob sich das Öffnen lohnt. Die Zuschauer tippen in den Kommentaren auf die beste Karte oder den Wert des Inhalts. Die Auflösung kommt in der Folgewoche, und die besten Tipper werden namentlich im Reel genannt, sodass eine Rangliste der treuesten Rater entsteht.",
+   "regeln": "1) Hook: 'Was steckt im Siegel?' mit einem Hinweis (Set, Preis, Jahr). 2) Sealed: Das Produkt in Szene gesetzt, mit drei Fakten dazu. 3) News: Ein aktueller Marktbezug, der den Wert beeinflussen könnte. 4) Geschichte: Eine kurze Anekdote aus der Stadt, wer das Siegel gefunden oder gekauft hat. 5) Outro: Tipp-Aufruf plus Hinweis auf die Auflösung. Ab Folge 2 beginnt der Hook mit der Auflösung der Vorwoche, den Namen der besten Tipper und dem Punktestand der Rater-Rangliste.",
+   "folgen": 8,
+   "rhythmus_tage": 7,
+   "szenen": [
+    "hook",
+    "sealed",
+    "news",
+    "geschichte",
+    "outro"
+   ],
+   "status": "aktiv",
+   "herkunft": "regisseur",
+   "gesendet": 0,
+   "zuletzt": ""
+  }
+ ],
+ "anweisungen": [
+  "Die beiden Sprecherstimmen sind feste Charaktere mit eigener Persönlichkeit. Der Researcher ist der begeisterte Optimist und Daten-Nerd: Er liebt Karten und Zahlen, ist schnell Feuer und Flamme, schwärmt gern und übertreibt manchmal vor Eifer. Der Kritiker ist der trockene, leicht pessimistische Ske",
+  "Die beiden Charaktere reagieren aufeinander: Der Kritiker widerspricht dem Researcher oft, der Researcher lässt sich davon nicht entmutigen. Manchmal gibt es ein kurzes Wortgefecht, manchmal einigen sie sich überraschend, und selten gibt der Kritiker zu, dass der Researcher recht hat. Die Stimmung w"
+ ],
  "wuensche": [],
  "vorschlaege": [
   {
@@ -19,7 +61,7 @@
     "outro"
    ],
    "warum": "Abstimmungen machen Zuschauer zu Mitentscheidern, die in der nächsten Folge nachsehen, ob sie recht hatten, und die laufende Stadtkasse erzeugt Serienspannung.",
-   "status": "pilot gesendet"
+   "status": "übernommen"
   },
   {
    "id": "V2",
@@ -37,7 +79,7 @@
     "outro"
    ],
    "warum": "Das Raten mit namentlicher Nennung und Rangliste motiviert zum Kommentieren und bringt Zuschauer jede Woche zurück, um die Auflösung und ihre Platzierung zu sehen.",
-   "status": "pilot gesendet"
+   "status": "übernommen"
   }
  ],
  "verlauf": [
@@ -48,10 +90,54 @@
    "titel": ""
   }
  ],
- "antworten": [],
+ "antworten": [
+  {
+   "datum": "2026-12-23",
+   "text": "Alles klar, \"Der Stadtrat tagt\" ist übernommen: wöchentlich ein Dilemma, 8 Folgen, mit Abstimmung in den Kommentaren und laufender Stadtkasse."
+  },
+  {
+   "datum": "2026-12-23",
+   "text": "Einen Vorschlag V1 gibt es bei mir nicht, ich nehme an, du meinst V2, „Das Siegel-Rätsel“, und habe es übernommen. Es läuft wöchentlich zusätzlich zum Stadtrat, die erste Folge steht am Sonntag, 27.12. im Plan. Neue Ideen lege ich dir bei den nächsten Vorschlägen vor."
+  },
+  {
+   "datum": "2026-12-23",
+   "text": "Gute Idee, ab jetzt ist der Researcher der begeisterte Daten-Nerd und der Kritiker der trocken-pessimistische Skeptiker mit weichem Kern. Sie widersprechen sich, sticheln und einigen sich auch mal, nur Zahlen erfinden sie dafür nicht."
+  }
+ ],
  "clips": [],
  "tag_eins": "2026-12-23",
- "plan": [],
+ "plan": [
+  {
+   "datum": "2026-12-24",
+   "text": "Heiligabend-Special: Jeder Agent der Stadt nennt seine Wunschkarte unterm Weihnachtsbaum, der Kritiker kommentiert trocken jede Wahl.",
+   "format": ""
+  },
+  {
+   "datum": "2026-12-25",
+   "text": "Weihnachtsgeschichte aus der Stadt: Der Researcher erzählt, warum Sammler bei der ersten eigenen Karte nie vergessen, wie sie sich angefühlt hat. Ruhiges Reel, warme Stimmung.",
+   "format": ""
+  },
+  {
+   "datum": "2026-12-26",
+   "text": "Marktblick zwischen den Jahren: Was passiert nach Weihnachten typischerweise mit Karten-Preisen und Geschenke-Hype? Der Researcher ordnet ein, ohne konkrete Zahlen zu erfinden.",
+   "format": ""
+  },
+  {
+   "datum": "2026-12-27",
+   "text": "Das Siegel-Rätsel, Folge 1: Ein verschlossenes Sealed-Produkt, Hinweis auf Set, Preis und Jahr. Die Zuschauer tippen in den Kommentaren, die Auflösung kommt nächste Woche.",
+   "format": "Das Siegel-Rätsel"
+  },
+  {
+   "datum": "2026-12-28",
+   "text": "Der Kritiker zerlegt den größten Hype des Jahres: Welche Karte war überbewertet und welche Warnsignale gab es?",
+   "format": ""
+  },
+  {
+   "datum": "2026-12-29",
+   "text": "Jahresrückblick der Stadt: Die besten und schlechtesten Momente der Agenten, mit Teaser auf die Stadtrat-Entscheidung morgen.",
+   "format": ""
+  }
+ ],
  "stadt_reset": "2026-12-23",
  "probe_verlauf": [
   {

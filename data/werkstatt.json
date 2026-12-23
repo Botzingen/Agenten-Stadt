@@ -400,7 +400,13 @@
    "status": "aktiv",
    "konzept": "ideen/konzept.md",
    "themen_nr": 4,
-   "zuletzt": "2026-12-23"
+   "zuletzt": "2026-12-23",
+   "richtung": [
+    {
+     "datum": "2026-12-23",
+     "text": "Sollte Vereine und Spieler sein, dann kreativ als geschenke oder als auszeichnungen für den spieler. Eventuell auch bezogen von spielernoten von Prematch der App"
+    }
+   ]
   }
  ],
  "briefkasten_issue": 1,
@@ -415,61 +421,46 @@
    "potenzial": null,
    "einwand": "",
    "wild": false
-  },
-  {
-   "id": "I2",
-   "titel": "Feste Ankauf-Checkliste: Fake-Check plus Preisquellen",
-   "beschreibung": "Aus dem Elbenwald-Ratgeber (8 Tests) und dem Preisvergleich Cardmarket/eBay eine kurze Pflicht-Checkliste für jeden Ankauf erstellen und als Content-Beitrag aufbereiten. _Kritiker (GO): Eine Checkliste bringt allein keinen Gewinn, und ein Content-Beitrag zu Fake-Karten ist wenig besonders, weil es viele ähnliche Ratgeber gibt. Der Aufwand lohnt sich nur, wenn die Liste kurz bleibt und für den eigenen Ankauf gedacht ist. Die eBay-Price-Guide-Meldung konnte ich im Web nicht bestätige_",
-   "datum": "2026-12-22",
-   "potenzial": null,
-   "einwand": "",
-   "wild": false
-  },
-  {
-   "id": "I5",
-   "titel": "Gutschein 'Dein erstes Tor': Weihnachtstest ohne Anlass",
-   "beschreibung": "Großeltern oder Eltern kaufen jetzt einen Gutschein für eine Karte, die erst nach dem echten Anlass erstellt wird, z. B. dem ersten Tor. Der Gutschein ist selbst ein kleiner Papierumschlag zum Verschenken. Das testet, ob jemand überhaupt Geld für die Idee ausgibt, bevor du Stückkosten kennst. Vorher klären: Gutscheine haben steuerliche und rechtliche Besonderheiten, Verfallsfristen und Rückerstattung. Das bitte fachlich prüfen lassen. Jugendliche brauchen dabei weiterhin die Einwilligung der Elt",
-   "datum": "2026-12-22",
-   "potenzial": null,
-   "einwand": "Das ist ein Verkauf von Geld gegen ein Versprechen, bevor Produkt, Kosten, Gewerbeanmeldung und Steuerfragen geklärt sind. Gutscheine haben eigene rechtliche Regeln (Verfall, Rückerstattung, Umsatzsteuer). Bis Weihnachten bleiben nur etwa 1",
-   "wild": false
-  },
-  {
-   "id": "I7",
-   "titel": "Remote-Wächter für Selbstbedienungs-Hofläden und 24/7-Automatenläden",
-   "beschreibung": "In Südkorea gibt es etwa 12.000 Läden ohne Personal. Mit ihnen ist eine Zweitbranche für Kameras, Zutrittskontrolle, Fernüberwachung und Wachdienst-Einsätze entstanden, weil die Diebstähle stark zugenommen haben. In Deutschland stehen Tausende Hofläden, Eier- und Kartoffelhäuschen und Automaten-Container im Land, meist mit Ehrlichkeitskasse. Man bietet Landwirten und Direktvermarktern ein Paket aus günstiger Kamera, KI-Auswertung und Alarm aufs Handy an, dazu einen Meldeweg an einen lokalen Part",
-   "datum": "2026-12-22",
-   "potenzial": 4,
-   "einwand": "Hofladen-Betreiber zahlen für Sicherheit selten mehr als 15–30 € im Monat. Für 1000 € bräuchte man 40 oder mehr Standorte, jeder mit Montage vor Ort, Support und strenger DSGVO-Pflicht bei Kameras an öffentlich zugänglichen Orten. Das passt",
-   "wild": false
-  },
-  {
-   "id": "I8",
-   "titel": "Haus-Kapitän: Sammelbestellung im Hausflur nach chinesischem Vorbild",
-   "beschreibung": "In China sammeln „Gruppenleiter“ per Chat die Bestellungen ihrer Nachbarn. Die Ware kommt am nächsten Tag an einen Abholpunkt, und der Leiter bekommt eine Provision von etwa 10–20 %. In Deutschland gibt es das als Alltagsmodell nicht, nur Food-Coops und Solawis mit viel Verwaltungsaufwand. Man baut eine einfache Bestell-Seite und einen Chat-Bot für Mehrfamilienhäuser und Straßenzüge. Regionale Bäcker, Obstbauern, Metzger oder Fischhändler liefern gebündelt an eine Adresse. Verdient wird mit eine",
-   "datum": "2026-12-22",
-   "potenzial": 3,
-   "einwand": "Das Modell gibt es in Deutschland schon: Marktschwärmer (aus Frankreich) und Food-Coops arbeiten genau so. Die Provision ist zu klein: 10 Haushalte à 30 € bei 10 % ergeben etwa 30 € pro Bestellrunde. Dazu kommt das Henne-Ei-Problem aus Erze",
-   "wild": false
-  },
-  {
-   "id": "I15",
-   "titel": "QR-Karte: Das Tor als Video hinter der Karte",
-   "beschreibung": "Auf die Rückseite der gedruckten Karte kommt ein QR-Code. Er führt zu einer privaten Mini-Seite mit dem Handyclip vom Tor, den die Eltern selbst hochladen, dazu Datum und Ergebnis. Die Karte wird so zum Erinnerungsstück zum Anfassen und Anschauen, und jede Karte ist ein kleiner Mehrwert gegenüber Standard-Postern. Wahrscheinlich ist das für heute zu groß: Es braucht Hosting, Datenschutz für Videos von Kindern und ein Löschkonzept. Für einen Mini-Test reicht ein privater Link auf einen Cloud-Ordn",
-   "datum": "2026-12-23",
-   "potenzial": null,
-   "einwand": "Ein schöner Mehrwert, aber heute zu groß: Videos von Kindern brauchen Hosting, Zugriffsschutz und ein Löschkonzept, und es ist unklar, ob jemand dafür mehr zahlt. Ein Cloud-Link mit Zugriff für alle, die ihn kennen, ist auf einer gedruckten",
-   "wild": true
   }
  ],
  "idee_nr": 15,
- "briefkasten_id": 7967819231,
+ "briefkasten_id": 8007544364,
  "stimmen": {
   "I5": {
    "plus": false,
    "grund": "",
    "titel": "Gutschein 'Dein erstes Tor': Weihnachtstest ohne Anlass",
    "datum": "2026-12-22"
+  },
+  "I15": {
+   "plus": false,
+   "grund": "Gibt es nicht im Amatuerbereich",
+   "titel": "QR-Karte: Das Tor als Video hinter der Karte",
+   "datum": "2026-12-23"
+  },
+  "I14": {
+   "plus": false,
+   "grund": "ne nicht gut wird keiner machen von kollegen",
+   "titel": "Sprachnachricht statt Textfeld: \"Erzähl den Moment\"",
+   "datum": "2026-12-23"
+  },
+  "I13": {
+   "plus": false,
+   "grund": "",
+   "titel": "Einwilligung als Tor zum Foto-Upload",
+   "datum": "2026-12-23"
+  },
+  "I1": {
+   "plus": true,
+   "grund": "Content immer gut und auch eine gute content idee, abeer gerne auch bald dann andere Themen",
+   "titel": "Content: Warum Vorbestellpreise oft Hype-Preise sind",
+   "datum": "2026-12-23"
+  },
+  "I12": {
+   "plus": true,
+   "grund": "foto soll doch direkt mit einbezihbar sein aber nur herren berich",
+   "titel": "Ein-Link-Bestellung: Formular, Tabelle, Vorlage",
+   "datum": "2026-12-23"
   }
  }
 }
