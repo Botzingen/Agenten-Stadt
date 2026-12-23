@@ -1,6 +1,6 @@
 {
  "stadt": "Botzingen",
- "stand": "23.12.2026 21:28 (Kurzlauf)",
+ "stand": "23.12.2026 22:05 (Kurzlauf)",
  "deals": [
   {
    "id": "v1|820451484426|0",
@@ -508,13 +508,13 @@
   "kosten": 4.7,
   "gewinn": -79.19,
   "einnahmen": 0.0,
-  "stadtkosten_gesamt": 0.66,
-  "stadtkosten_monat": 0.66,
+  "stadtkosten_gesamt": 0.67,
+  "stadtkosten_monat": 0.67,
   "stadtkosten_posten": {
-   "Claude API": 0.66,
+   "Claude API": 0.67,
    "GitHub (kostenlos)": 0.0
   },
-  "kasse": 170.15,
+  "kasse": 170.14,
   "karten_im_lager": 3,
   "lager": [
    {
@@ -580,7 +580,7 @@
   ],
   "sealed_bestand": [],
   "sealed_einkauf": 0,
-  "stadtkosten_heute": 0.0158,
+  "stadtkosten_heute": 0.0122,
   "rueckfragen": {
    "eingetragen": [],
    "unklar": [],
@@ -599,21 +599,21 @@
    "szenarien": {
     "vorsichtig": {
      "gewinn_handel": 35.13,
-     "stadtkosten": 24.53,
-     "ergebnis": 10.6,
-     "kasse_ende": 180.75
+     "stadtkosten": 24.98,
+     "ergebnis": 10.14,
+     "kasse_ende": 180.28
     },
     "wie bisher": {
      "gewinn_handel": 70.25,
-     "stadtkosten": 20.44,
-     "ergebnis": 49.81,
-     "kasse_ende": 219.96
+     "stadtkosten": 20.82,
+     "ergebnis": 49.43,
+     "kasse_ende": 219.57
     },
     "gut": {
      "gewinn_handel": 98.36,
-     "stadtkosten": 20.44,
-     "ergebnis": 77.91,
-     "kasse_ende": 248.06
+     "stadtkosten": 20.82,
+     "ergebnis": 77.54,
+     "kasse_ende": 247.68
     }
    },
    "annahmen": [
@@ -634,12 +634,12 @@
     "kanal": 0.0,
     "ideen": 0.0,
     "sonstiges": 0.0,
-    "stadtkosten": 0.66,
+    "stadtkosten": 0.67,
     "verkaeufe": 0,
-    "gesamt": -5.36
+    "gesamt": -5.37
    },
    "prozent": 0,
-   "fehlt": 1005.36,
+   "fehlt": 1005.37,
    "rest_tage": 9,
    "pro_tag_noetig": 111.71,
    "erreicht_diesen_monat": false,
@@ -649,12 +649,12 @@
    "verlauf": [
     {
      "monat": "2026-12",
-     "ergebnis": -5.36
+     "ergebnis": -5.37
     }
    ],
    "prognose": {
     "monat": "Januar 2027",
-    "ergebnis": 49.81,
+    "ergebnis": 49.43,
     "prozent": 5
    }
   }
@@ -850,25 +850,6 @@
      "herkunft": "regisseur",
      "gesendet": 0,
      "zuletzt": ""
-    },
-    {
-     "id": "F2",
-     "name": "Das Siegel-Rätsel",
-     "idee": "Jede Folge zeigt ein verschlossenes Sealed-Produkt, und die Stadt rätselt, was drinsteckt und ob sich das Öffnen lohnt. Die Zuschauer tippen in den Kommentaren auf die beste Karte oder den Wert des Inhalts. Die Auflösung kommt in der Folgewoche, und die besten Tipper werden namentlich im Reel genannt, sodass eine Rangliste der treuesten Rater entsteht.",
-     "regeln": "1) Hook: 'Was steckt im Siegel?' mit einem Hinweis (Set, Preis, Jahr). 2) Sealed: Das Produkt in Szene gesetzt, mit drei Fakten dazu. 3) News: Ein aktueller Marktbezug, der den Wert beeinflussen könnte. 4) Geschichte: Eine kurze Anekdote aus der Stadt, wer das Siegel gefunden oder gekauft hat. 5) Outro: Tipp-Aufruf plus Hinweis auf die Auflösung. Ab Folge 2 beginnt der Hook mit der Auflösung der Vorwoche, den Namen der besten Tipper und dem Punktestand der Rater-Rangliste.",
-     "folgen": 8,
-     "rhythmus_tage": 7,
-     "szenen": [
-      "hook",
-      "sealed",
-      "news",
-      "geschichte",
-      "outro"
-     ],
-     "status": "aktiv",
-     "herkunft": "regisseur",
-     "gesendet": 0,
-     "zuletzt": ""
     }
    ],
    "anweisungen": [
@@ -903,6 +884,10 @@
     {
      "datum": "2026-12-23",
      "text": "Verstanden: Die tägliche Tag-Reihe läuft unverändert jeden Tag weiter, und die Formate sowie die Ideen aus dem Wochenplan kommen als zweites Reel obendrauf, also an manchen Tagen zwei Uploads. Den Videoplan zeige ich künftig als Zusatz-Reels zur Tagesfolge an."
+    },
+    {
+     "datum": "2026-12-23",
+     "text": "Alles klar, „Das Siegel-Rätsel“ ist gelöscht und steht nicht mehr im Uploadplan, auch nicht am Sonntag, 27.12. Der Stadtrat und die tägliche Tagesfolge laufen unverändert weiter."
     }
    ],
    "videoplan": [
@@ -938,7 +923,7 @@
      "datum": "2026-12-27",
      "wochentag": "So",
      "art": "geplant",
-     "was": "Das Siegel-Rätsel – Folge 1: Das Siegel-Rätsel, Folge 1: Ein verschlossenes Sealed-Produkt, Hinweis auf Set, Preis und Jahr. Die Zuschauer tippen in den Komment",
+     "was": "Das Siegel-Rätsel, Folge 1: Ein verschlossenes Sealed-Produkt, Hinweis auf Set, Preis und Jahr. Die Zuschauer tippen in den Kommentaren, die Auflösung kommt näc",
      "tag": 5
     },
     {
@@ -961,7 +946,7 @@
   },
   "clips": [],
   "antworten": [
-   "Verstanden: Die tägliche Tag-Reihe läuft unverändert jeden Tag weiter, und die Formate sowie die Ideen aus dem Wochenplan kommen als zweites Reel obendrauf, also an manchen Tagen zwei Uploads. Den Videoplan zeige ich künftig als Zusatz-Reels zur Tagesfolge an."
+   "Alles klar, „Das Siegel-Rätsel“ ist gelöscht und steht nicht mehr im Uploadplan, auch nicht am Sonntag, 27.12. Der Stadtrat und die tägliche Tagesfolge laufen unverändert weiter."
   ],
   "neue_vorschlaege": 0
  },

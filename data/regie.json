@@ -18,25 +18,6 @@
    "herkunft": "regisseur",
    "gesendet": 0,
    "zuletzt": ""
-  },
-  {
-   "id": "F2",
-   "name": "Das Siegel-Rätsel",
-   "idee": "Jede Folge zeigt ein verschlossenes Sealed-Produkt, und die Stadt rätselt, was drinsteckt und ob sich das Öffnen lohnt. Die Zuschauer tippen in den Kommentaren auf die beste Karte oder den Wert des Inhalts. Die Auflösung kommt in der Folgewoche, und die besten Tipper werden namentlich im Reel genannt, sodass eine Rangliste der treuesten Rater entsteht.",
-   "regeln": "1) Hook: 'Was steckt im Siegel?' mit einem Hinweis (Set, Preis, Jahr). 2) Sealed: Das Produkt in Szene gesetzt, mit drei Fakten dazu. 3) News: Ein aktueller Marktbezug, der den Wert beeinflussen könnte. 4) Geschichte: Eine kurze Anekdote aus der Stadt, wer das Siegel gefunden oder gekauft hat. 5) Outro: Tipp-Aufruf plus Hinweis auf die Auflösung. Ab Folge 2 beginnt der Hook mit der Auflösung der Vorwoche, den Namen der besten Tipper und dem Punktestand der Rater-Rangliste.",
-   "folgen": 8,
-   "rhythmus_tage": 7,
-   "szenen": [
-    "hook",
-    "sealed",
-    "news",
-    "geschichte",
-    "outro"
-   ],
-   "status": "aktiv",
-   "herkunft": "regisseur",
-   "gesendet": 0,
-   "zuletzt": ""
   }
  ],
  "anweisungen": [
@@ -107,6 +88,10 @@
   {
    "datum": "2026-12-23",
    "text": "Verstanden: Die tägliche Tag-Reihe läuft unverändert jeden Tag weiter, und die Formate sowie die Ideen aus dem Wochenplan kommen als zweites Reel obendrauf, also an manchen Tagen zwei Uploads. Den Videoplan zeige ich künftig als Zusatz-Reels zur Tagesfolge an."
+  },
+  {
+   "datum": "2026-12-23",
+   "text": "Alles klar, „Das Siegel-Rätsel“ ist gelöscht und steht nicht mehr im Uploadplan, auch nicht am Sonntag, 27.12. Der Stadtrat und die tägliche Tagesfolge laufen unverändert weiter."
   }
  ],
  "clips": [],
