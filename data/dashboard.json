@@ -1,6 +1,6 @@
 {
  "stadt": "Botzingen",
- "stand": "23.12.2026 21:23 (Kurzlauf)",
+ "stand": "23.12.2026 21:28 (Kurzlauf)",
  "deals": [
   {
    "id": "v1|820451484426|0",
@@ -508,13 +508,13 @@
   "kosten": 4.7,
   "gewinn": -79.19,
   "einnahmen": 0.0,
-  "stadtkosten_gesamt": 0.64,
-  "stadtkosten_monat": 0.64,
+  "stadtkosten_gesamt": 0.66,
+  "stadtkosten_monat": 0.66,
   "stadtkosten_posten": {
-   "Claude API": 0.64,
+   "Claude API": 0.66,
    "GitHub (kostenlos)": 0.0
   },
-  "kasse": 170.17,
+  "kasse": 170.15,
   "karten_im_lager": 3,
   "lager": [
    {
@@ -580,7 +580,7 @@
   ],
   "sealed_bestand": [],
   "sealed_einkauf": 0,
-  "stadtkosten_heute": 0.0592,
+  "stadtkosten_heute": 0.0158,
   "rueckfragen": {
    "eingetragen": [],
    "unklar": [],
@@ -599,21 +599,21 @@
    "szenarien": {
     "vorsichtig": {
      "gewinn_handel": 35.13,
-     "stadtkosten": 23.94,
-     "ergebnis": 11.18,
-     "kasse_ende": 181.35
+     "stadtkosten": 24.53,
+     "ergebnis": 10.6,
+     "kasse_ende": 180.75
     },
     "wie bisher": {
      "gewinn_handel": 70.25,
-     "stadtkosten": 19.95,
-     "ergebnis": 50.3,
-     "kasse_ende": 220.47
+     "stadtkosten": 20.44,
+     "ergebnis": 49.81,
+     "kasse_ende": 219.96
     },
     "gut": {
      "gewinn_handel": 98.36,
-     "stadtkosten": 19.95,
-     "ergebnis": 78.4,
-     "kasse_ende": 248.57
+     "stadtkosten": 20.44,
+     "ergebnis": 77.91,
+     "kasse_ende": 248.06
     }
    },
    "annahmen": [
@@ -634,14 +634,14 @@
     "kanal": 0.0,
     "ideen": 0.0,
     "sonstiges": 0.0,
-    "stadtkosten": 0.64,
+    "stadtkosten": 0.66,
     "verkaeufe": 0,
-    "gesamt": -5.34
+    "gesamt": -5.36
    },
    "prozent": 0,
-   "fehlt": 1005.34,
+   "fehlt": 1005.36,
    "rest_tage": 9,
-   "pro_tag_noetig": 111.7,
+   "pro_tag_noetig": 111.71,
    "erreicht_diesen_monat": false,
    "neu_erreicht": null,
    "geschafft": [],
@@ -649,12 +649,12 @@
    "verlauf": [
     {
      "monat": "2026-12",
-     "ergebnis": -5.34
+     "ergebnis": -5.36
     }
    ],
    "prognose": {
     "monat": "Januar 2027",
-    "ergebnis": 50.3,
+    "ergebnis": 49.81,
     "prozent": 5
    }
   }
@@ -873,7 +873,8 @@
    ],
    "anweisungen": [
     "Die beiden Sprecherstimmen sind feste Charaktere mit eigener Persönlichkeit. Der Researcher ist der begeisterte Optimist und Daten-Nerd: Er liebt Karten und Zahlen, ist schnell Feuer und Flamme, schwärmt gern und übertreibt manchmal vor Eifer. Der Kritiker ist der trockene, leicht pessimistische Ske",
-    "Die beiden Charaktere reagieren aufeinander: Der Kritiker widerspricht dem Researcher oft, der Researcher lässt sich davon nicht entmutigen. Manchmal gibt es ein kurzes Wortgefecht, manchmal einigen sie sich überraschend, und selten gibt der Kritiker zu, dass der Researcher recht hat. Die Stimmung w"
+    "Die beiden Charaktere reagieren aufeinander: Der Kritiker widerspricht dem Researcher oft, der Researcher lässt sich davon nicht entmutigen. Manchmal gibt es ein kurzes Wortgefecht, manchmal einigen sie sich überraschend, und selten gibt der Kritiker zu, dass der Researcher recht hat. Die Stimmung w",
+    "Die tägliche Standard-Reihe (Tag X in Botzingen usw., Tageszählung ab Tag 1) läuft jeden Tag normal weiter und wird nie durch ein Format oder einen Plan-Eintrag ersetzt. Formate (Der Stadtrat tagt, Das Siegel-Rätsel) und Ideen aus dem Videoplan sind zusätzliche Uploads, sodass an manchen Tagen zwei "
    ],
    "wuensche": [],
    "clips": [],
@@ -898,6 +899,10 @@
     {
      "datum": "2026-12-23",
      "text": "Gute Idee, ab jetzt ist der Researcher der begeisterte Daten-Nerd und der Kritiker der trocken-pessimistische Skeptiker mit weichem Kern. Sie widersprechen sich, sticheln und einigen sich auch mal, nur Zahlen erfinden sie dafür nicht."
+    },
+    {
+     "datum": "2026-12-23",
+     "text": "Verstanden: Die tägliche Tag-Reihe läuft unverändert jeden Tag weiter, und die Formate sowie die Ideen aus dem Wochenplan kommen als zweites Reel obendrauf, also an manchen Tagen zwei Uploads. Den Videoplan zeige ich künftig als Zusatz-Reels zur Tagesfolge an."
     }
    ],
    "videoplan": [
@@ -956,9 +961,7 @@
   },
   "clips": [],
   "antworten": [
-   "Alles klar, \"Der Stadtrat tagt\" ist übernommen: wöchentlich ein Dilemma, 8 Folgen, mit Abstimmung in den Kommentaren und laufender Stadtkasse.",
-   "Einen Vorschlag V1 gibt es bei mir nicht, ich nehme an, du meinst V2, „Das Siegel-Rätsel“, und habe es übernommen. Es läuft wöchentlich zusätzlich zum Stadtrat, die erste Folge steht am Sonntag, 27.12. im Plan. Neue Ideen lege ich dir bei den nächsten Vorschlägen vor.",
-   "Gute Idee, ab jetzt ist der Researcher der begeisterte Daten-Nerd und der Kritiker der trocken-pessimistische Skeptiker mit weichem Kern. Sie widersprechen sich, sticheln und einigen sich auch mal, nur Zahlen erfinden sie dafür nicht."
+   "Verstanden: Die tägliche Tag-Reihe läuft unverändert jeden Tag weiter, und die Formate sowie die Ideen aus dem Wochenplan kommen als zweites Reel obendrauf, also an manchen Tagen zwei Uploads. Den Videoplan zeige ich künftig als Zusatz-Reels zur Tagesfolge an."
   ],
   "neue_vorschlaege": 0
  },
