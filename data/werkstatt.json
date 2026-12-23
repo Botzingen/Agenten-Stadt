@@ -300,10 +300,98 @@
    "kurzfassung": "Aus dem Blickwinkel „Was es woanders schon gibt“ kamen 5 Ideen. Der Kritiker hat aber nur 2 geprüft und beide geparkt: Der Remote-Wächter für Hofläden bringt zu wenig pro Standort (ca. 15–30 € im Monat) und braucht Montage vor Ort. Der Haus-Kapitän existiert in Deutschland schon (Marktschwärmer) und bringt nur etwa 30 € pro Bestellrunde. Zu den anderen drei gibt es noch kein Urteil. Nach meiner Einschätzung passt die Fukubukuro-Glückstüte am besten zu Budget und Zeit (kleiner Aufwand, grob 50–150 €, Test zum Jahreswechsel möglich), aber das muss die Recherche morgen prüfen, vor allem ob 5–10 Pilotläden erreichbar sind. Der Kündigungs-Service hat ein rechtliches Risiko (Rechtsdienstleistungsgesetz), und die Nudel-Bar ist mit 8.000–25.000 € weit über dem kleinen Budget.",
    "fragen": [],
    "neues_projekt": ""
+  },
+  {
+   "datum": "2026-12-23",
+   "projekt": "P0",
+   "projekt_titel": "Amateurfußball – Print on Demand",
+   "thema": "Umsetzung",
+   "frei": false,
+   "ideen": [
+    {
+     "titel": "Ein-Link-Bestellung: Formular, Tabelle, Vorlage",
+     "beschreibung": "Der Besteller füllt ein einziges Online-Formular aus (Anlass, Name, Datum, Ort, Ergebnis, Tore, Foto-Upload). Die Antworten landen automatisch in einer Tabelle. Eine Design-Vorlage (z. B. in Canva) zieht sich die Daten per Serienfunktion aus der Tabelle, sodass du nicht jede Karte von Hand tippst. Ich weiß nicht sicher, ob die Serienfunktion und der Foto-Upload in den Gratis-Versionen enthalten sind. Das muss vor dem Bau geprüft werden. Warum das wichtig ist: Jede Minute Handarbeit pro Karte frisst die Marge, und bei 5–10 Std./Woche ist deine Zeit der Engpass.",
+     "aufwand": "mittel",
+     "kosten": "Voraussichtlich 0 € bis geringe Monatsgebühr für ein Tool. Aktuelle Preise vorher prüfen.",
+     "wild": false,
+     "id": "I12"
+    },
+    {
+     "titel": "Einwilligung als Tor zum Foto-Upload",
+     "beschreibung": "Im selben Formular erscheint das Foto-Feld bei Jugendlichen erst, wenn die Eltern per Pflicht-Haken zustimmen und eine E-Mail-Adresse angeben. Du schickst dann eine kurze Bestätigungsmail, und die Antwort wird in der Tabelle als \"Einwilligung liegt vor\" abgelegt. So ist die Dokumentation automatisch erledigt, und ohne Haken gibt es kein Foto und keine Karte. Warum das gut ist: Das Risiko sinkt, und du musst keine Zettel verwalten. Die genaue Formulierung sollte fachlich geprüft werden.",
+     "aufwand": "mittel",
+     "kosten": "0 € im Tool. Eine kurze Rechtsprüfung der Texte kostet vermutlich extra (unbekannt).",
+     "wild": false,
+     "id": "I13"
+    },
+    {
+     "titel": "Sprachnachricht statt Textfeld: \"Erzähl den Moment\"",
+     "beschreibung": "Viele tippen ungern lange Texte. Der Besteller schickt eine kurze Sprachnachricht oder ein paar Stichworte zum besonderen Moment (\"Elfmeter in der 89. Minute\"). Claude macht daraus 3 Textvorschläge in passendem Ton, vom nüchternen bis zum humorvollen. Der Besteller wählt einen aus. Du kopierst nur noch den Text in die Vorlage. Sprachnachrichten werden nach dem Auftrag gelöscht, bei Jugendlichen nur mit Zustimmung der Eltern. Das spart Handarbeit und macht die Karte persönlicher.",
+     "aufwand": "klein",
+     "kosten": "0 € bis gering (Claude-Nutzung läuft ohnehin). Eine Spracherkennung kann extra kosten, das ist ungeprüft.",
+     "wild": false,
+     "id": "I14"
+    },
+    {
+     "titel": "QR-Karte: Das Tor als Video hinter der Karte",
+     "beschreibung": "Auf die Rückseite der gedruckten Karte kommt ein QR-Code. Er führt zu einer privaten Mini-Seite mit dem Handyclip vom Tor, den die Eltern selbst hochladen, dazu Datum und Ergebnis. Die Karte wird so zum Erinnerungsstück zum Anfassen und Anschauen, und jede Karte ist ein kleiner Mehrwert gegenüber Standard-Postern. Wahrscheinlich ist das für heute zu groß: Es braucht Hosting, Datenschutz für Videos von Kindern und ein Löschkonzept. Für einen Mini-Test reicht ein privater Link auf einen Cloud-Ordner, und nur für Erwachsenen-Teams.",
+     "aufwand": "groß",
+     "kosten": "Test mit privatem Link: 0 €. Eine eigene Seite verursacht laufende Kosten (nicht geprüft).",
+     "wild": true,
+     "id": "I15"
+    }
+   ],
+   "bewertungen": [
+    {
+     "titel": "Ein-Link-Bestellung: Formular, Tabelle, Vorlage",
+     "urteil": "verbessern",
+     "einwand": "Automatisieren, bevor eine einzige Karte verkauft wurde, ist verfrüht: Du baust Technik für eine Nachfrage, die noch niemand bestätigt hat. Ob Serienfunktion und Foto-Upload gratis sind und wie Uploads datenschutzrechtlich laufen (Tool-Anbieter, Serverstandort, Auftragsverarbeitung), weiß ich nicht und muss vorher geprüft werden.",
+     "verbesserung": "Zwei Stufen. Stufe 1 für den Test: einfaches Formular mit Tabelle, ohne Foto, und du tippst die ersten 5–10 Karten von Hand in die Vorlage. Dabei misst du, wie viele Minuten pro Karte anfallen und wo es hakt. Stufe 2: Erst wenn die ersten Bestellungen da sind und die Zeit pro Karte zu hoch ist, prüfst du die Serienfunktion (Canva Bulk Create ist meines Wissens kostenpflichtig, bitte aktuell nachsehen). So lernst du, was sich wirklich zu automatisieren lohnt, und zahlst kein Tool auf Verdacht.",
+     "id": "I12"
+    },
+    {
+     "titel": "Einwilligung als Tor zum Foto-Upload",
+     "urteil": "verbessern",
+     "einwand": "Die Richtung stimmt, aber ein Pflicht-Haken beweist nicht, dass wirklich ein Elternteil ihn gesetzt hat. Die Einwilligung wird außerdem schon für Name und Spieldaten von Jugendlichen gebraucht, nicht erst für das Foto. Fotos von Kindern erhöhen Risiko und Aufwand deutlich, und im Konzept ist offen, ob es überhaupt ein Foto geben soll.",
+     "verbesserung": "Einwilligung vom Foto trennen: Für jede Karte mit einem Jugendlichen gibt es eine kurze Bestätigungsmail an die Eltern (Textvorlage, zunächst manuell versendet, Antwort in der Tabelle vermerken). Foto-Upload bei Jugendlichen parkst du, bis der Test ohne Foto gezeigt hat, ob jemand kauft. Auch Widerruf und Löschung müssen in den Text. Die Formulierung vor dem ersten Einsatz fachlich prüfen lassen.",
+     "id": "I13"
+    },
+    {
+     "titel": "Sprachnachricht statt Textfeld: \"Erzähl den Moment\"",
+     "urteil": "verbessern",
+     "einwand": "Die Textvorschläge durch Claude sind der gute Kern, denn sie sparen Zeit und machen die Karten persönlicher. Die Sprachnachricht ist dagegen ein Umweg: Sie bringt Stimmaufnahmen als zusätzliche personenbezogene Daten, vermutlich Aufwand beim Abhören oder Transkribieren und eine neue Fehlerquelle.",
+     "verbesserung": "Statt Sprache ein Textfeld \"Was ist passiert? 1–2 Stichworte\" mit Beispiel im Formular. Claude erzeugt daraus 2–3 Textvorschläge, der Besteller wählt einen. Gib in Claude nur das Nötige ein, also Stichworte und möglichst keine Nachnamen oder Details von Kindern. Die Sprachvariante parkst du, bis Bestellende danach fragen.",
+     "id": "I14"
+    },
+    {
+     "titel": "QR-Karte: Das Tor als Video hinter der Karte",
+     "urteil": "parken",
+     "einwand": "Ein schöner Mehrwert, aber heute zu groß: Videos von Kindern brauchen Hosting, Zugriffsschutz und ein Löschkonzept, und es ist unklar, ob jemand dafür mehr zahlt. Ein Cloud-Link mit Zugriff für alle, die ihn kennen, ist auf einer gedruckten Karte kaum kontrollierbar.",
+     "verbesserung": "Auf den Ideen-Parkplatz. Später als bezahltes Extra für Erwachsenen-Teams testen, aber erst wenn die Karte selbst verkauft wird. Dann prüfen, ob Kunden das Video wirklich wollen, etwa durch eine kurze Frage beim Bestellen: \"Hättest du gern einen QR-Code zum Video?\" Das kostet nichts und zeigt die Nachfrage, bevor du etwas baust.",
+     "id": "I15"
+    }
+   ],
+   "kurzfassung": "Wir testen Meilenstein-Karten im Amateurfußball zuerst ganz klein: Formular mit Tabelle, ohne Foto, die ersten 5–10 Karten tippst du von Hand und misst die Zeit pro Karte. Claude macht aus 1–2 Stichworten Textvorschläge. Automatisierung und Foto-Upload folgen erst, wenn Bestellungen da sind. Für Jugendliche bestätigen die Eltern jede Karte per Mail, bevor wir etwas erstellen.",
+   "fragen": [
+    "Sollen die ersten Testkarten komplett ohne Foto laufen (nur Text, Daten und Vereinsfarben)?",
+    "Sollen wir den ersten Test auf Erwachsenen- und Herrenteams beschränken und Jugendliche erst danach angehen, damit der Elternaufwand und das Datenschutzrisiko zu Beginn entfallen?"
+   ],
+   "neues_projekt": ""
   }
  ],
- "berichte": {},
- "letzter_bericht": "2026-12-20",
+ "berichte": {
+  "4": {
+   "datum": "2026-12-23",
+   "fragen": [
+    "Sollen die ersten Testkarten komplett ohne Foto laufen (nur Text, Daten und Vereinsfarben)?",
+    "Sollen wir den ersten Test auf Erwachsenen- und Herrenteams beschränken und Jugendliche erst danach angehen, damit der Elternaufwand und das Datenschutzrisiko zu Beginn entfallen?",
+    "Soll der erste Test nur mit erwachsenen Spielern (ohne Jugendliche) starten, um die Einwilligung der Eltern zunächst auszuklammern?",
+    "Soll der Test zuerst nur mit Einzelversand an die Käufer laufen und Sammelversand an den Trainer erst später dazukommen?",
+    "Bist du bereit, für 2–3 Musterdrucke etwa 30 € (Schätzung, Anbieter noch ungeprüft) auszugeben?"
+   ]
+  }
+ },
+ "letzter_bericht": "2026-12-23",
  "projekte": [
   {
    "id": "P0",
@@ -311,12 +399,12 @@
    "haupt": true,
    "status": "aktiv",
    "konzept": "ideen/konzept.md",
-   "themen_nr": 3,
-   "zuletzt": "2026-12-22"
+   "themen_nr": 4,
+   "zuletzt": "2026-12-23"
   }
  ],
  "briefkasten_issue": 1,
- "zeiger": 4,
+ "zeiger": 5,
  "blick_nr": 3,
  "parkplatz": [
   {
@@ -363,9 +451,18 @@
    "potenzial": 3,
    "einwand": "Das Modell gibt es in Deutschland schon: Marktschwärmer (aus Frankreich) und Food-Coops arbeiten genau so. Die Provision ist zu klein: 10 Haushalte à 30 € bei 10 % ergeben etwa 30 € pro Bestellrunde. Dazu kommt das Henne-Ei-Problem aus Erze",
    "wild": false
+  },
+  {
+   "id": "I15",
+   "titel": "QR-Karte: Das Tor als Video hinter der Karte",
+   "beschreibung": "Auf die Rückseite der gedruckten Karte kommt ein QR-Code. Er führt zu einer privaten Mini-Seite mit dem Handyclip vom Tor, den die Eltern selbst hochladen, dazu Datum und Ergebnis. Die Karte wird so zum Erinnerungsstück zum Anfassen und Anschauen, und jede Karte ist ein kleiner Mehrwert gegenüber Standard-Postern. Wahrscheinlich ist das für heute zu groß: Es braucht Hosting, Datenschutz für Videos von Kindern und ein Löschkonzept. Für einen Mini-Test reicht ein privater Link auf einen Cloud-Ordn",
+   "datum": "2026-12-23",
+   "potenzial": null,
+   "einwand": "Ein schöner Mehrwert, aber heute zu groß: Videos von Kindern brauchen Hosting, Zugriffsschutz und ein Löschkonzept, und es ist unklar, ob jemand dafür mehr zahlt. Ein Cloud-Link mit Zugriff für alle, die ihn kennen, ist auf einer gedruckten",
+   "wild": true
   }
  ],
- "idee_nr": 11,
+ "idee_nr": 15,
  "briefkasten_id": 7967819231,
  "stimmen": {
   "I5": {

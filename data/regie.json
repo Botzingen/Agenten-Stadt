@@ -40,7 +40,14 @@
    "status": "pilot gesendet"
   }
  ],
- "verlauf": [],
+ "verlauf": [
+  {
+   "datum": "2026-12-23",
+   "art": "standard",
+   "format": "",
+   "titel": ""
+  }
+ ],
  "antworten": [],
  "clips": [],
  "tag_eins": "2026-12-23",

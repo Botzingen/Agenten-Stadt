@@ -22,7 +22,11 @@
   "httpswwwpokeguardiancomarticlesnewsarchive": "2026-12-22",
   "httpsrestockdapppokemonnews": "2026-12-22",
   "httpsnewsnowcomnglangensearch22pokemontcg22searchheadlines1": "2026-12-22",
-  "httpswwwmonsterdealzdemagazinmcdonaldspokemon": "2026-12-22"
+  "httpswwwmonsterdealzdemagazinmcdonaldspokemon": "2026-12-22",
+  "httpsscreenrantcompokemontcgreleasesfebruary2027rayquazatins": "2026-12-23",
+  "httpsicv2comarticlesnewsview64116pokemontcg2027productreleasecalendar": "2026-12-23",
+  "httpspokezentrumdepokemonkartennewsdiesepokemonkartenerzieltenimdezember2026rekordpreise": "2026-12-23",
+  "httpsparlaeiorestockslegopokemon": "2026-12-23"
  },
  "archiv": [
   {
@@ -254,6 +258,46 @@
    "auswirkung": "Die Menge ist groß und die Karten sind Reprints. Das spricht eher für niedrige Preise und gegen Flipping-Potenzial, außer bei kurzfristigen Hypes.",
    "wichtig": false,
    "gefunden": "2026-12-22"
+  },
+  {
+   "titel": "Heroic Charge Tins am 12. Februar mit Eevee-ex-Promo",
+   "kurz": "Drei neue Tins der „Heroic Charge“-Reihe (Frühjahr 2027) sollen laut PokéBeach am 12. Februar erscheinen. Die Promo ist die Eevee-ex-Karte, die aus Delta Reign gestrichen wurde. Auch die Mega Rayquaza ex Premium Tournament Collection ist laut Kalender für den 12. Februar gelistet. Die Angaben beziehen sich auf die US-Termine, deutsche Termine sind nicht bestätigt.",
+   "kategorie": "Promo",
+   "datum": "2026-12-06",
+   "quelle": "https://screenrant.com/pokemon-tcg-releases-february-2027-rayquaza-tins/",
+   "auswirkung": "Promo-Tins sind meist Massenware und selten gute Flips; erst nach den deutschen Preisen und Listings entscheiden, ob sich ein Einkauf lohnt.",
+   "wichtig": true,
+   "gefunden": "2026-12-23"
+  },
+  {
+   "titel": "Valentine's Box: 20 Mini-Packs ab Mitte Januar",
+   "kurz": "ICv2 nennt für die Valentine's Box den 15. Januar 2027. Sie enthält 20 Mini-Packs mit je drei Karten, das Datum ist laut Tracker nicht bestätigt. Ein anderer Kalender nennt den 29. Januar. Für Deutschland gibt es noch keinen Termin.",
+   "kategorie": "Termin",
+   "datum": "",
+   "quelle": "https://icv2.com/articles/news/view/64116/pokemon-tcg-2027-product-release-calendar",
+   "auswirkung": "Saisonprodukte sind oft schnell ausverkauft, aber der Preis steigt nicht sicher; ohne bestätigte Termine und Inhalte nichts vorab einkaufen.",
+   "wichtig": false,
+   "gefunden": "2026-12-23"
+  },
+  {
+   "titel": "Dezember-Rekordpreise: Art-Academy- und Pikachu-Karten",
+   "kurz": "Eine PSA-9-Pikachu-Karte der japanischen Gewinnerin Sayaka Maruyama ging am 17. Dezember für 707.600 US-Dollar weg. Zuletzt erzielten auch Art-Academy-Karten (Pikachu, Primal Kyogre EX) Rekordpreise bei Auktionen.",
+   "kategorie": "Markt",
+   "datum": "2026-12-21",
+   "quelle": "https://pokezentrum.de/pokemon-karten-news/diese-pokemon-karten-erzielten-im-dezember-2026-rekordpreise/",
+   "auswirkung": "Das sind Einzelfälle im High-End-Bereich und kein Signal für unser Budget; wir sollten daraus keine Käufe ableiten.",
+   "wichtig": false,
+   "gefunden": "2026-12-23"
+  },
+  {
+   "titel": "Pokémon Center (US): LEGO-Bundles mit TCG-Sealed",
+   "kurz": "Pokémon Center hat 14 Holiday-Bundles geladen, die TCG-Produkte mit LEGO Pokémon kombinieren. Tracker zählten seit dem 9. Dezember 13 Restocks. Das gilt für den US-Shop; für Deutschland haben wir nichts Vergleichbares gefunden.",
+   "kategorie": "Markt",
+   "datum": "2026-12-09",
+   "quelle": "https://parlae.io/restocks/lego-pokemon",
+   "auswirkung": "Solche Bundles können Sealed-Nachfrage binden, wir können sie aus Deutschland aber kaum zum UVP kaufen; das ist nur ein Marktsignal.",
+   "wichtig": false,
+   "gefunden": "2026-12-23"
   }
  ]
 }

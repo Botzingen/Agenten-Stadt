@@ -1,14 +1,14 @@
-[hook] Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen. Tag 0 in Botzingen – und es ist einiges passiert.
+[hook] Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen. Tag 1 in Botzingen – und es ist einiges passiert.
 
-[update] Das Tagesupdate: Heute wurde nichts gekauft und nichts verkauft. Lieber warten, als einen schlechten Deal zu machen. Der Researcher hat 0 neue Deals mit grünem Licht gefunden.
+[update] Das Tagesupdate: Heute wurde nichts gekauft und nichts verkauft. Lieber warten, als einen schlechten Deal zu machen. Der Researcher hat 0 neue Deals mit grünen Licht gefunden.
 
-[news] Neues vom Kiosk: Termin: Standard-Rotation 2027: Termin noch nicht offiziell. Markt: Japan: Booster-Preiserhöhung ab Mai 2027.
+[news] Neues vom Kiosk: Promo: Heroic Charge Tins am 12. Februar mit Eevee-ex-Promo. Termin: Valentine's Box: 20 Mini-Packs ab Mitte Januar.
 
-[researcher] In der Bibliothek hat der Researcher heute 3867 Angebote durchsucht und 841 Karten erkannt.
+[researcher] In der Bibliothek hat der Researcher heute 3892 Angebote durchsucht und 1000 Karten erkannt.
 
 [kritiker] Vor Gericht: 0 Mal grünes Licht, 3 Mal genauer hinsehen. Lieber kein Deal als ein schlechter.
 
-[deal] Der Deal des Tages: Pikachu & Zekrom GX 33/181 (Teams Sind Trumpf). Einkauf 28,30 Euro, sicher verkaufbar für etwa 48,78 Euro.
+[deal] Der Deal des Tages: Impoleon V 146/163 (Kampfstile). Einkauf 39,10 Euro, sicher verkaufbar für etwa 52,36 Euro.
 
 [geschichte] Und heute schauen wir hinter die Kulissen: Bibliothek. Hier arbeitet der Researcher mit Lupe und Buch. Die Aufgabe: sucht jeden Morgen hunderte Angebote durch und vergleicht sie mit echten Verkaufspreisen.
 

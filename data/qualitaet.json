@@ -1,16 +1,16 @@
 {
  "gewichte": {
   "erkennung": 0.98,
-  "preisbasis": 0.98,
-  "angebot": 0.98,
+  "preisbasis": 1.06,
+  "angebot": 1.06,
   "markt": 0.98
  },
- "abschlag_korrektur": 0.0,
+ "abschlag_korrektur": 0.5,
  "zaehler": {
   "go": 0,
-  "pruefen": 0,
-  "verpasst": 0,
-  "laeufe": 0
+  "pruefen": 3,
+  "verpasst": 5,
+  "laeufe": 1
  },
  "feedback": [
   {
@@ -21,6 +21,40 @@
     "preisbasis",
     "angebot"
    ]
+  },
+  {
+   "code": null,
+   "positiv": false,
+   "grund": "weil beschädigt",
+   "bereiche": [
+    "angebot"
+   ]
+  },
+  {
+   "code": null,
+   "positiv": false,
+   "grund": "weil eine auktion und sofortkaufpreis viel höher als auf discord steht",
+   "bereiche": [
+    "preisbasis"
+   ]
   }
- ]
+ ],
+ "letzter_bericht": {
+  "datum": "2026-12-23",
+  "gewichte": {
+   "erkennung": 0.98,
+   "preisbasis": 1.06,
+   "angebot": 1.06,
+   "markt": 0.98
+  },
+  "abschlag": 0.5,
+  "feedback_n": 3,
+  "faktoren": {
+   "30th": 0.974,
+   "me01": 1.04,
+   "me06": 2.075,
+   "me04": 1.04,
+   "me02": 1.04
+  }
+ }
 }
