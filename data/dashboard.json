@@ -1,6 +1,6 @@
 {
  "stadt": "Botzingen",
- "stand": "23.12.2026 07:20",
+ "stand": "23.12.2026 20:39 (Kurzlauf)",
  "deals": [
   {
    "id": "v1|820451484426|0",
@@ -517,10 +517,23 @@
   "kasse": 170.23,
   "karten_im_lager": 3,
   "lager": [
-   "Glumanda 101/100 (Sturmtief) F8649",
-   "Bells Hingabe 209/162 (F7579)",
-   "Maho & Tracy 231/236 (Welten in Wandel)"
+   {
+    "karte": "Glumanda 101/100 (Sturmtief) F8649",
+    "preis": 25.0,
+    "datum": "2026-12-23"
+   },
+   {
+    "karte": "Bells Hingabe 209/162 (F7579)",
+    "preis": 9.99,
+    "datum": "2026-12-23"
+   },
+   {
+    "karte": "Maho & Tracy 231/236 (Welten in Wandel)",
+    "preis": 39.5,
+    "datum": "2026-12-23"
+   }
   ],
+  "lagerwert": 74.49,
   "letzte_buchungen": [
    {
     "datum": "2026-12-23",
@@ -567,7 +580,7 @@
   ],
   "sealed_bestand": [],
   "sealed_einkauf": 0,
-  "stadtkosten_heute": 0.5812,
+  "stadtkosten_heute": 0,
   "rueckfragen": {
    "eingetragen": [],
    "unklar": [],
@@ -1696,7 +1709,7 @@
    }
   },
   "bericht_url": "https://github.com/Botzingen/Agenten-Stadt/issues/4",
-  "offen": false,
+  "offen": true,
   "projekte": [
    {
     "id": "P0",
@@ -1714,7 +1727,7 @@
   ]
  },
  "bauhof": {
-  "status": "kein Projekt im Bau",
+  "status": "nur deine Freigaben verarbeitet",
   "meldungen": [],
   "heute": [],
   "projekte": []
