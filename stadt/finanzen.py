@@ -42,12 +42,12 @@ def stand(data, startkapital, heute: date):
                     if "sealed" in (zeile.get("notiz") or "").lower():
                         sealed.append({"produkt": karte, "preis": betrag, "datum": zeile.get("datum")})
                     else:
-                        offen.append(karte)
+                        offen.append({"karte": karte, "preis": round(betrag, 2), "datum": zeile.get("datum", "")})
                 elif typ == "verkauf":
                     verkauf += betrag
-                    treffer = _passende_karte(karte, offen)
+                    treffer = _passende_karte(karte, [x["karte"] for x in offen])
                     if treffer is not None:
-                        offen.remove(treffer)
+                        offen.remove(next(x for x in offen if x["karte"] == treffer))
                     else:
                         s_treffer = _passende_karte(karte, [x["produkt"] for x in sealed])
                         if s_treffer is not None:
@@ -82,7 +82,8 @@ def stand(data, startkapital, heute: date):
         "stadtkosten_posten": {k: round(v, 2) for k, v in stadt_posten.items()},
         "kasse": round(startkapital + handel + einnahmen - stadt_gesamt, 2),
         "karten_im_lager": len(offen),
-        "lager": offen[-20:],
+        "lager": offen[-60:],                                            # [{karte, preis, datum}] – noch nicht verkauft
+        "lagerwert": round(sum(x["preis"] for x in offen), 2),           # gebundenes Kapital in Karten (Einkaufspreis)
         "letzte_buchungen": buchungen[-10:],
         "sealed_bestand": sealed[-30:],
         "sealed_einkauf": round(sum(x["preis"] for x in sealed), 2),

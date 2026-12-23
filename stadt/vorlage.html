@@ -151,6 +151,12 @@ button{font:inherit;cursor:pointer}
 .check{font-size:14px}.check summary{cursor:pointer;font-weight:600;min-height:32px}
 .links{display:flex;gap:12px;flex-wrap:wrap;font-size:14px}
 .go-btn{margin-top:auto;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;background:var(--yel);color:#14213d;font-weight:700;text-decoration:none}
+.aktion{border-top:1px dashed var(--line);padding-top:10px;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.aktion .kf{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.aktion .kf[hidden]{display:none}
+.aktion input{min-height:40px;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font:inherit;max-width:100%}
+.aktion .kf input{width:96px}
+.aktion .st{margin-left:6px;font-size:14px}
 .empty{color:var(--mute);padding:20px;border:2px dashed var(--line);border-radius:14px;text-align:center}
 </style>
 <section class="deals wrap">
@@ -296,6 +302,11 @@ if (!D) {
         `<b>Ausgaben der Stadt:</b> heute ${eur(F.stadtkosten_heute)} · diesen Monat ${eur(F.stadtkosten_monat)} · insgesamt ${eur(F.stadtkosten_gesamt)}\n`;
       const posten = Object.entries(F.stadtkosten_posten || {});
       if (posten.length) h += posten.map(([k, v]) => `   ${esc(k)}: ${eur(v)}`).join('\n') + '\n';
+      const LG = F.lager || [];
+      h += `\n<b>📦 Lager: ${LG.length} Karten · gebundenes Kapital ${eur(F.lagerwert || 0)}</b>` + (F.sealed_einkauf ? ` · Sealed ${eur(F.sealed_einkauf)}` : '') + '\n';
+      if (LG.length) h += tabelle(['Karte', 'Einkauf', 'seit'], LG.slice().reverse().map(x => typeof x === 'string' ? [x, '–', '–'] :
+        [x.karte, eur(x.preis), x.datum ? `${x.datum.split('-').reverse().slice(0, 2).join('.')}. (${Math.max(0, Math.round((Date.now() - new Date(x.datum)) / 864e5))} Tage)` : '–'])) + '\n';
+      if ((F.sealed_bestand || []).length) h += tabelle(['Sealed', 'Einkauf', 'seit'], F.sealed_bestand.slice().reverse().map(x => [x.produkt, eur(x.preis), (x.datum || '').split('-').reverse().slice(0, 2).join('.') + '.'])) + '\n';
       if ((rf.eingetragen || []).length) h += `\n<b>Heute aus deiner Antwort eingetragen:</b>\n` + rf.eingetragen.map(b => `✍️ ${esc(b.typ)} ${esc(b.karte || '')} – ${eur(b.betrag_eur)}`).join('\n') + '\n';
       if ((rf.unklar || []).length) h += `\n❓ Nicht verstanden: <i>${esc(rf.unklar.join(' | '))}</i>\n`;
       h += `\n<b>Rückfragen: Hast du gekauft?</b>\n`;
@@ -487,7 +498,7 @@ if (!D) {
       return r.status === 204 ? null : r.json();
     };
     const verbunden = () => !!(token && repo);
-    let kasseNr = GH.kasse_issue, kastenNr = GH.briefkasten_issue;
+    let kasseNr = GH.kasse_issue, kastenNr = GH.briefkasten_issue, feedbackNr = null;
     const kommentar = async (text, art) => {
       if (art === 'kasse' && !kasseNr) {
         const offen = await api(`/repos/${repo}/issues?labels=kasse&state=open&per_page=1`);
@@ -497,7 +508,11 @@ if (!D) {
         const offen = await api(`/repos/${repo}/issues?labels=ideen-briefkasten&state=open&per_page=1`);
         kastenNr = offen.length ? offen[0].number : (await api(`/repos/${repo}/issues`, {method: 'POST', body: JSON.stringify({title: '💡 Ideen-Briefkasten', body: 'Eigene Ideen für die Ideenwerkstatt – ein Kommentar = eine Idee. Dieses Issue bitte offen lassen.', labels: ['ideen-briefkasten']})})).number;
       }
-      const nr = art === 'kasse' ? kasseNr : art === 'briefkasten' ? kastenNr : GH.ideen_issue;
+      if (art === 'feedback' && !feedbackNr) {
+        const offen = await api(`/repos/${repo}/issues?labels=researcher-feedback&state=open&per_page=1`);
+        feedbackNr = offen.length ? offen[0].number : (await api(`/repos/${repo}/issues`, {method: 'POST', body: JSON.stringify({title: '👍👎 Researcher-Feedback', body: 'Bewertungen der Vorschläge – aus der Stadtansicht. Dieses Issue bitte offen lassen.', labels: ['researcher-feedback']})})).number;
+      }
+      const nr = art === 'kasse' ? kasseNr : art === 'briefkasten' ? kastenNr : art === 'feedback' ? feedbackNr : GH.ideen_issue;
       if (!nr) throw new Error('Kein offener Bericht gefunden');
       await api(`/repos/${repo}/issues/${nr}/comments`, {method: 'POST', body: JSON.stringify({body: text})});
     };
@@ -631,12 +646,37 @@ if (!D) {
       if (k.dataset.w) { k.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === k)); return; }
       const a = k.dataset.a;
       if (a === 'verbinden') return dialog(true);
+      if (a === 'kauf-ja') {   // nur Felder für Preis und Versand aufklappen
+        const f = document.getElementById('kf-' + k.dataset.i); if (f) { f.hidden = false; f.querySelector('input').focus(); }
+        return;
+      }
       if (a === 'trennen') { token = null; ls.set('stadt_token', null); leiste(); zeigen(auswahl); return; }
       if (!verbunden()) return dialog(true);
       k.disabled = true;
       const st = k.parentNode.querySelector('.st') || $(k.dataset.a === 'melden' ? 'melden-st' : k.dataset.a === 'ideen' ? 'ideen-st' : k.dataset.a === 'idee' ? 'idee-st' : k.dataset.a === 'regie' ? 'regie-st' : k.dataset.a === 'richtung' ? 'richtung-st' : k.dataset.a === 'plan' ? 'plan-st' : k.dataset.a === 'clip-hoch' ? 'clip-st' : a.startsWith('ml') ? 'ml-st' : 'lauf-meldung');
       try {
-        if (a === 'ja' || a === 'nein') {
+        if (a === 'kauf-buchen' || a === 'kauf-nein' || a === 'bew') {
+          const d = deals[+k.dataset.i] || {};
+          const zahl = id => parseFloat(String((document.getElementById(id) || {}).value || '').replace(',', '.'));
+          const frage = ((F.rueckfragen || {}).offen || []).find(f => f.karte === d.karte);
+          if (a === 'kauf-buchen') {
+            const p = zahl('kp-' + k.dataset.i), v = zahl('kv-' + k.dataset.i) || 0;
+            if (!(p > 0)) throw new Error('Bitte den Kaufpreis eintragen');
+            const gesamt = (p + v).toFixed(2).replace('.', ',');
+            await kommentar(frage ? `${frage.nr} ja ${gesamt}` : `gekauft ${d.karte} ${gesamt}`, 'kasse');
+            merke('kauf' + d.id, 'ja ' + gesamt);
+            status(st, true, `Gebucht ✓ ${gesamt} € (Karte + Versand) – erscheint nach „⚡ Antworten jetzt einarbeiten“ im Kassenbuch und Lager`);
+          } else if (a === 'kauf-nein') {
+            if (frage) await kommentar(`${frage.nr} nein`, 'kasse');
+            merke('kauf' + d.id, 'nein');
+            status(st, true, 'Gemerkt ✓ nicht gekauft');
+          } else {
+            const txt = ((document.getElementById('bt-' + k.dataset.i) || {}).value || '').trim();
+            await kommentar(`${k.dataset.b} ${d.code || ''} ${txt || ''} (${d.karte})`.replace(/\s+/g, ' ').trim(), 'feedback');
+            merke('bew' + d.id, k.dataset.b);
+            status(st, true, `Danke ${k.dataset.b} – der Researcher lernt daraus ab dem nächsten Lauf`);
+          }
+        } else if (a === 'ja' || a === 'nein') {
           const preis = (document.getElementById('p-' + k.dataset.k) || {}).value || '';
           await kommentar(a === 'ja' ? `${k.dataset.k} ja ${preis}`.trim() : `${k.dataset.k} nein`, 'kasse');
           merke(k.dataset.k, a); status(st, true, a === 'ja' ? 'Gekauft gemeldet ✓' : 'Notiert ✓');
@@ -748,8 +788,9 @@ if (!D) {
     });
     $('arbeit').addEventListener('click', klick);
     $('panel').addEventListener('click', klick);
+    $('list').addEventListener('click', klick);
     leiste();
-    return {teil};
+    return {teil, erledigt: () => erledigt};
   })();
 
   // ---------- 3D-Stadt ----------
@@ -937,6 +978,22 @@ if (!D) {
       <div class="t">Verkäufer ${esc(d.verkaeufer)} · ${esc(d.bewertung_prozent)} % (${esc(d.bewertung_anzahl)}) · ${esc(d.quelle_researcher || '')}</div>
       <div class="links">${Object.entries(d.links || {}).slice(0, 3).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</div>
       <a class="go-btn" href="${esc(d.url)}" target="_blank" rel="noopener">Bilder & Angebot bei eBay ansehen</a>
+      ${(() => {   // Gekauft? + Bewertung – direkt aus der Karte
+        const i = deals.indexOf(d), er = (arbeit.erledigt ? arbeit.erledigt() : {}), kauf = er['kauf' + d.id], bew = er['bew' + d.id];
+        return `<div class="aktion">
+          <div><b>Gekauft?</b> ${kauf ? `<span class="ok">${kauf === 'nein' ? '👎 nicht gekauft' : '👍 gekauft für ' + esc(kauf.slice(3)) + ' €'}</span>` :
+            `<button class="btn gruen" data-a="kauf-ja" data-i="${i}">👍 Gekauft</button> <button class="btn hell" data-a="kauf-nein" data-i="${i}">👎 Nicht gekauft</button><span class="st"></span>
+            <div class="kf" id="kf-${i}" hidden>
+              <label>Kaufpreis € <input id="kp-${i}" inputmode="decimal" value="${esc(String(d.preis ?? '').replace('.', ','))}"></label>
+              <label>Versand € <input id="kv-${i}" inputmode="decimal" value="${esc(String(d.versand ?? 0).replace('.', ','))}"></label>
+              <button class="btn gelb" data-a="kauf-buchen" data-i="${i}">Ins Kassenbuch</button><span class="st"></span>
+            </div>`}</div>
+          <div><b>Wie war der Vorschlag?</b> ${bew ? `<span class="ok">${esc(bew)} danke</span>` :
+            `<input id="bt-${i}" placeholder="Was war gut oder schlecht? (optional)" aria-label="Kommentar zum Vorschlag">
+            <button class="btn gruen" data-a="bew" data-b="👍" data-i="${i}" aria-label="Guter Vorschlag">👍</button>
+            <button class="btn rot" data-a="bew" data-b="👎" data-i="${i}" aria-label="Schlechter Vorschlag">👎</button><span class="st"></span>`}</div>
+        </div>`;
+      })()}
     </article>`;
   };
   const liste = () => {
