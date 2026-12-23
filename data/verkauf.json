@@ -1,7 +1,7 @@
 {
  "artikel": {
   "A1": {
-   "karte": "Glumanda 101/100 (Sturmtief)",
+   "karte": "Glumanda 101/100 (Sturmtief) F8649",
    "einkauf": 25.0,
    "kaufdatum": "2026-12-23",
    "art": "karte",
@@ -40,7 +40,7 @@
     "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
    },
    "texte": {
-    "ebay_titel": "Pokémon Glumanda 101/100 Sturmtief [Sprache eintragen] Original Karte",
+    "ebay_titel": "Glumanda 101/100 Sturmtief Pokemon Karte Deutsch Original Sammelkarte",
     "ebay_beschreibung": "",
     "kleinanzeigen_text": "",
     "cardmarket_kommentar": ""
@@ -49,7 +49,7 @@
    "vorbereitet_am": "2026-12-23"
   },
   "A3": {
-   "karte": "F7579 Bells Hingabe 209/162",
+   "karte": "Bells Hingabe 209/162 (F7579)",
    "einkauf": 9.99,
    "kaufdatum": "2026-12-23",
    "art": "karte",
@@ -88,10 +88,10 @@
     "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
    },
    "texte": {
-    "ebay_titel": "Pokémon Bells Hingabe 209/162 [Set eintragen] [Sprache eintragen] Original",
-    "ebay_beschreibung": "Pokémon-Sammelkarte Bells Hingabe, Nummer 209/162.\nSet: [Set eintragen]\nSprache: [Sprache eintragen]\nRarität: [Rarität eintragen]\nZustand: [Zustand prüfen und eintragen]\nOriginal, siehe Bilder. Die abgebildete Karte ist die verkaufte Karte.\nVersand: [Versandart und Versandkosten eintragen]\nBei Fragen zum Zustand schreiben Sie uns gern vor dem Kauf.",
-    "cardmarket_kommentar": "Original, Zustand siehe Bilder. Schneller Versand.",
-    "kleinanzeigen_text": ""
+    "ebay_titel": "Pokémon Bells Hingabe 209/162 [Set prüfen] [Sprache prüfen] [Rarität prüfen]",
+    "ebay_beschreibung": "",
+    "kleinanzeigen_text": "",
+    "cardmarket_kommentar": ""
    },
    "links": {},
    "vorbereitet_am": "2026-12-23"
@@ -136,10 +136,11 @@
     "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
    },
    "texte": {
-    "ebay_titel": "Pokémon Maho & Tracy 231/236 Welten in Wandel - Einzelkarte [Sprache eintragen]",
-    "ebay_beschreibung": "",
-    "kleinanzeigen_text": "",
-    "cardmarket_kommentar": ""
+    "ebay_titel": "Pokemon Maho & Tracy 231/236 (Welten in Wandel)  Karte",
+    "ebay_beschreibung": "Pokémon Karte: Maho & Tracy 231/236 (Welten in Wandel)\nSprache: [Sprache eintragen]\nZustand: [Zustand prüfen und eintragen] – siehe Bilder.\nVersand in Hülle + Toploader im gepolsterten Umschlag.",
+    "cardmarket_kommentar": "Siehe Zustand, sicher verpackt",
+    "kleinanzeigen_text": "Pokémon Karte: Maho & Tracy 231/236 (Welten in Wandel)\nSprache: [Sprache eintragen]\nZustand: [Zustand prüfen und eintragen] – siehe Bilder.\nVersand in Hülle + Toploader im gepolsterten Umschlag.",
+    "versand": "Brief mit Hülle und Toploader; ab ca. 25 € mit Sendungsverfolgung"
    },
    "links": {},
    "vorbereitet_am": "2026-12-23"

@@ -11,18 +11,24 @@ Gewinn nach Gebühren und Versand: ca. 14.68 €
 | eBay | 58.99 € | 49.00 € | 12.06 € | Sofort-Kaufen, Preisvorschläge erlauben (Untergrenze als automatische Ablehnung) |
 
 ## eBay-Titel
-Pokémon Maho & Tracy 231/236 Welten in Wandel - Einzelkarte [Sprache eintragen]
+Pokemon Maho & Tracy 231/236 (Welten in Wandel)  Karte
 
 ## Beschreibung
-
+Pokémon Karte: Maho & Tracy 231/236 (Welten in Wandel)
+Sprache: [Sprache eintragen]
+Zustand: [Zustand prüfen und eintragen] – siehe Bilder.
+Versand in Hülle + Toploader im gepolsterten Umschlag.
 
 ## Cardmarket-Kommentar
-
+Siehe Zustand, sicher verpackt
 
 ## Kleinanzeigen
-
+Pokémon Karte: Maho & Tracy 231/236 (Welten in Wandel)
+Sprache: [Sprache eintragen]
+Zustand: [Zustand prüfen und eintragen] – siehe Bilder.
+Versand in Hülle + Toploader im gepolsterten Umschlag.
 
 ## Versand
-
+Brief mit Hülle und Toploader; ab ca. 25 € mit Sendungsverfolgung
 
 Verkauft? Dem Finanzchef schreiben, z. B. „verkauft Maho & Tracy 231/236 (Welten in Wandel) für 42 €“.

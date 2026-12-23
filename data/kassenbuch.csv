@@ -1,7 +1,7 @@
 datum,typ,karte,betrag_eur,notiz
-2026-12-23,kauf,Glumanda 101/100 (Sturmtief),25.00,F8649
-2026-12-23,kosten,Glumanda 101/100 (Sturmtief),1.10,Versand zu F8649
-2026-12-23,kauf,F7579 Bells Hingabe 209/162,9.99,Kauf Kartenpreis
-2026-12-23,kosten,F7579 Bells Hingabe 209/162,1.80,Versand zu Karte F7579
-2026-12-23,kauf,Maho & Tracy 231/236 (Welten in Wandel),39.50,Auktion
-2026-12-23,kosten,Maho & Tracy 231/236 (Welten in Wandel),1.80,Versand zur Auktion Maho & Tracy 231/236
+2026-12-23,kauf,Glumanda 101/100 (Sturmtief) F8649,25.00,Kaufpreis Karte
+2026-12-23,kosten,Glumanda 101/100 (Sturmtief) F8649,1.10,Versand zu Glumanda 101/100 (Sturmtief)
+2026-12-23,kauf,Bells Hingabe 209/162 (F7579),9.99,Kartenpreis
+2026-12-23,kosten,Bells Hingabe 209/162 (F7579),1.80,Versand
+2026-12-23,kauf,Maho & Tracy 231/236 (Welten in Wandel),39.50,Auktion gekauft
+2026-12-23,kosten,Maho & Tracy 231/236 (Welten in Wandel),1.80,Versand zu Auktion Maho & Tracy 231/236

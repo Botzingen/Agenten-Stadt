@@ -1,6 +1,6 @@
 {
  "stadt": "Botzingen",
- "stand": "23.12.2026 05:54 (Kurzlauf)",
+ "stand": "23.12.2026 05:56 (Kurzlauf)",
  "deals": [
   {
    "id": "v1|257907331994|0",
@@ -497,106 +497,106 @@
   "kasse": 170.81,
   "karten_im_lager": 3,
   "lager": [
-   "Glumanda 101/100 (Sturmtief)",
-   "F7579 Bells Hingabe 209/162",
+   "Glumanda 101/100 (Sturmtief) F8649",
+   "Bells Hingabe 209/162 (F7579)",
    "Maho & Tracy 231/236 (Welten in Wandel)"
   ],
   "letzte_buchungen": [
    {
     "datum": "2026-12-23",
     "typ": "kauf",
-    "karte": "Glumanda 101/100 (Sturmtief)",
+    "karte": "Glumanda 101/100 (Sturmtief) F8649",
     "betrag_eur": 25.0,
-    "notiz": "F8649"
+    "notiz": "Kaufpreis Karte"
    },
    {
     "datum": "2026-12-23",
     "typ": "kosten",
-    "karte": "Glumanda 101/100 (Sturmtief)",
+    "karte": "Glumanda 101/100 (Sturmtief) F8649",
     "betrag_eur": 1.1,
-    "notiz": "Versand zu F8649"
+    "notiz": "Versand zu Glumanda 101/100 (Sturmtief)"
    },
    {
     "datum": "2026-12-23",
     "typ": "kauf",
-    "karte": "F7579 Bells Hingabe 209/162",
+    "karte": "Bells Hingabe 209/162 (F7579)",
     "betrag_eur": 9.99,
-    "notiz": "Kauf Kartenpreis"
+    "notiz": "Kartenpreis"
    },
    {
     "datum": "2026-12-23",
     "typ": "kosten",
-    "karte": "F7579 Bells Hingabe 209/162",
+    "karte": "Bells Hingabe 209/162 (F7579)",
     "betrag_eur": 1.8,
-    "notiz": "Versand zu Karte F7579"
+    "notiz": "Versand"
    },
    {
     "datum": "2026-12-23",
     "typ": "kauf",
     "karte": "Maho & Tracy 231/236 (Welten in Wandel)",
     "betrag_eur": 39.5,
-    "notiz": "Auktion"
+    "notiz": "Auktion gekauft"
    },
    {
     "datum": "2026-12-23",
     "typ": "kosten",
     "karte": "Maho & Tracy 231/236 (Welten in Wandel)",
     "betrag_eur": 1.8,
-    "notiz": "Versand zur Auktion Maho & Tracy 231/236"
+    "notiz": "Versand zu Auktion Maho & Tracy 231/236"
    }
   ],
   "sealed_bestand": [],
   "sealed_einkauf": 0,
-  "stadtkosten_heute": 0.0033,
+  "stadtkosten_heute": 0.0032,
   "rueckfragen": {
    "eingetragen": [
     {
      "typ": "kauf",
-     "karte": "Glumanda 101/100 (Sturmtief)",
+     "karte": "Glumanda 101/100 (Sturmtief) F8649",
      "betrag_eur": 25.0,
-     "notiz": "F8649",
+     "notiz": "Kaufpreis Karte",
      "frage": null
     },
     {
      "typ": "kosten",
-     "karte": "Glumanda 101/100 (Sturmtief)",
+     "karte": "Glumanda 101/100 (Sturmtief) F8649",
      "betrag_eur": 1.1,
-     "notiz": "Versand zu F8649",
+     "notiz": "Versand zu Glumanda 101/100 (Sturmtief)",
      "frage": null
     },
     {
      "typ": "kauf",
-     "karte": "F7579 Bells Hingabe 209/162",
+     "karte": "Bells Hingabe 209/162 (F7579)",
      "betrag_eur": 9.99,
-     "notiz": "Kauf Kartenpreis",
-     "frage": ""
+     "notiz": "Kartenpreis",
+     "frage": null
     },
     {
      "typ": "kosten",
-     "karte": "F7579 Bells Hingabe 209/162",
+     "karte": "Bells Hingabe 209/162 (F7579)",
      "betrag_eur": 1.8,
-     "notiz": "Versand zu Karte F7579",
-     "frage": ""
+     "notiz": "Versand",
+     "frage": null
     },
     {
      "typ": "kauf",
      "karte": "Maho & Tracy 231/236 (Welten in Wandel)",
      "betrag_eur": 39.5,
-     "notiz": "Auktion",
+     "notiz": "Auktion gekauft",
      "frage": null
     },
     {
      "typ": "kosten",
      "karte": "Maho & Tracy 231/236 (Welten in Wandel)",
      "betrag_eur": 1.8,
-     "notiz": "Versand zur Auktion Maho & Tracy 231/236",
+     "notiz": "Versand zu Auktion Maho & Tracy 231/236",
      "frage": null
     }
    ],
    "unklar": [
-    "K1 und K2 standen nicht in der Liste der offenen Rückfragen. Bitte prüfen, ob sie noch relevant sind.",
-    "K3 war in den offenen Rückfragen nicht aufgeführt. Keine Buchung, da laut Nachricht nicht gekauft (ausverkauft).",
-    "K3 ist in den offenen Rückfragen nicht vorhanden (die Liste ist leer). Es wurde keine Buchung erstellt. Bitte prüfen, ob K3 bereits erledigt war oder ob die Nummer falsch ist."
+    "K3 war in den offenen Rückfragen nicht vorhanden. Als erledigt vermerkt, da 'nein' gesagt wurde; keine Buchung.",
+    "Es gibt keine offene Rückfrage K3. Bitte prüfen, ob die Nummer stimmt.",
+    "K3 ist in den offenen Rückfragen nicht vorhanden (die Liste ist leer). Es wurde keine Buchung erstellt. Bitte prüfen, ob die Nummer stimmt."
    ],
    "offen": [],
    "link": "https://github.com/Botzingen/Agenten-Stadt/issues/3",
@@ -686,7 +686,7 @@
   "neu": [
    {
     "id": "A1",
-    "karte": "Glumanda 101/100 (Sturmtief)",
+    "karte": "Glumanda 101/100 (Sturmtief) F8649",
     "einkauf": 25.0,
     "kaufdatum": "2026-12-23",
     "art": "karte",
@@ -725,7 +725,7 @@
      "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
     },
     "texte": {
-     "ebay_titel": "Pokémon Glumanda 101/100 Sturmtief [Sprache eintragen] Original Karte",
+     "ebay_titel": "Glumanda 101/100 Sturmtief Pokemon Karte Deutsch Original Sammelkarte",
      "ebay_beschreibung": "",
      "kleinanzeigen_text": "",
      "cardmarket_kommentar": ""
@@ -735,7 +735,7 @@
    },
    {
     "id": "A3",
-    "karte": "F7579 Bells Hingabe 209/162",
+    "karte": "Bells Hingabe 209/162 (F7579)",
     "einkauf": 9.99,
     "kaufdatum": "2026-12-23",
     "art": "karte",
@@ -774,10 +774,10 @@
      "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
     },
     "texte": {
-     "ebay_titel": "Pokémon Bells Hingabe 209/162 [Set eintragen] [Sprache eintragen] Original",
-     "ebay_beschreibung": "Pokémon-Sammelkarte Bells Hingabe, Nummer 209/162.\nSet: [Set eintragen]\nSprache: [Sprache eintragen]\nRarität: [Rarität eintragen]\nZustand: [Zustand prüfen und eintragen]\nOriginal, siehe Bilder. Die abgebildete Karte ist die verkaufte Karte.\nVersand: [Versandart und Versandkosten eintragen]\nBei Fragen zum Zustand schreiben Sie uns gern vor dem Kauf.",
-     "cardmarket_kommentar": "Original, Zustand siehe Bilder. Schneller Versand.",
-     "kleinanzeigen_text": ""
+     "ebay_titel": "Pokémon Bells Hingabe 209/162 [Set prüfen] [Sprache prüfen] [Rarität prüfen]",
+     "ebay_beschreibung": "",
+     "kleinanzeigen_text": "",
+     "cardmarket_kommentar": ""
     },
     "links": {},
     "vorbereitet_am": "2026-12-23"
@@ -823,10 +823,11 @@
      "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
     },
     "texte": {
-     "ebay_titel": "Pokémon Maho & Tracy 231/236 Welten in Wandel - Einzelkarte [Sprache eintragen]",
-     "ebay_beschreibung": "",
-     "kleinanzeigen_text": "",
-     "cardmarket_kommentar": ""
+     "ebay_titel": "Pokemon Maho & Tracy 231/236 (Welten in Wandel)  Karte",
+     "ebay_beschreibung": "Pokémon Karte: Maho & Tracy 231/236 (Welten in Wandel)\nSprache: [Sprache eintragen]\nZustand: [Zustand prüfen und eintragen] – siehe Bilder.\nVersand in Hülle + Toploader im gepolsterten Umschlag.",
+     "cardmarket_kommentar": "Siehe Zustand, sicher verpackt",
+     "kleinanzeigen_text": "Pokémon Karte: Maho & Tracy 231/236 (Welten in Wandel)\nSprache: [Sprache eintragen]\nZustand: [Zustand prüfen und eintragen] – siehe Bilder.\nVersand in Hülle + Toploader im gepolsterten Umschlag.",
+     "versand": "Brief mit Hülle und Toploader; ab ca. 25 € mit Sendungsverfolgung"
     },
     "links": {},
     "vorbereitet_am": "2026-12-23"
@@ -839,7 +840,7 @@
   "artikel": [
    {
     "id": "A1",
-    "karte": "Glumanda 101/100 (Sturmtief)",
+    "karte": "Glumanda 101/100 (Sturmtief) F8649",
     "einkauf": 25.0,
     "kaufdatum": "2026-12-23",
     "art": "karte",
@@ -878,7 +879,7 @@
      "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
     },
     "texte": {
-     "ebay_titel": "Pokémon Glumanda 101/100 Sturmtief [Sprache eintragen] Original Karte",
+     "ebay_titel": "Glumanda 101/100 Sturmtief Pokemon Karte Deutsch Original Sammelkarte",
      "ebay_beschreibung": "",
      "kleinanzeigen_text": "",
      "cardmarket_kommentar": ""
@@ -888,7 +889,7 @@
    },
    {
     "id": "A3",
-    "karte": "F7579 Bells Hingabe 209/162",
+    "karte": "Bells Hingabe 209/162 (F7579)",
     "einkauf": 9.99,
     "kaufdatum": "2026-12-23",
     "art": "karte",
@@ -927,10 +928,10 @@
      "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
     },
     "texte": {
-     "ebay_titel": "Pokémon Bells Hingabe 209/162 [Set eintragen] [Sprache eintragen] Original",
-     "ebay_beschreibung": "Pokémon-Sammelkarte Bells Hingabe, Nummer 209/162.\nSet: [Set eintragen]\nSprache: [Sprache eintragen]\nRarität: [Rarität eintragen]\nZustand: [Zustand prüfen und eintragen]\nOriginal, siehe Bilder. Die abgebildete Karte ist die verkaufte Karte.\nVersand: [Versandart und Versandkosten eintragen]\nBei Fragen zum Zustand schreiben Sie uns gern vor dem Kauf.",
-     "cardmarket_kommentar": "Original, Zustand siehe Bilder. Schneller Versand.",
-     "kleinanzeigen_text": ""
+     "ebay_titel": "Pokémon Bells Hingabe 209/162 [Set prüfen] [Sprache prüfen] [Rarität prüfen]",
+     "ebay_beschreibung": "",
+     "kleinanzeigen_text": "",
+     "cardmarket_kommentar": ""
     },
     "links": {},
     "vorbereitet_am": "2026-12-23"
@@ -976,10 +977,11 @@
      "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
     },
     "texte": {
-     "ebay_titel": "Pokémon Maho & Tracy 231/236 Welten in Wandel - Einzelkarte [Sprache eintragen]",
-     "ebay_beschreibung": "",
-     "kleinanzeigen_text": "",
-     "cardmarket_kommentar": ""
+     "ebay_titel": "Pokemon Maho & Tracy 231/236 (Welten in Wandel)  Karte",
+     "ebay_beschreibung": "Pokémon Karte: Maho & Tracy 231/236 (Welten in Wandel)\nSprache: [Sprache eintragen]\nZustand: [Zustand prüfen und eintragen] – siehe Bilder.\nVersand in Hülle + Toploader im gepolsterten Umschlag.",
+     "cardmarket_kommentar": "Siehe Zustand, sicher verpackt",
+     "kleinanzeigen_text": "Pokémon Karte: Maho & Tracy 231/236 (Welten in Wandel)\nSprache: [Sprache eintragen]\nZustand: [Zustand prüfen und eintragen] – siehe Bilder.\nVersand in Hülle + Toploader im gepolsterten Umschlag.",
+     "versand": "Brief mit Hülle und Toploader; ab ca. 25 € mit Sendungsverfolgung"
     },
     "links": {},
     "vorbereitet_am": "2026-12-23"
