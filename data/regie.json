@@ -40,7 +40,13 @@
    "status": "pilot gesendet"
   }
  ],
- "verlauf": [
+ "verlauf": [],
+ "antworten": [],
+ "clips": [],
+ "tag_eins": "2026-12-23",
+ "plan": [],
+ "stadt_reset": "2026-12-23",
+ "probe_verlauf": [
   {
    "datum": "2026-12-21",
    "art": "standard",
@@ -86,8 +92,5 @@
    "titel": ""
   }
  ],
- "antworten": [],
- "clips": [],
- "tag_eins": "2026-12-23",
- "plan": []
+ "neustart_erledigt": "2026-12-23"
 }

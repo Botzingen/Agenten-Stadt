@@ -1,58 +1,6 @@
 {
- "fragen": {
-  "K1": {
-   "deal_id": "S-d9173a689c",
-   "karte": "Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina)",
-   "titel": "Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina)",
-   "preis": 52.99,
-   "url": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
-   "datum": "2026-12-22",
-   "status": "nicht gekauft",
-   "art": "sealed",
-   "deal": {
-    "sprache": "de",
-    "strategie": "halten",
-    "marktpreis": 66.0,
-    "titel": "Pokémon Top-Trainer-Box 30 Jahre (9 Booster, Promo Nidorina)",
-    "haendler": "Amazon.de"
-   }
-  },
-  "K2": {
-   "deal_id": "S-d9173a689c",
-   "karte": "Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza)",
-   "titel": "Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza)",
-   "preis": 52.99,
-   "url": "https://www.pcgames.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Ultra-Premium-Kollektion-TCG-Sammelkarten-Angebot-Scalper-1561840/",
-   "datum": "2026-12-22",
-   "status": "nicht gekauft",
-   "art": "sealed",
-   "deal": {
-    "sprache": "de",
-    "strategie": "halten",
-    "marktpreis": 66.0,
-    "titel": "Pokémon Top-Trainer-Box Delta-Herrschaft (Rayquaza)",
-    "haendler": "Amazon.de"
-   }
-  },
-  "K3": {
-   "deal_id": "S-dd492e6fb4",
-   "karte": "Pokémon Mega-Entwicklung Flinke Fäuste (ME07) Top-Trainer-Box",
-   "titel": "Pokémon Mega-Entwicklung Flinke Fäuste (ME07) Top-Trainer-Box",
-   "preis": 54.99,
-   "url": "https://keepseven.de/product-category/expansions-pokemon/flinke-fauste-flowing-fists/",
-   "datum": "2026-12-22",
-   "status": "offen",
-   "art": "sealed",
-   "deal": {
-    "sprache": "de",
-    "strategie": "halten",
-    "marktpreis": 75.0,
-    "titel": "Pokémon Mega-Entwicklung Flinke Fäuste (ME07) Top-Trainer-Box",
-    "haendler": "Keepseven (Play! Pokémon Partner Store)"
-   }
-  }
- },
+ "fragen": {},
  "naechste_nr": 4,
- "fixkosten_gebucht": "2026-12",
- "letzter_kommentar": 7961810327
+ "letzter_kommentar": 7979961838,
+ "fixkosten_gebucht": "2026-12"
 }

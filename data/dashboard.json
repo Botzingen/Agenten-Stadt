@@ -1,6 +1,6 @@
 {
  "stadt": "Botzingen",
- "stand": "22.12.2026 22:11 (Kurzlauf)",
+ "stand": "23.12.2026 05:54 (Kurzlauf)",
  "deals": [
   {
    "id": "v1|257907331994|0",
@@ -483,76 +483,151 @@
  "kritiker": "Claude-Fehler, nur Regelprüfung: Keine JSON-Antwort erhalten",
  "finanzen": {
   "startbudget": 250.0,
-  "eingekauft": 0.0,
+  "eingekauft": 74.49,
   "verkauft": 0.0,
-  "kosten": 0.0,
-  "gewinn": 0.0,
+  "kosten": 4.7,
+  "gewinn": -79.19,
   "einnahmen": 0.0,
-  "stadtkosten_gesamt": 4.14,
-  "stadtkosten_monat": 4.14,
+  "stadtkosten_gesamt": 0.0,
+  "stadtkosten_monat": 0.0,
   "stadtkosten_posten": {
-   "Claude API": 4.14,
+   "Claude API": 0.0,
    "GitHub (kostenlos)": 0.0
   },
-  "kasse": 245.86,
-  "karten_im_lager": 0,
-  "lager": [],
-  "letzte_buchungen": [],
+  "kasse": 170.81,
+  "karten_im_lager": 3,
+  "lager": [
+   "Glumanda 101/100 (Sturmtief)",
+   "F7579 Bells Hingabe 209/162",
+   "Maho & Tracy 231/236 (Welten in Wandel)"
+  ],
+  "letzte_buchungen": [
+   {
+    "datum": "2026-12-23",
+    "typ": "kauf",
+    "karte": "Glumanda 101/100 (Sturmtief)",
+    "betrag_eur": 25.0,
+    "notiz": "F8649"
+   },
+   {
+    "datum": "2026-12-23",
+    "typ": "kosten",
+    "karte": "Glumanda 101/100 (Sturmtief)",
+    "betrag_eur": 1.1,
+    "notiz": "Versand zu F8649"
+   },
+   {
+    "datum": "2026-12-23",
+    "typ": "kauf",
+    "karte": "F7579 Bells Hingabe 209/162",
+    "betrag_eur": 9.99,
+    "notiz": "Kauf Kartenpreis"
+   },
+   {
+    "datum": "2026-12-23",
+    "typ": "kosten",
+    "karte": "F7579 Bells Hingabe 209/162",
+    "betrag_eur": 1.8,
+    "notiz": "Versand zu Karte F7579"
+   },
+   {
+    "datum": "2026-12-23",
+    "typ": "kauf",
+    "karte": "Maho & Tracy 231/236 (Welten in Wandel)",
+    "betrag_eur": 39.5,
+    "notiz": "Auktion"
+   },
+   {
+    "datum": "2026-12-23",
+    "typ": "kosten",
+    "karte": "Maho & Tracy 231/236 (Welten in Wandel)",
+    "betrag_eur": 1.8,
+    "notiz": "Versand zur Auktion Maho & Tracy 231/236"
+   }
+  ],
   "sealed_bestand": [],
   "sealed_einkauf": 0,
-  "stadtkosten_heute": 0,
+  "stadtkosten_heute": 0.0033,
   "rueckfragen": {
-   "eingetragen": [],
-   "unklar": [],
-   "offen": [
+   "eingetragen": [
     {
-     "nr": "K3",
-     "deal_id": "S-dd492e6fb4",
-     "karte": "Pokémon Mega-Entwicklung Flinke Fäuste (ME07) Top-Trainer-Box",
-     "titel": "Pokémon Mega-Entwicklung Flinke Fäuste (ME07) Top-Trainer-Box",
-     "preis": 54.99,
-     "url": "https://keepseven.de/product-category/expansions-pokemon/flinke-fauste-flowing-fists/",
-     "datum": "2026-12-22",
-     "status": "offen",
-     "art": "sealed",
-     "deal": {
-      "sprache": "de",
-      "strategie": "halten",
-      "marktpreis": 75.0,
-      "titel": "Pokémon Mega-Entwicklung Flinke Fäuste (ME07) Top-Trainer-Box",
-      "haendler": "Keepseven (Play! Pokémon Partner Store)"
-     }
+     "typ": "kauf",
+     "karte": "Glumanda 101/100 (Sturmtief)",
+     "betrag_eur": 25.0,
+     "notiz": "F8649",
+     "frage": null
+    },
+    {
+     "typ": "kosten",
+     "karte": "Glumanda 101/100 (Sturmtief)",
+     "betrag_eur": 1.1,
+     "notiz": "Versand zu F8649",
+     "frage": null
+    },
+    {
+     "typ": "kauf",
+     "karte": "F7579 Bells Hingabe 209/162",
+     "betrag_eur": 9.99,
+     "notiz": "Kauf Kartenpreis",
+     "frage": ""
+    },
+    {
+     "typ": "kosten",
+     "karte": "F7579 Bells Hingabe 209/162",
+     "betrag_eur": 1.8,
+     "notiz": "Versand zu Karte F7579",
+     "frage": ""
+    },
+    {
+     "typ": "kauf",
+     "karte": "Maho & Tracy 231/236 (Welten in Wandel)",
+     "betrag_eur": 39.5,
+     "notiz": "Auktion",
+     "frage": null
+    },
+    {
+     "typ": "kosten",
+     "karte": "Maho & Tracy 231/236 (Welten in Wandel)",
+     "betrag_eur": 1.8,
+     "notiz": "Versand zur Auktion Maho & Tracy 231/236",
+     "frage": null
     }
    ],
+   "unklar": [
+    "K1 und K2 standen nicht in der Liste der offenen Rückfragen. Bitte prüfen, ob sie noch relevant sind.",
+    "K3 war in den offenen Rückfragen nicht aufgeführt. Keine Buchung, da laut Nachricht nicht gekauft (ausverkauft).",
+    "K3 ist in den offenen Rückfragen nicht vorhanden (die Liste ist leer). Es wurde keine Buchung erstellt. Bitte prüfen, ob K3 bereits erledigt war oder ob die Nummer falsch ist."
+   ],
+   "offen": [],
    "link": "https://github.com/Botzingen/Agenten-Stadt/issues/3",
    "fehler": ""
   },
   "prognose": {
    "monat": "Januar 2027",
-   "tage_daten": 2,
-   "gute_deals_pro_tag": 1.5,
-   "erwartete_kaeufe": 11.6,
-   "gewinn_pro_deal": 7.32,
-   "kapitalbedarf": 190.92,
+   "tage_daten": 0,
+   "gute_deals_pro_tag": 0.0,
+   "erwartete_kaeufe": 0.0,
+   "gewinn_pro_deal": 0,
+   "kapitalbedarf": 0.0,
    "kaufquote": 0.25,
    "szenarien": {
     "vorsichtig": {
-     "gewinn_handel": 29.78,
-     "stadtkosten": 77.02,
-     "ergebnis": -47.24,
-     "kasse_ende": 198.62
+     "gewinn_handel": 0.0,
+     "stadtkosten": 0.12,
+     "ergebnis": -0.12,
+     "kasse_ende": 170.69
     },
     "wie bisher": {
-     "gewinn_handel": 59.57,
-     "stadtkosten": 64.18,
-     "ergebnis": -4.62,
-     "kasse_ende": 241.24
+     "gewinn_handel": 0.0,
+     "stadtkosten": 0.1,
+     "ergebnis": -0.1,
+     "kasse_ende": 170.71
     },
     "gut": {
-     "gewinn_handel": 83.39,
-     "stadtkosten": 64.18,
-     "ergebnis": 19.21,
-     "kasse_ende": 265.07
+     "gewinn_handel": 0.0,
+     "stadtkosten": 0.1,
+     "ergebnis": -0.1,
+     "kasse_ende": 170.71
     }
    },
    "annahmen": [
@@ -560,7 +635,7 @@
     "Von jedem erwarteten Gewinn kommen 70 % wirklich an (Preise schwanken, nicht alles verkauft sich sofort)"
    ],
    "warnungen": [
-    "Erst 2 Tage Daten – die Prognose ist noch sehr unsicher.",
+    "Erst 0 Tage Daten – die Prognose ist noch sehr unsicher.",
     "Im normalen Fall kostet die Stadt mehr, als sie einbringt."
    ]
   },
@@ -569,18 +644,18 @@
    "stufe": 1,
    "monat": "2026-12",
    "stand": {
-    "flipping": 0.0,
+    "flipping": -4.7,
     "kanal": 0.0,
     "ideen": 0.0,
     "sonstiges": 0.0,
-    "stadtkosten": 4.14,
+    "stadtkosten": 0.0,
     "verkaeufe": 0,
-    "gesamt": -4.14
+    "gesamt": -4.7
    },
    "prozent": 0,
-   "fehlt": 1004.14,
-   "rest_tage": 10,
-   "pro_tag_noetig": 100.41,
+   "fehlt": 1004.7,
+   "rest_tage": 9,
+   "pro_tag_noetig": 111.63,
    "erreicht_diesen_monat": false,
    "neu_erreicht": null,
    "geschafft": [],
@@ -588,12 +663,12 @@
    "verlauf": [
     {
      "monat": "2026-12",
-     "ergebnis": -4.14
+     "ergebnis": -4.7
     }
    ],
    "prognose": {
     "monat": "Januar 2027",
-    "ergebnis": -4.62,
+    "ergebnis": -0.1,
     "prozent": 0
    }
   }
@@ -608,12 +683,308 @@
  ],
  "merkliste_extra": [],
  "verkauf": {
-  "neu": [],
+  "neu": [
+   {
+    "id": "A1",
+    "karte": "Glumanda 101/100 (Sturmtief)",
+    "einkauf": 25.0,
+    "kaufdatum": "2026-12-23",
+    "art": "karte",
+    "deal": {},
+    "sprache": null,
+    "set": null,
+    "titel_einkauf": null,
+    "status": "vorbereitet",
+    "plattformen": [
+     {
+      "plattform": "Cardmarket",
+      "preis": 57.26,
+      "nicht_unter": 29.5,
+      "netto": 54.4,
+      "rechnung": "57.26 € + 4.50 € Versand vom Käufer − 2.86 € Gebühren − 4.50 € Porto/Material = 54.40 €",
+      "gewinn": 29.4,
+      "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+     },
+     {
+      "plattform": "eBay",
+      "preis": 54.99,
+      "nicht_unter": 33.0,
+      "netto": 48.0,
+      "rechnung": "54.99 € + 4.50 € Versand vom Käufer − 6.99 € Gebühren − 4.50 € Porto/Material = 48.00 €",
+      "gewinn": 23.0,
+      "hinweis": "Sofort-Kaufen, Preisvorschläge erlauben (Untergrenze als automatische Ablehnung)"
+     }
+    ],
+    "empfehlung": {
+     "plattform": "Cardmarket",
+     "preis": 57.26,
+     "nicht_unter": 29.5,
+     "netto": 54.4,
+     "rechnung": "57.26 € + 4.50 € Versand vom Käufer − 2.86 € Gebühren − 4.50 € Porto/Material = 54.40 €",
+     "gewinn": 29.4,
+     "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+    },
+    "texte": {
+     "ebay_titel": "Pokémon Glumanda 101/100 Sturmtief [Sprache eintragen] Original Karte",
+     "ebay_beschreibung": "",
+     "kleinanzeigen_text": "",
+     "cardmarket_kommentar": ""
+    },
+    "links": {},
+    "vorbereitet_am": "2026-12-23"
+   },
+   {
+    "id": "A3",
+    "karte": "F7579 Bells Hingabe 209/162",
+    "einkauf": 9.99,
+    "kaufdatum": "2026-12-23",
+    "art": "karte",
+    "deal": {},
+    "sprache": null,
+    "set": null,
+    "titel_einkauf": null,
+    "status": "vorbereitet",
+    "plattformen": [
+     {
+      "plattform": "Cardmarket",
+      "preis": 20.97,
+      "nicht_unter": 14.0,
+      "netto": 19.92,
+      "rechnung": "20.97 € + 1.80 € Versand vom Käufer − 1.05 € Gebühren − 1.80 € Porto/Material = 19.92 €",
+      "gewinn": 9.93,
+      "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+     },
+     {
+      "plattform": "eBay",
+      "preis": 21.99,
+      "nicht_unter": 15.5,
+      "netto": 18.92,
+      "rechnung": "21.99 € + 1.80 € Versand vom Käufer − 3.07 € Gebühren − 1.80 € Porto/Material = 18.92 €",
+      "gewinn": 8.93,
+      "hinweis": "Sofort-Kaufen, Preisvorschläge erlauben (Untergrenze als automatische Ablehnung)"
+     }
+    ],
+    "empfehlung": {
+     "plattform": "Cardmarket",
+     "preis": 20.97,
+     "nicht_unter": 14.0,
+     "netto": 19.92,
+     "rechnung": "20.97 € + 1.80 € Versand vom Käufer − 1.05 € Gebühren − 1.80 € Porto/Material = 19.92 €",
+     "gewinn": 9.93,
+     "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+    },
+    "texte": {
+     "ebay_titel": "Pokémon Bells Hingabe 209/162 [Set eintragen] [Sprache eintragen] Original",
+     "ebay_beschreibung": "Pokémon-Sammelkarte Bells Hingabe, Nummer 209/162.\nSet: [Set eintragen]\nSprache: [Sprache eintragen]\nRarität: [Rarität eintragen]\nZustand: [Zustand prüfen und eintragen]\nOriginal, siehe Bilder. Die abgebildete Karte ist die verkaufte Karte.\nVersand: [Versandart und Versandkosten eintragen]\nBei Fragen zum Zustand schreiben Sie uns gern vor dem Kauf.",
+     "cardmarket_kommentar": "Original, Zustand siehe Bilder. Schneller Versand.",
+     "kleinanzeigen_text": ""
+    },
+    "links": {},
+    "vorbereitet_am": "2026-12-23"
+   },
+   {
+    "id": "A5",
+    "karte": "Maho & Tracy 231/236 (Welten in Wandel)",
+    "einkauf": 39.5,
+    "kaufdatum": "2026-12-23",
+    "art": "karte",
+    "deal": {},
+    "sprache": null,
+    "set": null,
+    "titel_einkauf": null,
+    "status": "vorbereitet",
+    "plattformen": [
+     {
+      "plattform": "Cardmarket",
+      "preis": 57.03,
+      "nicht_unter": 45.0,
+      "netto": 54.18,
+      "rechnung": "57.03 € + 4.50 € Versand vom Käufer − 2.85 € Gebühren − 4.50 € Porto/Material = 54.18 €",
+      "gewinn": 14.68,
+      "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+     },
+     {
+      "plattform": "eBay",
+      "preis": 58.99,
+      "nicht_unter": 49.0,
+      "netto": 51.56,
+      "rechnung": "58.99 € + 4.50 € Versand vom Käufer − 7.43 € Gebühren − 4.50 € Porto/Material = 51.56 €",
+      "gewinn": 12.06,
+      "hinweis": "Sofort-Kaufen, Preisvorschläge erlauben (Untergrenze als automatische Ablehnung)"
+     }
+    ],
+    "empfehlung": {
+     "plattform": "Cardmarket",
+     "preis": 57.03,
+     "nicht_unter": 45.0,
+     "netto": 54.18,
+     "rechnung": "57.03 € + 4.50 € Versand vom Käufer − 2.85 € Gebühren − 4.50 € Porto/Material = 54.18 €",
+     "gewinn": 14.68,
+     "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+    },
+    "texte": {
+     "ebay_titel": "Pokémon Maho & Tracy 231/236 Welten in Wandel - Einzelkarte [Sprache eintragen]",
+     "ebay_beschreibung": "",
+     "kleinanzeigen_text": "",
+     "cardmarket_kommentar": ""
+    },
+    "links": {},
+    "vorbereitet_am": "2026-12-23"
+   }
+  ],
   "erinnerungen": [],
   "verkauft": [],
-  "offen": 0,
+  "offen": 3,
   "halten": 0,
-  "artikel": []
+  "artikel": [
+   {
+    "id": "A1",
+    "karte": "Glumanda 101/100 (Sturmtief)",
+    "einkauf": 25.0,
+    "kaufdatum": "2026-12-23",
+    "art": "karte",
+    "deal": {},
+    "sprache": null,
+    "set": null,
+    "titel_einkauf": null,
+    "status": "vorbereitet",
+    "plattformen": [
+     {
+      "plattform": "Cardmarket",
+      "preis": 57.26,
+      "nicht_unter": 29.5,
+      "netto": 54.4,
+      "rechnung": "57.26 € + 4.50 € Versand vom Käufer − 2.86 € Gebühren − 4.50 € Porto/Material = 54.40 €",
+      "gewinn": 29.4,
+      "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+     },
+     {
+      "plattform": "eBay",
+      "preis": 54.99,
+      "nicht_unter": 33.0,
+      "netto": 48.0,
+      "rechnung": "54.99 € + 4.50 € Versand vom Käufer − 6.99 € Gebühren − 4.50 € Porto/Material = 48.00 €",
+      "gewinn": 23.0,
+      "hinweis": "Sofort-Kaufen, Preisvorschläge erlauben (Untergrenze als automatische Ablehnung)"
+     }
+    ],
+    "empfehlung": {
+     "plattform": "Cardmarket",
+     "preis": 57.26,
+     "nicht_unter": 29.5,
+     "netto": 54.4,
+     "rechnung": "57.26 € + 4.50 € Versand vom Käufer − 2.86 € Gebühren − 4.50 € Porto/Material = 54.40 €",
+     "gewinn": 29.4,
+     "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+    },
+    "texte": {
+     "ebay_titel": "Pokémon Glumanda 101/100 Sturmtief [Sprache eintragen] Original Karte",
+     "ebay_beschreibung": "",
+     "kleinanzeigen_text": "",
+     "cardmarket_kommentar": ""
+    },
+    "links": {},
+    "vorbereitet_am": "2026-12-23"
+   },
+   {
+    "id": "A3",
+    "karte": "F7579 Bells Hingabe 209/162",
+    "einkauf": 9.99,
+    "kaufdatum": "2026-12-23",
+    "art": "karte",
+    "deal": {},
+    "sprache": null,
+    "set": null,
+    "titel_einkauf": null,
+    "status": "vorbereitet",
+    "plattformen": [
+     {
+      "plattform": "Cardmarket",
+      "preis": 20.97,
+      "nicht_unter": 14.0,
+      "netto": 19.92,
+      "rechnung": "20.97 € + 1.80 € Versand vom Käufer − 1.05 € Gebühren − 1.80 € Porto/Material = 19.92 €",
+      "gewinn": 9.93,
+      "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+     },
+     {
+      "plattform": "eBay",
+      "preis": 21.99,
+      "nicht_unter": 15.5,
+      "netto": 18.92,
+      "rechnung": "21.99 € + 1.80 € Versand vom Käufer − 3.07 € Gebühren − 1.80 € Porto/Material = 18.92 €",
+      "gewinn": 8.93,
+      "hinweis": "Sofort-Kaufen, Preisvorschläge erlauben (Untergrenze als automatische Ablehnung)"
+     }
+    ],
+    "empfehlung": {
+     "plattform": "Cardmarket",
+     "preis": 20.97,
+     "nicht_unter": 14.0,
+     "netto": 19.92,
+     "rechnung": "20.97 € + 1.80 € Versand vom Käufer − 1.05 € Gebühren − 1.80 € Porto/Material = 19.92 €",
+     "gewinn": 9.93,
+     "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+    },
+    "texte": {
+     "ebay_titel": "Pokémon Bells Hingabe 209/162 [Set eintragen] [Sprache eintragen] Original",
+     "ebay_beschreibung": "Pokémon-Sammelkarte Bells Hingabe, Nummer 209/162.\nSet: [Set eintragen]\nSprache: [Sprache eintragen]\nRarität: [Rarität eintragen]\nZustand: [Zustand prüfen und eintragen]\nOriginal, siehe Bilder. Die abgebildete Karte ist die verkaufte Karte.\nVersand: [Versandart und Versandkosten eintragen]\nBei Fragen zum Zustand schreiben Sie uns gern vor dem Kauf.",
+     "cardmarket_kommentar": "Original, Zustand siehe Bilder. Schneller Versand.",
+     "kleinanzeigen_text": ""
+    },
+    "links": {},
+    "vorbereitet_am": "2026-12-23"
+   },
+   {
+    "id": "A5",
+    "karte": "Maho & Tracy 231/236 (Welten in Wandel)",
+    "einkauf": 39.5,
+    "kaufdatum": "2026-12-23",
+    "art": "karte",
+    "deal": {},
+    "sprache": null,
+    "set": null,
+    "titel_einkauf": null,
+    "status": "vorbereitet",
+    "plattformen": [
+     {
+      "plattform": "Cardmarket",
+      "preis": 57.03,
+      "nicht_unter": 45.0,
+      "netto": 54.18,
+      "rechnung": "57.03 € + 4.50 € Versand vom Käufer − 2.85 € Gebühren − 4.50 € Porto/Material = 54.18 €",
+      "gewinn": 14.68,
+      "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+     },
+     {
+      "plattform": "eBay",
+      "preis": 58.99,
+      "nicht_unter": 49.0,
+      "netto": 51.56,
+      "rechnung": "58.99 € + 4.50 € Versand vom Käufer − 7.43 € Gebühren − 4.50 € Porto/Material = 51.56 €",
+      "gewinn": 12.06,
+      "hinweis": "Sofort-Kaufen, Preisvorschläge erlauben (Untergrenze als automatische Ablehnung)"
+     }
+    ],
+    "empfehlung": {
+     "plattform": "Cardmarket",
+     "preis": 57.03,
+     "nicht_unter": 45.0,
+     "netto": 54.18,
+     "rechnung": "57.03 € + 4.50 € Versand vom Käufer − 2.85 € Gebühren − 4.50 € Porto/Material = 54.18 €",
+     "gewinn": 14.68,
+     "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+    },
+    "texte": {
+     "ebay_titel": "Pokémon Maho & Tracy 231/236 Welten in Wandel - Einzelkarte [Sprache eintragen]",
+     "ebay_beschreibung": "",
+     "kleinanzeigen_text": "",
+     "cardmarket_kommentar": ""
+    },
+    "links": {},
+    "vorbereitet_am": "2026-12-23"
+   }
+  ]
  },
  "studio": {
   "status": "Reel fertig: 71 s, 15.6 MB · Stimme: OpenAI (marin) · Drehbuch aus Vorlage · Regie: Standard-Tagesvideo · an Discord gesendet",
@@ -663,61 +1034,9 @@
      "status": "pilot gesendet"
     }
    ],
-   "verlauf": [
-    {
-     "datum": "2026-12-21",
-     "art": "standard",
-     "format": "",
-     "titel": ""
-    },
-    {
-     "datum": "2026-12-21",
-     "art": "standard",
-     "format": "",
-     "titel": ""
-    },
-    {
-     "datum": "2026-12-22",
-     "art": "standard",
-     "format": "",
-     "titel": ""
-    },
-    {
-     "datum": "2026-12-22",
-     "art": "pilot",
-     "format": "Der Stadtrat tagt",
-     "titel": "",
-     "vorschlag_id": "V1"
-    },
-    {
-     "datum": "2026-12-22",
-     "art": "pilot",
-     "format": "Das Siegel-Rätsel",
-     "titel": "",
-     "vorschlag_id": "V2"
-    },
-    {
-     "datum": "2026-12-22",
-     "art": "standard",
-     "format": "",
-     "titel": ""
-    },
-    {
-     "datum": "2026-12-22",
-     "art": "standard",
-     "format": "",
-     "titel": ""
-    }
-   ],
+   "verlauf": [],
    "antworten": [],
    "videoplan": [
-    {
-     "datum": "2026-12-22",
-     "wochentag": "Di",
-     "art": "Standard",
-     "was": "Tagesvideo: was heute in der Stadt passiert",
-     "tag": null
-    },
     {
      "datum": "2026-12-23",
      "wochentag": "Mi",
@@ -759,10 +1078,17 @@
      "art": "Standard",
      "was": "Tagesvideo: was heute in der Stadt passiert",
      "tag": 6
+    },
+    {
+     "datum": "2026-12-29",
+     "wochentag": "Di",
+     "art": "Standard",
+     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "tag": 7
     }
    ],
    "tag_eins": "2026-12-23",
-   "probe": true
+   "probe": false
   },
   "clips": [],
   "antworten": [],

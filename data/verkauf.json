@@ -1,3 +1,148 @@
 {
- "artikel": {}
+ "artikel": {
+  "A1": {
+   "karte": "Glumanda 101/100 (Sturmtief)",
+   "einkauf": 25.0,
+   "kaufdatum": "2026-12-23",
+   "art": "karte",
+   "deal": {},
+   "sprache": null,
+   "set": null,
+   "titel_einkauf": null,
+   "status": "vorbereitet",
+   "plattformen": [
+    {
+     "plattform": "Cardmarket",
+     "preis": 57.26,
+     "nicht_unter": 29.5,
+     "netto": 54.4,
+     "rechnung": "57.26 € + 4.50 € Versand vom Käufer − 2.86 € Gebühren − 4.50 € Porto/Material = 54.40 €",
+     "gewinn": 29.4,
+     "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+    },
+    {
+     "plattform": "eBay",
+     "preis": 54.99,
+     "nicht_unter": 33.0,
+     "netto": 48.0,
+     "rechnung": "54.99 € + 4.50 € Versand vom Käufer − 6.99 € Gebühren − 4.50 € Porto/Material = 48.00 €",
+     "gewinn": 23.0,
+     "hinweis": "Sofort-Kaufen, Preisvorschläge erlauben (Untergrenze als automatische Ablehnung)"
+    }
+   ],
+   "empfehlung": {
+    "plattform": "Cardmarket",
+    "preis": 57.26,
+    "nicht_unter": 29.5,
+    "netto": 54.4,
+    "rechnung": "57.26 € + 4.50 € Versand vom Käufer − 2.86 € Gebühren − 4.50 € Porto/Material = 54.40 €",
+    "gewinn": 29.4,
+    "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+   },
+   "texte": {
+    "ebay_titel": "Pokémon Glumanda 101/100 Sturmtief [Sprache eintragen] Original Karte",
+    "ebay_beschreibung": "",
+    "kleinanzeigen_text": "",
+    "cardmarket_kommentar": ""
+   },
+   "links": {},
+   "vorbereitet_am": "2026-12-23"
+  },
+  "A3": {
+   "karte": "F7579 Bells Hingabe 209/162",
+   "einkauf": 9.99,
+   "kaufdatum": "2026-12-23",
+   "art": "karte",
+   "deal": {},
+   "sprache": null,
+   "set": null,
+   "titel_einkauf": null,
+   "status": "vorbereitet",
+   "plattformen": [
+    {
+     "plattform": "Cardmarket",
+     "preis": 20.97,
+     "nicht_unter": 14.0,
+     "netto": 19.92,
+     "rechnung": "20.97 € + 1.80 € Versand vom Käufer − 1.05 € Gebühren − 1.80 € Porto/Material = 19.92 €",
+     "gewinn": 9.93,
+     "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+    },
+    {
+     "plattform": "eBay",
+     "preis": 21.99,
+     "nicht_unter": 15.5,
+     "netto": 18.92,
+     "rechnung": "21.99 € + 1.80 € Versand vom Käufer − 3.07 € Gebühren − 1.80 € Porto/Material = 18.92 €",
+     "gewinn": 8.93,
+     "hinweis": "Sofort-Kaufen, Preisvorschläge erlauben (Untergrenze als automatische Ablehnung)"
+    }
+   ],
+   "empfehlung": {
+    "plattform": "Cardmarket",
+    "preis": 20.97,
+    "nicht_unter": 14.0,
+    "netto": 19.92,
+    "rechnung": "20.97 € + 1.80 € Versand vom Käufer − 1.05 € Gebühren − 1.80 € Porto/Material = 19.92 €",
+    "gewinn": 9.93,
+    "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+   },
+   "texte": {
+    "ebay_titel": "Pokémon Bells Hingabe 209/162 [Set eintragen] [Sprache eintragen] Original",
+    "ebay_beschreibung": "Pokémon-Sammelkarte Bells Hingabe, Nummer 209/162.\nSet: [Set eintragen]\nSprache: [Sprache eintragen]\nRarität: [Rarität eintragen]\nZustand: [Zustand prüfen und eintragen]\nOriginal, siehe Bilder. Die abgebildete Karte ist die verkaufte Karte.\nVersand: [Versandart und Versandkosten eintragen]\nBei Fragen zum Zustand schreiben Sie uns gern vor dem Kauf.",
+    "cardmarket_kommentar": "Original, Zustand siehe Bilder. Schneller Versand.",
+    "kleinanzeigen_text": ""
+   },
+   "links": {},
+   "vorbereitet_am": "2026-12-23"
+  },
+  "A5": {
+   "karte": "Maho & Tracy 231/236 (Welten in Wandel)",
+   "einkauf": 39.5,
+   "kaufdatum": "2026-12-23",
+   "art": "karte",
+   "deal": {},
+   "sprache": null,
+   "set": null,
+   "titel_einkauf": null,
+   "status": "vorbereitet",
+   "plattformen": [
+    {
+     "plattform": "Cardmarket",
+     "preis": 57.03,
+     "nicht_unter": 45.0,
+     "netto": 54.18,
+     "rechnung": "57.03 € + 4.50 € Versand vom Käufer − 2.85 € Gebühren − 4.50 € Porto/Material = 54.18 €",
+     "gewinn": 14.68,
+     "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+    },
+    {
+     "plattform": "eBay",
+     "preis": 58.99,
+     "nicht_unter": 49.0,
+     "netto": 51.56,
+     "rechnung": "58.99 € + 4.50 € Versand vom Käufer − 7.43 € Gebühren − 4.50 € Porto/Material = 51.56 €",
+     "gewinn": 12.06,
+     "hinweis": "Sofort-Kaufen, Preisvorschläge erlauben (Untergrenze als automatische Ablehnung)"
+    }
+   ],
+   "empfehlung": {
+    "plattform": "Cardmarket",
+    "preis": 57.03,
+    "nicht_unter": 45.0,
+    "netto": 54.18,
+    "rechnung": "57.03 € + 4.50 € Versand vom Käufer − 2.85 € Gebühren − 4.50 € Porto/Material = 54.18 €",
+    "gewinn": 14.68,
+    "hinweis": "knapp unter Trend – verkauft sich dort meist schneller"
+   },
+   "texte": {
+    "ebay_titel": "Pokémon Maho & Tracy 231/236 Welten in Wandel - Einzelkarte [Sprache eintragen]",
+    "ebay_beschreibung": "",
+    "kleinanzeigen_text": "",
+    "cardmarket_kommentar": ""
+   },
+   "links": {},
+   "vorbereitet_am": "2026-12-23"
+  }
+ }
 }

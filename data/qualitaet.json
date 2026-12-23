@@ -8,21 +8,9 @@
  "abschlag_korrektur": 0.0,
  "zaehler": {
   "go": 0,
-  "pruefen": 12,
-  "verpasst": 7,
-  "laeufe": 3
- },
- "letzter_bericht": {
-  "datum": "2026-12-22",
-  "gewichte": {
-   "erkennung": 1.0,
-   "preisbasis": 1.0,
-   "angebot": 1.0,
-   "markt": 1.0
-  },
-  "abschlag": 0.0,
-  "feedback_n": 0,
-  "faktoren": {}
+  "pruefen": 0,
+  "verpasst": 0,
+  "laeufe": 0
  },
  "feedback": [
   {
