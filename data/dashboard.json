@@ -1,6 +1,6 @@
 {
  "stadt": "Botzingen",
- "stand": "24.12.2026 07:21",
+ "stand": "24.12.2026 12:17 (Kurzlauf)",
  "deals": [
   {
    "id": "v1|168903559328|0",
@@ -694,7 +694,7 @@
   ],
   "sealed_bestand": [],
   "sealed_einkauf": 0,
-  "stadtkosten_heute": 0.5471,
+  "stadtkosten_heute": 0,
   "rueckfragen": {
    "eingetragen": [],
    "unklar": [],
@@ -1952,7 +1952,7 @@
   ]
  },
  "bauhof": {
-  "status": "kein Projekt im Bau",
+  "status": "nur deine Freigaben verarbeitet",
   "meldungen": [],
   "heute": [],
   "projekte": []
