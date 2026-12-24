@@ -1,6 +1,6 @@
 {
  "stadt": "Botzingen",
- "stand": "24.12.2026 12:17 (Kurzlauf)",
+ "stand": "24.12.2026 12:20 (Kurzlauf)",
  "deals": [
   {
    "id": "v1|168903559328|0",
@@ -622,13 +622,13 @@
   "kosten": 4.7,
   "gewinn": -79.19,
   "einnahmen": 0.0,
-  "stadtkosten_gesamt": 1.22,
-  "stadtkosten_monat": 1.22,
+  "stadtkosten_gesamt": 1.24,
+  "stadtkosten_monat": 1.24,
   "stadtkosten_posten": {
-   "Claude API": 1.22,
+   "Claude API": 1.24,
    "GitHub (kostenlos)": 0.0
   },
-  "kasse": 169.59,
+  "kasse": 169.57,
   "karten_im_lager": 3,
   "lager": [
    {
@@ -694,7 +694,7 @@
   ],
   "sealed_bestand": [],
   "sealed_einkauf": 0,
-  "stadtkosten_heute": 0,
+  "stadtkosten_heute": 0.0209,
   "rueckfragen": {
    "eingetragen": [],
    "unklar": [],
@@ -713,21 +713,21 @@
    "szenarien": {
     "vorsichtig": {
      "gewinn_handel": 82.34,
-     "stadtkosten": 22.67,
-     "ergebnis": 59.67,
-     "kasse_ende": 229.26
+     "stadtkosten": 23.06,
+     "ergebnis": 59.28,
+     "kasse_ende": 228.85
     },
     "wie bisher": {
      "gewinn_handel": 164.68,
-     "stadtkosten": 18.89,
-     "ergebnis": 145.79,
-     "kasse_ende": 315.38
+     "stadtkosten": 19.21,
+     "ergebnis": 145.46,
+     "kasse_ende": 315.03
     },
     "gut": {
      "gewinn_handel": 230.55,
-     "stadtkosten": 18.89,
-     "ergebnis": 211.66,
-     "kasse_ende": 381.25
+     "stadtkosten": 19.21,
+     "ergebnis": 211.33,
+     "kasse_ende": 380.9
     }
    },
    "annahmen": [
@@ -748,12 +748,12 @@
     "kanal": 0.0,
     "ideen": 0.0,
     "sonstiges": 0.0,
-    "stadtkosten": 1.22,
+    "stadtkosten": 1.24,
     "verkaeufe": 0,
-    "gesamt": -5.92
+    "gesamt": -5.94
    },
    "prozent": 0,
-   "fehlt": 1005.92,
+   "fehlt": 1005.94,
    "rest_tage": 8,
    "pro_tag_noetig": 125.74,
    "erreicht_diesen_monat": false,
@@ -763,12 +763,12 @@
    "verlauf": [
     {
      "monat": "2026-12",
-     "ergebnis": -5.92
+     "ergebnis": -5.94
     }
    ],
    "prognose": {
     "monat": "Januar 2027",
-    "ergebnis": 145.79,
+    "ergebnis": 145.46,
     "prozent": 15
    }
   }
@@ -971,8 +971,38 @@
     "Die beiden Charaktere reagieren aufeinander: Der Kritiker widerspricht dem Researcher oft, der Researcher lässt sich davon nicht entmutigen. Manchmal gibt es ein kurzes Wortgefecht, manchmal einigen sie sich überraschend, und selten gibt der Kritiker zu, dass der Researcher recht hat. Die Stimmung w",
     "Die tägliche Standard-Reihe (Tag X in Botzingen usw., Tageszählung ab Tag 1) läuft jeden Tag normal weiter und wird nie durch ein Format oder einen Plan-Eintrag ersetzt. Formate (Der Stadtrat tagt, Das Siegel-Rätsel) und Ideen aus dem Videoplan sind zusätzliche Uploads, sodass an manchen Tagen zwei "
    ],
-   "wuensche": [],
-   "clips": [],
+   "wuensche": [
+    {
+     "datum": "2026-12-24",
+     "text": "Tag 2 komplett neu machen: Die Stadt hat tatsächlich 3 Karten gekauft, die auch im Lagerbestand liegen: F8649, F7579 und F2354. Das Reel geht auf diese drei Einkäufe ein: Was wurde gekauft, warum, wie sehen die Karten aus. Der Researcher ordnet jede Karte begeistert ein, der Kritiker hinterfragt trocken die Käufe. Nur Fakten aus dem Lagerbestand nennen, keine Preise, Zahlen oder Wertsteigerungen erfinden."
+    }
+   ],
+   "clips": [
+    {
+     "datei": "img_9462.jpeg",
+     "szene": "update",
+     "sekunden": 0.0,
+     "wann": "naechstes",
+     "format": "",
+     "beschreibung": "Foto einer eingekauften Karte (Lagerbestand)"
+    },
+    {
+     "datei": "img_9463.jpeg",
+     "szene": "news",
+     "sekunden": 0.0,
+     "wann": "naechstes",
+     "format": "",
+     "beschreibung": "Foto einer eingekauften Karte (Lagerbestand)"
+    },
+    {
+     "datei": "img_9464.jpeg",
+     "szene": "deal",
+     "sekunden": 0.0,
+     "wann": "naechstes",
+     "format": "",
+     "beschreibung": "Foto einer eingekauften Karte (Lagerbestand)"
+    }
+   ],
    "vorschlaege": [],
    "verlauf": [
     {
@@ -991,10 +1021,6 @@
    "antworten": [
     {
      "datum": "2026-12-23",
-     "text": "Alles klar, \"Der Stadtrat tagt\" ist übernommen: wöchentlich ein Dilemma, 8 Folgen, mit Abstimmung in den Kommentaren und laufender Stadtkasse."
-    },
-    {
-     "datum": "2026-12-23",
      "text": "Einen Vorschlag V1 gibt es bei mir nicht, ich nehme an, du meinst V2, „Das Siegel-Rätsel“, und habe es übernommen. Es läuft wöchentlich zusätzlich zum Stadtrat, die erste Folge steht am Sonntag, 27.12. im Plan. Neue Ideen lege ich dir bei den nächsten Vorschlägen vor."
     },
     {
@@ -1008,6 +1034,10 @@
     {
      "datum": "2026-12-23",
      "text": "Alles klar, „Das Siegel-Rätsel“ ist gelöscht und steht nicht mehr im Uploadplan, auch nicht am Sonntag, 27.12. Der Stadtrat und die tägliche Tagesfolge laufen unverändert weiter."
+    },
+    {
+     "datum": "2026-12-24",
+     "text": "Klar, ich mache Tag 2 neu und gehe auf deine drei Einkäufe F8649, F7579 und F2354 ein. Die drei Fotos setze ich der Reihe nach in Update, News und Deal ein; welches Bild zu welcher Karte gehört, weiß ich nicht, sag mir kurz Bescheid, wenn die Reihenfolge getauscht werden soll."
     }
    ],
    "videoplan": [
@@ -1056,16 +1086,37 @@
     {
      "datum": "2026-12-30",
      "wochentag": "Mi",
-     "art": "Reihe",
-     "was": "Der Stadtrat tagt – Folge 1 von 8",
+     "art": "Wunsch",
+     "was": "Tag 2 komplett neu machen: Die Stadt hat tatsächlich 3 Karten gekauft, die auch im Lagerbestand liegen: F8649, F7579 und F2354. Das Reel geht auf diese drei Ein",
      "tag": 8
     }
    ],
    "tag_eins": "2026-12-23",
    "probe": false
   },
-  "clips": [],
-  "antworten": [],
+  "clips": [
+   {
+    "name": "img_9462.jpeg",
+    "art": "foto",
+    "dauer": null,
+    "mb": 0.2
+   },
+   {
+    "name": "img_9463.jpeg",
+    "art": "foto",
+    "dauer": null,
+    "mb": 0.4
+   },
+   {
+    "name": "img_9464.jpeg",
+    "art": "foto",
+    "dauer": null,
+    "mb": 0.4
+   }
+  ],
+  "antworten": [
+   "Klar, ich mache Tag 2 neu und gehe auf deine drei Einkäufe F8649, F7579 und F2354 ein. Die drei Fotos setze ich der Reihe nach in Update, News und Deal ein; welches Bild zu welcher Karte gehört, weiß ich nicht, sag mir kurz Bescheid, wenn die Reihenfolge getauscht werden soll."
+  ],
   "neue_vorschlaege": 0
  },
  "news": {

@@ -25,7 +25,12 @@
   "Die beiden Charaktere reagieren aufeinander: Der Kritiker widerspricht dem Researcher oft, der Researcher lässt sich davon nicht entmutigen. Manchmal gibt es ein kurzes Wortgefecht, manchmal einigen sie sich überraschend, und selten gibt der Kritiker zu, dass der Researcher recht hat. Die Stimmung w",
   "Die tägliche Standard-Reihe (Tag X in Botzingen usw., Tageszählung ab Tag 1) läuft jeden Tag normal weiter und wird nie durch ein Format oder einen Plan-Eintrag ersetzt. Formate (Der Stadtrat tagt, Das Siegel-Rätsel) und Ideen aus dem Videoplan sind zusätzliche Uploads, sodass an manchen Tagen zwei "
  ],
- "wuensche": [],
+ "wuensche": [
+  {
+   "datum": "2026-12-24",
+   "text": "Tag 2 komplett neu machen: Die Stadt hat tatsächlich 3 Karten gekauft, die auch im Lagerbestand liegen: F8649, F7579 und F2354. Das Reel geht auf diese drei Einkäufe ein: Was wurde gekauft, warum, wie sehen die Karten aus. Der Researcher ordnet jede Karte begeistert ein, der Kritiker hinterfragt trocken die Käufe. Nur Fakten aus dem Lagerbestand nennen, keine Preise, Zahlen oder Wertsteigerungen erfinden."
+  }
+ ],
  "vorschlaege": [
   {
    "id": "V1",
@@ -98,9 +103,38 @@
   {
    "datum": "2026-12-23",
    "text": "Alles klar, „Das Siegel-Rätsel“ ist gelöscht und steht nicht mehr im Uploadplan, auch nicht am Sonntag, 27.12. Der Stadtrat und die tägliche Tagesfolge laufen unverändert weiter."
+  },
+  {
+   "datum": "2026-12-24",
+   "text": "Klar, ich mache Tag 2 neu und gehe auf deine drei Einkäufe F8649, F7579 und F2354 ein. Die drei Fotos setze ich der Reihe nach in Update, News und Deal ein; welches Bild zu welcher Karte gehört, weiß ich nicht, sag mir kurz Bescheid, wenn die Reihenfolge getauscht werden soll."
   }
  ],
- "clips": [],
+ "clips": [
+  {
+   "datei": "img_9462.jpeg",
+   "szene": "update",
+   "sekunden": 0.0,
+   "wann": "naechstes",
+   "format": "",
+   "beschreibung": "Foto einer eingekauften Karte (Lagerbestand)"
+  },
+  {
+   "datei": "img_9463.jpeg",
+   "szene": "news",
+   "sekunden": 0.0,
+   "wann": "naechstes",
+   "format": "",
+   "beschreibung": "Foto einer eingekauften Karte (Lagerbestand)"
+  },
+  {
+   "datei": "img_9464.jpeg",
+   "szene": "deal",
+   "sekunden": 0.0,
+   "wann": "naechstes",
+   "format": "",
+   "beschreibung": "Foto einer eingekauften Karte (Lagerbestand)"
+  }
+ ],
  "tag_eins": "2026-12-23",
  "plan": [
   {
