@@ -1,6 +1,6 @@
 {
  "stadt": "Botzingen",
- "stand": "24.12.2026 13:22 (Kurzlauf)",
+ "stand": "24.12.2026 13:23 (Kurzlauf)",
  "deals": [
   {
    "id": "v1|168903559328|0",
@@ -622,13 +622,13 @@
   "kosten": 4.7,
   "gewinn": -79.19,
   "einnahmen": 0.0,
-  "stadtkosten_gesamt": 1.25,
-  "stadtkosten_monat": 1.25,
+  "stadtkosten_gesamt": 1.27,
+  "stadtkosten_monat": 1.27,
   "stadtkosten_posten": {
-   "Claude API": 1.25,
+   "Claude API": 1.27,
    "GitHub (kostenlos)": 0.0
   },
-  "kasse": 169.56,
+  "kasse": 169.54,
   "karten_im_lager": 3,
   "lager": [
    {
@@ -694,7 +694,7 @@
   ],
   "sealed_bestand": [],
   "sealed_einkauf": 0,
-  "stadtkosten_heute": 0.0146,
+  "stadtkosten_heute": 0.0136,
   "rueckfragen": {
    "eingetragen": [],
    "unklar": [],
@@ -713,21 +713,21 @@
    "szenarien": {
     "vorsichtig": {
      "gewinn_handel": 82.34,
-     "stadtkosten": 23.33,
-     "ergebnis": 59.01,
-     "kasse_ende": 228.57
+     "stadtkosten": 23.58,
+     "ergebnis": 58.76,
+     "kasse_ende": 228.3
     },
     "wie bisher": {
      "gewinn_handel": 164.68,
-     "stadtkosten": 19.44,
-     "ergebnis": 145.24,
-     "kasse_ende": 314.8
+     "stadtkosten": 19.65,
+     "ergebnis": 145.02,
+     "kasse_ende": 314.56
     },
     "gut": {
      "gewinn_handel": 230.55,
-     "stadtkosten": 19.44,
-     "ergebnis": 211.11,
-     "kasse_ende": 380.67
+     "stadtkosten": 19.65,
+     "ergebnis": 210.9,
+     "kasse_ende": 380.44
     }
    },
    "annahmen": [
@@ -748,14 +748,14 @@
     "kanal": 0.0,
     "ideen": 0.0,
     "sonstiges": 0.0,
-    "stadtkosten": 1.25,
+    "stadtkosten": 1.27,
     "verkaeufe": 0,
-    "gesamt": -5.95
+    "gesamt": -5.97
    },
    "prozent": 0,
-   "fehlt": 1005.95,
+   "fehlt": 1005.97,
    "rest_tage": 8,
-   "pro_tag_noetig": 125.74,
+   "pro_tag_noetig": 125.75,
    "erreicht_diesen_monat": false,
    "neu_erreicht": null,
    "geschafft": [],
@@ -763,12 +763,12 @@
    "verlauf": [
     {
      "monat": "2026-12",
-     "ergebnis": -5.95
+     "ergebnis": -5.97
     }
    ],
    "prognose": {
     "monat": "Januar 2027",
-    "ergebnis": 145.24,
+    "ergebnis": 145.02,
     "prozent": 15
    }
   }
@@ -1021,10 +1021,6 @@
    "antworten": [
     {
      "datum": "2026-12-23",
-     "text": "Gute Idee, ab jetzt ist der Researcher der begeisterte Daten-Nerd und der Kritiker der trocken-pessimistische Skeptiker mit weichem Kern. Sie widersprechen sich, sticheln und einigen sich auch mal, nur Zahlen erfinden sie dafür nicht."
-    },
-    {
-     "datum": "2026-12-23",
      "text": "Verstanden: Die tägliche Tag-Reihe läuft unverändert jeden Tag weiter, und die Formate sowie die Ideen aus dem Wochenplan kommen als zweites Reel obendrauf, also an manchen Tagen zwei Uploads. Den Videoplan zeige ich künftig als Zusatz-Reels zur Tagesfolge an."
     },
     {
@@ -1038,6 +1034,10 @@
     {
      "datum": "2026-12-24",
      "text": "Dein Wunsch für Tag 2 mit den drei Einkäufen F8649, F7579 und F2354 steht für heute, Donnerstag 24.12., im Regiebuch, und das Reel ist als Wunsch-Folge eingeplant. Eine genaue Uhrzeit kann ich dir nicht nennen. Die drei Fotos sind in Update, News und Deal eingesetzt, und wenn du die Reihenfolge getauscht haben willst, sag einfach Bescheid."
+    },
+    {
+     "datum": "2026-12-24",
+     "text": "Die Wunschfolge für Tag 2 mit F8649, F7579 und F2354 steht schon für heute im Regiebuch, die drei Fotos sind in Update, News und Deal eingesetzt. Ich ändere deshalb nichts, damit nichts doppelt landet. Das Reel wird beim nächsten Produktionslauf gebaut, ich kann es von hier aus nicht selbst auslösen und auch keine Uhrzeit nennen."
     }
    ],
    "videoplan": [
@@ -1115,7 +1115,7 @@
    }
   ],
   "antworten": [
-   "Dein Wunsch für Tag 2 mit den drei Einkäufen F8649, F7579 und F2354 steht für heute, Donnerstag 24.12., im Regiebuch, und das Reel ist als Wunsch-Folge eingeplant. Eine genaue Uhrzeit kann ich dir nicht nennen. Die drei Fotos sind in Update, News und Deal eingesetzt, und wenn du die Reihenfolge getauscht haben willst, sag einfach Bescheid."
+   "Die Wunschfolge für Tag 2 mit F8649, F7579 und F2354 steht schon für heute im Regiebuch, die drei Fotos sind in Update, News und Deal eingesetzt. Ich ändere deshalb nichts, damit nichts doppelt landet. Das Reel wird beim nächsten Produktionslauf gebaut, ich kann es von hier aus nicht selbst auslösen und auch keine Uhrzeit nennen."
   ],
   "neue_vorschlaege": 0
  },
