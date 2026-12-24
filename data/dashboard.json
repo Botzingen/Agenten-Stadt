@@ -1,6 +1,6 @@
 {
  "stadt": "Botzingen",
- "stand": "24.12.2026 12:20 (Kurzlauf)",
+ "stand": "24.12.2026 13:22 (Kurzlauf)",
  "deals": [
   {
    "id": "v1|168903559328|0",
@@ -622,13 +622,13 @@
   "kosten": 4.7,
   "gewinn": -79.19,
   "einnahmen": 0.0,
-  "stadtkosten_gesamt": 1.24,
-  "stadtkosten_monat": 1.24,
+  "stadtkosten_gesamt": 1.25,
+  "stadtkosten_monat": 1.25,
   "stadtkosten_posten": {
-   "Claude API": 1.24,
+   "Claude API": 1.25,
    "GitHub (kostenlos)": 0.0
   },
-  "kasse": 169.57,
+  "kasse": 169.56,
   "karten_im_lager": 3,
   "lager": [
    {
@@ -694,7 +694,7 @@
   ],
   "sealed_bestand": [],
   "sealed_einkauf": 0,
-  "stadtkosten_heute": 0.0209,
+  "stadtkosten_heute": 0.0146,
   "rueckfragen": {
    "eingetragen": [],
    "unklar": [],
@@ -713,21 +713,21 @@
    "szenarien": {
     "vorsichtig": {
      "gewinn_handel": 82.34,
-     "stadtkosten": 23.06,
-     "ergebnis": 59.28,
-     "kasse_ende": 228.85
+     "stadtkosten": 23.33,
+     "ergebnis": 59.01,
+     "kasse_ende": 228.57
     },
     "wie bisher": {
      "gewinn_handel": 164.68,
-     "stadtkosten": 19.21,
-     "ergebnis": 145.46,
-     "kasse_ende": 315.03
+     "stadtkosten": 19.44,
+     "ergebnis": 145.24,
+     "kasse_ende": 314.8
     },
     "gut": {
      "gewinn_handel": 230.55,
-     "stadtkosten": 19.21,
-     "ergebnis": 211.33,
-     "kasse_ende": 380.9
+     "stadtkosten": 19.44,
+     "ergebnis": 211.11,
+     "kasse_ende": 380.67
     }
    },
    "annahmen": [
@@ -748,12 +748,12 @@
     "kanal": 0.0,
     "ideen": 0.0,
     "sonstiges": 0.0,
-    "stadtkosten": 1.24,
+    "stadtkosten": 1.25,
     "verkaeufe": 0,
-    "gesamt": -5.94
+    "gesamt": -5.95
    },
    "prozent": 0,
-   "fehlt": 1005.94,
+   "fehlt": 1005.95,
    "rest_tage": 8,
    "pro_tag_noetig": 125.74,
    "erreicht_diesen_monat": false,
@@ -763,12 +763,12 @@
    "verlauf": [
     {
      "monat": "2026-12",
-     "ergebnis": -5.94
+     "ergebnis": -5.95
     }
    ],
    "prognose": {
     "monat": "Januar 2027",
-    "ergebnis": 145.46,
+    "ergebnis": 145.24,
     "prozent": 15
    }
   }
@@ -1021,10 +1021,6 @@
    "antworten": [
     {
      "datum": "2026-12-23",
-     "text": "Einen Vorschlag V1 gibt es bei mir nicht, ich nehme an, du meinst V2, „Das Siegel-Rätsel“, und habe es übernommen. Es läuft wöchentlich zusätzlich zum Stadtrat, die erste Folge steht am Sonntag, 27.12. im Plan. Neue Ideen lege ich dir bei den nächsten Vorschlägen vor."
-    },
-    {
-     "datum": "2026-12-23",
      "text": "Gute Idee, ab jetzt ist der Researcher der begeisterte Daten-Nerd und der Kritiker der trocken-pessimistische Skeptiker mit weichem Kern. Sie widersprechen sich, sticheln und einigen sich auch mal, nur Zahlen erfinden sie dafür nicht."
     },
     {
@@ -1038,6 +1034,10 @@
     {
      "datum": "2026-12-24",
      "text": "Klar, ich mache Tag 2 neu und gehe auf deine drei Einkäufe F8649, F7579 und F2354 ein. Die drei Fotos setze ich der Reihe nach in Update, News und Deal ein; welches Bild zu welcher Karte gehört, weiß ich nicht, sag mir kurz Bescheid, wenn die Reihenfolge getauscht werden soll."
+    },
+    {
+     "datum": "2026-12-24",
+     "text": "Dein Wunsch für Tag 2 mit den drei Einkäufen F8649, F7579 und F2354 steht für heute, Donnerstag 24.12., im Regiebuch, und das Reel ist als Wunsch-Folge eingeplant. Eine genaue Uhrzeit kann ich dir nicht nennen. Die drei Fotos sind in Update, News und Deal eingesetzt, und wenn du die Reihenfolge getauscht haben willst, sag einfach Bescheid."
     }
    ],
    "videoplan": [
@@ -1115,7 +1115,7 @@
    }
   ],
   "antworten": [
-   "Klar, ich mache Tag 2 neu und gehe auf deine drei Einkäufe F8649, F7579 und F2354 ein. Die drei Fotos setze ich der Reihe nach in Update, News und Deal ein; welches Bild zu welcher Karte gehört, weiß ich nicht, sag mir kurz Bescheid, wenn die Reihenfolge getauscht werden soll."
+   "Dein Wunsch für Tag 2 mit den drei Einkäufen F8649, F7579 und F2354 steht für heute, Donnerstag 24.12., im Regiebuch, und das Reel ist als Wunsch-Folge eingeplant. Eine genaue Uhrzeit kann ich dir nicht nennen. Die drei Fotos sind in Update, News und Deal eingesetzt, und wenn du die Reihenfolge getauscht haben willst, sag einfach Bescheid."
   ],
   "neue_vorschlaege": 0
  },
