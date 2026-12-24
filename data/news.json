@@ -30,7 +30,8 @@
   "httpstcginvestionews": "2026-12-24",
   "httpswargamercompokemontradingcardgamedragonsexaltedpricespikes": "2026-12-24",
   "httpswwwyahoocomentertainmentmusicarticlesenderapokmontcg140208564html": "2026-12-24",
-  "httpswwwpokemoncomdenews": "2026-12-24"
+  "httpswwwpokemoncomdenews": "2026-12-24",
+  "httpswwwpikawizcomguidespokemontcgreleaseschedule": "2026-12-24"
  },
  "archiv": [
   {
@@ -340,6 +341,16 @@
    "datum": "2026-12-17",
    "quelle": "https://www.pokemon.com/de/news",
    "auswirkung": "Prize-Pack-Karten sind nur über Turniere und Liga-Events erhältlich, also schwer zu bekommen. Erst Kartenliste und Termine abwarten, bevor man Geld bindet.",
+   "wichtig": false,
+   "gefunden": "2026-12-24"
+  },
+  {
+   "titel": "Neue Sets erscheinen künftig samstags",
+   "kurz": "Laut Pokémon-Pressemitteilung vom 19.11. erscheint Flinke Fäuste am Samstag, dem 6. Februar 2027. Alle folgenden Erweiterungen sollen ebenfalls samstags erscheinen. Das ist eine Änderung gegenüber dem bisherigen Rhythmus.",
+   "kategorie": "Termin",
+   "datum": "2026-11-19",
+   "quelle": "https://www.pikawiz.com/guides/pokemon-tcg-release-schedule",
+   "auswirkung": "Release-Tage fallen aufs Wochenende. Wir sollten Bestell- und Preischecks entsprechend vorziehen und Händler-Lieferungen am Wochenende einplanen.",
    "wichtig": false,
    "gefunden": "2026-12-24"
   }

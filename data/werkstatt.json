@@ -447,6 +447,101 @@
     "Bist du bereit, für eine einmalige Erstberatung (Steuer oder Gründung) Geld auszugeben, falls sie etwas kostet (Betrag unbekannt, wird vorher erfragt)?"
    ],
    "neues_projekt": ""
+  },
+  {
+   "datum": "2026-12-24",
+   "projekt": "",
+   "projekt_titel": "Freier Tag",
+   "thema": "Freier Tag",
+   "frei": true,
+   "ideen": [
+    {
+     "titel": "Telefon-Rezeption per KI für Handwerker und Kleinbetriebe im Ort – als Festpreis-Abo",
+     "beschreibung": "Kleine Betriebe wie Installateure, Friseure und Fahrlehrer verpassen viele Anrufe, weil sie gerade arbeiten. Der durchschnittliche Kleinbetrieb nimmt nur 37,8 % der eingehenden Anrufe an. 2026 hat erst 22 % der Kleinbetriebe einen KI-Telefonagenten im Einsatz. Die Stadt richtet fertige KI-Telefonassistenten auf Deutsch ein, mit regionaler Sprache, Terminbuchung und Rückruf-Zettel per WhatsApp. Verdient wird mit einmaliger Einrichtung (ca. 190 €) plus Monatsabo (ca. 79–129 €). Der Verkauf läuft über einen einzigen Satz: 'Jeder verpasste Anruf ist ein verlorener Auftrag.'",
+     "aufwand": "mittel",
+     "kosten": "Ca. 30–60 € pro Kunde und Monat für Telefonie und KI-Minuten, dazu Einrichtungszeit. Keine eigene Technik nötig, wenn man bestehende Plattformen weiterverkauft.",
+     "wild": false,
+     "gefunden": "https://pepewebtech.com/blog/posts/2026-07-20-ai-voice-agents-small-business-missed-calls",
+     "id": "I20"
+    },
+    {
+     "titel": "Preis-nach-90-Tagen: Content-Reihe, die Hype-Preise entlarvt",
+     "beschreibung": "Die Reihe baut auf dem Vorbestellpreis-Thema auf, das dem Besitzer gefallen hat, und erweitert es auf neue Produktkategorien: Konsolen, Sneaker, Lego-Sets, Sammelkarten, Sondereditionen. Eine KI sammelt wöchentlich Vorbestellpreis, Release-Preis und den Preis 30/90 Tage später und macht daraus Kurzvideos, Grafiken und einen Newsletter ('Hättest du gewartet, hättest du X € gespart'). Geld kommt über Affiliate-Links zu günstigeren Angeboten, Newsletter-Sponsoring und später ein bezahltes Preis-Alarm-Abo. Das lässt sich später auf jedes andere Thema übertragen, nicht nur auf Fußball.",
+     "aufwand": "mittel",
+     "kosten": "Unter 50 € pro Monat für Tools und Hosting. Der größte Aufwand ist, eine Preisdatenbank für 20–30 Produkte aufzubauen.",
+     "wild": false,
+     "gefunden": "",
+     "id": "I21"
+    },
+    {
+     "titel": "Einheitslook-Studio: Jeder Spieler knipst sich selbst, die KI macht das Teamfoto",
+     "beschreibung": "Für Herrenmannschaften, bei denen nie alle gleichzeitig beim Fototermin sind. Jeder Spieler schickt über einen Link ein Selfie oder Handyfoto im Trikot mit einer kurzen Anleitung zu Abstand und Licht. Die KI gleicht Licht, Ausschnitt und Hintergrund an und liefert einheitliche Porträts für Kartenset, Vereins-Website und Social-Media-Vorstellung. Der Verein zahlt pauschal (z. B. 79 € für 20 Spieler) und kann Zusatzpakete wie Poster oder Saisonheft buchen. Das Ganze gilt nur für den Herrenbereich, ohne Jugend.",
+     "aufwand": "mittel",
+     "kosten": "Gering, ca. 0,05–0,20 € KI-Kosten pro Foto, dazu Upload-Formular und Hosting.",
+     "wild": false,
+     "gefunden": "",
+     "id": "I22"
+    },
+    {
+     "titel": "Die Chronik-Anruferin: KI-Telefoninterviews mit Vereins-Urgesteinen für das Jubiläumsbuch",
+     "beschreibung": "Vereine feiern 50., 75. oder 100. Jubiläum, aber das Wissen steckt in den Köpfen der Alten, und niemand hat Zeit, es aufzuschreiben. Eine KI mit freundlicher Stimme ruft Ehemalige zum Wunschtermin an und stellt Fragen ('Wer hat 1987 das Derby entschieden?'). Danach macht sie aus den Anekdoten Kapitelentwürfe, die ein Mensch prüft. Verkauft wird eine Jubiläumschronik als Heft oder Buch, mit Vorbestellung, Anzeigenseiten für Sponsoren und Print-on-Demand. Die Fragen zielen auf Telefon und Ältere, nicht auf die aktiven Kollegen.",
+     "aufwand": "groß",
+     "kosten": "Ca. 300–800 € pro Projekt für Telefonie, KI und Druck. Das trägt sich über Vorbestellungen und Anzeigen.",
+     "wild": true,
+     "gefunden": "",
+     "id": "I23"
+    },
+    {
+     "titel": "Kreisliga-Wochenpost: Vollautomatische Lokalzeitung pro Spielklasse",
+     "beschreibung": "Für jede Kreisliga oder Staffel erscheint jeden Montag ein Newsletter. Er enthält Ergebnisse, Tabellensprünge, Torjäger, 'Spiel der Woche' und lustige Statistiken, aus Ergebnisdaten per KI geschrieben und von einem Menschen kurz gegengelesen. Die Daten sollten über erlaubte Quellen oder von den Vereinen selbst kommen. Verdient wird mit 3–5 lokalen Anzeigenplätzen (Autohaus, Bäcker, Getränkehändler) für je 30–60 € pro Woche, später mit Sponsor-Tabellen und Kartenverkauf an die Leser. Neue Staffeln kann man per Kopie starten, da Technik und Texte fast gleich bleiben.",
+     "aufwand": "mittel",
+     "kosten": "Ca. 20–40 € pro Monat für Newsletter-Tool und KI. Die Anzeigenakquise ist der Hauptaufwand.",
+     "wild": false,
+     "gefunden": "",
+     "id": "I24"
+    }
+   ],
+   "bewertungen": [
+    {
+     "titel": "Telefon-Rezeption per KI für Handwerker und Kleinbetriebe im Ort – als Festpreis-Abo",
+     "urteil": "verbessern",
+     "potenzial": 6,
+     "einwand": "Der Markt füllt sich schon mit fertigen Anbietern, und die Kundengewinnung (Betriebe einzeln ansprechen) frisst Zeit, die der Besitzer kaum hat. Die Zahlen (37,8 % angenommene Anrufe, 22 % Nutzung) stammen aus einem Anbieter-Blog und sind Marketing, kein Beweis. Außerdem müssen Datenschutz, KI-Kennzeichnung am Telefon und Aufzeichnungs-Einwilligung sauber geregelt sein.",
+     "verbesserung": "Nur ein Gewerk wählen (z. B. Friseure oder Fahrlehrer), dort 3 Pilotkunden zum Einführungspreis gewinnen und echte Zahlen messen: verpasste Anrufe, gebuchte Termine, Minutenkosten. Erst danach Preise festlegen und skalieren. Vorher durchrechnen: Bei 79–129 € Abo minus 30–60 € Kosten bleiben etwa 50–70 € pro Kunde, für 1000 € Gewinn bräuchte man also rund 15–20 zahlende Kunden. Datenschutz-Text und Ansage 'Sie sprechen mit einem KI-Assistenten' gehören von Anfang an dazu.",
+     "staerke": "Echter, messbarer Schmerz mit wiederkehrender Zahlung: Ein einziger gerettete Auftrag zahlt das Abo.",
+     "id": "I20"
+    },
+    {
+     "titel": "Preis-nach-90-Tagen: Content-Reihe, die Hype-Preise entlarvt",
+     "urteil": "verbessern",
+     "potenzial": 6,
+     "einwand": "Reichweite aufzubauen dauert Monate, Affiliate- und Sponsoring-Einnahmen bleiben am Anfang klein und tragen das 1000-€-Ziel nicht schnell. Preisdaten automatisch von Vergleichsportalen abzugreifen kann gegen deren Nutzungsbedingungen verstoßen.",
+     "verbesserung": "Mit einer Kategorie starten (z. B. Sammelkarten oder Lego, passend zum Flipping-Wissen der Stadt) und die Preise anfangs von Hand und aus erlaubten Quellen oder eigenen Beobachtungen erfassen. Bei jedem Beitrag Quelle und Datum nennen, nichts schätzen oder schönrechnen. Affiliate-Links klar kennzeichnen. Wichtigster Lerneffekt: Die gesammelten Daten helfen auch dem Flipping, weil sie zeigen, wann Vorbestellungen sich lohnen und wann nicht.",
+     "staerke": "Knüpft an ein Thema an, das dem Besitzer gefallen hat, ist auf andere Themen übertragbar und baut ein Datenarchiv auf, das mit der Zeit wertvoller wird.",
+     "id": "I21"
+    },
+    {
+     "titel": "Einheitslook-Studio: Jeder Spieler knipst sich selbst, die KI macht das Teamfoto",
+     "urteil": "verbessern",
+     "potenzial": 6,
+     "einwand": "Als eigenes Produkt sind 79 € für 20 Spieler zu wenig und der Verein hat keinen Grund, dafür zu zahlen, wenn die Fotos nicht in etwas Greifbares münden. Es braucht rechtlich saubere Fotorechte und die KI darf Gesichter nicht verändern.",
+     "verbesserung": "Nicht einzeln verkaufen, sondern als eingebauten Foto-Schritt in die Ein-Link-Bestellung für das Herren-Kartenset: Jeder Spieler lädt sein Foto im selben Link hoch, die KI gleicht nur Licht, Ausschnitt und Hintergrund an. Der Mehrwert liegt dann in der Karte, nicht im Foto. Die Zustimmung zur Nutzung läuft als normaler Teil des Formulars mit, ohne ein eigenes Tor daraus zu machen. Nur Herrenbereich, keine Jugend.",
+     "staerke": "Löst ein echtes Problem (nie sind alle gleichzeitig beim Fototermin) und senkt den Aufwand pro Karte stark.",
+     "id": "I22"
+    },
+    {
+     "titel": "Die Chronik-Anruferin: KI-Telefoninterviews mit Vereins-Urgesteinen für das Jubiläumsbuch",
+     "urteil": "parken",
+     "potenzial": 4,
+     "einwand": "Aufwand groß, wenige Vereine haben pro Jahr ein rundes Jubiläum, und der Verkaufszyklus ist lang. Ältere Menschen ohne Vorankündigung von einer KI anrufen zu lassen ist rechtlich heikel (Telefonwerbung, Einwilligung) und könnte beim Verein schlecht ankommen.",
+     "id": "I23"
+    }
+   ],
+   "kurzfassung": "Fünf neue Ideen, der Kritiker hat vier bewertet: Telefon-Rezeption per KI, Preis-nach-90-Tagen und Einheitslook-Studio je 6/10 (\"verbessern\"), die Chronik-Anruferin 4/10 (\"parken\", zu aufwendig und rechtlich heikel). Die Kreisliga-Wochenpost hat der Kritiker nicht bewertet, ihre Zahlen sind noch ungeprüft. Am besten zu deinem Geschmack passt \"Preis-nach-90-Tagen\", weil du Content magst und die Preisdaten auch dem Flipping helfen. Das Einheitslook-Studio sollte kein eigenes Produkt sein, sondern der Foto-Schritt (nur Herren) in der Ein-Link-Bestellung. Die Telefon-Rezeption hat den klarsten Schmerz und ein Abo, dafür müsstest du Betriebe selbst ansprechen. Für 1000 € Gewinn bräuchte es rund 15–20 Kunden (Rechnung des Kritikers, nur eine Schätzung).",
+   "fragen": [
+    "Wärst du bereit, für ein Abo-Geschäft wie die KI-Telefon-Rezeption selbst Kleinbetriebe anzusprechen (Anrufe, Besuche, Pilotkunden)?"
+   ],
+   "neues_projekt": ""
   }
  ],
  "berichte": {
@@ -481,7 +576,7 @@
  ],
  "briefkasten_issue": 1,
  "zeiger": 6,
- "blick_nr": 3,
+ "blick_nr": 4,
  "parkplatz": [
   {
    "id": "I1",
@@ -491,9 +586,45 @@
    "potenzial": null,
    "einwand": "",
    "wild": false
+  },
+  {
+   "id": "I20",
+   "titel": "Telefon-Rezeption per KI für Handwerker und Kleinbetriebe im Ort – als Festpreis-Abo",
+   "beschreibung": "Kleine Betriebe wie Installateure, Friseure und Fahrlehrer verpassen viele Anrufe, weil sie gerade arbeiten. Der durchschnittliche Kleinbetrieb nimmt nur 37,8 % der eingehenden Anrufe an. 2026 hat erst 22 % der Kleinbetriebe einen KI-Telefonagenten im Einsatz. Die Stadt richtet fertige KI-Telefonassistenten auf Deutsch ein, mit regionaler Sprache, Terminbuchung und Rückruf-Zettel per WhatsApp. Verdient wird mit einmaliger Einrichtung (ca. 190 €) plus Monatsabo (ca. 79–129 €). Der Verkauf läuft ü",
+   "datum": "2026-12-24",
+   "potenzial": 6,
+   "einwand": "Der Markt füllt sich schon mit fertigen Anbietern, und die Kundengewinnung (Betriebe einzeln ansprechen) frisst Zeit, die der Besitzer kaum hat. Die Zahlen (37,8 % angenommene Anrufe, 22 % Nutzung) stammen aus einem Anbieter-Blog und sind M",
+   "wild": false
+  },
+  {
+   "id": "I21",
+   "titel": "Preis-nach-90-Tagen: Content-Reihe, die Hype-Preise entlarvt",
+   "beschreibung": "Die Reihe baut auf dem Vorbestellpreis-Thema auf, das dem Besitzer gefallen hat, und erweitert es auf neue Produktkategorien: Konsolen, Sneaker, Lego-Sets, Sammelkarten, Sondereditionen. Eine KI sammelt wöchentlich Vorbestellpreis, Release-Preis und den Preis 30/90 Tage später und macht daraus Kurzvideos, Grafiken und einen Newsletter ('Hättest du gewartet, hättest du X € gespart'). Geld kommt über Affiliate-Links zu günstigeren Angeboten, Newsletter-Sponsoring und später ein bezahltes Preis-Ala",
+   "datum": "2026-12-24",
+   "potenzial": 6,
+   "einwand": "Reichweite aufzubauen dauert Monate, Affiliate- und Sponsoring-Einnahmen bleiben am Anfang klein und tragen das 1000-€-Ziel nicht schnell. Preisdaten automatisch von Vergleichsportalen abzugreifen kann gegen deren Nutzungsbedingungen versto",
+   "wild": false
+  },
+  {
+   "id": "I22",
+   "titel": "Einheitslook-Studio: Jeder Spieler knipst sich selbst, die KI macht das Teamfoto",
+   "beschreibung": "Für Herrenmannschaften, bei denen nie alle gleichzeitig beim Fototermin sind. Jeder Spieler schickt über einen Link ein Selfie oder Handyfoto im Trikot mit einer kurzen Anleitung zu Abstand und Licht. Die KI gleicht Licht, Ausschnitt und Hintergrund an und liefert einheitliche Porträts für Kartenset, Vereins-Website und Social-Media-Vorstellung. Der Verein zahlt pauschal (z. B. 79 € für 20 Spieler) und kann Zusatzpakete wie Poster oder Saisonheft buchen. Das Ganze gilt nur für den Herrenbereich,",
+   "datum": "2026-12-24",
+   "potenzial": 6,
+   "einwand": "Als eigenes Produkt sind 79 € für 20 Spieler zu wenig und der Verein hat keinen Grund, dafür zu zahlen, wenn die Fotos nicht in etwas Greifbares münden. Es braucht rechtlich saubere Fotorechte und die KI darf Gesichter nicht verändern.",
+   "wild": false
+  },
+  {
+   "id": "I23",
+   "titel": "Die Chronik-Anruferin: KI-Telefoninterviews mit Vereins-Urgesteinen für das Jubiläumsbuch",
+   "beschreibung": "Vereine feiern 50., 75. oder 100. Jubiläum, aber das Wissen steckt in den Köpfen der Alten, und niemand hat Zeit, es aufzuschreiben. Eine KI mit freundlicher Stimme ruft Ehemalige zum Wunschtermin an und stellt Fragen ('Wer hat 1987 das Derby entschieden?'). Danach macht sie aus den Anekdoten Kapitelentwürfe, die ein Mensch prüft. Verkauft wird eine Jubiläumschronik als Heft oder Buch, mit Vorbestellung, Anzeigenseiten für Sponsoren und Print-on-Demand. Die Fragen zielen auf Telefon und Ältere, ",
+   "datum": "2026-12-24",
+   "potenzial": 4,
+   "einwand": "Aufwand groß, wenige Vereine haben pro Jahr ein rundes Jubiläum, und der Verkaufszyklus ist lang. Ältere Menschen ohne Vorankündigung von einer KI anrufen zu lassen ist rechtlich heikel (Telefonwerbung, Einwilligung) und könnte beim Verein ",
+   "wild": true
   }
  ],
- "idee_nr": 19,
+ "idee_nr": 24,
  "briefkasten_id": 8032762563,
  "stimmen": {
   "I5": {

@@ -1,6 +1,24 @@
 {
- "fragen": {},
- "naechste_nr": 4,
+ "fragen": {
+  "K4": {
+   "deal_id": "S-a4cb7c295e",
+   "karte": "Pokémon Mega-Entwicklung – Flinke Fäuste (ME07) Booster Display, 36 Booster (DE)",
+   "titel": "Pokémon Mega-Entwicklung – Flinke Fäuste (ME07) Booster Display, 36 Booster (DE)",
+   "preis": 149.0,
+   "url": "https://www.bb-spiele.de/vorverkauf/pokemon-mega-entwicklung-flinke-faeuste-booster-display-36-booster-deu",
+   "datum": "2026-12-24",
+   "status": "offen",
+   "art": "sealed",
+   "deal": {
+    "sprache": "de",
+    "strategie": "halten",
+    "marktpreis": 179.99,
+    "titel": "Pokémon Mega-Entwicklung – Flinke Fäuste (ME07) Booster Display, 36 Booster (DE)",
+    "haendler": "BB-Spiele"
+   }
+  }
+ },
+ "naechste_nr": 5,
  "letzter_kommentar": 7979961838,
  "fixkosten_gebucht": "2026-12"
 }

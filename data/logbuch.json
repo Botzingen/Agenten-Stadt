@@ -475,84 +475,81 @@
  },
  {
   "datum": "2026-12-24",
-  "zeit": "07:21",
+  "zeit": "13:25",
   "deals": [
    {
-    "id": "v1|168903559328|0",
-    "titel": "Nintendo Pokémon TCG Pikachu 112/111 Holo Aufstieg der Rivalen Secret Rare DE",
-    "preis": 39.99,
+    "id": "v1|366899261260|0",
+    "titel": "Pokémon Karte Lugia LEGENDE (HeartGold SoulSilver 113/123) Holo Deutsch",
+    "preis": 45.99,
     "auktion": false,
     "gebote": 0,
     "ende": "",
-    "start": "2026-12-04T03:28:49.000Z",
-    "versand": 6.19,
-    "url": "https://www.ebay.de/itm/168903559328?_skw=pokemon+secret+rare+deutsch&hash=item27536fc8a0:g:rB0AAeSwtF1rEjFy",
-    "bild": "https://i.ebayimg.com/images/g/rB0AAeSwtF1rEjFy/s-l225.jpg",
+    "start": "2026-12-22T19:14:35.000Z",
+    "versand": 3.95,
+    "url": "https://www.ebay.de/itm/366899261260?_skw=pokemon+gold+karte+deutsch&hash=item556ce66f4c:g:I5IAAeSw0ghrKswF",
+    "bild": "https://i.ebayimg.com/images/g/I5IAAeSw0ghrKswF/s-l225.jpg",
     "bilder": [
-     "https://i.ebayimg.com/images/g/rB0AAeSwtF1rEjFy/s-l225.jpg",
-     "https://i.ebayimg.com/images/g/li8AAeSwiNBrEjFd/s-l225.jpg",
-     "https://i.ebayimg.com/images/g/mfAAAeSwjiBrEjFd/s-l225.jpg",
-     "https://i.ebayimg.com/images/g/n4UAAeSw66xrEjFd/s-l225.jpg"
+     "https://i.ebayimg.com/images/g/I5IAAeSw0ghrKswF/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/fjoAAeSwAkxrKswF/s-l225.jpg"
     ],
     "zustand": "Nicht bewertet",
-    "verkaeufer": "kueh_9953",
+    "verkaeufer": "macks-cards",
     "bewertung_prozent": 100.0,
-    "bewertung_anzahl": 9,
-    "gesamt": 46.18,
+    "bewertung_anzahl": 14,
+    "gesamt": 49.94,
     "sprache_erkannt": "de",
-    "verkauf_sicher": 90.99,
-    "gewinn_sicher": 33.86,
-    "einstellen_fuer": 92.99,
-    "nicht_unter": 57.0,
+    "verkauf_sicher": 81.02,
+    "gewinn_sicher": 21.22,
+    "einstellen_fuer": 87.99,
+    "nicht_unter": 61.0,
     "vk_rechnung": {
-     "preis": 92.99,
+     "preis": 87.99,
      "versand_kaeufer": 4.5,
-     "gebuehren": 11.17,
+     "gebuehren": 10.62,
      "porto": 4.5,
-     "netto": 81.82
+     "netto": 77.37
     },
     "vk_rechnung_sicher": {
-     "preis": 90.99,
+     "preis": 81.02,
      "versand_kaeufer": 4.5,
-     "gebuehren": 10.95,
+     "gebuehren": 9.86,
      "porto": 4.5,
-     "netto": 80.04
+     "netto": 71.16
     },
-    "gewinn_bei_einstellpreis": 35.64,
-    "rabatt_prozent": 49,
+    "gewinn_bei_einstellpreis": 27.43,
+    "rabatt_prozent": 38,
     "preisquellen": {
-     "avg7": 136.52,
-     "avg30": 90.99,
-     "trend": 93.7,
-     "sprachfaktor": 0.974
+     "avg7": 82.92,
+     "avg30": 81.02,
+     "trend": 91.51
     },
     "warnungen": [
      "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
     ],
-    "karte": "Pikachu 112/111 (Aufstieg der Rivalen)",
-    "karten_id": "pl2-112",
-    "set": "Aufstieg der Rivalen",
+    "karte": "Lugia LEGENDE 113/123 (HeartGold SoulSilver)",
+    "karten_id": "hgss1-113",
+    "set": "HeartGold SoulSilver",
     "set_bestaetigt": true,
     "erkannt_ueber": "titel",
-    "bild_referenz": null,
+    "bild_referenz": "https://assets.tcgdex.net/de/hgss/hgss1/113/high.webp",
     "quelle_researcher": "Entdeckt",
     "cardmarket": {
-     "avg1": 39.99,
-     "avg7": 140.16,
-     "avg30": 93.42,
-     "trend": 96.2,
-     "low": 10.0,
+     "avg1": 181.0,
+     "avg7": 82.92,
+     "avg30": 81.02,
+     "trend": 91.51,
+     "low": 18.0,
      "stand": "2026-12-23"
     },
     "vergleich_ebay": null,
-    "vergleichspreis": 90.99,
-    "gewinn_erwartet": 33.86,
+    "vergleichspreis": 81.02,
+    "gewinn_erwartet": 21.22,
     "links": {
-     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+112%2F111+Aufstieg+der+Rivalen+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu+112%2F111+Aufstieg+der+Rivalen",
-     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-pikachu-112-111-aufstieg-der-rivalen/k0",
-     "Vinted": "https://www.vinted.de/catalog?search_text=Pikachu+112%2F111+Aufstieg+der+Rivalen&price_to=50",
-     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+112%2F111+Aufstieg+der+Rivalen+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Lugia+LEGENDE+113%2F123+HeartGold+SoulSilver+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Lugia+LEGENDE+113%2F123+HeartGold+SoulSilver",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-lugia-legende-113-123-heartgold-soulsilver/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Lugia+LEGENDE+113%2F123+HeartGold+SoulSilver&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Lugia+LEGENDE+113%2F123+HeartGold+SoulSilver+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
     },
     "vergleich_anzahl": 0,
     "qualitaet": 54,
@@ -563,286 +560,196 @@
      "markt": 20
     },
     "qualitaet_schwach": "Preisbasis",
-    "code": "F9328",
+    "code": "F1260",
     "urteil_score": "PRÜFEN",
     "urteil": "PRÜFEN",
     "risiko": 5,
     "begruendung": "Qualität 54/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
    },
    {
-    "id": "v1|377750798570|0",
-    "titel": "Pokémon TCG Palkia GX 132/131 Sm-Forbidden Light Secret Rare Holo Deutsch KP 180",
-    "preis": 42.0,
+    "id": "v1|407446024796|0",
+    "titel": "Lektrobal Gold (CRE 222) Schaurige Herrschaft 222/198 Pokemon Karte Deutsch",
+    "preis": 6.99,
     "auktion": false,
     "gebote": 0,
     "ende": "",
-    "start": "2026-12-20T21:23:44.000Z",
-    "versand": 1.8,
-    "url": "https://www.ebay.de/itm/377750798570?_skw=pokemon+secret+rare+deutsch&hash=item57f3b3c0ea:g:5KoAAeSwe0FrKEcJ",
-    "bild": "https://i.ebayimg.com/images/g/5KoAAeSwe0FrKEcJ/s-l225.jpg",
-    "bilder": [
-     "https://i.ebayimg.com/images/g/5KoAAeSwe0FrKEcJ/s-l225.jpg",
-     "https://i.ebayimg.com/images/g/gG8AAeSwcxdrKEci/s-l225.jpg"
-    ],
-    "zustand": "Nicht bewertet",
-    "verkaeufer": "sako-8724",
-    "bewertung_prozent": 100.0,
-    "bewertung_anzahl": 57,
-    "gesamt": 43.8,
-    "sprache_erkannt": "de",
-    "verkauf_sicher": 57.31,
-    "gewinn_sicher": 6.26,
-    "einstellen_fuer": 73.99,
-    "nicht_unter": 54.0,
-    "vk_rechnung": {
-     "preis": 73.99,
-     "versand_kaeufer": 4.5,
-     "gebuehren": 9.08,
-     "porto": 4.5,
-     "netto": 64.91
-    },
-    "vk_rechnung_sicher": {
-     "preis": 57.31,
-     "versand_kaeufer": 4.5,
-     "gebuehren": 7.25,
-     "porto": 4.5,
-     "netto": 50.06
-    },
-    "gewinn_bei_einstellpreis": 21.11,
-    "rabatt_prozent": 24,
-    "preisquellen": {
-     "avg7": 110.15,
-     "avg30": 57.31,
-     "trend": 89.93,
-     "sprachfaktor": 0.974
-    },
-    "warnungen": [
-     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-    ],
-    "karte": "Palkia GX 132/131 (Grauen Der Lichtfinsternis)",
-    "karten_id": "sm6-132",
-    "set": "Grauen Der Lichtfinsternis",
-    "set_bestaetigt": true,
-    "erkannt_ueber": "titel",
-    "bild_referenz": "https://assets.tcgdex.net/de/sm/sm6/132/high.webp",
-    "quelle_researcher": "Entdeckt",
-    "cardmarket": {
-     "avg1": 24.98,
-     "avg7": 113.09,
-     "avg30": 58.84,
-     "trend": 92.33,
-     "low": 17.57,
-     "stand": "2026-12-23"
-    },
-    "vergleich_ebay": null,
-    "vergleichspreis": 57.31,
-    "gewinn_erwartet": 6.26,
-    "links": {
-     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Palkia+GX+132%2F131+Grauen+Der+Lichtfinsternis+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Palkia+GX+132%2F131+Grauen+Der+Lichtfinsternis",
-     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-palkia-gx-132-131-grauen-der-lichtfinsternis/k0",
-     "Vinted": "https://www.vinted.de/catalog?search_text=Palkia+GX+132%2F131+Grauen+Der+Lichtfinsternis&price_to=50",
-     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Palkia+GX+132%2F131+Grauen+Der+Lichtfinsternis+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
-    },
-    "vergleich_anzahl": 0,
-    "qualitaet": 57,
-    "qualitaet_punkte": {
-     "erkennung": 30,
-     "preisbasis": 0,
-     "angebot": 16,
-     "markt": 20
-    },
-    "qualitaet_schwach": "Preisbasis",
-    "code": "F8570",
-    "urteil_score": "PRÜFEN",
-    "urteil": "PRÜFEN",
-    "risiko": 3,
-    "begruendung": "Qualität 57/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-   },
-   {
-    "id": "v1|307347876715|0",
-    "titel": "Pokémon TCG Mega-Absol EX 180/132 – Mega-Entwicklung Holo Deutsch Ultra Rare",
-    "preis": 40.0,
-    "auktion": false,
-    "gebote": 0,
-    "ende": "",
-    "start": "2026-12-22T11:57:18.000Z",
-    "versand": 1.8,
-    "url": "https://www.ebay.de/itm/307347876715?_skw=pokemon+special+illustration+rare+deutsch&hash=item478f5c6b6b:g:6pAAAeSwgfVrKmTn",
-    "bild": "https://i.ebayimg.com/images/g/6pAAAeSwgfVrKmTn/s-l225.jpg",
-    "bilder": [
-     "https://i.ebayimg.com/images/g/6pAAAeSwgfVrKmTn/s-l225.jpg",
-     "https://i.ebayimg.com/images/g/29IAAeSwNy5rKmTV/s-l225.jpg"
-    ],
-    "zustand": "Nicht bewertet",
-    "verkaeufer": "batistamarcel",
-    "bewertung_prozent": 98.8,
-    "bewertung_anzahl": 415,
-    "gesamt": 41.8,
-    "sprache_erkannt": "de",
-    "verkauf_sicher": 52.99,
-    "gewinn_sicher": 4.42,
-    "einstellen_fuer": 55.99,
-    "nicht_unter": 52.0,
-    "vk_rechnung": {
-     "preis": 55.99,
-     "versand_kaeufer": 4.5,
-     "gebuehren": 7.1,
-     "porto": 4.5,
-     "netto": 48.89
-    },
-    "vk_rechnung_sicher": {
-     "preis": 52.99,
-     "versand_kaeufer": 4.5,
-     "gebuehren": 6.77,
-     "porto": 4.5,
-     "netto": 46.22
-    },
-    "gewinn_bei_einstellpreis": 7.09,
-    "rabatt_prozent": 21,
-    "preisquellen": {
-     "avg7": 55.9,
-     "avg30": 52.99,
-     "trend": 55.79
-    },
-    "warnungen": [
-     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-    ],
-    "karte": "Mega-Absol-ex 180/132 (Mega-Entwicklung)",
-    "karten_id": "me01-180",
-    "set": "Mega-Entwicklung",
-    "set_bestaetigt": true,
-    "erkannt_ueber": "titel",
-    "bild_referenz": "https://assets.tcgdex.net/de/me/me01/180/high.webp",
-    "quelle_researcher": "Entdeckt",
-    "cardmarket": {
-     "avg1": 94.66,
-     "avg7": 55.9,
-     "avg30": 52.99,
-     "trend": 55.79,
-     "low": 39.9,
-     "stand": "2026-12-23"
-    },
-    "vergleich_ebay": null,
-    "vergleichspreis": 52.99,
-    "gewinn_erwartet": 4.42,
-    "links": {
-     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mega-Absol-ex+180%2F132+Mega-Entwicklung+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Absol-ex+180%2F132+Mega-Entwicklung",
-     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mega-absol-ex-180-132-mega-entwicklung/k0",
-     "Vinted": "https://www.vinted.de/catalog?search_text=Mega-Absol-ex+180%2F132+Mega-Entwicklung&price_to=50",
-     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mega-Absol-ex+180%2F132+Mega-Entwicklung+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
-    },
-    "vergleich_anzahl": 0,
-    "qualitaet": 54,
-    "qualitaet_punkte": {
-     "erkennung": 30,
-     "preisbasis": 0,
-     "angebot": 13,
-     "markt": 20
-    },
-    "qualitaet_schwach": "Preisbasis",
-    "code": "F6715",
-    "urteil_score": "PRÜFEN",
-    "urteil": "PRÜFEN",
-    "risiko": 3,
-    "begruendung": "Qualität 54/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-   },
-   {
-    "id": "v1|920286326433|0",
-    "titel": "Pokémon TCG Vulpix 138/132 Mega-Entwicklung Holo Illustration Rare Deutsch",
-    "preis": 8.9,
-    "auktion": true,
-    "gebote": 0,
-    "ende": "2026-12-30T16:52:08.000Z",
-    "start": "2026-12-23T16:52:08.000Z",
+    "start": "2026-12-20T15:26:16.000Z",
     "versand": 1.1,
-    "url": "https://www.ebay.de/itm/920286326433?_skw=pokemon+illustration+rare&hash=itemd64556eea1:g:bJEAAeSwKjdrK~us",
-    "bild": "https://i.ebayimg.com/images/g/bJEAAeSwKjdrK~us/s-l225.jpg",
+    "url": "https://www.ebay.de/itm/407446024796?_skw=pokemon+gold+karte+deutsch&hash=item5eddacf25c:g:dFsAAeSwDJlrJ-8-",
+    "bild": "https://i.ebayimg.com/images/g/dFsAAeSwDJlrJ-8-/s-l225.jpg",
     "bilder": [
-     "https://i.ebayimg.com/images/g/bJEAAeSwKjdrK~us/s-l225.jpg",
-     "https://i.ebayimg.com/images/g/KvIAAeSwsJdrK~t~/s-l225.jpg",
-     "https://i.ebayimg.com/images/g/K2sAAeSw3dBrK~uX/s-l225.jpg"
+     "https://i.ebayimg.com/images/g/dFsAAeSwDJlrJ-8-/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/dSkAAeSwqTFrJ-8-/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/cyIAAeSwvFhrJ-8-/s-l225.jpg"
     ],
     "zustand": "Nicht bewertet",
-    "verkaeufer": "pokemo6810",
-    "bewertung_prozent": 0.0,
-    "bewertung_anzahl": 0,
-    "gesamt": 10.0,
+    "verkaeufer": "sonnenschein123_2",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 320,
+    "gesamt": 8.09,
     "sprache_erkannt": "de",
-    "verkauf_sicher": 15.58,
-    "gewinn_sicher": 3.22,
-    "einstellen_fuer": 16.99,
-    "nicht_unter": 15.5,
+    "verkauf_sicher": 13.75,
+    "gewinn_sicher": 3.5,
+    "einstellen_fuer": 14.99,
+    "nicht_unter": 14.0,
     "vk_rechnung": {
-     "preis": 16.99,
+     "preis": 14.99,
      "versand_kaeufer": 1.8,
-     "gebuehren": 2.52,
+     "gebuehren": 2.3,
      "porto": 1.8,
-     "netto": 14.47
+     "netto": 12.69
     },
     "vk_rechnung_sicher": {
-     "preis": 15.58,
+     "preis": 13.75,
      "versand_kaeufer": 1.8,
-     "gebuehren": 2.36,
+     "gebuehren": 2.16,
      "porto": 1.8,
-     "netto": 13.22
+     "netto": 11.59
     },
-    "gewinn_bei_einstellpreis": 4.47,
-    "rabatt_prozent": 36,
+    "gewinn_bei_einstellpreis": 4.6,
+    "rabatt_prozent": 41,
     "preisquellen": {
-     "avg7": 17.38,
-     "avg30": 15.58,
-     "trend": 16.36
+     "avg7": 13.75,
+     "avg30": 15.23,
+     "trend": 14.42
     },
     "warnungen": [
      "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
     ],
-    "karte": "Vulpix 138/132 (Mega-Entwicklung)",
-    "karten_id": "me01-138",
-    "set": "Mega-Entwicklung",
+    "karte": "Lektrobal 222/198 (Schaurige Herrschaft)",
+    "karten_id": "swsh6-222",
+    "set": "Schaurige Herrschaft",
     "set_bestaetigt": true,
     "erkannt_ueber": "titel",
-    "bild_referenz": "https://assets.tcgdex.net/de/me/me01/138/high.webp",
+    "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh6/222/high.webp",
     "quelle_researcher": "Entdeckt",
     "cardmarket": {
-     "avg1": 19.3,
-     "avg7": 17.38,
-     "avg30": 15.58,
-     "trend": 16.36,
-     "low": 5.94,
+     "avg1": 12.5,
+     "avg7": 13.75,
+     "avg30": 15.23,
+     "trend": 14.42,
+     "low": 7.85,
      "stand": "2026-12-23"
     },
     "vergleich_ebay": null,
-    "vergleichspreis": 15.58,
-    "gewinn_erwartet": 3.22,
+    "vergleichspreis": 13.75,
+    "gewinn_erwartet": 3.5,
     "links": {
-     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Vulpix+138%2F132+Mega-Entwicklung+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Vulpix+138%2F132+Mega-Entwicklung",
-     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-vulpix-138-132-mega-entwicklung/k0",
-     "Vinted": "https://www.vinted.de/catalog?search_text=Vulpix+138%2F132+Mega-Entwicklung&price_to=50",
-     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Vulpix+138%2F132+Mega-Entwicklung+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Lektrobal+222%2F198+Schaurige+Herrschaft+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Lektrobal+222%2F198+Schaurige+Herrschaft",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-lektrobal-222-198-schaurige-herrschaft/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Lektrobal+222%2F198+Schaurige+Herrschaft&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Lektrobal+222%2F198+Schaurige+Herrschaft+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
     },
     "vergleich_anzahl": 0,
-    "qualitaet": 50,
+    "qualitaet": 55,
     "qualitaet_punkte": {
      "erkennung": 30,
      "preisbasis": 0,
-     "angebot": 10,
-     "markt": 20
+     "angebot": 18,
+     "markt": 16
     },
     "qualitaet_schwach": "Preisbasis",
-    "code": "F6433",
+    "code": "F4796",
     "urteil_score": "PRÜFEN",
     "urteil": "PRÜFEN",
-    "risiko": 5,
-    "begruendung": "Qualität 50/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    "risiko": 3,
+    "begruendung": "Qualität 55/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|405345360832|675550938886",
+    "titel": "Karten Zur Auswahl: Glänzendes Schicksal V VMAX Amazing Pokémon Pokemon Karte DE",
+    "preis": 2.99,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2024-11-11T17:00:53.000Z",
+    "versand": 0.99,
+    "url": "https://www.ebay.de/itm/405345360832?_skw=pokemon+vmax+deutsch&hash=item5e60775bc0:g:ihIAAOSw8CFnMjKq",
+    "bild": "https://i.ebayimg.com/images/g/ihIAAOSw8CFnMjKq/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/ihIAAOSw8CFnMjKq/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "prof.lind",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 4722,
+    "gesamt": 3.98,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 8.04,
+    "gewinn_sicher": 2.63,
+    "einstellen_fuer": 8.99,
+    "nicht_unter": 9.0,
+    "vk_rechnung": {
+     "preis": 8.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.64,
+     "porto": 1.8,
+     "netto": 7.35
+    },
+    "vk_rechnung_sicher": {
+     "preis": 8.04,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.43,
+     "porto": 1.8,
+     "netto": 6.61
+    },
+    "gewinn_bei_einstellpreis": 3.37,
+    "rabatt_prozent": 50,
+    "preisquellen": {
+     "avg7": 8.36,
+     "avg30": 8.38,
+     "trend": 8.04
+    },
+    "warnungen": [
+     "Ohne Kartennummer über Name und Set erkannt – Nummer auf dem Foto prüfen",
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Poké-Kind 70/72 (Glänzendes Schicksal)",
+    "karten_id": "swsh4.5-70",
+    "set": "Glänzendes Schicksal",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "name+set",
+    "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh4.5/70/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 9.75,
+     "avg7": 8.36,
+     "avg30": 8.38,
+     "trend": 8.04,
+     "low": 3.0,
+     "stand": "2026-12-24"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 8.04,
+    "gewinn_erwartet": 2.63,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pok%C3%A9-Kind+70%2F72+Gl%C3%A4nzendes+Schicksal+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pok%C3%A9-Kind+70%2F72+Gl%C3%A4nzendes+Schicksal",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-pok%C3%A9-kind-70-72-gl%C3%A4nzendes-schicksal/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Pok%C3%A9-Kind+70%2F72+Gl%C3%A4nzendes+Schicksal&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Pok%C3%A9-Kind+70%2F72+Gl%C3%A4nzendes+Schicksal+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 47,
+    "qualitaet_punkte": {
+     "erkennung": 22,
+     "preisbasis": 0,
+     "angebot": 18,
+     "markt": 16
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F0832",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 4,
+    "begruendung": "Qualität 47/100, Ohne Kartennummer über Name und Set erkannt – Nummer auf dem Foto prüfen, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
    }
   ],
   "bericht": [
    {
     "karte": "Glurak ex 199/165 (151)",
-    "gefunden": 61,
+    "gefunden": 60,
     "vergleichbar": 22,
     "links": {
      "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
@@ -864,7 +771,7 @@
    {
     "karte": "Pikachu ex 238/191 (Stürmische Funken)",
     "gefunden": 74,
-    "vergleichbar": 30,
+    "vergleichbar": 29,
     "links": {
      "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
      "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu+ex+238%2F191",
@@ -884,7 +791,7 @@
    },
    {
     "karte": "Mew ex 205/165 (151)",
-    "gefunden": 142,
+    "gefunden": 141,
     "vergleichbar": 25,
     "links": {
      "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
@@ -906,32 +813,32 @@
    {
     "karte": "Entdecken: „pokemon karte deutsch“",
     "gefunden": 200,
-    "vergleichbar": 37,
-    "hinweis": "37 Karten erkannt"
+    "vergleichbar": 40,
+    "hinweis": "40 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon holo deutsch“",
     "gefunden": 200,
-    "vergleichbar": 85,
-    "hinweis": "85 Karten erkannt"
+    "vergleichbar": 81,
+    "hinweis": "81 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon ex deutsch“",
     "gefunden": 200,
-    "vergleichbar": 82,
-    "hinweis": "82 Karten erkannt"
+    "vergleichbar": 75,
+    "hinweis": "75 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon illustration rare“",
     "gefunden": 200,
-    "vergleichbar": 130,
-    "hinweis": "130 Karten erkannt"
+    "vergleichbar": 131,
+    "hinweis": "131 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon full art deutsch“",
     "gefunden": 200,
-    "vergleichbar": 79,
-    "hinweis": "79 Karten erkannt"
+    "vergleichbar": 85,
+    "hinweis": "85 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon special illustration rare deutsch“",
@@ -942,14 +849,14 @@
    {
     "karte": "Entdecken: „pokemon secret rare deutsch“",
     "gefunden": 200,
-    "vergleichbar": 122,
-    "hinweis": "122 Karten erkannt"
+    "vergleichbar": 126,
+    "hinweis": "126 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon vmax deutsch“",
     "gefunden": 200,
-    "vergleichbar": 112,
-    "hinweis": "112 Karten erkannt"
+    "vergleichbar": 109,
+    "hinweis": "109 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon v karte deutsch“",
@@ -960,20 +867,20 @@
    {
     "karte": "Entdecken: „pokemon trainer full art deutsch“",
     "gefunden": 200,
-    "vergleichbar": 98,
-    "hinweis": "98 Karten erkannt"
+    "vergleichbar": 129,
+    "hinweis": "129 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon gold karte deutsch“",
     "gefunden": 200,
-    "vergleichbar": 0,
-    "hinweis": "0 Karten erkannt"
+    "vergleichbar": 89,
+    "hinweis": "89 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon karmesin purpur karte“",
     "gefunden": 200,
-    "vergleichbar": 0,
-    "hinweis": "0 Karten erkannt"
+    "vergleichbar": 53,
+    "hinweis": "53 Karten erkannt"
    },
    {
     "karte": "Entdecken: „pokemon schwert schild karte“",
@@ -1001,13 +908,38 @@
    },
    {
     "karte": "Aussortiert (Sicherheit)",
-    "gefunden": 442,
+    "gefunden": 541,
     "vergleichbar": 0,
-    "hinweis": "kein Set erkennbar: 193 · mehrere Versionen im Set: 83 · Sonderset/Nachdruck im Titel: 48 · gegradet: 41 · anderes Set im Titel: 41 · Karte im Set nicht gefunden: 27 · zu gut, um wahr zu sein: 7 · mehrere Sets im Titel: 2"
+    "hinweis": "kein Set erkennbar: 224 · mehrere Versionen im Set: 97 · Sonderset/Nachdruck im Titel: 77 · anderes Set im Titel: 52 · gegradet: 49 · Karte im Set nicht gefunden: 29 · zu gut, um wahr zu sein: 11 · mehrere Sets im Titel: 1 · mehrdeutig: 1"
    }
   ],
   "kritiker": "Claude-Fehler, nur Regelprüfung: Keine JSON-Antwort erhalten",
-  "kasse": 169.59,
-  "sealed": []
+  "kasse": 168.9,
+  "sealed": [
+   {
+    "id": "S-a4cb7c295e",
+    "karte": "Pokémon Mega-Entwicklung – Flinke Fäuste (ME07) Booster Display, 36 Booster (DE)",
+    "titel": "Pokémon Mega-Entwicklung – Flinke Fäuste (ME07) Booster Display, 36 Booster (DE)",
+    "sprache": "de",
+    "haendler": "BB-Spiele",
+    "domain": "bb-spiele.de",
+    "url": "https://www.bb-spiele.de/vorverkauf/pokemon-mega-entwicklung-flinke-faeuste-booster-display-36-booster-deu",
+    "gesamt": 149.0,
+    "uvp": 179.99,
+    "art": "vorbestellung",
+    "hinweis": "Vorbestellartikel mit Release am 6. Februar 2027. Der Preis 149,00 € stammt aus den strukturierten Seitendaten und liegt unter der UVP von 179,99 €. Er steht aber neben einem Boosterpack-Text und ist ",
+    "quelle": "https://www.bb-spiele.de/vorverkauf/pokemon-mega-entwicklung-flinke-faeuste-booster-display-36-booster-deu",
+    "bekannter_haendler": false,
+    "urteil": "PRÜFEN",
+    "strategie": "halten",
+    "risiko": 4,
+    "begruendung": "⚠️ Unbekannter Shop (bb-spiele.de) – Fake-Shop-Gefahr, erst prüfen. <cite index='8-5,8-7'>Auf der Händlerseite steht 149,00 €, aber im Seitencode gilt der Preis nur bis 23.11.2026</cite>. Eine mydealz-Meldung nannte dort <cite index='2-8'>154,99 € inkl. 5,99 € Versand</cite>, und dieser Deal lief am 13.12. ab. Der echte Preis ist also unklar, vielleicht liegt er bei ca. 155–161 €. Das Angebot ist nur ein Kandidat, wenn der Warenkorb 149 € zeigt. Rechnung bei 180 € Verkaufspreis: 180 − 11 % (19,80 €) − 5 € Versand − 149 € = ca. 6 €. Bei 199 € wären es etwa 23 €. Das ist dünn und unsicher, und der Versand eines Displays (ca. 0,9 kg) kann mehr als 5 € kosten. BB-Spiele ist laut Liste kein bekannter Händler, also nie GO. Er wirkt aber seriös: <cite index='17-2'>Cardmarket-Gesamtbewertung 98,4 %</cite>, dazu ein Ladengeschäft in Rosenheim. Die Ware kommt erst am 6.2.2027, das Geld ist rund 6 Wochen gebunden, und zum Monatsziel trägt der Deal im Dezember nichts bei. Als Halteposition ist ein Display eines der letzten Mega-Sets plausibel. Allerdings werden aktuelle Sets stark gedruckt, und es gibt Berichte über fallende Preise bei Delta Reign (US). Eine Wertsteigerung ist daher nicht sicher. Kaufen nur so: Preis und Lieferbarkeit im Warenkorb prüfen, PayPal oder eine andere Zahlart mit Käuferschutz nutzen, höchstens 1 Display. Bessere Alternative zum Vergleichen: Pokémon Center DE zu 165,99 €, Limit 2. Die Preisdifferenz zu 149 € lohnt sich nur, wenn das Angebot echt ist. Vor dem Kauf einen Cardmarket-Preisverlauf oder Verkaufspreise für Delta Reign und frühere Displays prüfen, um zu sehen, ob Preise nach Release steigen oder fallen.",
+    "marktpreis": 179.99,
+    "marktpreis_quelle": "Kein belastbarer Cardmarket-Preis gefunden. Ich nehme die UVP als konservative Referenz. Gelistete Vorbestell-Preise: Pokémon Center DE 165,99 €, TCGViert 154,99 €, Gate-to-the-Games 199,90 €, SunshinyShop auf Cardmarket (Vorbestellung) 224,94 €. Das sind Angebotspreise, keine Verkäufe.",
+    "gewinn_erwartet": 6.0,
+    "vergleichspreis": 179.99,
+    "rabatt_prozent": 17
+   }
+  ]
  }
 ]

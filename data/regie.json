@@ -81,6 +81,17 @@
    "art": "wunsch",
    "format": "Dein Wunsch",
    "titel": ""
+  },
+  {
+   "datum": "2026-12-24",
+   "art": "wunsch",
+   "format": "Dein Wunsch",
+   "titel": "",
+   "clips": [
+    "img_9462.jpeg",
+    "img_9463.jpeg",
+    "img_9464.jpeg"
+   ]
   }
  ],
  "antworten": [
@@ -117,32 +128,7 @@
    "text": "Die Wunschfolge für Tag 2 mit F8649, F7579 und F2354 steht schon für heute im Regiebuch, die drei Fotos sind in Update, News und Deal eingesetzt. Ich ändere deshalb nichts, damit nichts doppelt landet. Das Reel wird beim nächsten Produktionslauf gebaut, ich kann es von hier aus nicht selbst auslösen und auch keine Uhrzeit nennen."
   }
  ],
- "clips": [
-  {
-   "datei": "img_9462.jpeg",
-   "szene": "update",
-   "sekunden": 0.0,
-   "wann": "naechstes",
-   "format": "",
-   "beschreibung": "Foto einer eingekauften Karte (Lagerbestand)"
-  },
-  {
-   "datei": "img_9463.jpeg",
-   "szene": "news",
-   "sekunden": 0.0,
-   "wann": "naechstes",
-   "format": "",
-   "beschreibung": "Foto einer eingekauften Karte (Lagerbestand)"
-  },
-  {
-   "datei": "img_9464.jpeg",
-   "szene": "deal",
-   "sekunden": 0.0,
-   "wann": "naechstes",
-   "format": "",
-   "beschreibung": "Foto einer eingekauften Karte (Lagerbestand)"
-  }
- ],
+ "clips": [],
  "tag_eins": "2026-12-23",
  "plan": [
   {
