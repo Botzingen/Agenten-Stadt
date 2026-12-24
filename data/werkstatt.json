@@ -377,6 +377,76 @@
     "Sollen wir den ersten Test auf Erwachsenen- und Herrenteams beschränken und Jugendliche erst danach angehen, damit der Elternaufwand und das Datenschutzrisiko zu Beginn entfallen?"
    ],
    "neues_projekt": ""
+  },
+  {
+   "datum": "2026-12-24",
+   "projekt": "P0",
+   "projekt_titel": "Amateurfußball – Print on Demand",
+   "thema": "Recht und Risiko",
+   "frei": false,
+   "ideen": [
+    {
+     "titel": "Rechts-Ampel: Was ist grün, gelb, rot?",
+     "beschreibung": "Eine Seite mit drei Spalten, die du selbst führst. Grün: Text und Spieldaten erwachsener Spieler, die der Besteller selbst liefert. Gelb: Foto von Herren, Vereinsfarben, Spielernoten aus der Prematch-App (Nutzungsbedingungen der App sind mir unbekannt, das müsste man prüfen). Rot: Jugendliche, Wappen ohne Zustimmung, Daten von fussball.de, DFB- und Liga-Logos. Jede neue Idee der Werkstatt bekommt zuerst eine Farbe. So lernst du das Muster und musst bei Ideen nicht jedes Mal neu überlegen.",
+     "aufwand": "klein",
+     "kosten": "0 €",
+     "wild": false,
+     "id": "I16"
+    },
+    {
+     "titel": "Klär-Paket Nebengewerbe: Arbeitgeber, Gewerbeamt, Finanzamt",
+     "beschreibung": "Vor dem ersten Verkauf klärst du in dieser Reihenfolge: Verbietet oder meldepflichtig ist eine Nebentätigkeit laut deinem Arbeitsvertrag? Was verlangt das Gewerbeamt? Passt für dich die Kleinunternehmerregelung (aktuelle Grenzen offiziell nachlesen)? Claude bereitet eine Fragenliste vor. Damit gehst du zu einer einmaligen Erstberatung bei einer Steuerberatung oder Gründungsberatung. Das gibt dir Sicherheit, bevor Geld fließt. Der Arbeitsvertrag ist leicht zu übersehen, kann aber den Job gefährden.",
+     "aufwand": "mittel",
+     "kosten": "Unbekannt. Erstberatungen kosten teils nichts, teils etwas (Schätzung, bitte erfragen).",
+     "wild": false,
+     "id": "I17"
+    },
+    {
+     "titel": "Foto-Herkunft und Ein-Gesicht-Regel für Herren-Karten",
+     "beschreibung": "Du willst Fotos bei Herren zulassen. Dabei geht es um zwei Rechte: das Recht der abgebildeten Person und das Urheberrecht des Fotografen. Ein Teamfoto vom Vereinsfotografen darf man nicht einfach drucken. Das Formular fragt deshalb: „Wer hat das Foto gemacht?“ Zugelassen sind nur Selfies, Fotos von Freunden mit OK oder Fotos des Vereins mit Freigabe. Zusätzlich gilt die Regel „Nur eine Person im Bild“, Mitspieler werden zugeschnitten oder abgelehnt. Das ist etwas anderes als eine Einwilligungs-Schranke vor dem Upload: Es geht um die Rechte am Bild selbst.",
+     "aufwand": "klein",
+     "kosten": "0 €",
+     "wild": false,
+     "id": "I18"
+    },
+    {
+     "titel": "Vereins-Siegel: „Mit Segen des Vereins“",
+     "beschreibung": "Ein Verein unterschreibt einmal eine kurze Vereinbarung, die Claude als Entwurf vorbereitet und die ein Fachmensch prüft. Sie regelt Wappen, Vereinsfarben und Auszeichnungen wie „Spieler des Monats“. Dafür gibt es eine Vereins-Edition mit Wappen und einem Siegel, das Lokalstolz weckt. Die Karte wird dann zur Auszeichnung des Vereins und nicht nur zum Geschenk der Familie. Das ist noch zu groß für heute. Es wäre aber der sichere Weg, Wappen legal zu nutzen, und später vielleicht ein Weg zu Sets.",
+     "aufwand": "groß",
+     "kosten": "Unbekannt. Hauptsächlich Prüfung des Vertragstextes, Kosten sind noch nicht geklärt (Schätzung offen).",
+     "wild": true,
+     "id": "I19"
+    }
+   ],
+   "bewertungen": [
+    {
+     "titel": "Rechts-Ampel: Was ist grün, gelb, rot?",
+     "urteil": "verbessern",
+     "einwand": "Als Lernhilfe gut, aber \"grün\" ist zu freundlich: Name und Spieldaten erwachsener Spieler sind trotzdem personenbezogene Daten, und der Besteller liefert sie über eine dritte Person. Die Ampel ist außerdem nur ein Merkzettel und ersetzt keine Rechtsprüfung.",
+     "verbesserung": "Nenne die erste Spalte \"grün mit Auflagen\" und trage dort Datenschutzerklärung, Impressum und Löschung nach dem Auftrag ein. Die Foto-Zeile gehört wegen deiner Entscheidung (Herren, mit Foto) nach gelb und verweist auf die Foto-Regeln. Spielernoten aus Prematch bleiben gelb, bis die Nutzungsbedingungen der App gelesen sind. Jugendliche bleiben rot, bis du sie bewusst angehst. Schreibe oben \"Orientierung, keine Rechtsberatung\" hin. Lernwert: Wer jede Idee zuerst einfärbt, spart später Zeit und vermeidet teure Fehler.",
+     "id": "I16"
+    },
+    {
+     "titel": "Klär-Paket Nebengewerbe: Arbeitgeber, Gewerbeamt, Finanzamt",
+     "urteil": "verbessern",
+     "einwand": "Das ist die wichtigste Idee des Tages, denn vor dem ersten Verkauf muss das stehen. Der Haken ist, dass das Paket als Ganzes zu groß wirkt und du sonst alles auf einmal klären willst. Dazu fehlen Widerrufsrecht und Impressum/Datenschutz, die im Konzept noch offen sind.",
+     "verbesserung": "Teile es in zwei Stufen. Stufe A: vor Musterdrucken und Test im Freundeskreis nur den Arbeitsvertrag lesen und notfalls den Arbeitgeber fragen, ob eine Nebentätigkeit anzeigepflichtig ist. Stufe B: vor dem ersten bezahlten Verkauf Gewerbeamt, Kleinunternehmerregelung (aktuelle Grenzen offiziell nachlesen), Impressum, Datenschutzerklärung und Widerrufsrecht bei personalisierter Ware (ich vermute eine Ausnahme, bitte prüfen lassen). Claude schreibt dazu eine Fragenliste für eine einzige Erstberatung. Bis Stufe B erledigt ist, wird nichts verkauft, auch nicht \"nur an Bekannte\". Ein vermiedener Fehler hier bringt die Stadt dem Ziel näher als jede Karte.",
+     "id": "I17"
+    },
+    {
+     "titel": "Foto-Herkunft und Ein-Gesicht-Regel für Herren-Karten",
+     "urteil": "verbessern",
+     "einwand": "Das passt zu deiner Entscheidung (Foto ja, nur Herren) und trifft einen echten Punkt: Urheberrecht des Fotografen und Recht am eigenen Bild. Aber eine Angabe im Formular beweist nichts. Zuschneiden von Mitspielern kostet Handarbeit, und der Besteller (z. B. die Partnerin) ist nicht unbedingt die abgebildete Person.",
+     "id": "I18"
+    }
+   ],
+   "kurzfassung": "Das Konzept bleibt bei der Meilenstein-Karte für erwachsene Herren, jetzt mit optionalem Foto, Einzelversand und rund 30 € für Musterdrucke. Neu ist eine Rechts-Ampel (grün mit Auflagen, gelb, rot) als Merkhilfe für jede Idee. Dazu kommen klare Foto-Regeln: Herkunft angeben, nur eine Person im Bild, OK des Abgebildeten. Die Nebengewerbe-Klärung läuft in zwei Stufen, und bis Stufe B erledigt ist, wird nichts verkauft.",
+   "fragen": [
+    "Soll bis zur Klärung von Gewerbe, Steuern und Widerrufsrecht (Stufe B) nichts verkauft werden, auch nicht an Bekannte?",
+    "Sollen im Test nur Fotos zugelassen werden, die der Spieler selbst schickt oder ausdrücklich freigibt, auch wenn Überraschungsgeschenke dadurch schwieriger werden?",
+    "Bist du bereit, für eine einmalige Erstberatung (Steuer oder Gründung) Geld auszugeben, falls sie etwas kostet (Betrag unbekannt, wird vorher erfragt)?"
+   ],
+   "neues_projekt": ""
   }
  ],
  "berichte": {
@@ -399,8 +469,8 @@
    "haupt": true,
    "status": "aktiv",
    "konzept": "ideen/konzept.md",
-   "themen_nr": 4,
-   "zuletzt": "2026-12-23",
+   "themen_nr": 5,
+   "zuletzt": "2026-12-24",
    "richtung": [
     {
      "datum": "2026-12-23",
@@ -410,7 +480,7 @@
   }
  ],
  "briefkasten_issue": 1,
- "zeiger": 5,
+ "zeiger": 6,
  "blick_nr": 3,
  "parkplatz": [
   {
@@ -423,7 +493,7 @@
    "wild": false
   }
  ],
- "idee_nr": 15,
+ "idee_nr": 19,
  "briefkasten_id": 8008794937,
  "stimmen": {
   "I5": {

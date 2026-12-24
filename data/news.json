@@ -26,7 +26,11 @@
   "httpsscreenrantcompokemontcgreleasesfebruary2027rayquazatins": "2026-12-23",
   "httpsicv2comarticlesnewsview64116pokemontcg2027productreleasecalendar": "2026-12-23",
   "httpspokezentrumdepokemonkartennewsdiesepokemonkartenerzieltenimdezember2026rekordpreise": "2026-12-23",
-  "httpsparlaeiorestockslegopokemon": "2026-12-23"
+  "httpsparlaeiorestockslegopokemon": "2026-12-23",
+  "httpstcginvestionews": "2026-12-24",
+  "httpswargamercompokemontradingcardgamedragonsexaltedpricespikes": "2026-12-24",
+  "httpswwwyahoocomentertainmentmusicarticlesenderapokmontcg140208564html": "2026-12-24",
+  "httpswwwpokemoncomdenews": "2026-12-24"
  },
  "archiv": [
   {
@@ -298,6 +302,46 @@
    "auswirkung": "Solche Bundles können Sealed-Nachfrage binden, wir können sie aus Deutschland aber kaum zum UVP kaufen; das ist nur ein Marktsignal.",
    "wichtig": false,
    "gefunden": "2026-12-23"
+  },
+  {
+   "titel": "Delta Reign Booster Bundle auf Rekordtief bei Amazon (US)",
+   "kurz": "Das Delta-Reign-Booster-Bundle ist bei Amazon in den USA auf ein neues Rekordtief gefallen, rund 10 $ unter dem bisherigen Preis. Das ist eine US-Meldung. Für Deutschland gibt es dazu noch keine Preisdaten.",
+   "kategorie": "Markt",
+   "datum": "2026-12-23",
+   "quelle": "https://tcginvest.io/news",
+   "auswirkung": "Fallende Preise bei aktuellen Sets deuten auf reichlich Nachschub hin. Sealed daher nur mit klarem Abstand zum Cardmarket-Preis kaufen, sonst droht Verlust statt Gewinn.",
+   "wichtig": true,
+   "gefunden": "2026-12-24"
+  },
+  {
+   "titel": "Dragon's Exalted: Sealed-Box steigt auf rund 20.000 $",
+   "kurz": "Laut Wargamer ist eine versiegelte Dragon's-Exalted-Booster-Box auf eBay von etwa 4.000 $ auf etwa 20.000 $ gestiegen. Der Preisschub kam vor allem in der zweiten Jahreshälfte 2026. Das Shiny Rayquaza liegt bei rund 715 $.",
+   "kategorie": "Markt",
+   "datum": "2026-12-23",
+   "quelle": "https://wargamer.com/pokemon-trading-card-game/dragons-exalted-price-spikes",
+   "auswirkung": "Vintage-Sealed bindet viel Kapital und ist nach so einem Anstieg riskant. Für wiederholbare 1000 €/Monat ist es eher Beobachtung als Kaufsignal, zumal diese Preise Angebotspreise auf eBay sind.",
+   "wichtig": false,
+   "gefunden": "2026-12-24"
+  },
+  {
+   "titel": "Flinke Fäuste beendet die Mega-Evolution-Ära (Release 6. Februar)",
+   "kurz": "Laut Yahoo/Screen-Rant-Bericht erscheint Flinke Fäuste am 6. Februar 2027 und ist das letzte große Mega-Set. Es enthält 11 Illustration Rares, 17 Ultra Rares und 6 Special Illustration Rares, die nächste Kartengeneration soll folgen.",
+   "kategorie": "Neues Set",
+   "datum": "2026-12-24",
+   "quelle": "https://www.yahoo.com/entertainment/music/articles/end-era-pok-mon-tcg-140208564.html",
+   "auswirkung": "Am Ende einer Ära steigen Sealed-Preise oft erst nach dem Abverkauf. Vor einem Kauf prüfen, wie viel Nachdruck es gibt und wie sich die Preise im Verlauf entwickeln.",
+   "wichtig": false,
+   "gefunden": "2026-12-24"
+  },
+  {
+   "titel": "Play! Pokémon Prize Pack Series 10 angekündigt",
+   "kurz": "Die Preispacks der Serie 10 gibt es bei lokalen Play! Pokémon Stores. Eine PokeGuardian-Meldung vom 17.12. nennt sie als enthüllt. Inhalte und genaue Termine habe ich nicht gefunden.",
+   "kategorie": "Promo",
+   "datum": "2026-12-17",
+   "quelle": "https://www.pokemon.com/de/news",
+   "auswirkung": "Prize-Pack-Karten sind nur über Turniere und Liga-Events erhältlich, also schwer zu bekommen. Erst Kartenliste und Termine abwarten, bevor man Geld bindet.",
+   "wichtig": false,
+   "gefunden": "2026-12-24"
   }
  ]
 }

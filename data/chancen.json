@@ -222,6 +222,47 @@
    "muss_stimmen": "Der Termin und das Zeichen H werden bestätigt, und der Beitrag bringt eigene Daten, etwa den echten deutschen Preisverlauf aus der Merkliste, statt allgemeiner Aussagen. „Rotierende Karten verlieren Nachfrage“ ist zu pauschal. Der Preisverlust ist teils schon eingepreist, und Reprints oder der Expan",
    "naechster_schritt": "Jetzt nur eine kurze Gliederung (ca. 15 Minuten) anlegen und noch nicht veröffentlichen. Nach der offiziellen Ankündigung, voraussichtlich im Januar, den Beitrag mit echten Preisdaten und Reprint-Check ergänzen und dann erst veröffentlichen. Wenn die Ankündigung ausbleibt, den Beitrag verwerfen.",
    "lernpunkt": "Content lohnt sich, wenn er zum bestätigten Ereignis passt und eigene Daten enthält. Die Wartezeit nimmt das Risiko und spart dem Besitzer Überarbeitungen."
+  },
+  {
+   "datum": "2026-12-24",
+   "titel": "Flinke Fäuste: Sealed-Preisverlauf ab Vorbestellung verfolgen",
+   "art": "beobachten",
+   "news": "Flinke Fäuste beendet die Mega-Evolution-Ära (Release 6. Februar)",
+   "quelle": "https://www.yahoo.com/entertainment/music/articles/end-era-pok-mon-tcg-140208564.html",
+   "was": "Flinke Fäuste (Display/ETB) auf die Merkliste setzen und die Preise von der Vorbestellung bis nach dem Release auf Cardmarket und bei deutschen Händlern verfolgen.",
+   "warum": "Als letztes großes Mega-Set könnte es später gefragt sein, aber Sealed steigt oft erst nach dem Abverkauf, und die Nachdruckmenge ist unbekannt. Mit dem Preisverlauf lässt sich ein Kauf zur UVP von einem Hype-Preis unterscheiden, bevor Kapital gebunden wird.",
+   "zeitfenster": "bis Release am 6. Februar 2027 und die Wochen danach",
+   "kapital_eur": 0.0,
+   "urteil": "GO",
+   "risiko": 1,
+   "gegenargument": "Beobachten bringt allein keinen Euro Gewinn, und wenn der Besitzer die Preise nicht regelmäßig ansieht, bleibt die Merkliste wertlos.",
+   "muss_stimmen": "Der Release am 6. Februar 2027 gilt, und Cardmarket und deutsche Händler zeigen den Preis vergleichbar an. Beides ist belegt. Die Pokémon Company hat den Termin offiziell bestätigt, und die Prerelease-Turniere starten am 23. Januar. Der Besitzer darf bis zu einer klaren Preisregel nichts kaufen.",
+   "naechster_schritt": "Die Merkliste anlegen, ohne Kapital zu binden. Alle ein bis zwei Wochen Cardmarket-Preis und Händlerpreis für Display und Top Trainer Box notieren. Vor einem Kauf eine feste Regel festlegen, zum Beispiel nur mit klarem Abstand zum Marktpreis kaufen. Nicht vorbestellen, solange unklar ist, wie viel n",
+   "lernpunkt": "Sealed vom Ära-Ende steigt meist erst nach dem Abverkauf, und wer vorher zur UVP kauft, bindet Kapital für Monate. Ein Preisverlauf kostet nichts und schützt vor Hype-Käufen.",
+   "merkliste": {
+    "name": "Flinke Fäuste Sealed (Display/ETB)",
+    "suchbegriff": "Flinke Fäuste Display",
+    "muss_enthalten": [
+     "Flinke Fäuste"
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "titel": "Content: Angebotspreis ist nicht Verkaufspreis",
+   "art": "idee",
+   "news": "Dragon's Exalted: Sealed-Box steigt auf rund 20.000 $",
+   "quelle": "https://wargamer.com/pokemon-trading-card-game/dragons-exalted-price-spikes",
+   "was": "Ein kurzes Erklärstück erstellen, warum Angebotspreise auf eBay (z. B. 20.000 $ für eine Dragon's-Exalted-Box) nichts über tatsächlich bezahlte Preise aussagen und wie man verkaufte Angebote prüft.",
+   "warum": "Die Schlagzeile basiert auf Angebotspreisen, nicht auf bestätigten Verkäufen. Das Thema lehrt den Besitzer eine Grundregel für sichere Käufe und taugt als Content, ohne Kapital zu binden.",
+   "zeitfenster": "sofort, solange die Meldung aktuell ist",
+   "kapital_eur": 0.0,
+   "urteil": "PRÜFEN",
+   "risiko": 2,
+   "gegenargument": "Das Thema ist allgemein und bringt dem Kanal (aktuell 0 €) kaum Reichweite oder Einnahmen, kostet aber Zeit. Dazu kommt, dass ich die Wargamer-Zahl (20.000 $) nicht selbst geprüft habe.",
+   "muss_stimmen": "Die Zahlen aus der Meldung müssen sich in 'Verkauft'-Filtern auf eBay überprüfen lassen. Der Besitzer braucht einen Kanal, der das Stück sichtbar macht, und einen eigenen Blickwinkel, zum Beispiel Cardmarket-Verkäufe statt eBay-Angebote. Beim Thema Dragon's Exalted darf er die 20.000 $ nicht als bes",
+   "naechster_schritt": "Zuerst 10 Minuten lang auf eBay unter 'Verkaufte Artikel' nachsehen, ob zu Dragon's Exalted echte Verkäufe nahe 20.000 $ existieren. Wenn nicht, daraus ein kurzes Stück machen. Wenn ja, die Meldung nicht als Fehlmeldung darstellen. Das Stück lieber an einem Beispiel aus dem eigenen Bestand zeigen (G",
+   "lernpunkt": "Schlagzeilen mit Rekordpreisen zeigen meist Angebotspreise. Als Beleg zählen nur tatsächlich bezahlte Preise, die man bei den verkauften Angeboten findet."
   }
  ]
 }
