@@ -542,6 +542,84 @@
     "Wärst du bereit, für ein Abo-Geschäft wie die KI-Telefon-Rezeption selbst Kleinbetriebe anzusprechen (Anrufe, Besuche, Pilotkunden)?"
    ],
    "neues_projekt": ""
+  },
+  {
+   "datum": "2026-12-25",
+   "projekt": "P0",
+   "projekt_titel": "Amateurfußball – Print on Demand",
+   "thema": "Marketing",
+   "frei": false,
+   "ideen": [
+    {
+     "titel": "Vereinsheim-Pinnwand: 'Wand der ersten Tore'",
+     "beschreibung": "Ein A4-Aushang im Vereinsheim zeigt 2–3 Beispielkarten mit erfundenen Daten und fragt: 'Wann war dein erstes Tor für den Verein?' Das Vereinsheim ist der Ort, an dem Herren nach dem Spiel zusammensitzen, und Geschichten entstehen dort von selbst. Vorher braucht es das OK von Wirt oder Vorstand. Solange Stufe B nicht erledigt ist, steht kein Bestelllink auf dem Aushang. Er dient nur dazu, Reaktionen zu zählen (Gespräche, Nachfragen, Fotos vom Aushang). Du lernst dabei, ob Menschen ohne Online-Werbung reagieren.",
+     "aufwand": "klein",
+     "kosten": "wenige Euro für Ausdrucke (Schätzung)",
+     "wild": false,
+     "id": "I25"
+    },
+    {
+     "titel": "Auszeichnungs-Set für die Saisonabschlussfeier und Hallenturniere",
+     "beschreibung": "Der Trainer oder Turnierveranstalter vergibt bei der Abschlussfeier oder dem Hallenturnier eine Karte als Preis, etwa 'Dauerbrenner', 'Turnier-MVP' oder 'Tor des Jahres'. Das passt zu deiner Richtung 'Auszeichnung für den Spieler'. Der Entscheider ist hier ein Organisator, der ohnehin Pokale oder Preise besorgt. Ob er Geld dafür ausgibt, ist eine Annahme und muss im Test geprüft werden. Starte nur mit Herrenteams und frage 2–3 Organisatoren aus deinem Umfeld, ob sie sich das vorstellen können und was sie bisher für Preise ausgeben.",
+     "aufwand": "mittel",
+     "kosten": "0 € für die Gespräche, Musterkarten aus dem Musterdruck-Budget",
+     "wild": false,
+     "id": "I26"
+    },
+    {
+     "titel": "Prematch-Anfrage: 'Beste Note der Saison' als Kooperation",
+     "beschreibung": "Schreib dem Prematch-Betreiber freundlich und kurz, dass du eine Auszeichnungskarte für die beste Spielernote planst. Frag zugleich nach den Nutzungsbedingungen und ob eine Zusammenarbeit denkbar ist, zum Beispiel ein Erwähnen oder Teilen. Das klärt eine offene Rechtsfrage und könnte Reichweite bringen, die du allein nicht hast. Rechtlich bleibt es Gelb, bis eine Antwort vorliegt. Ohne Antwort verwenden wir keine Noten und bleiben bei Daten, die der Besteller selbst liefert.",
+     "aufwand": "klein",
+     "kosten": "0 €",
+     "wild": false,
+     "id": "I27"
+    },
+    {
+     "titel": "Kreisliga-Sammelalbum mit Seltenheitsstufen",
+     "beschreibung": "Die Karten eines Herrenteams werden zur Sammelserie. Ein Debüt gilt als 'Bronze', ein Hattrick als 'Gold', das 100. Spiel als 'Legende'. Dazu gibt es ein Sammelheft oder Poster pro Saison, in das die Karten passen, und am Sportplatz wird getauscht. Das nutzt Sammeltrieb und Lokalstolz, und das Team verbreitet die Karten selbst. Die Idee ist zu groß für jetzt: Sie braucht viele Spieler pro Team, jeder braucht seine eigene Einwilligung, und die Druckkosten sind unbekannt. Ein erster Mini-Test wäre ein Papier-Mockup mit erfundenen Karten, das du 3–4 Spielern zeigst. Du fragst dabei nur, ob sie so etwas sammeln würden.",
+     "aufwand": "groß",
+     "kosten": "für den Mockup wenige Euro Papier und Druck (Schätzung), alles Weitere unbekannt",
+     "wild": true,
+     "id": "I28"
+    }
+   ],
+   "bewertungen": [
+    {
+     "titel": "Vereinsheim-Pinnwand: 'Wand der ersten Tore'",
+     "urteil": "verbessern",
+     "einwand": "Ohne Bestelllink bleibt unklar, was du misst: Gespräche und Aushang-Fotos sind weiche Signale, und wer interessiert ist, kann nicht reagieren. Rechtlich gilt: Aushang nur mit Beispielkarten aus erfundenen Daten, ohne Wappen und ohne DFB-/Liga-Logos. Stufe A (Arbeitsvertrag) muss vorher erledigt sein.",
+     "verbesserung": "Ergänze eine ehrliche Mini-Frage direkt auf dem Aushang, etwa 'Würdest du so eine Karte verschenken oder bekommen wollen? Strich bei Ja oder Nein'. Dazu kommt ein Stift an einer Schnur. Das ist anonym, braucht keine Daten und gibt dir eine echte Zahl. Notiere nach einer Woche die Striche und die Gespräche, die du mitbekommst. Keine Preise und kein Verkaufsversprechen auf den Aushang, solange Stufe B offen ist. Der Test kostet fast nichts und lehrt dich, ob Herren überhaupt reagieren.",
+     "id": "I25"
+    },
+    {
+     "titel": "Auszeichnungs-Set für die Saisonabschlussfeier und Hallenturniere",
+     "urteil": "verbessern",
+     "einwand": "Die Idee passt gut zu deiner Richtung 'Auszeichnung', aber ob Organisatoren Geld ausgeben, ist unbelegt. Sie haben meist schon Pokale oder Gutscheine und knappe Kassen. Zeitlich liegen die Hallenturniere im Winter vor Stufe B, und der Saisonabschluss ist erst im Frühjahr oder Sommer. Außerdem sind viele Turniere Jugendturniere, und die sind ausgeklammert.",
+     "verbesserung": "Mach daraus zuerst nur Gespräche mit 2–3 Organisatoren von Herrenteams, ohne Produkt und ohne Verkauf. Frage: Was gebt ihr bisher für Preise aus? Wer entscheidet? Würdet ihr eine persönliche Karte zusätzlich zum Pokal vergeben? Die Antworten halten wir als Preisanker fest. Vergeben wird mit Einzelversand an die Käufer. Ein Sammelversand an den Trainer kommt erst später. Plane den Test auf den Saisonabschluss und nutze die Wartezeit für Anbietervergleich und Stufe B.",
+     "id": "I26"
+    },
+    {
+     "titel": "Prematch-Anfrage: 'Beste Note der Saison' als Kooperation",
+     "urteil": "behalten",
+     "einwand": "Die Anfrage klärt eine offene Rechtsfrage und kostet nichts. Der Haken: Spielernoten sind Daten Dritter, und ein kleiner App-Betreiber hat womöglich keine Zeit oder kein Interesse. Außerdem solltest du keine Kooperation vortäuschen, solange es noch kein Produkt gibt.",
+     "verbesserung": "Lies zuerst die Nutzungsbedingungen und die Datenschutzerklärung der App, damit die Anfrage gezielt ist. Schreibe dann kurz und ehrlich: Das ist ein kleiner Test, noch ohne Verkauf, und du fragst, ob und wie Noten für Auszeichnungen genutzt werden dürfen. Eine Kooperation bleibt eine Bitte, kein Versprechen. Ohne schriftliche Antwort werden keine Noten verwendet. Halte die Antwort in den offenen Punkten fest.",
+     "id": "I27"
+    },
+    {
+     "titel": "Kreisliga-Sammelalbum mit Seltenheitsstufen",
+     "urteil": "parken",
+     "einwand": "Das Album braucht viele Spieler pro Team, jeder mit eigener Einwilligung, dazu Heft und Karten bei unbekannten Druckkosten. Das ist mit 5–10 Stunden pro Woche vor den ersten Einzelverkäufen nicht machbar. Seltenheitsstufen könnten außerdem Spieler kränken, wenn ein Debüt 'nur Bronze' ist.",
+     "verbesserung": "Behalte den Kern für später: Sammeltrieb, Lokalstolz und ein einheitlicher Look pro Team passen zum Mannschafts-Kartenset. Ein Papier-Mockup mit erfundenen Karten kannst du erst zeigen, wenn die Einzelkarte Nachfrage gezeigt hat. Statt 'Bronze/Gold' wären neutrale Anlass-Stufen oder Saison-Serien weniger heikel.",
+     "id": "I28"
+    }
+   ],
+   "kurzfassung": "Die Karten sollen zuerst offline und ohne Verkauf bekannt werden: mit einem Vereinsheim-Aushang samt anonymer Strichliste und mit Gesprächen mit Organisatoren von Herrenteams, die Auszeichnungen vergeben. Eine freundliche, ehrliche Anfrage bei Prematch klärt, ob Spielernoten nutzbar sind. Ohne Antwort verwenden wir keine Noten. Das Sammelalbum bleibt geparkt. Verkauft wird weiterhin erst nach Stufe B, denn ein vermiedener Rechtsfehler bringt die Stadt dem Ziel näher als jede frühe Karte.",
+   "fragen": [
+    "Spielst du selbst in einem Herrenteam oder kennst du dort jemanden, der dir beim Wirt oder Vorstand den Aushang im Vereinsheim erlaubt?",
+    "Soll der erste echte Verkaufstest beim Geschenk für Partner, Freunde und Familie bleiben, während Auszeichnungen für Trainer und Organisatoren zunächst nur aus Gesprächen bestehen?",
+    "Kennst du persönlich 2–3 Trainer oder Organisatoren von Herrenteams, mit denen du ein kurzes Gespräch über Preise und Auszeichnungen führen kannst?"
+   ],
+   "neues_projekt": ""
   }
  ],
  "berichte": {
@@ -564,8 +642,8 @@
    "haupt": true,
    "status": "aktiv",
    "konzept": "ideen/konzept.md",
-   "themen_nr": 5,
-   "zuletzt": "2026-12-24",
+   "themen_nr": 6,
+   "zuletzt": "2026-12-25",
    "richtung": [
     {
      "datum": "2026-12-23",
@@ -575,7 +653,7 @@
   }
  ],
  "briefkasten_issue": 1,
- "zeiger": 6,
+ "zeiger": 7,
  "blick_nr": 4,
  "parkplatz": [
   {
@@ -622,9 +700,18 @@
    "potenzial": 4,
    "einwand": "Aufwand groß, wenige Vereine haben pro Jahr ein rundes Jubiläum, und der Verkaufszyklus ist lang. Ältere Menschen ohne Vorankündigung von einer KI anrufen zu lassen ist rechtlich heikel (Telefonwerbung, Einwilligung) und könnte beim Verein ",
    "wild": true
+  },
+  {
+   "id": "I28",
+   "titel": "Kreisliga-Sammelalbum mit Seltenheitsstufen",
+   "beschreibung": "Die Karten eines Herrenteams werden zur Sammelserie. Ein Debüt gilt als 'Bronze', ein Hattrick als 'Gold', das 100. Spiel als 'Legende'. Dazu gibt es ein Sammelheft oder Poster pro Saison, in das die Karten passen, und am Sportplatz wird getauscht. Das nutzt Sammeltrieb und Lokalstolz, und das Team verbreitet die Karten selbst. Die Idee ist zu groß für jetzt: Sie braucht viele Spieler pro Team, jeder braucht seine eigene Einwilligung, und die Druckkosten sind unbekannt. Ein erster Mini-Test wäre",
+   "datum": "2026-12-25",
+   "potenzial": null,
+   "einwand": "Das Album braucht viele Spieler pro Team, jeder mit eigener Einwilligung, dazu Heft und Karten bei unbekannten Druckkosten. Das ist mit 5–10 Stunden pro Woche vor den ersten Einzelverkäufen nicht machbar. Seltenheitsstufen könnten außerdem ",
+   "wild": true
   }
  ],
- "idee_nr": 24,
+ "idee_nr": 28,
  "briefkasten_id": 8032762563,
  "stimmen": {
   "I5": {

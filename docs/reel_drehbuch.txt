@@ -1,15 +1,15 @@
-[hook] Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen. Tag 2 in Botzingen – und es ist einiges passiert.
+[hook] Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen. Tag 3 in Botzingen – und es ist einiges passiert.
 
-[update] Das Tagesupdate: Heute wurde nichts gekauft und nichts verkauft. Lieber warten, als einen schlechten Deal zu machen. Der Researcher hat null neue Deals mit grünem Licht gefunden.
+[update] Das Tagesupdate: Heute wurde nichts gekauft und nichts verkauft. Lieber warten, als einen schlechten Deal zu machen. Der Researcher hat 0 neue Deals mit grünem Licht gefunden.
 
-[news] Neues vom Kiosk: Termin: Neue Sets erscheinen künftig samstags.
+[news] Neues vom Kiosk: Markt: US-Restocks bei Amazon: Delta Reign Display und Bundles wieder da. Markt: Korea: 30th-Anniversary-Box zum 2,5-fachen Ausgabepreis gehandelt.
 
-[researcher] In der Bibliothek hat der Researcher heute 4016 Angebote durchsucht und 1184 Karten erkannt.
+[researcher] In der Bibliothek hat der Researcher heute 4138 Angebote durchsucht und 1321 Karten erkannt.
 
-[kritiker] Vor Gericht: 0 Mal grünes Licht, 3 Mal genauer hinsehen. Lieber kein Deal als ein schlechter.
+[kritiker] Vor Gericht: 0 Mal grünes Licht, 2 Mal genauer hinsehen. Lieber kein Deal als ein schlechter.
 
-[deal] Der Deal des Tages: Lugia LEGENDE 113/123 (HeartGold SoulSilver). Einkauf 49,94 Euro, sicher verkaufbar für etwa 81,02 Euro.
+[deal] Der Deal des Tages: Schabelle & Masskito GX 1/214 (Kräfte im Einklang). Einkauf 6,10 Euro, sicher verkaufbar für etwa 12,76 Euro.
 
-[geschichte] Alles klar, ich spreche das jetzt genau so vor und halte mich strikt an den Text.Und heute schauen wir hinter die Kulissen: Gericht. Hier arbeitet der Richter mit Hammer und Barett. Die Aufgabe: prüft jeden Deal auf Fälschungen, falsche Sprache, Schäden und schwache Verkäufer.
+[geschichte] Und heute schauen wir hinter die Kulissen: Bibliothek. Hier arbeitet der Researcher mit Lupe und Buch. Die Aufgabe: sucht jeden Morgen hunderte Angebote durch und vergleicht sie mit echten Verkaufspreisen.
 
 [outro] Morgen sucht die Stadt weiter – und wer weiß, was dann im Kassenbuch steht. Folg der Stadt, damit du es nicht verpasst.

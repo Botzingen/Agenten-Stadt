@@ -941,5 +941,389 @@
     "rabatt_prozent": 17
    }
   ]
+ },
+ {
+  "datum": "2026-12-25",
+  "zeit": "07:22",
+  "deals": [
+   {
+    "id": "v1|860227159107|0",
+    "titel": "Pokémon Karte Schabelle & Masskito GX 1/214 Kräfte im Einklang Deutsch",
+    "preis": 5.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-12T10:53:16.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/860227159107?_skw=pokemon+full+art+deutsch&hash=itemc84988c443:g:Ke0AAeSwqP5rHSeH",
+    "bild": "https://i.ebayimg.com/images/g/Ke0AAeSwqP5rHSeH/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/Ke0AAeSwqP5rHSeH/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/LbwAAeSw7GhrHSeH/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "leeviolki",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 94,
+    "gesamt": 6.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 12.76,
+    "gewinn_sicher": 4.61,
+    "einstellen_fuer": 14.99,
+    "nicht_unter": 11.5,
+    "vk_rechnung": {
+     "preis": 14.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 2.3,
+     "porto": 1.8,
+     "netto": 12.69
+    },
+    "vk_rechnung_sicher": {
+     "preis": 12.76,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 2.05,
+     "porto": 1.8,
+     "netto": 10.71
+    },
+    "gewinn_bei_einstellpreis": 6.59,
+    "rabatt_prozent": 52,
+    "preisquellen": {
+     "avg7": 13.4,
+     "avg30": 12.76,
+     "trend": 14.85
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Schabelle & Masskito GX 1/214 (Kräfte im Einklang)",
+    "karten_id": "sm10-1",
+    "set": "Kräfte im Einklang",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/sm/sm10/1/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 18.05,
+     "avg7": 13.4,
+     "avg30": 12.76,
+     "trend": 14.85,
+     "low": 3.5,
+     "stand": "2026-12-24"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 12.76,
+    "gewinn_erwartet": 4.61,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Schabelle+%26+Masskito+GX+1%2F214+Kr%C3%A4fte+im+Einklang+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Schabelle+%26+Masskito+GX+1%2F214+Kr%C3%A4fte+im+Einklang",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-schabelle--masskito-gx-1-214-kr%C3%A4fte-im-einklang/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Schabelle+%26+Masskito+GX+1%2F214+Kr%C3%A4fte+im+Einklang&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Schabelle+%26+Masskito+GX+1%2F214+Kr%C3%A4fte+im+Einklang+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 57,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 16,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F9107",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Name, Set (Kräfte im Einklang) und Nummer 1/214 stimmen überein, aber der Qualitäts-Score von 57 liegt unter 75, und es gibt keine deutschen eBay-Vergleiche. Der sichere Verkaufspreis stützt sich auf einen sprachübergreifenden Cardmarket-Schnitt mit großer Spanne (Low 3,50 €, Trend 14,85 €).",
+    "bild_befund": "",
+    "grund_billig": ""
+   },
+   {
+    "id": "v1|117575778083|0",
+    "titel": "Pokémon TCG Nachtara VMAX 095/203 Drachenwandel DE Holo Ultra Rare",
+    "preis": 15.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-20T14:50:00.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/117575778083?_skw=pokemon+vmax+deutsch&hash=item1b600fff23:g:QzIAAeSwFzdrJ-rN",
+    "bild": "https://i.ebayimg.com/images/g/QzIAAeSwFzdrJ-rN/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/QzIAAeSwFzdrJ-rN/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/cq0AAeSwskRrJ-rM/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "lifad10",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 302,
+    "gesamt": 16.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 21.17,
+    "gewinn_sicher": 2.09,
+    "einstellen_fuer": 24.99,
+    "nicht_unter": 23.0,
+    "vk_rechnung": {
+     "preis": 24.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 3.4,
+     "porto": 1.8,
+     "netto": 21.59
+    },
+    "vk_rechnung_sicher": {
+     "preis": 21.17,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 2.98,
+     "porto": 1.8,
+     "netto": 18.19
+    },
+    "gewinn_bei_einstellpreis": 5.49,
+    "rabatt_prozent": 24,
+    "preisquellen": {
+     "avg7": 23.4,
+     "avg30": 21.17,
+     "trend": 26.09
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Nachtara VMAX 095/203 (Drachenwandel)",
+    "karten_id": "swsh7-95",
+    "set": "Drachenwandel",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh7/95/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 32.68,
+     "avg7": 23.4,
+     "avg30": 21.17,
+     "trend": 26.09,
+     "low": 9.0,
+     "stand": "2026-12-25"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 21.17,
+    "gewinn_erwartet": 2.09,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Nachtara+VMAX+095%2F203+Drachenwandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Nachtara+VMAX+095%2F203+Drachenwandel",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-nachtara-vmax-095-203-drachenwandel/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Nachtara+VMAX+095%2F203+Drachenwandel&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Nachtara+VMAX+095%2F203+Drachenwandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 59,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 18,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F8083",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Qualität 59/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände",
+    "bild_befund": "",
+    "grund_billig": ""
+   }
+  ],
+  "bericht": [
+   {
+    "karte": "Glurak ex 199/165 (151)",
+    "gefunden": 60,
+    "vergleichbar": 22,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glurak+ex+199%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-glurak-ex-199-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Glurak+ex+199%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 531.0,
+     "avg7": 328.95,
+     "avg30": 318.79,
+     "trend": 329.77,
+     "low": 198.0,
+     "stand": "2026-12-25"
+    },
+    "vergleichspreis": 406.19
+   },
+   {
+    "karte": "Pikachu ex 238/191 (Stürmische Funken)",
+    "gefunden": 74,
+    "vergleichbar": 29,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu+ex+238%2F191",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-pikachu-ex-238-191/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Pikachu+ex+238%2F191&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 180.6,
+     "avg7": 262.88,
+     "avg30": 234.03,
+     "trend": 213.73,
+     "low": 145.0,
+     "stand": "2026-12-24"
+    },
+    "vergleichspreis": 238.4
+   },
+   {
+    "karte": "Mew ex 205/165 (151)",
+    "gefunden": 141,
+    "vergleichbar": 25,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mew+ex+205%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mew-ex-205-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Mew+ex+205%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 17.0,
+     "avg7": 15.63,
+     "avg30": 18.6,
+     "trend": 14.98,
+     "low": 12.0,
+     "stand": "2026-12-24"
+    },
+    "vergleichspreis": 41.0
+   },
+   {
+    "karte": "Entdecken: „pokemon karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 42,
+    "hinweis": "42 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon holo deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 70,
+    "hinweis": "70 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon ex deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 83,
+    "hinweis": "83 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon illustration rare“",
+    "gefunden": 200,
+    "vergleichbar": 127,
+    "hinweis": "127 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 96,
+    "hinweis": "96 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon special illustration rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 97,
+    "hinweis": "97 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon secret rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 131,
+    "hinweis": "131 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon vmax deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 117,
+    "hinweis": "117 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon v karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 95,
+    "hinweis": "95 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon trainer full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 127,
+    "hinweis": "127 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon gold karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 86,
+    "hinweis": "86 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karmesin purpur karte“",
+    "gefunden": 200,
+    "vergleichbar": 87,
+    "hinweis": "87 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon schwert schild karte“",
+    "gefunden": 200,
+    "vergleichbar": 76,
+    "hinweis": "76 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon alternate art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 11,
+    "hinweis": "11 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karte nm“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon einzelkarte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Aussortiert (Sicherheit)",
+    "gefunden": 663,
+    "vergleichbar": 0,
+    "hinweis": "kein Set erkennbar: 278 · mehrere Versionen im Set: 127 · Sonderset/Nachdruck im Titel: 93 · anderes Set im Titel: 69 · gegradet: 45 · Karte im Set nicht gefunden: 41 · zu gut, um wahr zu sein: 7 · mehrere Sets im Titel: 2 · mehrdeutig: 1"
+   }
+  ],
+  "kritiker": "Claude hat geprüft",
+  "kasse": 168.35,
+  "sealed": [
+   {
+    "id": "S-1672fb84c3",
+    "karte": "Pokémon TCG Top-Trainer-Box 30 Jahre",
+    "titel": "Pokémon TCG Top-Trainer-Box 30 Jahre",
+    "sprache": "de",
+    "haendler": "Amazon (Kaufeinladung)",
+    "domain": "pcgameshardware.de",
+    "url": "https://www.pcgameshardware.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Sammelkarten-TCG-Ultra-Premium-Kollektion-Scalper-Angebot-1560713/",
+    "gesamt": 52.99,
+    "uvp": 54.99,
+    "art": "einladung",
+    "hinweis": "Für Top-Trainer-Boxen lassen sich weiterhin Kaufeinladungen zur UVP anfordern. Eine Garantie auf den Zuschlag gibt es nicht. Der Artikel ist 32 Tage alt, der aktuelle Status ist also unsicher. Bitte v",
+    "quelle": "https://www.tcgcheck.de/pokemon/set/de/30-jahre/30-jahre-top-trainer-box",
+    "bekannter_haendler": false,
+    "urteil": "PRÜFEN",
+    "strategie": "einladung anfragen",
+    "risiko": 4,
+    "begruendung": "⚠️ Unbekannter Shop (pcgameshardware.de) – Fake-Shop-Gefahr, erst prüfen. Die Einladung anzufordern kostet nichts und birgt kein Risiko. Falls sie kommt, bleiben beim Flip rund 37 € Gewinn: 107 € Verkauf minus 11 % eBay-Gebühr (11,77 €), 5 € Versand und 52,99 € Einkauf. Das gilt aber nur, wenn der Preis in der Einladungsmail bei etwa 53–55 € bleibt. Amazon hat bei diesen Boxen den Preis schon auf ein Vielfaches angehoben, und der Artikel ist 32 Tage alt. Bei einem höheren Preis nicht kaufen. Die Einladung kommt nicht garantiert, und der Cardmarket-Preis ist von über 140 € auf etwa 107 € gefallen. Deshalb ist es kein GO und auch kein fest eingeplanter Gewinn. Zum Halten taugt die Box nur begrenzt, denn die Nachfrage nach 30-Jahre-Produkten ist hoch, der Preistrend zeigt aber nach unten. Flippen ist daher die realistischere Strategie. Den Verkauf lieber zeitnah planen, solange der Preis noch über 100 € liegt. Einladung musst du selbst auf der Amazon-Seite anfragen.",
+    "marktpreis": 107.0,
+    "marktpreis_quelle": "Cardmarket-Trendpreis für die deutsche Top-Trainer-Box 30 Jahre, ca. 107 € (tcgjournal.de und opasladen.de, Stand Dezember 2026). Zum Vergleich: Drittanbieter auf Amazon und eBay verlangen etwa 155–170 €. Als Marktpreis nehme ich den niedrigeren Cardmarket-Wert.",
+    "gewinn_erwartet": 37.2,
+    "vergleichspreis": 107.0,
+    "rabatt_prozent": 50,
+    "einladung": true
+   }
+  ]
  }
 ]
