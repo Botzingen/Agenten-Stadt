@@ -34,7 +34,10 @@
   "httpswwwpikawizcomguidespokemontcgreleaseschedule": "2026-12-24",
   "httpsrestockdappbrandspokemon": "2026-12-25",
   "httpsensedailycombusiness20261225pokemongta6andchiikawadrivekreamtradinginsecond": "2026-12-25",
-  "httpspokemongamespresscom": "2026-12-25"
+  "httpspokemongamespresscom": "2026-12-25",
+  "httpsscreenrantcompokemontcgmegaevolutionsstackingtinsmarch2027": "2026-12-26",
+  "httpscardsrfundeenpagespokemonreleasekalenderubersichtderkommendenprodukte": "2026-12-26",
+  "httpswwwcardknightsdeproductspokemonpokemonday2027kollektionde": "2026-12-26"
  },
  "archiv": [
   {
@@ -386,6 +389,36 @@
    "auswirkung": "Ein Laden in Europa könnte exklusive Promos oder limitierte Produkte bringen. Das ist aber noch offen. Vorerst nur beobachten und nichts planen.",
    "wichtig": false,
    "gefunden": "2026-12-25"
+  },
+  {
+   "titel": "Neue Mega-Stacking-Tins: Termin 6. März 2027",
+   "kurz": "Die Stacking Tin 2027 kommt im Mega-Design mit Mega Lucario, Mega Diancie und Mega Gengar. Laut Screen Rant sind die letzten Stacking Tins im Pokémon Center ausverkauft und werden auf Auktionsseiten teurer gehandelt.",
+   "kategorie": "Neues Set",
+   "datum": "2026-12-23",
+   "quelle": "https://screenrant.com/pokemon-tcg-mega-evolutions-stacking-tins-march-2027",
+   "auswirkung": "Frühere Stacking Tins haben nach dem Ausverkauf einen Aufpreis erzielt. Ein Vorbestell-Flip ist denkbar, aber nur mit festem Preislimit und erst nach Blick auf die Cardmarket-Verkäufe der Vorgänger.",
+   "wichtig": true,
+   "gefunden": "2026-12-26"
+  },
+  {
+   "titel": "Mega Lucario Z ex Premium Collection am 12. Februar",
+   "kurz": "Die Premium Collection erscheint am 12.02.2027 mit Dragon-Shield-Zubehör. Sie kommt eine Woche nach dem Hauptset Flinke Fäuste (6. Februar) mit Mega Lucario Z ex als Zugpferd.",
+   "kategorie": "Neues Set",
+   "datum": "2026-12-17",
+   "quelle": "https://cardsrfun.de/en/pages/pokemon-release-kalender-ubersicht-der-kommenden-produkte",
+   "auswirkung": "Premium Collections mit Hauptkarte haben meist stabile Nachfrage. Der Preisverlauf der ähnlichen Rayquaza-Collection zeigt, ob sich Vorbestellen lohnt.",
+   "wichtig": false,
+   "gefunden": "2026-12-26"
+  },
+  {
+   "titel": "Pokémon Day 2027 Kollektion: Pikachu-Promo mit Stempel, 29. Januar",
+   "kurz": "Die Kollektion erscheint laut Release-Kalender am 29.01.2027. Sie enthält eine holografische Pikachu-Promokarte mit Pokémon-Day-Stempel, drei Boosterpacks, eine Münze und eine Live-Code-Karte. Ein Shop listet sie für 21,50 € und zeigt sie als nicht verfügbar an.",
+   "kategorie": "Promo",
+   "datum": "2027-01-29",
+   "quelle": "https://www.card-knights.de/products/pokemon-pokemon-day-2027-kollektion-de",
+   "auswirkung": "Gestempelte Pikachu-Promos sind bei Sammlern beliebt. Der Einkauf zum Listenpreis ist nur mit klarem Limit sinnvoll, weil die Nachfrage unsicher ist.",
+   "wichtig": false,
+   "gefunden": "2026-12-26"
   }
  ]
 }

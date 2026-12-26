@@ -1,15 +1,15 @@
-[hook] Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen. Tag 3 in Botzingen – und es ist einiges passiert.
+[hook] Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen. Tag 4 in Botzingen – und es ist einiges passiert.
 
-[update] Das Tagesupdate: Heute wurde nichts gekauft und nichts verkauft. Lieber warten, als einen schlechten Deal zu machen. Der Researcher hat 0 neue Deals mit grünem Licht gefunden.
+[update] Das Tagesupdate: Heute wurde nichts gekauft und nichts verkauft. Lieber warten, als einen schlechten Deal zu machen. Der Researcher hat null neue Deals mit grünem Licht gefunden.
 
-[news] Neues vom Kiosk: Markt: US-Restocks bei Amazon: Delta Reign Display und Bundles wieder da. Markt: Korea: 30th-Anniversary-Box zum 2,5-fachen Ausgabepreis gehandelt.
+[news] Neues vom Kiosk: Neues Set: Neue Mega-Stacking-Tins: Termin 6. März 2027. Neues Set: Mega Lucario Z ex Premium Collection am 12. Februar.
 
-[researcher] In der Bibliothek hat der Researcher heute 4138 Angebote durchsucht und 1321 Karten erkannt.
+[researcher] In der Bibliothek hat der Researcher heute 4021 Angebote durchsucht und 1227 Karten erkannt.
 
-[kritiker] Vor Gericht: 0 Mal grünes Licht, 2 Mal genauer hinsehen. Lieber kein Deal als ein schlechter.
+[kritiker] Vor Gericht: 0 Mal grünes Licht, 0 Mal genauer hinsehen. Lieber kein Deal als ein schlechter.
 
-[deal] Der Deal des Tages: Schabelle & Masskito GX 1/214 (Kräfte im Einklang). Einkauf 6,10 Euro, sicher verkaufbar für etwa 12,76 Euro.
+[verpasst] Heute kein Deal – aber knapp verpasst: Mega-Kangama-ex 182/132 (Mega-Entwicklung). Nur 41 von 100 Punkten, Schwachpunkt: zu wenige oder schwankende Vergleichspreise. Lieber verzichten als falsch kaufen.
 
-[geschichte] Und heute schauen wir hinter die Kulissen: Bibliothek. Hier arbeitet der Researcher mit Lupe und Buch. Die Aufgabe: sucht jeden Morgen hunderte Angebote durch und vergleicht sie mit echten Verkaufspreisen.
+[geschichte] Okay, ich lese den Text jetzt genau so vor, wie er steht.Und heute schauen wir hinter die Kulissen: Bibliothek. Hier arbeitet der Researcher mit Lupe und Buch. Die Aufgabe: sucht jeden Morgen hunderte Angebote durch und vergleicht sie mit echten Verkaufspreisen.
 
 [outro] Morgen sucht die Stadt weiter – und wer weiß, was dann im Kassenbuch steht. Folg der Stadt, damit du es nicht verpasst.

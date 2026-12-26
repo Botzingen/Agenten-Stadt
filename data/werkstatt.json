@@ -620,6 +620,108 @@
     "Kennst du persönlich 2–3 Trainer oder Organisatoren von Herrenteams, mit denen du ein kurzes Gespräch über Preise und Auszeichnungen führen kannst?"
    ],
    "neues_projekt": ""
+  },
+  {
+   "datum": "2026-12-26",
+   "projekt": "",
+   "projekt_titel": "Freier Tag",
+   "thema": "Freier Tag",
+   "frei": true,
+   "ideen": [
+    {
+     "titel": "Funflation-Radar: Der Hobby-Preisindex für Nischen",
+     "beschreibung": "Jeden Monat gibt es einen kleinen Preisindex für Nischenhobbys wie Modellbau, Stricken, Aquaristik, Padel und Vinyl. Er zeigt, was Einsteiger-Ausrüstung heute kostet und was sich seit dem Vorjahr verteuert hat. Dazu kommen Spartipps und Alternativen. Die Reihe ist Content-Formaten wie dem Hype-Preis-Check verwandt, deckt aber viele Hobbys ab. Geld kommt über Newsletter-Sponsoring, Affiliate-Links zu Händlern und einen Premium-Index für Hobby-Händler. Auslöser ist ein Bericht der Bank of America: Die Hobby-Ausgaben stiegen im August 2026 um 7,9 %, mehr als doppelt so stark wie die Zahl der Transaktionen.",
+     "aufwand": "klein",
+     "kosten": "Fast nichts: Domain und Newsletter-Tool, ca. 10–20 € im Monat. Die Preisdaten holt die KI aus öffentlichen Shops.",
+     "wild": false,
+     "gefunden": "https://www.fastcompany.com/91614109/elder-millennials-are-driving-a-hobby-renaissance-in-2026-but-funflation-could-ruin-the-party",
+     "id": "I29"
+    },
+    {
+     "titel": "Hobby-Einstiegsrechner: Was kostet das wirklich im 1. und 3. Jahr?",
+     "beschreibung": "Pro Hobby gibt es eine ehrliche Kostenseite, zum Beispiel für Padel, Imkerei, Töpfern, Vogelbeobachtung, Schach-Turniere und RC-Modelle. Sie rechnet Mindestausstattung, Komfort-Stufe und versteckte Folgekosten durch. Interessenten können über Regler ihr Budget und ihre Ziele einstellen. Das richtet sich an Neugierige, die nicht in die Anfängerfalle tappen wollen. Verdient wird mit Affiliate-Links und mit Leads für Kurse und Vereine. Die Nachfrage ist belegt: Padel-Suchanfragen sind laut Marktanalyse um 56 % gestiegen, Pickleball um 42 %.",
+     "aufwand": "mittel",
+     "kosten": "Gering: Hosting und Domain, ca. 5–15 € im Monat. Die Inhalte erstellt die KI und prüft sie gegen Händlerpreise.",
+     "wild": false,
+     "gefunden": "https://www.accio.com/wow/business-hobby-trends.html",
+     "id": "I30"
+    },
+    {
+     "titel": "Erbenmappe für Sammler: Die Sammlung dokumentieren, bevor es zu spät ist",
+     "beschreibung": "Sammler von Vinyl, LEGO, Briefmarken, Münzen oder Modellbahnen fotografieren ihre Sammlung grob. Die KI erstellt daraus ein Inventar mit Preisspannen, Seltenheitsmerkmalen und Verkaufstipps, dazu eine kurze Anleitung für die Erben. So wandert die Sammlung später nicht als Altpapier in den Container. Die Mappe gibt es einmalig für 49–149 € je nach Umfang. Ein Update-Abo hält den Wert aktuell. Der Dienst ist auch für Versicherungsnachweise nutzbar und lässt sich über Sammlervereine und Foren verbreiten.",
+     "aufwand": "mittel",
+     "kosten": "Gering bis mittel: Bildanalyse und Preisabfragen kosten ca. 1–3 € pro Mappe. Dazu kommt eine einfache Upload-Seite.",
+     "wild": false,
+     "gefunden": "",
+     "id": "I31"
+    },
+    {
+     "titel": "Geschlossene Nachlass-Auktion nur für die Community",
+     "beschreibung": "Wenn ein langjähriges Mitglied eines Sammler- oder Hobbyvereins stirbt, verkaufen Angehörige die Sammlung oft zu billig. Die Idee ist eine geschlossene Mini-Auktion, bei der zuerst Vereinsmitglieder bieten, die den Wert wirklich kennen. Die KI katalogisiert, beschreibt und bepreist die Stücke. Ein Teil des Erlöses kann an den Verein gehen. Verdient wird mit 10–15 % Provision von den Angehörigen. Dazu kommt ein Pietät-Ton, der bei eBay nicht möglich ist. Das ist ein bewusst wilder Gegenentwurf zum anonymen Marktplatz.",
+     "aufwand": "mittel",
+     "kosten": "Gering: Auktionsseite per Baukasten oder Tabelle plus Versandabwicklung. Das Startbudget liegt bei unter 200 €.",
+     "wild": true,
+     "gefunden": "",
+     "id": "I32"
+    },
+    {
+     "titel": "Ersatzteil-Wiedergeburt per Community-Vorbestellung und 3D-Druck",
+     "beschreibung": "In vielen Nischen sind Kleinteile nicht mehr lieferbar, etwa bei alten Modellbahnen, Synthesizern, Retro-Konsolen, Analogkameras oder Plattenspielern. Fans melden das fehlende Teil und stimmen per Vorbestellung ab. Sobald eine Mindestmenge erreicht ist, wird das Teil per 3D-Druck oder Kleinserie gefertigt und verschickt. Das Modell macht aus verstreuten Wünschen eine Sammelbestellung ohne Lagerrisiko. Verdient wird an der Marge pro Teil und an Konstruktionsdaten, die man als Datei verkauft. Eine Marktstudie schätzt personalisierte 3D-gedruckte Hobbyteile auf rund 800 Mio. $ bis 2030.",
+     "aufwand": "groß",
+     "kosten": "Mittel: ein bis zwei 3D-Drucker (ca. 500–1.500 €), Konstruktionssoftware und Zeit für die Konstruktion. Alternativ arbeitet man mit einem Druckdienstleister.",
+     "wild": true,
+     "gefunden": "https://gitnux.org/hobby-industry-statistics/",
+     "id": "I33"
+    }
+   ],
+   "bewertungen": [
+    {
+     "titel": "Funflation-Radar: Der Hobby-Preisindex für Nischen",
+     "urteil": "verbessern",
+     "potenzial": 5,
+     "einwand": "Newsletter-Sponsoring und Affiliate-Links brauchen ein Publikum, und das aufzubauen dauert Monate. Ein Index über fünf Hobbys gleichzeitig bleibt zudem oberflächlich und hat keine Stammleser. Zum 1000-€-Ziel trägt er kurzfristig kaum bei.",
+     "verbesserung": "Mit einem einzigen Hobby starten, am besten dort, wo die Stadt schon Kontakte hat, und nur echte, belegte Preise aus öffentlichen Shops mit Datum und Quelle zeigen. Aus jeder Ausgabe entstehen Kurzposts im Stil des Hype-Preis-Checks, damit der Aufwand nicht wächst. Affiliate-Links müssen klar gekennzeichnet sein. Erst wenn eine Nische Leser hat, kommt die nächste dazu. Der Besitzer lernt dabei, dass Reichweite vor dem Umsatz kommt. Der Bank-of-America-Wert (7,9 %) dient nur als Aufhänger und muss vor der Nutzung an der Quelle geprüft werden.",
+     "staerke": "Passt zum Content-Geschmack des Besitzers, kostet fast nichts und ist als wiederkehrendes Format mit KI-Daten gut automatisierbar.",
+     "id": "I29"
+    },
+    {
+     "titel": "Hobby-Einstiegsrechner: Was kostet das wirklich im 1. und 3. Jahr?",
+     "urteil": "verbessern",
+     "potenzial": 5,
+     "einwand": "Ratgeberseiten mit Affiliate-Links sind ein hart umkämpftes SEO-Feld, und neue Seiten ranken oft erst nach Monaten. Die Einnahmen sind dann klein und zufällig.",
+     "verbesserung": "Mit Funflation-Radar zu einem Projekt verbinden: Der Radar bringt monatlich Aktualität, der Rechner liefert Evergreen-Seiten. Mit einem Hobby anfangen, bei dem Leads bezahlt werden, zum Beispiel Padel mit Schnupperkurs oder Hallenanbieter, und dort 2–3 Anbieter vor Ort direkt ansprechen. Ein bezahlter Lead bringt mehr als ein Cent-Affiliate. Die Preise müssen echt geprüft sein, keine geschätzten Zahlen.",
+     "staerke": "Der Nutzen ist klar: Wer ein Hobby beginnt, will vorher wissen, was es kostet, und der Rechner schützt vor teuren Fehlkäufen.",
+     "id": "I30"
+    },
+    {
+     "titel": "Erbenmappe für Sammler: Die Sammlung dokumentieren, bevor es zu spät ist",
+     "urteil": "verbessern",
+     "potenzial": 6,
+     "einwand": "Ältere Sammler laden selten selbst Fotos hoch. KI-Preisschätzungen allein per Foto sind außerdem ungenau und könnten als Gutachten missverstanden werden, was Haftungs- und Vertrauensprobleme schafft.",
+     "verbesserung": "Zuerst nur eine Kategorie mit überprüfbaren Marktpreisen anbieten, etwa Vinyl oder LEGO (Preise aus verkauften Angeboten). Preise ausdrücklich als Spannen ohne Gutachtenanspruch ausweisen. Die Zielgruppe sind die erwachsenen Kinder, die ihren Eltern die Mappe schenken und beim Upload helfen. Mit 3 Pilotkunden aus Sammlervereinen manuell testen, bevor eine Upload-Seite gebaut wird. So zeigt sich, ob 49–149 € bezahlt werden.",
+     "staerke": "Es gibt echten Schmerz und eine echte Zahlungsbereitschaft, der Preis ist einmalig und der Dienst lässt sich später mit Verkaufsvermittlung und Update-Abo erweitern.",
+     "id": "I31"
+    },
+    {
+     "titel": "Geschlossene Nachlass-Auktion nur für die Community",
+     "urteil": "parken",
+     "potenzial": 4,
+     "einwand": "Der Vertrauensaufbau bei Trauerfällen ist heikel, der Aufwand mit Versand und Zahlungen hoch, und Auktionen können gewerberechtlich geregelt sein (Versteigerergewerbe, vorher klären). Angehörige wollen oft einfach schnell alles loswerden, das passt nicht zu einer Auktion mit Laufzeit.",
+     "verbesserung": "Nicht eigenständig starten, sondern als Zusatzstufe der Erbenmappe: Wer eine Mappe hat, kann später die Vermittlung an Vereinsmitglieder zum Festpreis anfragen. Vorher klären, ob eine Vermittlung statt Auktion rechtlich einfacher ist.",
+     "staerke": "Die Idee zielt auf ein echtes Problem: Angehörige kennen den Wert nicht, und Vereinsmitglieder als Käufer wissen ihn.",
+     "id": "I32"
+    },
+    {
+     "titel": "Ersatzteil-Wiedergeburt per Community-Vorbestellung und 3D-Druck",
+     "urteil": "parken",
+     "potenzial": 3,
+     "einwand": "Der Aufwand ist hoch: Jedes Teil muss konstruiert, getestet und passend gemacht werden, dazu kommen Risiken bei Markenrechten, Designschutz und Haftung. Bei 5–10 Std./Woche ist das für den Besitzer kaum machbar, und die Marge pro Teil ist klein.",
+     "id": "I33"
+    }
+   ],
+   "kurzfassung": "Heute kamen 5 Ideen aus Hobby-Nischen: Der Kritiker hält drei für „verbessern“ (Funflation-Radar, Einstiegsrechner, Erbenmappe) und parkt zwei (Nachlass-Auktion, 3D-Ersatzteile wegen Aufwand und Rechtsrisiko). Am stärksten wirkt die Erbenmappe (Potenzial 6): echter Schmerz und einmalige Zahlung von 49–149 €, aber nur als manueller Test mit 3 Pilotkunden und Preisen als Spannen ohne Gutachtenanspruch. Der Funflation-Radar passt zu deinem Content-Geschmack, braucht aber erst Reichweite, daher mit nur einem Hobby starten; Lerneffekt: Publikum kommt vor Umsatz.",
+   "fragen": [],
+   "neues_projekt": ""
   }
  ],
  "berichte": {
@@ -632,9 +734,19 @@
     "Soll der Test zuerst nur mit Einzelversand an die Käufer laufen und Sammelversand an den Trainer erst später dazukommen?",
     "Bist du bereit, für 2–3 Musterdrucke etwa 30 € (Schätzung, Anbieter noch ungeprüft) auszugeben?"
    ]
+  },
+  "5": {
+   "datum": "2026-12-26",
+   "fragen": [
+    "Spielst du selbst in einem Herrenteam oder kennst du dort jemanden, der dir beim Wirt oder Vorstand den Aushang im Vereinsheim erlaubt?",
+    "Soll der erste echte Verkaufstest beim Geschenk für Partner, Freunde und Familie bleiben, während Auszeichnungen für Trainer und Organisatoren zunächst nur aus Gesprächen bestehen?",
+    "Kennst du persönlich 2–3 Trainer oder Organisatoren von Herrenteams, mit denen du ein kurzes Gespräch über Preise und Auszeichnungen führen kannst?",
+    "Wärst du bereit, für ein Abo-Geschäft wie die KI-Telefon-Rezeption selbst Kleinbetriebe anzusprechen (Anrufe, Besuche, Pilotkunden)?",
+    "Soll bis zur Klärung von Gewerbe, Steuern und Widerrufsrecht (Stufe B) nichts verkauft werden, auch nicht an Bekannte?"
+   ]
   }
  },
- "letzter_bericht": "2026-12-23",
+ "letzter_bericht": "2026-12-26",
  "projekte": [
   {
    "id": "P0",
@@ -654,7 +766,7 @@
  ],
  "briefkasten_issue": 1,
  "zeiger": 7,
- "blick_nr": 4,
+ "blick_nr": 5,
  "parkplatz": [
   {
    "id": "I1",
@@ -709,9 +821,54 @@
    "potenzial": null,
    "einwand": "Das Album braucht viele Spieler pro Team, jeder mit eigener Einwilligung, dazu Heft und Karten bei unbekannten Druckkosten. Das ist mit 5–10 Stunden pro Woche vor den ersten Einzelverkäufen nicht machbar. Seltenheitsstufen könnten außerdem ",
    "wild": true
+  },
+  {
+   "id": "I29",
+   "titel": "Funflation-Radar: Der Hobby-Preisindex für Nischen",
+   "beschreibung": "Jeden Monat gibt es einen kleinen Preisindex für Nischenhobbys wie Modellbau, Stricken, Aquaristik, Padel und Vinyl. Er zeigt, was Einsteiger-Ausrüstung heute kostet und was sich seit dem Vorjahr verteuert hat. Dazu kommen Spartipps und Alternativen. Die Reihe ist Content-Formaten wie dem Hype-Preis-Check verwandt, deckt aber viele Hobbys ab. Geld kommt über Newsletter-Sponsoring, Affiliate-Links zu Händlern und einen Premium-Index für Hobby-Händler. Auslöser ist ein Bericht der Bank of America:",
+   "datum": "2026-12-26",
+   "potenzial": 5,
+   "einwand": "Newsletter-Sponsoring und Affiliate-Links brauchen ein Publikum, und das aufzubauen dauert Monate. Ein Index über fünf Hobbys gleichzeitig bleibt zudem oberflächlich und hat keine Stammleser. Zum 1000-€-Ziel trägt er kurzfristig kaum bei.",
+   "wild": false
+  },
+  {
+   "id": "I30",
+   "titel": "Hobby-Einstiegsrechner: Was kostet das wirklich im 1. und 3. Jahr?",
+   "beschreibung": "Pro Hobby gibt es eine ehrliche Kostenseite, zum Beispiel für Padel, Imkerei, Töpfern, Vogelbeobachtung, Schach-Turniere und RC-Modelle. Sie rechnet Mindestausstattung, Komfort-Stufe und versteckte Folgekosten durch. Interessenten können über Regler ihr Budget und ihre Ziele einstellen. Das richtet sich an Neugierige, die nicht in die Anfängerfalle tappen wollen. Verdient wird mit Affiliate-Links und mit Leads für Kurse und Vereine. Die Nachfrage ist belegt: Padel-Suchanfragen sind laut Marktana",
+   "datum": "2026-12-26",
+   "potenzial": 5,
+   "einwand": "Ratgeberseiten mit Affiliate-Links sind ein hart umkämpftes SEO-Feld, und neue Seiten ranken oft erst nach Monaten. Die Einnahmen sind dann klein und zufällig.",
+   "wild": false
+  },
+  {
+   "id": "I31",
+   "titel": "Erbenmappe für Sammler: Die Sammlung dokumentieren, bevor es zu spät ist",
+   "beschreibung": "Sammler von Vinyl, LEGO, Briefmarken, Münzen oder Modellbahnen fotografieren ihre Sammlung grob. Die KI erstellt daraus ein Inventar mit Preisspannen, Seltenheitsmerkmalen und Verkaufstipps, dazu eine kurze Anleitung für die Erben. So wandert die Sammlung später nicht als Altpapier in den Container. Die Mappe gibt es einmalig für 49–149 € je nach Umfang. Ein Update-Abo hält den Wert aktuell. Der Dienst ist auch für Versicherungsnachweise nutzbar und lässt sich über Sammlervereine und Foren verbr",
+   "datum": "2026-12-26",
+   "potenzial": 6,
+   "einwand": "Ältere Sammler laden selten selbst Fotos hoch. KI-Preisschätzungen allein per Foto sind außerdem ungenau und könnten als Gutachten missverstanden werden, was Haftungs- und Vertrauensprobleme schafft.",
+   "wild": false
+  },
+  {
+   "id": "I32",
+   "titel": "Geschlossene Nachlass-Auktion nur für die Community",
+   "beschreibung": "Wenn ein langjähriges Mitglied eines Sammler- oder Hobbyvereins stirbt, verkaufen Angehörige die Sammlung oft zu billig. Die Idee ist eine geschlossene Mini-Auktion, bei der zuerst Vereinsmitglieder bieten, die den Wert wirklich kennen. Die KI katalogisiert, beschreibt und bepreist die Stücke. Ein Teil des Erlöses kann an den Verein gehen. Verdient wird mit 10–15 % Provision von den Angehörigen. Dazu kommt ein Pietät-Ton, der bei eBay nicht möglich ist. Das ist ein bewusst wilder Gegenentwurf zu",
+   "datum": "2026-12-26",
+   "potenzial": 4,
+   "einwand": "Der Vertrauensaufbau bei Trauerfällen ist heikel, der Aufwand mit Versand und Zahlungen hoch, und Auktionen können gewerberechtlich geregelt sein (Versteigerergewerbe, vorher klären). Angehörige wollen oft einfach schnell alles loswerden, d",
+   "wild": true
+  },
+  {
+   "id": "I33",
+   "titel": "Ersatzteil-Wiedergeburt per Community-Vorbestellung und 3D-Druck",
+   "beschreibung": "In vielen Nischen sind Kleinteile nicht mehr lieferbar, etwa bei alten Modellbahnen, Synthesizern, Retro-Konsolen, Analogkameras oder Plattenspielern. Fans melden das fehlende Teil und stimmen per Vorbestellung ab. Sobald eine Mindestmenge erreicht ist, wird das Teil per 3D-Druck oder Kleinserie gefertigt und verschickt. Das Modell macht aus verstreuten Wünschen eine Sammelbestellung ohne Lagerrisiko. Verdient wird an der Marge pro Teil und an Konstruktionsdaten, die man als Datei verkauft. Eine",
+   "datum": "2026-12-26",
+   "potenzial": 3,
+   "einwand": "Der Aufwand ist hoch: Jedes Teil muss konstruiert, getestet und passend gemacht werden, dazu kommen Risiken bei Markenrechten, Designschutz und Haftung. Bei 5–10 Std./Woche ist das für den Besitzer kaum machbar, und die Marge pro Teil ist k",
+   "wild": true
   }
  ],
- "idee_nr": 28,
+ "idee_nr": 33,
  "briefkasten_id": 8032762563,
  "stimmen": {
   "I5": {

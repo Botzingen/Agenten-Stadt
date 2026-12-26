@@ -263,6 +263,30 @@
    "muss_stimmen": "Die Zahlen aus der Meldung müssen sich in 'Verkauft'-Filtern auf eBay überprüfen lassen. Der Besitzer braucht einen Kanal, der das Stück sichtbar macht, und einen eigenen Blickwinkel, zum Beispiel Cardmarket-Verkäufe statt eBay-Angebote. Beim Thema Dragon's Exalted darf er die 20.000 $ nicht als bes",
    "naechster_schritt": "Zuerst 10 Minuten lang auf eBay unter 'Verkaufte Artikel' nachsehen, ob zu Dragon's Exalted echte Verkäufe nahe 20.000 $ existieren. Wenn nicht, daraus ein kurzes Stück machen. Wenn ja, die Meldung nicht als Fehlmeldung darstellen. Das Stück lieber an einem Beispiel aus dem eigenen Bestand zeigen (G",
    "lernpunkt": "Schlagzeilen mit Rekordpreisen zeigen meist Angebotspreise. Als Beleg zählen nur tatsächlich bezahlte Preise, die man bei den verkauften Angeboten findet."
+  },
+  {
+   "datum": "2026-12-26",
+   "titel": "Stacking-Tin-Vorgänger auf Cardmarket beobachten",
+   "art": "beobachten",
+   "news": "Neue Mega-Stacking-Tins: Termin 6. März 2027",
+   "quelle": "https://screenrant.com/pokemon-tcg-mega-evolutions-stacking-tins-march-2027",
+   "was": "Frühere Stacking Tins auf die Merkliste setzen und tatsächliche Cardmarket-Verkäufe (nicht Angebotspreise) vor und nach dem Ausverkauf notieren, bevor eine Vorbestellung geprüft wird.",
+   "warum": "Die News nennt einen Aufpreis nach Ausverkauf, stützt sich aber auf Auktionsseiten, und dort sind Angebotspreise noch keine Verkaufspreise. Nur wenn die Vorgänger real mit Aufpreis nach Gebühren und Versand verkauft wurden, lohnt ein Vorbestell-Flip mit festem Preislimit.",
+   "zeitfenster": "bis zum Vorbestellstart, Release am 6. März 2027",
+   "kapital_eur": 0.0,
+   "urteil": "PRÜFEN",
+   "risiko": 2,
+   "gegenargument": "Das Datum 6. März 2027 und der Preis von 14,99 $ stammen aus Berichten und Leaks, und die Pokémon Company hatte sie laut einer Quelle vom 22.12. noch nicht bestätigt. Die Tins sind zudem nur ein Produkt für etwa 15 €, bei dem Cardmarket-Gebühren und Versand die Marge schnell auffressen.",
+   "muss_stimmen": "Die Vorgänger-Tins wurden auf Cardmarket tatsächlich mit Aufpreis verkauft, auch nach Gebühren und Versand. Die EU-Version erscheint zu einem bekannten Preis, und die Vorbestellung ist zum Listenpreis noch zu bekommen. Ein Shop zeigt die Tins schon als ausverkauft, daher ist der Aufpreis womöglich b",
+   "naechster_schritt": "Die Beobachtung kostet nichts und kann bleiben: 10 Minuten Zeit, 0 € Kapital. Notiere für 2–3 Vorgänger-Tins die letzten tatsächlichen Verkäufe von Cardmarket, jeweils vor und nach dem Ausverkauf, und rechne den Gewinn nach Gebühren und Versand pro Stück aus. Kaufe nichts, bevor das EU-Datum und der",
+   "lernpunkt": "Berichte über Aufpreise auf Auktionsseiten oder Ausverkauf im Pokémon Center sind keine Verkäufe, und bei günstigen Produkten wie 15-€-Tins entscheiden Gebühren und Versand, ob ein Flip sich lohnt.",
+   "merkliste": {
+    "name": "Pokémon Stacking Tin (Vorgänger)",
+    "suchbegriff": "Pokémon Stacking Tin",
+    "muss_enthalten": [
+     "Stacking Tin"
+    ]
+   }
   }
  ]
 }

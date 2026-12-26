@@ -1325,5 +1325,302 @@
     "einladung": true
    }
   ]
+ },
+ {
+  "datum": "2026-12-26",
+  "zeit": "07:11",
+  "deals": [
+   {
+    "id": "v1|920292920813|0",
+    "titel": "Pokémon TCG Impoleon V Full Art 146/163 Kampfstile Holo Ultra Rare Deutsch",
+    "preis": 45.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-25T21:41:06.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/920292920813?_skw=pokemon+full+art+deutsch&hash=itemd645bb8ded:g:R9MAAeSwqMFrLuKT",
+    "bild": "https://i.ebayimg.com/images/g/R9MAAeSwqMFrLuKT/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/R9MAAeSwqMFrLuKT/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/czIAAeSwwGNrLuKB/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/dCoAAeSw9WhrLuKB/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/dRgAAeSw9UZrLuKB/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/cy0AAeSwBdJrLuKG/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/dCMAAeSwLzdrLuKE/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "gamuugle",
+    "bewertung_prozent": 0.0,
+    "bewertung_anzahl": 0,
+    "gesamt": 46.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 56.36,
+    "gewinn_sicher": 3.12,
+    "einstellen_fuer": 64.99,
+    "nicht_unter": 57.0,
+    "vk_rechnung": {
+     "preis": 64.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 8.09,
+     "porto": 4.5,
+     "netto": 56.9
+    },
+    "vk_rechnung_sicher": {
+     "preis": 56.36,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 7.14,
+     "porto": 4.5,
+     "netto": 49.22
+    },
+    "gewinn_bei_einstellpreis": 10.8,
+    "rabatt_prozent": 18,
+    "preisquellen": {
+     "avg7": 65.32,
+     "avg30": 56.36,
+     "trend": 63.15
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Impoleon V 146/163 (Kampfstile)",
+    "karten_id": "swsh5-146",
+    "set": "Kampfstile",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh5/146/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 70.98,
+     "avg7": 65.32,
+     "avg30": 56.36,
+     "trend": 63.15,
+     "low": 23.23,
+     "stand": "2026-12-25"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 56.36,
+    "gewinn_erwartet": 3.12,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Impoleon+V+146%2F163+Kampfstile+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Impoleon+V+146%2F163+Kampfstile",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-impoleon-v-146-163-kampfstile/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Impoleon+V+146%2F163+Kampfstile&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Impoleon+V+146%2F163+Kampfstile+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 50,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 10,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F0813",
+    "urteil_score": "PRÜFEN",
+    "urteil": "NOGO",
+    "risiko": 4,
+    "begruendung": "Der Verkäufer hat 0 Bewertungen, der Zustand ist nicht bewertet und die Qualität liegt mit 50 unter der Schwelle von 75. Der Gewinn von 3,12 € ist bei diesem Risiko zu gering, und es gibt keinen deutschen eBay-Vergleich.",
+    "bild_befund": "Das Foto zeigt eine Impoleon V Full Art, das Artwork stimmt mit der Referenzkarte überein und die Nummer 146/163 ist unten lesbar. Das Foto ist klein und unscharf, daher lassen sich Set-Symbol, Sprache und Oberflächenschäden nicht sicher prüfen.",
+    "grund_billig": "Neuer Verkäufer ohne Bewertungen, dessen Angebot möglicherweise nicht vertrauenswürdig ist. Der Cardmarket-Tiefstwert von 23,23 € zeigt eine sehr große Preisstreuung, daher ist der Preis schwer einzuordnen."
+   }
+  ],
+  "bericht": [
+   {
+    "karte": "Glurak ex 199/165 (151)",
+    "gefunden": 59,
+    "vergleichbar": 22,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glurak+ex+199%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-glurak-ex-199-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Glurak+ex+199%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 332.99,
+     "avg7": 339.47,
+     "avg30": 319.25,
+     "trend": 331.45,
+     "low": 198.0,
+     "stand": "2026-12-25"
+    },
+    "vergleichspreis": 406.19
+   },
+   {
+    "karte": "Pikachu ex 238/191 (Stürmische Funken)",
+    "gefunden": 74,
+    "vergleichbar": 29,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu+ex+238%2F191",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-pikachu-ex-238-191/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Pikachu+ex+238%2F191&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 255.61,
+     "avg7": 267.93,
+     "avg30": 232.93,
+     "trend": 228.35,
+     "low": 145.0,
+     "stand": "2026-12-25"
+    },
+    "vergleichspreis": 238.4
+   },
+   {
+    "karte": "Mew ex 205/165 (151)",
+    "gefunden": 142,
+    "vergleichbar": 25,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mew+ex+205%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mew-ex-205-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Mew+ex+205%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 14.0,
+     "avg7": 15.29,
+     "avg30": 18.59,
+     "trend": 14.57,
+     "low": 12.0,
+     "stand": "2026-12-25"
+    },
+    "vergleichspreis": 39.14
+   },
+   {
+    "karte": "Entdecken: „pokemon karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 41,
+    "hinweis": "41 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon holo deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 80,
+    "hinweis": "80 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon ex deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 89,
+    "hinweis": "89 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon illustration rare“",
+    "gefunden": 200,
+    "vergleichbar": 115,
+    "hinweis": "115 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 103,
+    "hinweis": "103 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon special illustration rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 104,
+    "hinweis": "104 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon secret rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 130,
+    "hinweis": "130 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon vmax deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 118,
+    "hinweis": "118 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon v karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 92,
+    "hinweis": "92 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon trainer full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 124,
+    "hinweis": "124 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon gold karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 92,
+    "hinweis": "92 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karmesin purpur karte“",
+    "gefunden": 200,
+    "vergleichbar": 63,
+    "hinweis": "63 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon schwert schild karte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon alternate art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karte nm“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon einzelkarte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Aussortiert (Sicherheit)",
+    "gefunden": 546,
+    "vergleichbar": 0,
+    "hinweis": "kein Set erkennbar: 236 · mehrere Versionen im Set: 93 · Sonderset/Nachdruck im Titel: 68 · anderes Set im Titel: 56 · Karte im Set nicht gefunden: 42 · gegradet: 38 · zu gut, um wahr zu sein: 10 · mehrere Sets im Titel: 2 · mehrdeutig: 1"
+   }
+  ],
+  "kritiker": "Claude hat geprüft",
+  "kasse": 167.66,
+  "sealed": [
+   {
+    "id": "S-0282011691",
+    "karte": "Pokémon Top-Trainer-Box 30 Jahre (Jubiläum)",
+    "titel": "Pokémon Top-Trainer-Box 30 Jahre (Jubiläum)",
+    "sprache": "de",
+    "haendler": "Amazon.de (nur auf Einladung)",
+    "domain": "pcgameshardware.de",
+    "url": "https://www.pcgameshardware.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Sammelkarten-TCG-Top-Trainer-Box-Tiefstpreis-Scalper-Angebot-1562054/",
+    "gesamt": 49.99,
+    "uvp": 54.99,
+    "art": "einladung",
+    "hinweis": "Die Box gibt es nur, wenn Amazon eine Kaufeinladung schickt. Eine Garantie gibt es nicht. Die Anfrage ist kostenlos. Der Link führt zum Artikel (17 Tage alt), nicht zur Amazon-Produktseite. Prüfe auf ",
+    "quelle": "https://www.pcgameshardware.de/Pokemon-Serie-204702/News/30-Jahre-Pokemon-Sammelkarten-TCG-Top-Trainer-Box-Tiefstpreis-Scalper-Angebot-1562054/",
+    "bekannter_haendler": false,
+    "urteil": "PRÜFEN",
+    "strategie": "einladung anfragen",
+    "risiko": 4,
+    "begruendung": "⚠️ Unbekannter Shop (pcgameshardware.de) – Fake-Shop-Gefahr, erst prüfen. Gewinn nur, falls Amazon eine Einladung schickt: 106,76 € minus 11 % Gebühren (≈11,74 €), minus 5 € Versand, minus 49,99 € Einkauf ergibt ≈40 €. Eine Garantie auf eine Einladung oder den Kauf gibt es nicht. Die Anfrage kostet nichts, also stellen wir sie. Gekauft wird erst, wenn die Amazon-Produktseite den Preis bestätigt. Der Link führt nur zu einem 17 Tage alten Artikel, und ein Dezember-Bericht nennt 52,99 €. Bei 52,99 € bleiben noch ≈37 € Gewinn. Das Risiko ist gering, weil Amazon ein bekannter Händler ist. Es bleibt ein Restrisiko: Die Preise sind seit dem Herbst gefallen (140–180 € damals, Trend jetzt ≈107 €), und ein Nachdruck ist möglich. Nach Erhalt der Box deshalb zügig flippen. Halten lohnt nur, wenn die Cardmarket-Verkäufe weiter über 90 € liegen. Für das Monatsziel zählt: Das wäre ein sicherer Einzelgewinn, aber nicht wiederholbar, weil wir die Einladung nicht steuern können. Einladung musst du selbst auf der Amazon-Seite anfragen.",
+    "marktpreis": 106.76,
+    "marktpreis_quelle": "Cardmarket-Trendpreis der Top-Trainer-Box 30 Jahre: 106,76 €. Der Wert ist rund 41 Tage alt. Das günstigste Geizhals-Angebot lag bei 149,99 €. Das sind Angebotspreise, keine Verkäufe.",
+    "gewinn_erwartet": 40.0,
+    "vergleichspreis": 106.76,
+    "rabatt_prozent": 53,
+    "einladung": true
+   }
+  ]
  }
 ]

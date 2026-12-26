@@ -98,6 +98,12 @@
    "art": "wunsch",
    "format": "Dein Wunsch",
    "titel": ""
+  },
+  {
+   "datum": "2026-12-26",
+   "art": "wunsch",
+   "format": "Dein Wunsch",
+   "titel": ""
   }
  ],
  "antworten": [
@@ -137,11 +143,6 @@
  "clips": [],
  "tag_eins": "2026-12-23",
  "plan": [
-  {
-   "datum": "2026-12-25",
-   "text": "Weihnachtsgeschichte aus der Stadt: Der Researcher erzählt, warum Sammler bei der ersten eigenen Karte nie vergessen, wie sie sich angefühlt hat. Ruhiges Reel, warme Stimmung.",
-   "format": ""
-  },
   {
    "datum": "2026-12-26",
    "text": "Marktblick zwischen den Jahren: Was passiert nach Weihnachten typischerweise mit Karten-Preisen und Geschenke-Hype? Der Researcher ordnet ein, ohne konkrete Zahlen zu erfinden.",
