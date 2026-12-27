@@ -16,9 +16,48 @@
     "titel": "Pokémon Mega-Entwicklung – Flinke Fäuste (ME07) Booster Display, 36 Booster (DE)",
     "haendler": "BB-Spiele"
    }
+  },
+  "K5": {
+   "deal_id": "v1|366900514145|0",
+   "karte": "Gengar-ex 154/128 (30 Jahre)",
+   "titel": "Gengar ex 154/128 30 Jahre Holo (Deutsch)",
+   "preis": 24.5,
+   "url": "https://www.ebay.de/itm/366900514145?_skw=pokemon+illustration+rare&hash=item556cf98d61:g:t3QAAeSwqVlrK5x8",
+   "datum": "2026-12-27",
+   "status": "offen",
+   "art": "karte",
+   "deal": {
+    "karten_id": "30th-154",
+    "set": "30 Jahre",
+    "sprache_erkannt": "de",
+    "cardmarket": {
+     "avg1": 54.41,
+     "avg7": 56.03,
+     "avg30": 57.99,
+     "trend": 57.86,
+     "low": 42.0,
+     "stand": "2026-12-26"
+    },
+    "einstellen_fuer": 56.99,
+    "nicht_unter": 32.0,
+    "verkauf_sicher": 45.69,
+    "bild": "https://i.ebayimg.com/images/g/t3QAAeSwqVlrK5x8/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/t3QAAeSwqVlrK5x8/s-l225.jpg"
+    ],
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Gengar-ex+154%2F128+30+Jahre+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Gengar-ex+154%2F128+30+Jahre",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-gengar-ex-154-128-30-jahre/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Gengar-ex+154%2F128+30+Jahre&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Gengar-ex+154%2F128+30+Jahre+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "zustand": "Nicht bewertet",
+    "titel": "Gengar ex 154/128 30 Jahre Holo (Deutsch)"
+   }
   }
  },
- "naechste_nr": 5,
+ "naechste_nr": 6,
  "letzter_kommentar": 7979961838,
  "fixkosten_gebucht": "2026-12"
 }

@@ -1622,5 +1622,629 @@
     "einladung": true
    }
   ]
+ },
+ {
+  "datum": "2026-12-27",
+  "zeit": "07:12",
+  "deals": [
+   {
+    "id": "v1|366900514145|0",
+    "titel": "Gengar ex 154/128 30 Jahre Holo (Deutsch)",
+    "preis": 20.5,
+    "auktion": true,
+    "gebote": 10,
+    "ende": "2026-12-30T10:20:09.000Z",
+    "start": "2026-12-23T10:20:09.000Z",
+    "versand": 4.0,
+    "url": "https://www.ebay.de/itm/366900514145?_skw=pokemon+illustration+rare&hash=item556cf98d61:g:t3QAAeSwqVlrK5x8",
+    "bild": "https://i.ebayimg.com/images/g/t3QAAeSwqVlrK5x8/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/t3QAAeSwqVlrK5x8/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "",
+    "bewertung_prozent": 0.0,
+    "bewertung_anzahl": 0,
+    "gesamt": 24.5,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 45.69,
+    "gewinn_sicher": 15.22,
+    "einstellen_fuer": 56.99,
+    "nicht_unter": 32.0,
+    "vk_rechnung": {
+     "preis": 56.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 7.21,
+     "porto": 4.5,
+     "netto": 49.78
+    },
+    "vk_rechnung_sicher": {
+     "preis": 45.69,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 5.97,
+     "porto": 4.5,
+     "netto": 39.72
+    },
+    "gewinn_bei_einstellpreis": 25.28,
+    "rabatt_prozent": 46,
+    "preisquellen": {
+     "avg7": 56.03,
+     "avg30": 57.99,
+     "trend": 57.86,
+     "ebay_angebote_mit_abschlag": 45.69,
+     "abschlag_prozent": 20.5,
+     "ebay_auktionen_verkauft": 54.8
+    },
+    "warnungen": [],
+    "karte": "Gengar-ex 154/128 (30 Jahre)",
+    "karten_id": "30th-154",
+    "set": "30 Jahre",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/me/30th/154/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 54.41,
+     "avg7": 56.03,
+     "avg30": 57.99,
+     "trend": 57.86,
+     "low": 42.0,
+     "stand": "2026-12-26"
+    },
+    "vergleich_ebay": 57.47,
+    "vergleichspreis": 45.69,
+    "gewinn_erwartet": 15.22,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Gengar-ex+154%2F128+30+Jahre+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Gengar-ex+154%2F128+30+Jahre",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-gengar-ex-154-128-30-jahre/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Gengar-ex+154%2F128+30+Jahre&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Gengar-ex+154%2F128+30+Jahre+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 4,
+    "qualitaet": 76,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 20,
+     "angebot": 10,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Angebot",
+    "code": "F4145",
+    "urteil_score": "GO",
+    "urteil": "GO",
+    "risiko": 4,
+    "begruendung": "Qualität 76/100, schwacher Verkäufer"
+   },
+   {
+    "id": "v1|860173756297|0",
+    "titel": "Pokémon TCG Nebulak 177/162 Gewalten Der Zeit Illustration Rare Holo Deutsch",
+    "preis": 36.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-11-24T15:56:48.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/860173756297?_skw=pokemon+illustration+rare&hash=itemc84659e789:g:C3gAAeSw7Rdq-YlV&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiIR%2Bh2FjOfl%2FqtV8cyKsCmuXmRmBjGeZ%2FM%2FiLimB1e3xULljgpAYHmItNbSYvf6rVZFzHQE6fPk5iZo5bA4otScvM1fWNCIGIEWEDkovQMVf%2FLKhwdM%2B5Zw2NwDQgD5HrXt%2BX44WmfR7aRDzJ9OMdYjXZMDiEHdj18d07A6tggAbeSQMsfCyH%2FjobEzTEQ%2FALhV1r0bPwOAt5UlGuialoqGsjM50IBSZQR1ipij0AZ6Vu1dC%2BR7%2BwFgEYm1g9qRrNjk4i%2BiHYxCrAa3BerN5ZbkeDkZKgoGeGClhFC5rOuPfCHVtbDV1kOTDGh%2B2kCpiUk%3D",
+    "bild": "https://i.ebayimg.com/images/g/C3gAAeSw7Rdq-YlV/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/C3gAAeSw7Rdq-YlV/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/aooAAeSw1Whq-YkS/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/arwAAeSwHr1q-Ylq/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/akcAAeSwkDhq-Yl6/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/bMcAAeSwSwlq-YmE/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/cMEAAeSw8RtrBbQN/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "silk*trade",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 76,
+    "gesamt": 37.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 61.18,
+    "gewinn_sicher": 16.41,
+    "einstellen_fuer": 62.99,
+    "nicht_unter": 47.0,
+    "vk_rechnung": {
+     "preis": 62.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 7.87,
+     "porto": 4.5,
+     "netto": 55.12
+    },
+    "vk_rechnung_sicher": {
+     "preis": 61.18,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 7.67,
+     "porto": 4.5,
+     "netto": 53.51
+    },
+    "gewinn_bei_einstellpreis": 18.02,
+    "rabatt_prozent": 39,
+    "preisquellen": {
+     "avg7": 65.96,
+     "avg30": 61.18,
+     "trend": 63.04
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Nebulak 177/162 (Gewalten der Zeit)",
+    "karten_id": "sv05-177",
+    "set": "Gewalten der Zeit",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/sv/sv05/177/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 49.99,
+     "avg7": 65.96,
+     "avg30": 61.18,
+     "trend": 63.04,
+     "low": 28.0,
+     "stand": "2026-12-26"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 61.18,
+    "gewinn_erwartet": 16.41,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Nebulak+177%2F162+Gewalten+der+Zeit+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Nebulak+177%2F162+Gewalten+der+Zeit",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-nebulak-177-162-gewalten-der-zeit/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Nebulak+177%2F162+Gewalten+der+Zeit&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Nebulak+177%2F162+Gewalten+der+Zeit+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 57,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 16,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F6297",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Qualität 57/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|117549434605|0",
+    "titel": "Pokemon Karte Zeraora V Schaurige Herrschaft DE (165/198) Ultra Rare",
+    "preis": 7.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-11-29T19:17:48.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/117549434605?_skw=pokemon+v+karte+deutsch&hash=item1b5e7e06ed:g:GfsAAeSwDIJrCFWu",
+    "bild": "https://i.ebayimg.com/images/g/GfsAAeSwDIJrCFWu/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/GfsAAeSwDIJrCFWu/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/Fc0AAeSwvctrCFW1/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "mekandemi-0",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 341,
+    "gesamt": 8.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 15.42,
+    "gewinn_sicher": 4.98,
+    "einstellen_fuer": 15.99,
+    "nicht_unter": 14.0,
+    "vk_rechnung": {
+     "preis": 15.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 2.41,
+     "porto": 1.8,
+     "netto": 13.58
+    },
+    "vk_rechnung_sicher": {
+     "preis": 15.42,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 2.34,
+     "porto": 1.8,
+     "netto": 13.08
+    },
+    "gewinn_bei_einstellpreis": 5.48,
+    "rabatt_prozent": 47,
+    "preisquellen": {
+     "avg7": 15.42,
+     "avg30": 15.9,
+     "trend": 17.58
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Zeraora V 165/198 (Schaurige Herrschaft)",
+    "karten_id": "swsh6-165",
+    "set": "Schaurige Herrschaft",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh6/165/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 15.49,
+     "avg7": 15.42,
+     "avg30": 15.9,
+     "trend": 17.58,
+     "low": 7.0,
+     "stand": "2026-12-27"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 15.42,
+    "gewinn_erwartet": 4.98,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Zeraora+V+165%2F198+Schaurige+Herrschaft+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Zeraora+V+165%2F198+Schaurige+Herrschaft",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-zeraora-v-165-198-schaurige-herrschaft/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Zeraora+V+165%2F198+Schaurige+Herrschaft&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Zeraora+V+165%2F198+Schaurige+Herrschaft+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 59,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 18,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F4605",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Qualität 59/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|206793415574|0",
+    "titel": "Pokemon Nachtara 10/90 HG&SS Unerschrocken Cracked Ice Holo Rare DE Poor/Damaged",
+    "preis": 12.99,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-27T04:14:14.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/206793415574?_skw=pokemon+holo+deutsch&hash=item3025d91b96:g:vwMAAeSwTzJrMI~1",
+    "bild": "https://i.ebayimg.com/images/g/vwMAAeSwTzJrMI~1/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/vwMAAeSwTzJrMI~1/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/KHQAAeSwwFFrMI~1/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "lunarauracards",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 14,
+    "gesamt": 14.09,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 20.02,
+    "gewinn_sicher": 3.08,
+    "einstellen_fuer": 20.99,
+    "nicht_unter": 20.5,
+    "vk_rechnung": {
+     "preis": 20.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 2.96,
+     "porto": 1.8,
+     "netto": 18.03
+    },
+    "vk_rechnung_sicher": {
+     "preis": 20.02,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 2.85,
+     "porto": 1.8,
+     "netto": 17.17
+    },
+    "gewinn_bei_einstellpreis": 3.94,
+    "rabatt_prozent": 30,
+    "preisquellen": {
+     "avg7": 20.02,
+     "avg30": 20.73,
+     "trend": 20.96
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Nachtara 10/90 (Unerschrocken)",
+    "karten_id": "hgss3-10",
+    "set": "Unerschrocken",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/hgss/hgss3/10/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 9.99,
+     "avg7": 20.02,
+     "avg30": 20.73,
+     "trend": 20.96,
+     "low": 1.89,
+     "stand": "2026-12-27"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 20.02,
+    "gewinn_erwartet": 3.08,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Nachtara+10%2F90+Unerschrocken+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Nachtara+10%2F90+Unerschrocken",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-nachtara-10-90-unerschrocken/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Nachtara+10%2F90+Unerschrocken&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Nachtara+10%2F90+Unerschrocken+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 54,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 13,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F5574",
+    "urteil_score": "PRÜFEN",
+    "urteil": "NOGO",
+    "risiko": 5,
+    "begruendung": "Qualität 54/100, Schaden im Titel – eher Restaurations-Kandidat, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|287816285331|0",
+    "titel": "Pokémon TCG Mogelbaum Holo Entwicklungen in Paldea 219/193 Deutsch",
+    "preis": 6.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-26T21:45:22.000Z",
+    "versand": 4.99,
+    "url": "https://www.ebay.de/itm/287816285331?_skw=pokemon+illustration+rare&hash=item43032ffc93:g:O-UAAeSw~U9rLjsL",
+    "bild": "https://i.ebayimg.com/images/g/O-UAAeSw~U9rLjsL/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/O-UAAeSw~U9rLjsL/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "ru-968964",
+    "bewertung_prozent": 0.0,
+    "bewertung_anzahl": 0,
+    "gesamt": 10.99,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 16.55,
+    "gewinn_sicher": 3.09,
+    "einstellen_fuer": 17.99,
+    "nicht_unter": 16.5,
+    "vk_rechnung": {
+     "preis": 17.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 2.63,
+     "porto": 1.8,
+     "netto": 15.36
+    },
+    "vk_rechnung_sicher": {
+     "preis": 16.55,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 2.47,
+     "porto": 1.8,
+     "netto": 14.08
+    },
+    "gewinn_bei_einstellpreis": 4.37,
+    "rabatt_prozent": 34,
+    "preisquellen": {
+     "avg7": 17.3,
+     "avg30": 16.55,
+     "trend": 17.97
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Mogelbaum 219/193 (Entwicklungen in Paldea)",
+    "karten_id": "sv02-219",
+    "set": "Entwicklungen in Paldea",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/sv/sv02/219/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 18.83,
+     "avg7": 17.3,
+     "avg30": 16.55,
+     "trend": 17.97,
+     "low": 6.0,
+     "stand": "2026-12-26"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 16.55,
+    "gewinn_erwartet": 3.09,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mogelbaum+219%2F193+Entwicklungen+in+Paldea+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mogelbaum+219%2F193+Entwicklungen+in+Paldea",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mogelbaum-219-193-entwicklungen-in-paldea/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Mogelbaum+219%2F193+Entwicklungen+in+Paldea&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mogelbaum+219%2F193+Entwicklungen+in+Paldea+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 50,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 10,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F5331",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 5,
+    "begruendung": "Qualität 50/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   }
+  ],
+  "bericht": [
+   {
+    "karte": "Glurak ex 199/165 (151)",
+    "gefunden": 61,
+    "vergleichbar": 23,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glurak+ex+199%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-glurak-ex-199-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Glurak+ex+199%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 310.0,
+     "avg7": 356.27,
+     "avg30": 321.26,
+     "trend": 327.72,
+     "low": 198.0,
+     "stand": "2026-12-27"
+    },
+    "vergleichspreis": 405.69
+   },
+   {
+    "karte": "Pikachu ex 238/191 (Stürmische Funken)",
+    "gefunden": 72,
+    "vergleichbar": 28,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu+ex+238%2F191",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-pikachu-ex-238-191/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Pikachu+ex+238%2F191&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 174.99,
+     "avg7": 266.57,
+     "avg30": 232.02,
+     "trend": 217.22,
+     "low": 145.0,
+     "stand": "2026-12-27"
+    },
+    "vergleichspreis": 246.8
+   },
+   {
+    "karte": "Mew ex 205/165 (151)",
+    "gefunden": 145,
+    "vergleichbar": 25,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mew+ex+205%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mew-ex-205-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Mew+ex+205%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 14.0,
+     "avg7": 15.29,
+     "avg30": 18.59,
+     "trend": 14.57,
+     "low": 12.0,
+     "stand": "2026-12-26"
+    },
+    "vergleichspreis": 39.14
+   },
+   {
+    "karte": "Entdecken: „pokemon karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 44,
+    "hinweis": "44 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon holo deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 82,
+    "hinweis": "82 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon ex deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 79,
+    "hinweis": "79 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon illustration rare“",
+    "gefunden": 200,
+    "vergleichbar": 116,
+    "hinweis": "116 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 110,
+    "hinweis": "110 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon special illustration rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 101,
+    "hinweis": "101 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon secret rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 130,
+    "hinweis": "130 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon vmax deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 110,
+    "hinweis": "110 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon v karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 93,
+    "hinweis": "93 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon trainer full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 121,
+    "hinweis": "121 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon gold karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 91,
+    "hinweis": "91 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karmesin purpur karte“",
+    "gefunden": 200,
+    "vergleichbar": 82,
+    "hinweis": "82 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon schwert schild karte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon alternate art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karte nm“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon einzelkarte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Aussortiert (Sicherheit)",
+    "gefunden": 549,
+    "vergleichbar": 0,
+    "hinweis": "kein Set erkennbar: 235 · mehrere Versionen im Set: 87 · Sonderset/Nachdruck im Titel: 73 · anderes Set im Titel: 66 · Karte im Set nicht gefunden: 43 · gegradet: 33 · zu gut, um wahr zu sein: 8 · mehrere Sets im Titel: 4"
+   }
+  ],
+  "kritiker": "Claude-Fehler, nur Regelprüfung: Keine JSON-Antwort erhalten",
+  "kasse": 167.0,
+  "sealed": []
  }
 ]

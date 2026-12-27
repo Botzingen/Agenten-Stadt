@@ -287,6 +287,56 @@
      "Stacking Tin"
     ]
    }
+  },
+  {
+   "datum": "2026-12-27",
+   "titel": "Pokémon-Day-2026-Kollektion: Marktpreis prüfen",
+   "art": "beobachten",
+   "news": "Pokémon Center DE: mehrere TCG-Produkte ausverkauft",
+   "quelle": "https://www.pokemoncenter.com/de-de/category/tcg-cards",
+   "was": "Die Kollektion Pokémon Day 2026 auf die Merkliste setzen und Cardmarket- und eBay-Verkaufspreise (verkauft, nicht nur Angebote) verfolgen.",
+   "warum": "Ausverkauft im Pokémon Center zeigt Nachfrage, sagt aber noch nichts über den Zweitmarktpreis. Erst wenn der echte Verkaufspreis nach Gebühren und Versand klar über der UVP liegt und ein Restock unwahrscheinlich wirkt, lohnt sich ein Kauf.",
+   "zeitfenster": "sofort Preise sammeln, Entscheidung in einigen Wochen",
+   "kapital_eur": 0.0,
+   "urteil": "PRÜFEN",
+   "risiko": "?",
+   "gegenargument": "Noch nicht geprüft – selbst hinterfragen.",
+   "muss_stimmen": "",
+   "naechster_schritt": "",
+   "lernpunkt": "",
+   "merkliste": {
+    "name": "Pokémon Day 2026 Kollektion",
+    "suchbegriff": "Pokémon Day 2026 Kollektion",
+    "muss_enthalten": [
+     "Pokémon Day",
+     "2026"
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-27",
+   "titel": "Top-Trainer-Box Erhabene Helden beobachten",
+   "art": "beobachten",
+   "news": "Pokémon Center DE: mehrere TCG-Produkte ausverkauft",
+   "quelle": "https://www.pokemoncenter.com/de-de/category/tcg-cards",
+   "was": "Die Top-Trainer-Box zu Erhabene Helden auf die Merkliste setzen und den deutschen Cardmarket-Preisverlauf mit der UVP vergleichen.",
+   "warum": "Die Box ist im Pokémon Center ausverkauft, die Seite ist aber eine undatierte Momentaufnahme. Ein Preisverlauf zeigt, ob wirklich ein Aufschlag am Zweitmarkt besteht oder ob ein Restock die Marge schnell auffrisst.",
+   "zeitfenster": "sofort Preise sammeln, Entscheidung in einigen Wochen",
+   "kapital_eur": 0.0,
+   "urteil": "PRÜFEN",
+   "risiko": "?",
+   "gegenargument": "Noch nicht geprüft – selbst hinterfragen.",
+   "muss_stimmen": "",
+   "naechster_schritt": "",
+   "lernpunkt": "",
+   "merkliste": {
+    "name": "Top-Trainer-Box Erhabene Helden",
+    "suchbegriff": "Erhabene Helden Top-Trainer-Box",
+    "muss_enthalten": [
+     "Erhabene Helden",
+     "Top-Trainer"
+    ]
+   }
   }
  ]
 }

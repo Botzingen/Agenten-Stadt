@@ -104,6 +104,12 @@
    "art": "wunsch",
    "format": "Dein Wunsch",
    "titel": ""
+  },
+  {
+   "datum": "2026-12-27",
+   "art": "wunsch",
+   "format": "Dein Wunsch",
+   "titel": ""
   }
  ],
  "antworten": [
@@ -143,11 +149,6 @@
  "clips": [],
  "tag_eins": "2026-12-23",
  "plan": [
-  {
-   "datum": "2026-12-26",
-   "text": "Marktblick zwischen den Jahren: Was passiert nach Weihnachten typischerweise mit Karten-Preisen und Geschenke-Hype? Der Researcher ordnet ein, ohne konkrete Zahlen zu erfinden.",
-   "format": ""
-  },
   {
    "datum": "2026-12-27",
    "text": "Das Siegel-Rätsel, Folge 1: Ein verschlossenes Sealed-Produkt, Hinweis auf Set, Preis und Jahr. Die Zuschauer tippen in den Kommentaren, die Auflösung kommt nächste Woche.",

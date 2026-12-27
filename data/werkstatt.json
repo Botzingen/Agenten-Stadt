@@ -722,6 +722,84 @@
    "kurzfassung": "Heute kamen 5 Ideen aus Hobby-Nischen: Der Kritiker hält drei für „verbessern“ (Funflation-Radar, Einstiegsrechner, Erbenmappe) und parkt zwei (Nachlass-Auktion, 3D-Ersatzteile wegen Aufwand und Rechtsrisiko). Am stärksten wirkt die Erbenmappe (Potenzial 6): echter Schmerz und einmalige Zahlung von 49–149 €, aber nur als manueller Test mit 3 Pilotkunden und Preisen als Spannen ohne Gutachtenanspruch. Der Funflation-Radar passt zu deinem Content-Geschmack, braucht aber erst Reichweite, daher mit nur einem Hobby starten; Lerneffekt: Publikum kommt vor Umsatz.",
    "fragen": [],
    "neues_projekt": ""
+  },
+  {
+   "datum": "2026-12-27",
+   "projekt": "P0",
+   "projekt_titel": "Amateurfußball – Print on Demand",
+   "thema": "Testplan",
+   "frei": false,
+   "ideen": [
+    {
+     "titel": "Stufe-B-Sprint: Erstberatung in Woche 1 buchen",
+     "beschreibung": "Der billigste Zahltest scheitert aktuell nicht an der Idee, sondern daran, dass vor Stufe B nichts verkauft werden darf. Deshalb ist die Erstberatung der eigentliche Engpass. Buche sie sofort und schicke Claudes Fragenliste vorab mit. Dann kann in Woche 3–4 ein echter, kleiner Zahltest starten, statt dass er an offenen Rechtsfragen hängt. Lerneffekt: Du siehst, welche Pflichten es wirklich gibt, und musst nicht raten.",
+     "aufwand": "klein",
+     "kosten": "Unbekannt. Manche Kammern und Gründungsstellen bieten kostenlose Erstgespräche an (bitte aktuell prüfen). Sonst eine Beratungsgebühr, die du vorher erfragst.",
+     "wild": false,
+     "id": "I34"
+    },
+    {
+     "titel": "Selbstzahler-Test: Du verschenkst eine echte Karte",
+     "beschreibung": "Du kaufst selbst eine Karte für einen echten Anlass, zum Beispiel für einen Mitspieler oder Bekannten aus dem Herrenbereich, und zahlst sie aus eigener Tasche. Das ist kein Verkauf und braucht kein Gewerbe, aber die Person muss vorher einverstanden sein. Du beobachtest, ob sich die Person freut, ob sie die Karte zeigt oder aufhängt und ob andere fragen, wo es die gibt. So lernst du bei den Musterdrucken gleich etwas über die Wirkung, nicht nur über die Druckqualität.",
+     "aufwand": "klein",
+     "kosten": "Kein Zusatzaufwand, wenn eine der 2–3 Musterdruck-Karten dafür genutzt wird (ca. 30 € Gesamtbudget, Schätzung).",
+     "wild": false,
+     "id": "I35"
+    },
+    {
+     "titel": "Zahlsignal-Leiter: Was zählt als „jemand zahlt“?",
+     "beschreibung": "Lege vorab fest, welche Signale wie viel wert sind. Schwach: Lob oder ein Strich auf der Liste. Mittel: Jemand nennt von sich aus einen Preis oder fragt, wann es die Karte gibt. Stark: Jemand zahlt nach Stufe B real einen Preis. Vorab schreibst du einen Satz auf, ab wann du weitermachst, zum Beispiel „Mindestens 3 von 10 Angesprochenen fragen nach dem Preis“. Die Zahl ist nur ein Beispiel, du legst sie selbst fest. So schönrechnest du dir hinterher nichts.",
+     "aufwand": "klein",
+     "kosten": "0 €",
+     "wild": false,
+     "id": "I36"
+    },
+    {
+     "titel": "Das Tippspiel-Trophäe: Karte als Preis im Vereinsheim",
+     "beschreibung": "Wild: Du organisierst in einem Herrenteam ein kleines Tippspiel, zum Beispiel „Wer schießt das nächste Tor?“. Der Gewinner bekommt als Auszeichnung eine personalisierte Karte, die du ihm schenkst. So testest du, ob eine Karte als Preis zieht, bevor ein Organisator dafür Geld ausgibt. Dazu kommt eine Anschlussfrage: Würde das Team so etwas regelmäßig wollen und wer würde die Preise bezahlen? Zu groß für die ersten 2–4 Wochen, aber ein guter Test zum Saisonstart im Frühjahr. Gewinnspiel-Regeln und Datenschutz müssten vorher geklärt sein.",
+     "aufwand": "mittel",
+     "kosten": "Eine Karte als Preis, etwa im Rahmen der Musterdrucke (Schätzung wenige Euro)",
+     "wild": true,
+     "id": "I37"
+    }
+   ],
+   "bewertungen": [
+    {
+     "titel": "Stufe-B-Sprint: Erstberatung in Woche 1 buchen",
+     "urteil": "verbessern",
+     "einwand": "Der Gedanke stimmt: Ohne Stufe B gibt es keinen echten Zahltest. Aber Stufe A (Arbeitsvertrag) kommt davor, und die Beratungskosten sind unbekannt. Außerdem ist „Zahltest in Woche 3–4“ eine Hoffnung, kein Plan, denn Termine bei Beratungsstellen und Behörden dauern oft länger.",
+     "verbesserung": "Reihenfolge: 1. Stufe A diese Woche (0 €). 2. Bei 2–3 Stellen (z. B. Kammer, Gründungsberatung, Steuerberater) anfragen, ob es ein Erstgespräch gibt und was es kostet. Ob es kostenlose Angebote gibt, musst du aktuell prüfen. 3. Erst wenn du den Preis kennst, entscheidest du, ob du das Geld ausgibst. Für die Beratung brauchst du ein eigenes Budget, die 30 € für Musterdrucke reichen dafür vermutlich nicht. Terminiere den Zahltest nicht fest auf Woche 3–4. Er startet, sobald Stufe B erledigt ist. Bis dahin laufen Aushang, Gespräche und Anbietervergleich. Warum? Ein Test, der rechtlich nicht sauber läuft, kann am Ende mehr kosten, als er einbringt.",
+     "id": "I34"
+    },
+    {
+     "titel": "Selbstzahler-Test: Du verschenkst eine echte Karte",
+     "urteil": "verbessern",
+     "einwand": "Das ist ein Wirkungstest, kein Zahltest, denn du zahlst selbst. Er zeigt, ob die Karte Freude auslöst, nicht, ob jemand dafür Geld ausgibt. Außerdem steht er im Konflikt mit der Konzeptregel „Musterdrucke nur mit eigenen oder erfundenen Daten“, und ein Überraschungsgeschenk passt nicht zur nötigen Einwilligung der Person.",
+     "verbesserung": "Nenne ihn „Wirkungstest“ und rechne ihn nicht als Zahlungsbeleg. Bitte vorher einen erwachsenen Mitspieler offen um sein OK für Name, Spieldaten und ggf. ein Foto von ihm, in dem nur er zu sehen ist. Ein kurzer schriftlicher Chat-Verlauf genügt als Nachweis. Die Überraschung entfällt, der Lerneffekt bleibt. Danach beobachtest du, ob er die Karte zeigt oder aufhängt und ob andere fragen, wo es sie gibt. Stufe A gilt auch hier. Ergänzend kannst du ihn fragen, was ihm so eine Karte wert wäre. Rechne die Antwort aber nur als schwaches Signal, denn Bekannte antworten oft höflich.",
+     "id": "I35"
+    },
+    {
+     "titel": "Zahlsignal-Leiter: Was zählt als „jemand zahlt“?",
+     "urteil": "behalten",
+     "einwand": "Sehr nützlich, weil die Erfolgsregel vor dem Test feststeht und du dir nichts schönrechnen kannst. Der Haken: Wer im Bekanntenkreis „den Preis erfragt“, ist höflich und nicht unbedingt kaufbereit.",
+     "verbesserung": "Schreibe die Schwellen vor dem Aushang auf, auch eine Abbruchregel, z. B. „Nach X Gesprächen ohne Preisfrage pausiere ich“. Die Zahlen setzt du selbst. Zähle echte Zahlungen nach Stufe B deutlich höher als Lob oder Striche. Lege außerdem fest, ab welchem Preis sich eine Karte nach Druck, Versand, Gebühren, Steuern und deiner Zeit überhaupt lohnt. Sonst ist „Jemand zahlt“ allein noch kein Erfolg.",
+     "id": "I36"
+    },
+    {
+     "titel": "Das Tippspiel-Trophäe: Karte als Preis im Vereinsheim",
+     "urteil": "parken",
+     "einwand": "Die Idee, die Karte als Auszeichnung zu testen, ist gut, passt zur Richtung des Besitzers und läuft über Spielernoten oder Titel. Ein Tippspiel bringt aber unnötig Gewinnspielregeln, Datenschutz und Organisationsaufwand mit, und es testet nicht, ob jemand zahlt, weil du die Karte verschenkst.",
+     "verbesserung": "Auf den Ideen-Parkplatz für den Saisonstart im Frühjahr. Dann lieber einfacher: Du schenkst einem Herrenteam mit Zustimmung des Trainers eine Karte als „Spieler des Monats“ oder „Dauerbrenner“, ohne Gewinnspiel. Danach fragst du den Trainer, ob und wer dafür künftig zahlen würde. Vorher müssen Stufe A und B erledigt sein.",
+     "id": "I37"
+    }
+   ],
+   "kurzfassung": "Wir testen Meilenstein-Karten für erwachsene Herrenspieler als Geschenk oder Auszeichnung, per Print on Demand und mit Einzelversand. Vor Stufe B (Gewerbe, Steuern, Datenschutz) wird nichts verkauft. Bis dahin laufen Aushang, Gespräche, Anbietervergleich und ein Wirkungstest mit einem einverstandenen Mitspieler. Vorab legst du schriftlich fest, was als Zahlsignal zählt, wann du abbrichst und welcher Mindestpreis sich lohnt. Das schützt dich vor Schönrechnen und vor Verlusten.",
+   "fragen": [
+    "Darfst du für die Erstberatung (Stufe B) ein eigenes Budget zusätzlich zu den 30 € für Musterdrucke einplanen, falls es kein kostenloses Angebot gibt?",
+    "Soll der Wirkungstest mit einem erwachsenen Mitspieler laufen, der vorher offen zustimmt (also ohne Überraschung)?",
+    "Soll der erste Auszeichnungstest eine Karte „Dauerbrenner“ oder „Spieler des Monats“ für ein Herrenteam sein, mit Zustimmung des Trainers und erst nach Stufe A und B?"
+   ],
+   "neues_projekt": ""
   }
  ],
  "berichte": {
@@ -754,8 +832,8 @@
    "haupt": true,
    "status": "aktiv",
    "konzept": "ideen/konzept.md",
-   "themen_nr": 6,
-   "zuletzt": "2026-12-25",
+   "themen_nr": 7,
+   "zuletzt": "2026-12-27",
    "richtung": [
     {
      "datum": "2026-12-23",
@@ -765,7 +843,7 @@
   }
  ],
  "briefkasten_issue": 1,
- "zeiger": 7,
+ "zeiger": 8,
  "blick_nr": 5,
  "parkplatz": [
   {
@@ -866,9 +944,18 @@
    "potenzial": 3,
    "einwand": "Der Aufwand ist hoch: Jedes Teil muss konstruiert, getestet und passend gemacht werden, dazu kommen Risiken bei Markenrechten, Designschutz und Haftung. Bei 5–10 Std./Woche ist das für den Besitzer kaum machbar, und die Marge pro Teil ist k",
    "wild": true
+  },
+  {
+   "id": "I37",
+   "titel": "Das Tippspiel-Trophäe: Karte als Preis im Vereinsheim",
+   "beschreibung": "Wild: Du organisierst in einem Herrenteam ein kleines Tippspiel, zum Beispiel „Wer schießt das nächste Tor?“. Der Gewinner bekommt als Auszeichnung eine personalisierte Karte, die du ihm schenkst. So testest du, ob eine Karte als Preis zieht, bevor ein Organisator dafür Geld ausgibt. Dazu kommt eine Anschlussfrage: Würde das Team so etwas regelmäßig wollen und wer würde die Preise bezahlen? Zu groß für die ersten 2–4 Wochen, aber ein guter Test zum Saisonstart im Frühjahr. Gewinnspiel-Regeln und",
+   "datum": "2026-12-27",
+   "potenzial": null,
+   "einwand": "Die Idee, die Karte als Auszeichnung zu testen, ist gut, passt zur Richtung des Besitzers und läuft über Spielernoten oder Titel. Ein Tippspiel bringt aber unnötig Gewinnspielregeln, Datenschutz und Organisationsaufwand mit, und es testet n",
+   "wild": true
   }
  ],
- "idee_nr": 33,
+ "idee_nr": 37,
  "briefkasten_id": 8032762563,
  "stimmen": {
   "I5": {
