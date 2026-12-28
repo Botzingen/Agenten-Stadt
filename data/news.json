@@ -39,7 +39,10 @@
   "httpscardsrfundeenpagespokemonreleasekalenderubersichtderkommendenprodukte": "2026-12-26",
   "httpswwwcardknightsdeproductspokemonpokemonday2027kollektionde": "2026-12-26",
   "httpspokezentrumdepokemonkartennewspokemon30thcelebrationreprintfuer2027angekuendigt": "2026-12-27",
-  "httpswwwpokemoncentercomdedecategorytcgcards": "2026-12-27"
+  "httpswwwpokemoncentercomdedecategorytcgcards": "2026-12-27",
+  "httpswwwsetpullscomblogisascendedheroesgettingareprint": "2026-12-28",
+  "httpswwwheuteatsdieseneuenpokemonkartenkommenanfang2027120286017": "2026-12-28",
+  "httpswwwcollexstashcomennewspokemonday2027collectionvalentinesboxreleasedate": "2026-12-28"
  },
  "archiv": [
   {
@@ -441,6 +444,36 @@
    "auswirkung": "Ausverkaufte Pokémon-Center-Exklusivprodukte zeigen Nachfrage. Vor einem Kauf sollten aber echte Verkaufspreise auf Cardmarket und eBay geprüft werden, und Restock-Risiko und Gebühren gehören in die Rechnung.",
    "wichtig": false,
    "gefunden": "2026-12-27"
+  },
+  {
+   "titel": "Gerücht: Ascended-Heroes-ETB-Reprint in Polen gelistet",
+   "kurz": "Der polnische Distributor Rebel listet einen Reprint der Ascended Heroes Elite Trainer Box mit Datum 18.12.2026, und die Ware wird nur zugeteilt. Pokémons offizielle Dezember-Liste nennt keinen Reprint, das Ganze ist also unbestätigt (Gerücht).",
+   "kategorie": "Reprint",
+   "datum": "2026-12-18",
+   "quelle": "https://www.setpulls.com/blog/is-ascended-heroes-getting-a-reprint",
+   "auswirkung": "Ein Reprint würde den Sealed-Preis der ETB drücken. Deshalb jetzt keine Ascended-Heroes-ETBs auf Vorrat kaufen, bis es eine offizielle Bestätigung oder Entwarnung gibt.",
+   "wichtig": true,
+   "gefunden": "2026-12-28"
+  },
+  {
+   "titel": "Flinke Fäuste: Prerelease-Turniere ab 23. Januar 2027",
+   "kurz": "Die ersten Prerelease-Turniere zu „Flinke Fäuste“ starten am 23.01.2027 bei teilnehmenden unabhängigen Händlern im Play!-Pokémon-Programm. Das Set selbst erscheint am 6. Februar.",
+   "kategorie": "Termin",
+   "datum": "",
+   "quelle": "https://www.heute.at/s/diese-neuen-pokemon-karten-kommen-anfang-2027-120286017",
+   "auswirkung": "Ab dem 23. Januar tauchen erste Pulls und Preise auf. Die Preise neuer Karten sind meist am höchsten, solange das Angebot noch klein ist, und fallen danach oft. Deshalb nur mit festem Verkaufslimit und nach Prüfung der Cardmarket-Preise handeln.",
+   "wichtig": true,
+   "gefunden": "2026-12-28"
+  },
+  {
+   "titel": "Wonderful Waters Mini Tins erscheinen am 29. Januar",
+   "kurz": "Laut Kalender erscheinen am 29.01.2027 fünf Wonderful-Waters-Mini-Tin-Designs mit je 2 Boostern, Art Card und Code-Karte. Das Datum stammt aus einer Kalenderseite, die Preise sind noch offen. Ob und wann die Tins in Deutschland erscheinen, ist nicht bestätigt.",
+   "kategorie": "Neues Set",
+   "datum": "2027-01-29",
+   "quelle": "https://www.collexstash.com/en/news/pokemon-day-2027-collection-valentines-box-release-date",
+   "auswirkung": "Mini-Tins haben meist geringe Margen. Erst den deutschen Termin und die UVP abwarten und sie nicht für Flipping einplanen, solange der Preis nicht bekannt ist.",
+   "wichtig": false,
+   "gefunden": "2026-12-28"
   }
  ]
 }

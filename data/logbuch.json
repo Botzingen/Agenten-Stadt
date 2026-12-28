@@ -2246,5 +2246,361 @@
   "kritiker": "Claude-Fehler, nur Regelprüfung: Keine JSON-Antwort erhalten",
   "kasse": 167.0,
   "sealed": []
+ },
+ {
+  "datum": "2026-12-28",
+  "zeit": "07:27",
+  "deals": [
+   {
+    "id": "v1|860269863738|0",
+    "titel": "Pokémon TCG Reshiram & Zekrom GX TAG TEAM 157/236 Welten im Wandel FA Holo DE",
+    "preis": 39.0,
+    "auktion": true,
+    "gebote": 0,
+    "ende": "2027-01-03T18:40:47.000Z",
+    "start": "2026-12-27T18:40:47.000Z",
+    "versand": 0.0,
+    "url": "https://www.ebay.de/itm/860269863738?_skw=pokemon+full+art+deutsch&hash=itemc84c14633a:g:sOgAAeSwP0ZrMVsd",
+    "bild": "https://i.ebayimg.com/images/g/sOgAAeSwP0ZrMVsd/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/sOgAAeSwP0ZrMVsd/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/0sAAAeSw7oVrMVsM/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "obers_15",
+    "bewertung_prozent": 0.0,
+    "bewertung_anzahl": 0,
+    "gesamt": 39.0,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 60.52,
+    "gewinn_sicher": 13.92,
+    "einstellen_fuer": 64.99,
+    "nicht_unter": 48.5,
+    "vk_rechnung": {
+     "preis": 64.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 8.09,
+     "porto": 4.5,
+     "netto": 56.9
+    },
+    "vk_rechnung_sicher": {
+     "preis": 60.52,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 7.6,
+     "porto": 4.5,
+     "netto": 52.92
+    },
+    "gewinn_bei_einstellpreis": 17.9,
+    "rabatt_prozent": 36,
+    "preisquellen": {
+     "avg7": 63.11,
+     "avg30": 66.23,
+     "trend": 60.52
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Reshiram & Zekrom GX 157/236 (Welten im Wandel)",
+    "karten_id": "sm12-157",
+    "set": "Welten im Wandel",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/sm/sm12/157/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 67.99,
+     "avg7": 63.11,
+     "avg30": 66.23,
+     "trend": 60.52,
+     "low": 20.0,
+     "stand": "2026-12-27"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 60.52,
+    "gewinn_erwartet": 13.92,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Reshiram+%26+Zekrom+GX+157%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Reshiram+%26+Zekrom+GX+157%2F236+Welten+im+Wandel",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-reshiram--zekrom-gx-157-236-welten-im-wandel/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Reshiram+%26+Zekrom+GX+157%2F236+Welten+im+Wandel&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Reshiram+%26+Zekrom+GX+157%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 46,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 10,
+     "markt": 16
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F3738",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 5,
+    "begruendung": "Qualität 46/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|227679354552|0",
+    "titel": "Pokemon Mewtu ex 151/128 Special Illustration Rare 30 Jahre Deutsch NM",
+    "preis": 24.0,
+    "auktion": true,
+    "gebote": 0,
+    "ende": "2027-01-03T17:00:01.000Z",
+    "start": "2026-12-27T17:00:01.000Z",
+    "versand": 5.19,
+    "url": "https://www.ebay.de/itm/227679354552?_skw=pokemon+illustration+rare&hash=item3502bf3eb8:g:SXUAAeSwCNxrMGXX",
+    "bild": "https://i.ebayimg.com/images/g/SXUAAeSwCNxrMGXX/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/SXUAAeSwCNxrMGXX/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/eTkAAeSw5YhrMGXX/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "ad-691010",
+    "bewertung_prozent": 0.0,
+    "bewertung_anzahl": 0,
+    "gesamt": 29.19,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 36.87,
+    "gewinn_sicher": 2.68,
+    "einstellen_fuer": 37.99,
+    "nicht_unter": 38.0,
+    "vk_rechnung": {
+     "preis": 37.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 5.12,
+     "porto": 4.5,
+     "netto": 32.87
+    },
+    "vk_rechnung_sicher": {
+     "preis": 36.87,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 5.0,
+     "porto": 4.5,
+     "netto": 31.87
+    },
+    "gewinn_bei_einstellpreis": 3.68,
+    "rabatt_prozent": 21,
+    "preisquellen": {
+     "avg7": 37.68,
+     "avg30": 36.87,
+     "trend": 37.53,
+     "sprachfaktor": 0.994,
+     "ebay_auktionen_verkauft": 38.5
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Mewtu-ex 151/128 (30 Jahre)",
+    "karten_id": "30th-151",
+    "set": "30 Jahre",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/me/30th/151/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 43.54,
+     "avg7": 37.91,
+     "avg30": 37.09,
+     "trend": 37.76,
+     "low": 28.0,
+     "stand": "2026-12-27"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 36.87,
+    "gewinn_erwartet": 2.68,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mewtu-ex+151%2F128+30+Jahre+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mewtu-ex+151%2F128+30+Jahre",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mewtu-ex-151-128-30-jahre/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Mewtu-ex+151%2F128+30+Jahre&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mewtu-ex+151%2F128+30+Jahre+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 60,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 6,
+     "angebot": 12,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F4552",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 5,
+    "begruendung": "Qualität 60/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   }
+  ],
+  "bericht": [
+   {
+    "karte": "Glurak ex 199/165 (151)",
+    "gefunden": 61,
+    "vergleichbar": 23,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glurak+ex+199%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-glurak-ex-199-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Glurak+ex+199%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 310.0,
+     "avg7": 356.27,
+     "avg30": 321.26,
+     "trend": 327.72,
+     "low": 198.0,
+     "stand": "2026-12-27"
+    },
+    "vergleichspreis": 405.69
+   },
+   {
+    "karte": "Pikachu ex 238/191 (Stürmische Funken)",
+    "gefunden": 72,
+    "vergleichbar": 28,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu+ex+238%2F191",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-pikachu-ex-238-191/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Pikachu+ex+238%2F191&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 174.99,
+     "avg7": 266.57,
+     "avg30": 232.02,
+     "trend": 217.22,
+     "low": 145.0,
+     "stand": "2026-12-27"
+    },
+    "vergleichspreis": 246.8
+   },
+   {
+    "karte": "Mew ex 205/165 (151)",
+    "gefunden": 141,
+    "vergleichbar": 24,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mew+ex+205%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mew-ex-205-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Mew+ex+205%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 17.24,
+     "avg7": 15.66,
+     "avg30": 18.6,
+     "trend": 14.34,
+     "low": 12.0,
+     "stand": "2026-12-27"
+    },
+    "vergleichspreis": 39.99
+   },
+   {
+    "karte": "Entdecken: „pokemon karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 49,
+    "hinweis": "49 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon holo deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 79,
+    "hinweis": "79 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon ex deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 67,
+    "hinweis": "67 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon illustration rare“",
+    "gefunden": 200,
+    "vergleichbar": 128,
+    "hinweis": "128 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 99,
+    "hinweis": "99 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon special illustration rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 101,
+    "hinweis": "101 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon secret rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 131,
+    "hinweis": "131 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon vmax deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 117,
+    "hinweis": "117 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon v karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 102,
+    "hinweis": "102 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon trainer full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 134,
+    "hinweis": "134 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon gold karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 99,
+    "hinweis": "99 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karmesin purpur karte“",
+    "gefunden": 200,
+    "vergleichbar": 11,
+    "hinweis": "11 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon schwert schild karte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon alternate art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karte nm“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon einzelkarte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Aussortiert (Sicherheit)",
+    "gefunden": 496,
+    "vergleichbar": 0,
+    "hinweis": "kein Set erkennbar: 227 · mehrere Versionen im Set: 94 · Sonderset/Nachdruck im Titel: 58 · anderes Set im Titel: 45 · Karte im Set nicht gefunden: 36 · gegradet: 25 · zu gut, um wahr zu sein: 7 · mehrere Sets im Titel: 4"
+   }
+  ],
+  "kritiker": "Claude-Fehler, nur Regelprüfung: Keine JSON-Antwort erhalten",
+  "kasse": 166.44,
+  "sealed": []
  }
 ]

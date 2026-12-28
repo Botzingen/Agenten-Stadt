@@ -337,6 +337,23 @@
      "Top-Trainer"
     ]
    }
+  },
+  {
+   "datum": "2026-12-28",
+   "titel": "Content: Reprint-Gerüchte richtig einordnen",
+   "art": "idee",
+   "news": "Gerücht: Ascended-Heroes-ETB-Reprint in Polen gelistet",
+   "quelle": "https://www.setpulls.com/blog/is-ascended-heroes-getting-a-reprint",
+   "was": "Einen kurzen Beitrag erstellen, der am Beispiel des Rebel-Eintrags zeigt, wie man Reprint-Gerüchte prüft: offizielle Liste, Quelle, Zuteilungsware und Preisreaktion.",
+   "warum": "Der Eintrag ist unbestätigt, die offizielle Dezember-Liste nennt keinen Reprint. An so einem Fall lässt sich gut zeigen, warum man bei Gerüchten nicht auf Vorrat kauft. Das ist wiederverwendbares Wissen für den Besitzer und kostet kein Kapital.",
+   "zeitfenster": "sofort, solange das Gerücht aktuell ist",
+   "kapital_eur": 0.0,
+   "urteil": "PRÜFEN",
+   "risiko": 2,
+   "gegenargument": "Der Beitrag bringt kein direktes Geld und beruht auf einem 10 Tage alten, unbestätigten Eintrag eines einzigen Distributors, den ein offizielles Statement schon überholen könnte. Der Besitzer verbraucht Zeit, während das Monatsziel bei -8,51 € steht und nur noch 4 Tage bleiben.",
+   "muss_stimmen": "Das Gerücht ist beim Veröffentlichen noch offen. Der Beitrag sagt klar, dass es ein Gerücht ist. Der Besitzer braucht höchstens 30 bis 45 Minuten. Außerdem lässt sich die Vorlage für künftige Reprint- und Set-News wiederverwenden. Die Quelle (setpulls.com) nennt Rebels Eintrag „Dodruk“ (Reprint) mit",
+   "naechster_schritt": "Vor dem Schreiben einmal prüfen, ob Pokémon oder große EU-Händler (z. B. Cardmarket-Preisverlauf der ETB) das Gerücht inzwischen bestätigt oder dementiert haben. Wenn nicht, einen kurzen Beitrag als Checkliste in 4 Schritten schreiben: offizielle Liste, Quelle, Zuteilungsware, Preisreaktion. Den Tex",
+   "lernpunkt": "Ein Händler handelt bei Reprint-Gerüchten nicht auf Basis eines einzelnen Listings. Er prüft die Quelle und wartet auf die offizielle Bestätigung. Die Quelle erwähnt, dass der ETB-Preis nach der Reprint-News sogar gestiegen ist. Der Markt reagiert auf Gerüchte also nicht zuverlässig in die erwartete"
   }
  ]
 }

@@ -800,6 +800,112 @@
     "Soll der erste Auszeichnungstest eine Karte „Dauerbrenner“ oder „Spieler des Monats“ für ein Herrenteam sein, mit Zustimmung des Trainers und erst nach Stufe A und B?"
    ],
    "neues_projekt": ""
+  },
+  {
+   "datum": "2026-12-28",
+   "projekt": "",
+   "projekt_titel": "Freier Tag",
+   "thema": "Freier Tag",
+   "frei": true,
+   "ideen": [
+    {
+     "titel": "Kaputt-Kurier: Annahmestelle für Reparaturfälle im Ort",
+     "beschreibung": "Repair-Cafés sind überlaufen. In einem Interview heißt es, die Nachfrage sei schon jetzt viel größer als das Angebot. Der Kaputt-Kurier ist eine feste Abgabestelle, zum Beispiel in einem Café, einem Kiosk oder einem Vereinsheim. Er sammelt defekte Toaster, Staubsauger, Fahrräder und Lampen ein und macht die Fehleraufnahme per Foto und Checkliste. Dann bringt er die Geräte zum nächsten Repair-Café-Termin oder zu einer Partnerwerkstatt und liefert sie zurück. Verdient wird mit einer Abhol- und Bringgebühr (z. B. 5–8 €) und einer Vermittlungsprovision von den Werkstätten.",
+     "aufwand": "mittel",
+     "kosten": "Unter 300 €: Regal, Etiketten, Aushänge, einfache Annahmetabelle. Dazu kommen Absprachen mit 2–3 Werkstätten und einem Repair-Café.",
+     "wild": false,
+     "gefunden": "https://berliner-abendblatt.de/aktuelles/interview-der-woche/reparieren-macht-nachhaltig-gluecklich-id351852",
+     "id": "I38"
+    },
+    {
+     "titel": "Handy-Sprechstunde im Stammcafé (Technikhilfe für Senioren, bezahlt von den Kindern)",
+     "beschreibung": "Einmal pro Woche gibt es in einem Café oder einer Bäckerei eine feste Sprechstunde von 45 Minuten pro Person. Dort geht es um WhatsApp, Online-Banking, Fotos sichern, Arzttermine und Behörden-Apps. Gebucht und bezahlt wird per Telefon oder Gutschein, oft von den erwachsenen Kindern, die in einer anderen Stadt wohnen. Verdient wird mit einem Festpreis pro Termin und Zehnerkarten. Das Café profitiert von zusätzlichem Umsatz und zahlt dafür keine Miete. Digitale Senioren- und Angehörigenhilfe gilt laut Quelle als lokal und mit wenig Kapital startbar.",
+     "aufwand": "klein",
+     "kosten": "Fast null: Flyer und Aushang, Gutscheinkarten, ein Getränk für den Café-Partner.",
+     "wild": false,
+     "gefunden": "https://www.mystartups.de/geschaeftsideen/",
+     "id": "I39"
+    },
+    {
+     "titel": "Flohmarkt-Stellvertreter: Wir verkaufen für dich",
+     "beschreibung": "Viele Leute haben Kisten voller Sachen, aber keine Lust, sonntags sechs Stunden am Stand zu stehen. Der Stellvertreter holt die Ware ab, fotografiert, preist und listet sie auf. Dazu kommen ein Stand auf dem lokalen Flohmarkt und ein Tischkonzept mit Nummernzettel pro Kunde. Verdient wird mit 30–40 % Provision auf jeden Verkauf und einer Pauschale für die Abholung. Für den Kunden gibt es am Ende eine Abrechnung. Nicht verkauft wird gespendet.",
+     "aufwand": "mittel",
+     "kosten": "Ca. 100–200 €: Standgebühr, Klapptische, Preisschilder, Transportmöglichkeit.",
+     "wild": false,
+     "gefunden": "",
+     "id": "I40"
+    },
+    {
+     "titel": "Lokal-Quiz-Abo für Vereinsheime und Kneipen",
+     "beschreibung": "Vereinsheime und Dorfkneipen haben schwache Wochentage. Das Quiz-Abo liefert fertige Quizabende mit lokalen Fragen: Ortsgeschichte, Vereinslegenden, Straßennamen, Bilder- und Hörrunden, Auswertungsbögen und Moderationsskript. Mit KI-Hilfe entsteht jede Woche ein neues Paket pro Ort. Der Wirt zahlt ein monatliches Abo, optional kommt ein Moderator gegen Aufpreis. Zusätzlich lassen sich lokale Sponsoren für eine Runde gewinnen.",
+     "aufwand": "klein",
+     "kosten": "Unter 100 €: Druckkosten, Vorlagen, ein Probe-Abend für den ersten Wirt gratis.",
+     "wild": false,
+     "gefunden": "",
+     "id": "I41"
+    },
+    {
+     "titel": "Streuobst-Börse: Wir ernten, was bei euch vergammelt",
+     "beschreibung": "Überall fallen Äpfel, Birnen und Zwetschgen ungenutzt ins Gras, weil Besitzer alt oder nie da sind. Du vermittelst Baumbesitzer und Pflücker, organisierst Erntetage und mietest für ein Wochenende eine mobile Saftpresse. Die Besitzer bekommen einen Teil des Saftes, die Helfer bekommen Kisten, den Rest verkaufst du als Lokalsaft mit Baumbesitzer-Etikett. Verdient wird mit Saftverkauf, einer Pressgebühr für Fremdobst und Erntetag-Tickets für Familien.",
+     "aufwand": "mittel",
+     "kosten": "ca. 500–1.500 €: Pressen-Miete, Flaschen, Kisten, Etiketten, Haftpflicht. Eventuell Lebensmittelrecht klären.",
+     "wild": true,
+     "gefunden": "",
+     "id": "I42"
+    }
+   ],
+   "bewertungen": [
+    {
+     "titel": "Kaputt-Kurier: Annahmestelle für Reparaturfälle im Ort",
+     "urteil": "parken",
+     "potenzial": 4,
+     "einwand": "Die Logistik (Abholen, Bringen, Rückgabe) frisst bei 5–8 € Gebühr die Marge, und Haftung für fremde Geräte (Schäden, Brandgefahr bei Elektro) ist ein echtes Risiko. Repair-Cafés sind ehrenamtlich und haben wenig Interesse, Provision zu zahlen, die Nachfrage bringt also nicht automatisch Zahlungsbereitschaft.",
+     "verbesserung": "Erst klein testen: nur eine Annahmestelle, nur Kleingeräte, nur Vermittlung an eine bezahlte Werkstatt, ohne eigenen Transport. Vorher 10 Leute fragen, ob sie 8 € zahlen würden. Haftung und Elektroprüfung klären, bevor irgendetwas angenommen wird.",
+     "staerke": "Echter Schmerz (Reparatur gewünscht, Angebot fehlt) und ein klarer Nachhaltigkeitstrend.",
+     "id": "I38"
+    },
+    {
+     "titel": "Handy-Sprechstunde im Stammcafé (Technikhilfe für Senioren, bezahlt von den Kindern)",
+     "urteil": "behalten",
+     "potenzial": 7,
+     "einwand": "Das Geschäft ist zeitgebunden: Jede Stunde ist Arbeit des Besitzers, es skaliert nur über weitere Helfer. Es braucht Vertrauen (Banking, Passwörter), also klare Regeln und Datenschutz.",
+     "verbesserung": "Als Test starten: 1 Café, 2 Termine pro Woche, 15–25 € pro Termin, Zehnerkarte und Geschenk-Gutschein für die Kinder (Zielgruppe Käufer: Angehörige). Feste Regel: keine Passwörter notieren, nie fremde Überweisungen auslösen. Später: Schulungs-Handout für Senioren als Zusatzprodukt und Helfer (Studenten) anlernen. Passt in 5–10 Std./Woche.",
+     "staerke": "Klare Nachfrage, null Startkosten, zahlender Dritter (Kinder) und das Café hat selbst einen Vorteil; schon am ersten Termin lässt sich der Verdienst prüfen.",
+     "id": "I39"
+    },
+    {
+     "titel": "Flohmarkt-Stellvertreter: Wir verkaufen für dich",
+     "urteil": "verbessern",
+     "potenzial": 5,
+     "einwand": "Viel Handarbeit pro Euro: Bei Flohmarktware (oft 2–10 € pro Stück) bleibt auch bei 35 % Provision wenig übrig, und der Stundenlohn ist schlecht. Dazu kommen Lager, Abrechnung und Streit über Preise.",
+     "verbesserung": "Nur wertvollere Sachen annehmen (Mindestwert z. B. 30 €, etwa Markenkleidung, Kinderausstattung, Werkzeug, Sammlerstücke) und online listen statt Flohmarktstand; Mindestprovision pro Stück. Erst 3 Pilotkunden aus dem Bekanntenkreis. Auch Sammler-Kartenbestände passen thematisch zur Stadt. Schriftliche Abrechnungs- und Eigentumsregeln, damit keine Hehlerware landet.",
+     "staerke": "Echter Komfortwunsch: Leute zahlen gern für Bequemlichkeit, und Online-Verkauf passt zu bestehenden Fähigkeiten der Stadt (Flipping).",
+     "id": "I40"
+    },
+    {
+     "titel": "Lokal-Quiz-Abo für Vereinsheime und Kneipen",
+     "urteil": "behalten",
+     "potenzial": 7,
+     "einwand": "Wirte sind preissensibel und ein Abo muss sich in vollen Wochentagen zeigen; die Fragen müssen wirklich lokal und fehlerfrei sein. Pro Ort ist eigener Aufwand nötig, das drückt die Skalierung.",
+     "verbesserung": "Mit einem Wirt einen kostenlosen Probeabend machen und die Gäste zählen (Wochentag mit/ohne Quiz vergleichen). Dann Preis 29–49 €/Monat. Aus einem Ortspaket lassen sich Vorlagen ableiten (Struktur gleich, Inhalt lokal), Sponsorenrunden bringen Zusatzumsatz. Fakten immer gegenprüfen, damit nichts Falsches steht. Passt gut zu Vereinswissen und Fußball-Themen der Stadt.",
+     "staerke": "Wiederkehrender Umsatz, sehr geringe Kosten, KI spart genau dort Zeit, wo der Aufwand liegt, und der Nutzen für den Wirt ist messbar (Gäste an schwachen Tagen).",
+     "id": "I41"
+    },
+    {
+     "titel": "Streuobst-Börse: Wir ernten, was bei euch vergammelt",
+     "urteil": "parken",
+     "potenzial": 3,
+     "einwand": "Saisonal (nur wenige Wochen im Jahr), mit Lebensmittelrecht, Haftpflicht und Pressenmiete verbunden und bei 500–1.500 € Einsatz ein Risiko für das kleine Budget. Mit 5–10 Std./Woche kaum zu stemmen, und gerade jetzt ist keine Saison.",
+     "verbesserung": "Im Spätsommer nur die Vermittlung testen (Baumbesitzer ↔ Pflücker, kostenlose Plattform), ohne Saft und ohne Presse. Erst wenn Nachfrage da ist, mit einer bestehenden Mosterei kooperieren, die gegen Gebühr presst und abfüllt.",
+     "staerke": "Emotional starkes, lokales Thema mit hohem Sympathiewert und guter Geschichte für Content.",
+     "id": "I42"
+    }
+   ],
+   "kurzfassung": "Heute gab es fünf lokale Offline-Ideen. Der Kritiker bewertet die Handy-Sprechstunde im Stammcafé (Technikhilfe für Senioren, bezahlt von den Kindern) und das Lokal-Quiz-Abo für Vereinsheime und Kneipen mit je 7 von 10 als stärkste Ideen, weil sie kaum Startkosten haben und sich schon am ersten Termin prüfen lassen. Der Flohmarkt-Stellvertreter soll verbessert werden, etwa mit Mindestwert und Online-Verkauf, Kaputt-Kurier und Streuobst-Börse sind wegen Haftung, Logistik und Saison geparkt. Zu bedenken: Die Sprechstunde ist reine Zeitarbeit, das Quiz-Abo dagegen wiederkehrender Umsatz und passt zum Vereinsthema der Stadt.",
+   "fragen": [
+    "Möchtest du dich bei einer lokalen Idee persönlich vor Ort zeigen, zum Beispiel als Helfer in der Handy-Sprechstunde (Ja), oder soll es lieber etwas sein, das du von zu Hause aus vorbereiten kannst, wie das Quiz-Abo (Nein)?"
+   ],
+   "neues_projekt": "P1"
   }
  ],
  "berichte": {
@@ -840,11 +946,21 @@
      "text": "Sollte Vereine und Spieler sein, dann kreativ als geschenke oder als auszeichnungen für den spieler. Eventuell auch bezogen von spielernoten von Prematch der App"
     }
    ]
+  },
+  {
+   "id": "P1",
+   "titel": "Handy-Sprechstunde im Stammcafé (Technikhilfe für Senioren, ",
+   "idee": "Handy-Sprechstunde im Stammcafé (Technikhilfe für Senioren, bezahlt von den Kindern)\nEinmal pro Woche gibt es in einem Café oder einer Bäckerei eine feste Sprechstunde von 45 Minuten pro Person. Dort geht es um WhatsApp, Online-Banking, Fotos sichern, Arzttermine und Behörden-Apps. Gebucht und bezahlt wird per Telefon oder Gutschein, oft von den erwachsenen Kindern, die in einer anderen Stadt wohnen. Verdient wird mit einem Festpreis pro Termin und Zehnerkarten. Das Café profitiert von zusätzlichem Umsatz und zahlt dafür keine Miete. Digitale Senioren- und Angehörigenhilfe gilt laut Quelle als lokal und mit wenig Kapital startbar.\nVerbesserung vom Kritiker: Als Test starten: 1 Café, 2 Termine pro Woche, 15–25 € pro Termin, Zehnerkarte und Geschenk-Gutschein für die Kinder (Zielgruppe Käufer: Angehörige). Feste Regel: keine Passwörter notieren, nie fremde Überweisungen auslösen. Später: Schulungs-Handout für Senioren als Zusatzprodukt und Helfer (Studenten) anlernen. Passt in 5–10 Std./Woche.\nGefunden hier: https://www.mystartups.de/geschaeftsideen/",
+   "status": "neu",
+   "eingang": "2026-12-28",
+   "konzept": "ideen/projekte/P1.md",
+   "themen_nr": 0,
+   "herkunft": "werkstatt"
   }
  ],
  "briefkasten_issue": 1,
  "zeiger": 8,
- "blick_nr": 5,
+ "blick_nr": 6,
  "parkplatz": [
   {
    "id": "I1",
@@ -953,9 +1069,54 @@
    "potenzial": null,
    "einwand": "Die Idee, die Karte als Auszeichnung zu testen, ist gut, passt zur Richtung des Besitzers und läuft über Spielernoten oder Titel. Ein Tippspiel bringt aber unnötig Gewinnspielregeln, Datenschutz und Organisationsaufwand mit, und es testet n",
    "wild": true
+  },
+  {
+   "id": "I38",
+   "titel": "Kaputt-Kurier: Annahmestelle für Reparaturfälle im Ort",
+   "beschreibung": "Repair-Cafés sind überlaufen. In einem Interview heißt es, die Nachfrage sei schon jetzt viel größer als das Angebot. Der Kaputt-Kurier ist eine feste Abgabestelle, zum Beispiel in einem Café, einem Kiosk oder einem Vereinsheim. Er sammelt defekte Toaster, Staubsauger, Fahrräder und Lampen ein und macht die Fehleraufnahme per Foto und Checkliste. Dann bringt er die Geräte zum nächsten Repair-Café-Termin oder zu einer Partnerwerkstatt und liefert sie zurück. Verdient wird mit einer Abhol- und Bri",
+   "datum": "2026-12-28",
+   "potenzial": 4,
+   "einwand": "Die Logistik (Abholen, Bringen, Rückgabe) frisst bei 5–8 € Gebühr die Marge, und Haftung für fremde Geräte (Schäden, Brandgefahr bei Elektro) ist ein echtes Risiko. Repair-Cafés sind ehrenamtlich und haben wenig Interesse, Provision zu zahl",
+   "wild": false
+  },
+  {
+   "id": "I39",
+   "titel": "Handy-Sprechstunde im Stammcafé (Technikhilfe für Senioren, bezahlt von den Kindern)",
+   "beschreibung": "Einmal pro Woche gibt es in einem Café oder einer Bäckerei eine feste Sprechstunde von 45 Minuten pro Person. Dort geht es um WhatsApp, Online-Banking, Fotos sichern, Arzttermine und Behörden-Apps. Gebucht und bezahlt wird per Telefon oder Gutschein, oft von den erwachsenen Kindern, die in einer anderen Stadt wohnen. Verdient wird mit einem Festpreis pro Termin und Zehnerkarten. Das Café profitiert von zusätzlichem Umsatz und zahlt dafür keine Miete. Digitale Senioren- und Angehörigenhilfe gilt ",
+   "datum": "2026-12-28",
+   "potenzial": 7,
+   "einwand": "Das Geschäft ist zeitgebunden: Jede Stunde ist Arbeit des Besitzers, es skaliert nur über weitere Helfer. Es braucht Vertrauen (Banking, Passwörter), also klare Regeln und Datenschutz.",
+   "wild": false
+  },
+  {
+   "id": "I40",
+   "titel": "Flohmarkt-Stellvertreter: Wir verkaufen für dich",
+   "beschreibung": "Viele Leute haben Kisten voller Sachen, aber keine Lust, sonntags sechs Stunden am Stand zu stehen. Der Stellvertreter holt die Ware ab, fotografiert, preist und listet sie auf. Dazu kommen ein Stand auf dem lokalen Flohmarkt und ein Tischkonzept mit Nummernzettel pro Kunde. Verdient wird mit 30–40 % Provision auf jeden Verkauf und einer Pauschale für die Abholung. Für den Kunden gibt es am Ende eine Abrechnung. Nicht verkauft wird gespendet.",
+   "datum": "2026-12-28",
+   "potenzial": 5,
+   "einwand": "Viel Handarbeit pro Euro: Bei Flohmarktware (oft 2–10 € pro Stück) bleibt auch bei 35 % Provision wenig übrig, und der Stundenlohn ist schlecht. Dazu kommen Lager, Abrechnung und Streit über Preise.",
+   "wild": false
+  },
+  {
+   "id": "I41",
+   "titel": "Lokal-Quiz-Abo für Vereinsheime und Kneipen",
+   "beschreibung": "Vereinsheime und Dorfkneipen haben schwache Wochentage. Das Quiz-Abo liefert fertige Quizabende mit lokalen Fragen: Ortsgeschichte, Vereinslegenden, Straßennamen, Bilder- und Hörrunden, Auswertungsbögen und Moderationsskript. Mit KI-Hilfe entsteht jede Woche ein neues Paket pro Ort. Der Wirt zahlt ein monatliches Abo, optional kommt ein Moderator gegen Aufpreis. Zusätzlich lassen sich lokale Sponsoren für eine Runde gewinnen.",
+   "datum": "2026-12-28",
+   "potenzial": 7,
+   "einwand": "Wirte sind preissensibel und ein Abo muss sich in vollen Wochentagen zeigen; die Fragen müssen wirklich lokal und fehlerfrei sein. Pro Ort ist eigener Aufwand nötig, das drückt die Skalierung.",
+   "wild": false
+  },
+  {
+   "id": "I42",
+   "titel": "Streuobst-Börse: Wir ernten, was bei euch vergammelt",
+   "beschreibung": "Überall fallen Äpfel, Birnen und Zwetschgen ungenutzt ins Gras, weil Besitzer alt oder nie da sind. Du vermittelst Baumbesitzer und Pflücker, organisierst Erntetage und mietest für ein Wochenende eine mobile Saftpresse. Die Besitzer bekommen einen Teil des Saftes, die Helfer bekommen Kisten, den Rest verkaufst du als Lokalsaft mit Baumbesitzer-Etikett. Verdient wird mit Saftverkauf, einer Pressgebühr für Fremdobst und Erntetag-Tickets für Familien.",
+   "datum": "2026-12-28",
+   "potenzial": 3,
+   "einwand": "Saisonal (nur wenige Wochen im Jahr), mit Lebensmittelrecht, Haftpflicht und Pressenmiete verbunden und bei 500–1.500 € Einsatz ein Risiko für das kleine Budget. Mit 5–10 Std./Woche kaum zu stemmen, und gerade jetzt ist keine Saison.",
+   "wild": true
   }
  ],
- "idee_nr": 37,
+ "idee_nr": 42,
  "briefkasten_id": 8032762563,
  "stimmen": {
   "I5": {

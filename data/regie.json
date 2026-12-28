@@ -110,6 +110,12 @@
    "art": "wunsch",
    "format": "Dein Wunsch",
    "titel": ""
+  },
+  {
+   "datum": "2026-12-28",
+   "art": "wunsch",
+   "format": "Dein Wunsch",
+   "titel": ""
   }
  ],
  "antworten": [
@@ -149,11 +155,6 @@
  "clips": [],
  "tag_eins": "2026-12-23",
  "plan": [
-  {
-   "datum": "2026-12-27",
-   "text": "Das Siegel-Rätsel, Folge 1: Ein verschlossenes Sealed-Produkt, Hinweis auf Set, Preis und Jahr. Die Zuschauer tippen in den Kommentaren, die Auflösung kommt nächste Woche.",
-   "format": "Das Siegel-Rätsel"
-  },
   {
    "datum": "2026-12-28",
    "text": "Der Kritiker zerlegt den größten Hype des Jahres: Welche Karte war überbewertet und welche Warnsignale gab es?",

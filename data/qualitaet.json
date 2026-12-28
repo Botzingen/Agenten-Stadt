@@ -8,9 +8,9 @@
  "abschlag_korrektur": 1.5,
  "zaehler": {
   "go": 1,
-  "pruefen": 3,
-  "verpasst": 3,
-  "laeufe": 1
+  "pruefen": 5,
+  "verpasst": 9,
+  "laeufe": 2
  },
  "feedback": [
   {
