@@ -7,10 +7,10 @@
  },
  "abschlag_korrektur": 1.5,
  "zaehler": {
-  "go": 1,
-  "pruefen": 5,
-  "verpasst": 9,
-  "laeufe": 2
+  "go": 0,
+  "pruefen": 0,
+  "verpasst": 0,
+  "laeufe": 0
  },
  "feedback": [
   {
@@ -62,7 +62,7 @@
   }
  ],
  "letzter_bericht": {
-  "datum": "2026-12-26",
+  "datum": "2026-12-29",
   "gewichte": {
    "erkennung": 0.98,
    "preisbasis": 1.3,
@@ -72,16 +72,17 @@
   "abschlag": 1.5,
   "feedback_n": 6,
   "faktoren": {
-   "30th": 1.002,
-   "me01": 1.343,
-   "me06": 1.428,
-   "me04": 1.343,
-   "me02": 1.343,
-   "sv04": 1.351,
-   "swsh7": 1.026,
-   "sv01": 0.927,
-   "me02.5": 1.343,
-   "me05": 1.343
+   "30th": 1.014,
+   "me01": 1.164,
+   "me06": 1.43,
+   "me04": 1.164,
+   "me02": 1.144,
+   "sv04": 1.349,
+   "swsh7": 1.893,
+   "sv01": 0.92,
+   "me02.5": 1.164,
+   "me05": 1.027,
+   "swsh5": 1.893
   }
  }
 }

@@ -906,6 +906,105 @@
     "Möchtest du dich bei einer lokalen Idee persönlich vor Ort zeigen, zum Beispiel als Helfer in der Handy-Sprechstunde (Ja), oder soll es lieber etwas sein, das du von zu Hause aus vorbereiten kannst, wie das Quiz-Abo (Nein)?"
    ],
    "neues_projekt": "P1"
+  },
+  {
+   "datum": "2026-12-29",
+   "projekt": "P1",
+   "projekt_titel": "Handy-Sprechstunde: ehrlich geprüft, später",
+   "thema": "Erstanalyse P1",
+   "frei": false,
+   "ideen": [],
+   "bewertungen": [],
+   "kurzfassung": "Die Idee ist als Nebenjob denkbar, passt aber nicht zu deinem Auftrag (Amateurfußball-Erinnerungsprodukte). Sie ersetzt ihn nicht, sondern wäre ein zweites Geschäft. Sie braucht Termine vor Ort tagsüber, eine Gewerbeanmeldung und eine Haftpflichtversicherung. Außerdem gibt es viele kostenlose Angebote von Ehrenamtlichen. Mein Rat: jetzt nicht starten, sondern in der Ideen-Ablage parken.",
+   "fragen": [
+    "Soll die Werkstatt „Handy-Sprechstunde: ehrlich geprüft, später“ (P1) weiterverfolgen? Kritiker: parken, Umsetzbarkeit 3/10"
+   ],
+   "analyse": {
+    "umsetzbarkeit": 3,
+    "grund": "Es gibt keine Programmierhürde und kaum Material. Aber du bräuchtest feste Termine vor Ort neben dem Bürojob, ein Gewerbe, eine Versicherung und eine Menge Vertrauen bei Senioren. Das Risiko beim Online-Banking ist hoch. Die kostenlose Konkurrenz ist groß.",
+    "urteil": "parken",
+    "einwand": "Die Erstanalyse ist im Kern richtig, der Mini-Test ist aber zu schwach: Drei Bekannte, die höflich Ja sagen, belegen keine Zahlungsbereitschaft, und die Annahme „Café zahlt keine Miete, profitiert vom Umsatz“ ist unbelegt. Dazu kommen Termine tagsüber, Gewerbe, Haftpflicht und der Banking-Kontakt mit einer verletzlichen Zielgruppe, die nicht zu 5–10 Std./Woche, Bürojob und „Sicherheit vor Wachstum“ passen.",
+    "risiko": "Haftung und Vertrauensschaden bei Banking-, Gesundheits- und Behördendaten älterer Menschen, während die Idee viel Zeit pro Euro kostet und den Fußball-Test verwässert, der gerade erst mit klaren Ja-Entscheidungen angelaufen ist.",
+    "bedingung": "Nur falls der Besitzer das ausdrücklich will: erst nach dem Fußball-Test. Dann 5–10 Angehörige (nicht nur Bekannte) fragen, ob sie 20 € zahlen würden, mit mindestens 3 verbindlichen Vorbestellungen ohne Geldfluss. Zusätzlich muss geklärt sein, dass es im Ort keine kostenlosen Digitallotsen gibt, dass ein Café zustimmt und was die Haftpflicht kostet. Ohne diese Belege bleibt die Idee in der Ablage.",
+    "beitrag": "Schätzung: Selbst im guten Fall nur etwa 100–300 € Umsatz pro Monat vor Kosten bei hohem Eigenaufwand, daher kein verlässlicher Beitrag zu den 1000 € und eher eine Ablenkung vom Fußball-Auftrag."
+   }
+  },
+  {
+   "datum": "2026-12-29",
+   "projekt": "P0",
+   "projekt_titel": "Amateurfußball – Print on Demand",
+   "thema": "Wettbewerb",
+   "frei": false,
+   "ideen": [
+    {
+     "titel": "Konkurrenz-Check: Lückenliste plus eine Karte kaufen",
+     "beschreibung": "Die Suche zeigt schon Anbieter. My Rookie Card verkauft ein Booster-Pack mit Foto, Name, Verein und Nummer für 16,90 €. MyHeroCollection bietet laut Webseite Karriere-Poster ab 11,90 €. Stadionkunst und MyMagicMemory verkaufen Poster. Bei MyMagicMemory sind die sechs Werte frei einstellbar. Daten zu Datum, Ort, Ergebnis und Anlass habe ich bei diesen Seiten nicht gefunden. Das ist eine Beobachtung und kein Beweis. FuPa und Fotografen konnte ich in dieser Runde nicht belastbar prüfen. Vorschlag: Mach eine Tabelle mit Anbieter, Preis, Format und 'echter Anlass ja/nein'. Kauf optional eine Konkurrenzkarte, um Druck und Verpackung zu vergleichen. Das Warum: Ein Preisanker aus echten Marktpreisen ist besser als ein geschätzter Mindestpreis. Frag nebenbei im eigenen Team, wer Prematch nutzt. Das zeigt, ob unsere Zielgruppe schon in Apps Daten pflegt.",
+     "aufwand": "klein",
+     "kosten": "0 € für die Tabelle. Eine Konkurrenzkarte kostet laut Webseiten etwa 12–17 € und käme aus dem 30-€-Budget (Entscheidung beim Besitzer).",
+     "wild": false,
+     "id": "I43"
+    },
+    {
+     "titel": "Positionierung: 'Echt statt Fantasie' – Rückseite mit Spielbericht",
+     "beschreibung": "Die gefundenen Anbieter drucken meist Foto, Name, Verein, Nummer und teils selbst eingestellte Fantasiewerte. Wir drehen das um: Die Vorderseite sieht aus wie eine Sammelkarte. Die Rückseite ist ein kleiner Spielbericht mit Datum, Ort, Ergebnis, dem Moment und einem Satz vom Besteller. So ist die Karte kein Fanartikel, sondern ein Beleg für etwas, das wirklich passiert ist. Das ist die mögliche Lücke, aber es ist noch eine Hypothese. Test: Zeig beim Wirkungstest zwei Varianten (nur Vorderseite oder mit Rückseite) und achte darauf, welche der Mitspieler umdreht.",
+     "aufwand": "mittel",
+     "kosten": "Fast 0 € als Entwurf. Echter Druck von Vorder- und Rückseite ist Teil der geplanten Musterdrucke (Kosten ungeprüft).",
+     "wild": false,
+     "id": "I44"
+    },
+    {
+     "titel": "Fotografen-Partnerschaft statt Foto-Upload-Chaos",
+     "beschreibung": "Viele Amateurvereine haben Hobby- oder Vereinsfotografen. Du fragst einen Fotografen an, ob er seine eigenen Spieltagsfotos für Herrenspieler als Kartenbild freigibt, mit schriftlicher Absprache und Beteiligung pro verkaufter Karte. Das löst das Urheberrecht am Foto. Die Einwilligung der abgebildeten Person bleibt trotzdem nötig. Die Fotografen bekommen eine Zusatzeinnahme, wir bekommen gute Bilder. Zuerst nur ein Gespräch, noch kein Vertrag. Ob und wie viel Provision fair ist, klärt die Erstberatung.",
+     "aufwand": "mittel",
+     "kosten": "0 € für das Gespräch. Provision später, Höhe unbekannt.",
+     "wild": false,
+     "id": "I45"
+    },
+    {
+     "titel": "Zeitkapsel-Karte: 'Öffnen in 10 Jahren'",
+     "beschreibung": "Die Saison-Karte wird in einen versiegelten Umschlag gesteckt, mit einem Aufdruck wie 'Nicht öffnen vor 2036'. Darin sind der Moment der Saison, ein Brief an sich selbst und die Daten des Spiels. Die Mannschaft bestellt jedes Jahr einen Jahrgang, daraus wird eine Serie und damit ein Grund zum Wiederkaufen. Das spielt mit Ritual, Nostalgie und Lokalstolz, was ein Pokal oder ein Poster so nicht leistet. Zu groß für heute, weil Datenschutz bei der Aufbewahrung, Haltbarkeit und Serienlogistik offen sind. Als Funke taugt es für ein Foto-Mockup und die Frage im Team: 'Würdest du das aufmachen wollen?'",
+     "aufwand": "groß",
+     "kosten": "Für ein Mockup aus Papier und Umschlag etwa 5 € (Schätzung). Der Rest ist unbekannt.",
+     "wild": true,
+     "id": "I46"
+    }
+   ],
+   "bewertungen": [
+    {
+     "titel": "Konkurrenz-Check: Lückenliste plus eine Karte kaufen",
+     "urteil": "behalten",
+     "einwand": "Die Preise (16,90 €, 11,90 €) stammen aus einer Websuche und sind nicht geprüft. FuPa und Fotografen fehlen noch, die Lücke ist also erst eine Beobachtung. Eine Konkurrenzkarte für 12–17 € würde fast die Hälfte des 30-€-Budgets für Musterdrucke verbrauchen.",
+     "verbesserung": "Zuerst nur die Tabelle (0 €): Anbieter, Preis, Format, Versandkosten, 'echter Anlass ja/nein', jeweils mit Datum und Link der Quelle. Preise auf der Webseite selbst nachsehen, nicht nur der Suche glauben. Eine Karte kaufst du erst, wenn die Tabelle nach Stufe A und der Anbieteranfrage noch offene Fragen zu Druck oder Verpackung lässt. Die Frage 'Wer im Team nutzt Prematch?' kostet nichts und gehört gleich dazu. Wichtig: Die Marktpreise sind ein Preisanker, ersetzen aber nicht den Mindestpreis aus unseren eigenen Kosten.",
+     "id": "I43"
+    },
+    {
+     "titel": "Positionierung: 'Echt statt Fantasie' – Rückseite mit Spielbericht",
+     "urteil": "verbessern",
+     "einwand": "Es ist bisher nur eine Hypothese, und ein einzelner Mitspieler beim Wirkungstest beweist nichts. Zwei Varianten verdoppeln außerdem Design- und Druckaufwand. Eine Vorderseite im Sammelkarten-Look darf auch keine bekannten Hersteller (z. B. Panini) nachahmen.",
+     "verbesserung": "Die Rückseite mit echtem Spielbericht ist die plausibelste Lücke und passt zum Konzept ('ein Anlass, echte Daten'). Teste sie digital statt gedruckt: Zeig 5–10 Leuten im Freundeskreis zwei Mockups (nur Vorderseite oder mit Rückseite) und frage, welche sie verschenken würden. Gedruckt wird nur die Variante mit Rückseite, so bleibt das Budget unangetastet. Gestalte ein eigenes neutrales Layout und kopiere keinen bekannten Kartenstil. Ob die Rückseite wirklich zahlungsrelevant ist, zeigt erst der Zahltest nach Stufe B.",
+     "id": "I44"
+    },
+    {
+     "titel": "Fotografen-Partnerschaft statt Foto-Upload-Chaos",
+     "urteil": "parken",
+     "einwand": "Eine Partnerschaft mit Provision braucht Absprachen und Rechtsklärung, bevor wir überhaupt einen Verkauf haben. Das Foto-Problem ist damit nur zur Hälfte gelöst, denn die Einwilligung der abgebildeten Person bleibt nötig, und Fotografen knipsen oft mehrere Personen, was bei uns tabu ist.",
+     "verbesserung": "Der Kern ist gut, denn das Urheberrecht am Foto ist ein echtes Risiko. Frag deshalb in den ohnehin geplanten Organisatorengesprächen nur nebenbei: 'Wer macht bei euch die Spieltagsfotos?' Das kostet nichts. Ein konkretes Angebot an Fotografen folgt erst, wenn Stufe B erledigt ist und es erste echte Bestellungen mit Foto gibt.",
+     "id": "I45"
+    },
+    {
+     "titel": "Zeitkapsel-Karte: 'Öffnen in 10 Jahren'",
+     "urteil": "parken",
+     "einwand": "Wer für etwas zahlt, das er erst in zehn Jahren öffnet, ist unklar. Haltbarkeit, Aufbewahrung und der jährliche Serienversand sind für 5–10 Stunden pro Woche zu viel. Dazu kommt das Datenschutzrisiko bei persönlichen Briefen.",
+     "verbesserung": "Der Funke ist der Wiederkaufsgrund durch einen jährlichen Jahrgang, das Thema Saisonabschluss. Das kommt erst nach ersten Einzelverkäufen infrage. Die Frage 'Würdest du so etwas aufmachen wollen?' kannst du schon jetzt im Gespräch stellen, ohne 5 € für ein Mockup auszugeben.",
+     "id": "I46"
+    }
+   ],
+   "kurzfassung": "Wir bleiben bei der Meilenstein-Karte für erwachsene Herrenspieler als Geschenk oder Auszeichnung. Neu ist die Positionierung: Vorn sieht sie aus wie eine Sammelkarte, hinten steht ein echter Spielbericht. Ob das eine Marktlücke ist, wissen wir noch nicht, deshalb gibt es zuerst eine Konkurrenztabelle (0 €) und einen digitalen Mockup-Test. Verkauft wird weiterhin erst nach Stufe A und B, das Budget für Musterdrucke bleibt unangetastet.",
+   "fragen": [
+    "Sollen wir die Karte konsequent als „Sammelkarte vorn, echter Spielbericht hinten“ planen und nur diese Variante drucken lassen?",
+    "Hast du deinen Arbeitsvertrag schon gelesen und weißt, dass ein Nebengewerbe erlaubt oder zumindest nicht verboten ist (Stufe A)?"
+   ],
+   "neues_projekt": ""
   }
  ],
  "berichte": {
@@ -938,8 +1037,8 @@
    "haupt": true,
    "status": "aktiv",
    "konzept": "ideen/konzept.md",
-   "themen_nr": 7,
-   "zuletzt": "2026-12-27",
+   "themen_nr": 8,
+   "zuletzt": "2026-12-29",
    "richtung": [
     {
      "datum": "2026-12-23",
@@ -949,17 +1048,21 @@
   },
   {
    "id": "P1",
-   "titel": "Handy-Sprechstunde im Stammcafé (Technikhilfe für Senioren, ",
+   "titel": "Handy-Sprechstunde: ehrlich geprüft, später",
    "idee": "Handy-Sprechstunde im Stammcafé (Technikhilfe für Senioren, bezahlt von den Kindern)\nEinmal pro Woche gibt es in einem Café oder einer Bäckerei eine feste Sprechstunde von 45 Minuten pro Person. Dort geht es um WhatsApp, Online-Banking, Fotos sichern, Arzttermine und Behörden-Apps. Gebucht und bezahlt wird per Telefon oder Gutschein, oft von den erwachsenen Kindern, die in einer anderen Stadt wohnen. Verdient wird mit einem Festpreis pro Termin und Zehnerkarten. Das Café profitiert von zusätzlichem Umsatz und zahlt dafür keine Miete. Digitale Senioren- und Angehörigenhilfe gilt laut Quelle als lokal und mit wenig Kapital startbar.\nVerbesserung vom Kritiker: Als Test starten: 1 Café, 2 Termine pro Woche, 15–25 € pro Termin, Zehnerkarte und Geschenk-Gutschein für die Kinder (Zielgruppe Käufer: Angehörige). Feste Regel: keine Passwörter notieren, nie fremde Überweisungen auslösen. Später: Schulungs-Handout für Senioren als Zusatzprodukt und Helfer (Studenten) anlernen. Passt in 5–10 Std./Woche.\nGefunden hier: https://www.mystartups.de/geschaeftsideen/",
-   "status": "neu",
+   "status": "aktiv",
    "eingang": "2026-12-28",
    "konzept": "ideen/projekte/P1.md",
    "themen_nr": 0,
-   "herkunft": "werkstatt"
+   "herkunft": "werkstatt",
+   "umsetzbarkeit": 3,
+   "kritiker": "parken",
+   "kurzfassung": "Die Idee ist als Nebenjob denkbar, passt aber nicht zu deinem Auftrag (Amateurfußball-Erinnerungsprodukte). Sie ersetzt ihn nicht, sondern wäre ein zweites Geschäft. Sie braucht Termine vor Ort tagsüber, eine Gewerbeanmeldung und eine Haftpflichtversicherung. Außerdem gibt es viele kostenlose Angebote von Ehrenamtlichen. Mein Rat: jetzt nicht starten, sondern in der Ideen-Ablage parken.",
+   "analysiert": "2026-12-29"
   }
  ],
  "briefkasten_issue": 1,
- "zeiger": 8,
+ "zeiger": 9,
  "blick_nr": 6,
  "parkplatz": [
   {
@@ -1114,9 +1217,27 @@
    "potenzial": 3,
    "einwand": "Saisonal (nur wenige Wochen im Jahr), mit Lebensmittelrecht, Haftpflicht und Pressenmiete verbunden und bei 500–1.500 € Einsatz ein Risiko für das kleine Budget. Mit 5–10 Std./Woche kaum zu stemmen, und gerade jetzt ist keine Saison.",
    "wild": true
+  },
+  {
+   "id": "I45",
+   "titel": "Fotografen-Partnerschaft statt Foto-Upload-Chaos",
+   "beschreibung": "Viele Amateurvereine haben Hobby- oder Vereinsfotografen. Du fragst einen Fotografen an, ob er seine eigenen Spieltagsfotos für Herrenspieler als Kartenbild freigibt, mit schriftlicher Absprache und Beteiligung pro verkaufter Karte. Das löst das Urheberrecht am Foto. Die Einwilligung der abgebildeten Person bleibt trotzdem nötig. Die Fotografen bekommen eine Zusatzeinnahme, wir bekommen gute Bilder. Zuerst nur ein Gespräch, noch kein Vertrag. Ob und wie viel Provision fair ist, klärt die Erstber",
+   "datum": "2026-12-29",
+   "potenzial": null,
+   "einwand": "Eine Partnerschaft mit Provision braucht Absprachen und Rechtsklärung, bevor wir überhaupt einen Verkauf haben. Das Foto-Problem ist damit nur zur Hälfte gelöst, denn die Einwilligung der abgebildeten Person bleibt nötig, und Fotografen kni",
+   "wild": false
+  },
+  {
+   "id": "I46",
+   "titel": "Zeitkapsel-Karte: 'Öffnen in 10 Jahren'",
+   "beschreibung": "Die Saison-Karte wird in einen versiegelten Umschlag gesteckt, mit einem Aufdruck wie 'Nicht öffnen vor 2036'. Darin sind der Moment der Saison, ein Brief an sich selbst und die Daten des Spiels. Die Mannschaft bestellt jedes Jahr einen Jahrgang, daraus wird eine Serie und damit ein Grund zum Wiederkaufen. Das spielt mit Ritual, Nostalgie und Lokalstolz, was ein Pokal oder ein Poster so nicht leistet. Zu groß für heute, weil Datenschutz bei der Aufbewahrung, Haltbarkeit und Serienlogistik offen ",
+   "datum": "2026-12-29",
+   "potenzial": null,
+   "einwand": "Wer für etwas zahlt, das er erst in zehn Jahren öffnet, ist unklar. Haltbarkeit, Aufbewahrung und der jährliche Serienversand sind für 5–10 Stunden pro Woche zu viel. Dazu kommt das Datenschutzrisiko bei persönlichen Briefen.",
+   "wild": true
   }
  ],
- "idee_nr": 42,
+ "idee_nr": 46,
  "briefkasten_id": 8032762563,
  "stimmen": {
   "I5": {

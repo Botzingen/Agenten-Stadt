@@ -67,6 +67,44 @@
    ],
    "warum": "Das Raten mit namentlicher Nennung und Rangliste motiviert zum Kommentieren und bringt Zuschauer jede Woche zurück, um die Auflösung und ihre Platzierung zu sehen.",
    "status": "übernommen"
+  },
+  {
+   "id": "V3",
+   "datum": "2026-12-29",
+   "name": "Die Wette der Woche",
+   "idee": "Researcher und Kritiker schließen jede Woche eine feste Wette über eine konkrete Pokémon-Karte oder einen Preis, zum Beispiel ob eine Karte in 7 Tagen über oder unter einem bestimmten Preis liegt. Die Zuschauer tippen in den Kommentaren mit, und in der nächsten Folge wird aufgelöst. Der Verlierer muss ein absurdes Stadt-Pfand einlösen, etwa die Gegenseite eine Folge lang loben.",
+   "regeln": "Jede Folge beginnt mit der Auflösung der letzten Wette (Gewinner, Pfand wird eingelöst) und endet mit der neuen Wette. Der Researcher tippt immer mit Daten und Begeisterung, der Kritiker hält trocken dagegen. Am Ende steht immer dieselbe Frage an die Zuschauer: 'Researcher oder Kritiker – wer hat recht?' Ein Punktestand in der Stadt-Bilanz läuft über alle Folgen mit (z. B. 3:2). Die Zuschauer sammeln ebenfalls Punkte, wenn sie richtig tippen, und erscheinen namentlich im Outro, wenn sie mehrfach richtig lagen.",
+   "folgen": 8,
+   "rhythmus_tage": 7,
+   "szenen": [
+    "hook",
+    "researcher",
+    "kritiker",
+    "deal",
+    "update",
+    "outro"
+   ],
+   "warum": "Ein laufender Punktestand und das Tippen in den Kommentaren geben Zuschauern einen Grund, jede Woche wiederzukommen und Stellung zu beziehen.",
+   "status": "pilot"
+  },
+  {
+   "id": "V4",
+   "datum": "2026-12-29",
+   "name": "Der Fall aus der Kartenkiste",
+   "idee": "Jede Folge ist ein kleiner Krimi in der Stadt: Ein Gegenstand ist verschwunden oder eine Karte wirkt verdächtig, etwa eine mögliche Fälschung oder ein zu gutes Angebot. Über mehrere Folgen hinweg tauchen Hinweise auf, die in einen größeren Fall münden. Die Zuschauer raten in den Kommentaren, wer oder was dahintersteckt.",
+   "regeln": "Jede Folge startet mit dem Hook 'Fall Nr. X' und einem Cliffhanger-Satz. Dann folgt eine Geschichte mit genau einem neuen Hinweis, den der Researcher begeistert überinterpretiert und den der Kritiker nüchtern prüft. Ein Deal oder eine Karte dient als Beweisstück. Am Ende gibt es immer die Frage 'Wer war es?' mit drei Verdächtigen, und die nächste Folge löst den Hinweis der Kommentare auf. In Folge 8 wird der Fall gelöst und ein neuer angeteasert.",
+   "folgen": 8,
+   "rhythmus_tage": 7,
+   "szenen": [
+    "hook",
+    "geschichte",
+    "researcher",
+    "kritiker",
+    "deal",
+    "outro"
+   ],
+   "warum": "Rätsel mit Cliffhangern und Raten in den Kommentaren erzeugen Serienspannung und regen zum Wiederschauen an, um Hinweise zu finden.",
+   "status": "pilot"
   }
  ],
  "verlauf": [
@@ -116,6 +154,12 @@
    "art": "wunsch",
    "format": "Dein Wunsch",
    "titel": ""
+  },
+  {
+   "datum": "2026-12-29",
+   "art": "wunsch",
+   "format": "Dein Wunsch",
+   "titel": ""
   }
  ],
  "antworten": [
@@ -155,11 +199,6 @@
  "clips": [],
  "tag_eins": "2026-12-23",
  "plan": [
-  {
-   "datum": "2026-12-28",
-   "text": "Der Kritiker zerlegt den größten Hype des Jahres: Welche Karte war überbewertet und welche Warnsignale gab es?",
-   "format": ""
-  },
   {
    "datum": "2026-12-29",
    "text": "Jahresrückblick der Stadt: Die besten und schlechtesten Momente der Agenten, mit Teaser auf die Stadtrat-Entscheidung morgen.",

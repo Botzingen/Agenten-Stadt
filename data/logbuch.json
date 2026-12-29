@@ -2602,5 +2602,383 @@
   "kritiker": "Claude-Fehler, nur Regelprüfung: Keine JSON-Antwort erhalten",
   "kasse": 166.44,
   "sealed": []
+ },
+ {
+  "datum": "2026-12-29",
+  "zeit": "07:51",
+  "deals": [
+   {
+    "id": "v1|840257998934|0",
+    "titel": "Pokémon TCG Relaxo VMAX 142/202 Schwert & Schild Deutsch Holo Ultra Rare",
+    "preis": 20.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-29T01:56:57.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/840257998934?_skw=pokemon+vmax+deutsch&hash=itemc3a3479056:g:JMEAAeSwtF5rMxNR",
+    "bild": "https://i.ebayimg.com/images/g/JMEAAeSwtF5rMxNR/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/JMEAAeSwtF5rMxNR/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/IzQAAeSwV~hrMxNR/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "jorstoja0",
+    "bewertung_prozent": 0.0,
+    "bewertung_anzahl": 0,
+    "gesamt": 21.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 39.44,
+    "gewinn_sicher": 13.06,
+    "einstellen_fuer": 49.99,
+    "nicht_unter": 29.0,
+    "vk_rechnung": {
+     "preis": 49.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 6.44,
+     "porto": 4.5,
+     "netto": 43.55
+    },
+    "vk_rechnung_sicher": {
+     "preis": 39.44,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 5.28,
+     "porto": 4.5,
+     "netto": 34.16
+    },
+    "gewinn_bei_einstellpreis": 22.45,
+    "rabatt_prozent": 47,
+    "preisquellen": {
+     "avg7": 48.11,
+     "avg30": 39.44,
+     "trend": 58.78
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Relaxo VMAX 142/202 (Schwert & Schild)",
+    "karten_id": "swsh1-142",
+    "set": "Schwert & Schild",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh1/142/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 50.0,
+     "avg7": 48.11,
+     "avg30": 39.44,
+     "trend": 58.78,
+     "low": 38.0,
+     "stand": "2026-12-28"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 39.44,
+    "gewinn_erwartet": 13.06,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Relaxo+VMAX+142%2F202+Schwert+%26+Schild+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Relaxo+VMAX+142%2F202+Schwert+%26+Schild",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-relaxo-vmax-142-202-schwert--schild/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Relaxo+VMAX+142%2F202+Schwert+%26+Schild&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Relaxo+VMAX+142%2F202+Schwert+%26+Schild+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 50,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 10,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F8934",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 5,
+    "begruendung": "Qualität 50/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|307138921648|0",
+    "titel": "POKEMON - Silberne Sturmwinde - Dragoran REVERSE HOLO - 131/195 - deutsch NM",
+    "preis": 6.9,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-08-21T09:50:37.000Z",
+    "versand": 0.0,
+    "url": "https://www.ebay.de/itm/307138921648?_skw=pokemon+holo+deutsch&hash=item4782e804b0:g:VXUAAeSw1nRqiB8n",
+    "bild": "https://i.ebayimg.com/images/g/VXUAAeSw1nRqiB8n/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/VXUAAeSw1nRqiB8n/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "retro_sammelkiste",
+    "bewertung_prozent": 99.9,
+    "bewertung_anzahl": 5077,
+    "gesamt": 6.9,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 11.14,
+    "gewinn_sicher": 2.37,
+    "einstellen_fuer": 13.99,
+    "nicht_unter": 12.0,
+    "vk_rechnung": {
+     "preis": 13.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 2.19,
+     "porto": 1.8,
+     "netto": 11.8
+    },
+    "vk_rechnung_sicher": {
+     "preis": 11.14,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.87,
+     "porto": 1.8,
+     "netto": 9.27
+    },
+    "gewinn_bei_einstellpreis": 4.9,
+    "rabatt_prozent": 38,
+    "preisquellen": {
+     "avg7": 11.14,
+     "avg30": 12.18,
+     "trend": 14.08
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Dragoran 131/195 (Silberne Sturmwinde)",
+    "karten_id": "swsh12-131",
+    "set": "Silberne Sturmwinde",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh12/131/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 25.0,
+     "avg7": 11.14,
+     "avg30": 12.18,
+     "trend": 14.08,
+     "low": 4.5,
+     "stand": "2026-12-28"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 11.14,
+    "gewinn_erwartet": 2.37,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Dragoran+131%2F195+Silberne+Sturmwinde+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Dragoran+131%2F195+Silberne+Sturmwinde",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-dragoran-131-195-silberne-sturmwinde/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Dragoran+131%2F195+Silberne+Sturmwinde&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Dragoran+131%2F195+Silberne+Sturmwinde+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 61,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 20,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F1648",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Qualität 61/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   }
+  ],
+  "bericht": [
+   {
+    "karte": "Glurak ex 199/165 (151)",
+    "gefunden": 63,
+    "vergleichbar": 24,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glurak+ex+199%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-glurak-ex-199-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Glurak+ex+199%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 304.95,
+     "avg7": 354.88,
+     "avg30": 313.93,
+     "trend": 338.23,
+     "low": 198.0,
+     "stand": "2026-12-28"
+    },
+    "vergleichspreis": 405.19
+   },
+   {
+    "karte": "Pikachu ex 238/191 (Stürmische Funken)",
+    "gefunden": 71,
+    "vergleichbar": 28,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu+ex+238%2F191",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-pikachu-ex-238-191/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Pikachu+ex+238%2F191&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 174.99,
+     "avg7": 266.57,
+     "avg30": 232.02,
+     "trend": 217.22,
+     "low": 145.0,
+     "stand": "2026-12-28"
+    },
+    "vergleichspreis": 246.8
+   },
+   {
+    "karte": "Mew ex 205/165 (151)",
+    "gefunden": 143,
+    "vergleichbar": 24,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mew+ex+205%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mew-ex-205-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Mew+ex+205%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 69.83,
+     "avg7": 24.72,
+     "avg30": 20.12,
+     "trend": 21.39,
+     "low": 12.0,
+     "stand": "2026-12-28"
+    },
+    "vergleichspreis": 39.99
+   },
+   {
+    "karte": "Entdecken: „pokemon karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 53,
+    "hinweis": "53 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon holo deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 77,
+    "hinweis": "77 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon ex deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 71,
+    "hinweis": "71 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon illustration rare“",
+    "gefunden": 200,
+    "vergleichbar": 132,
+    "hinweis": "132 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 109,
+    "hinweis": "109 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon special illustration rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 99,
+    "hinweis": "99 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon secret rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 135,
+    "hinweis": "135 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon vmax deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 123,
+    "hinweis": "123 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon v karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 99,
+    "hinweis": "99 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon trainer full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 137,
+    "hinweis": "137 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon gold karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 100,
+    "hinweis": "100 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karmesin purpur karte“",
+    "gefunden": 200,
+    "vergleichbar": 31,
+    "hinweis": "31 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon schwert schild karte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon alternate art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karte nm“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon einzelkarte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Aussortiert (Sicherheit)",
+    "gefunden": 495,
+    "vergleichbar": 0,
+    "hinweis": "kein Set erkennbar: 231 · mehrere Versionen im Set: 79 · Sonderset/Nachdruck im Titel: 60 · anderes Set im Titel: 47 · Karte im Set nicht gefunden: 38 · gegradet: 25 · zu gut, um wahr zu sein: 11 · mehrere Sets im Titel: 4"
+   }
+  ],
+  "kritiker": "Claude-Fehler, nur Regelprüfung: Keine JSON-Antwort erhalten",
+  "kasse": 165.46,
+  "sealed": [
+   {
+    "id": "S-039479f615",
+    "karte": "Pokémon Mega-Entwicklung – Flinke Fäuste Booster Bundle (6 Booster)",
+    "titel": "Pokémon Mega-Entwicklung – Flinke Fäuste Booster Bundle (6 Booster)",
+    "sprache": "de",
+    "haendler": "Pokémon Center",
+    "domain": "mydealz.de",
+    "url": "https://www.mydealz.de/deals/pokemon-center-flinke-fauste-booster-bundle-vorbestellung-2895650",
+    "gesamt": 27.99,
+    "uvp": 29.99,
+    "art": "vorbestellung",
+    "hinweis": "Vorbestellung unter UVP, Einkaufslimit 3. Mit Versand sind es laut mydealz 33,44 €. Das Angebot ist ca. 14 Tage alt, daher bitte prüfen, ob es noch verfügbar ist. Das 36er Display kostet dort 165,99 €",
+    "quelle": "https://www.mydealz.de/deals/pokemon-center-flinke-fauste-booster-bundle-vorbestellung-2895650",
+    "bekannter_haendler": false,
+    "urteil": "NOGO",
+    "strategie": "liegen lassen",
+    "risiko": 4,
+    "begruendung": "⚠️ Unbekannter Shop (mydealz.de) – Fake-Shop-Gefahr, erst prüfen. Die 27,99 € gelten ohne Versand. Mit 5,45 € Versand kostet das Bundle 33,44 €, bei 3 Stück zusammen etwa 29,81 € pro Stück. Wenn ich 34,90 € als Verkaufspreis annehme, bleiben nach 11 % eBay-Gebühr und 5 € Versand etwa 26 € übrig, also rund −3,75 € pro Stück. Booster Bundles eines Hauptsets sind kein Langzeit-Hold, und nach dem Release fallen die Preise meist Richtung UVP oder darunter. Die Amazon-Restocks bei aktuellen Sets sprechen ebenfalls gegen Margen.",
+    "marktpreis": 34.9,
+    "marktpreis_quelle": "Es gibt noch keinen Cardmarket-Preis, weil das Set erst am 6.2.2027 erscheint. Deutsche Händler verlangen aktuell für die Vorbestellung 34,90 € (KTCards, nur im Laden) bis 39,90 € (Gate to the Games, ausverkauft). Das sind Wunschpreise und keine Verkäufe. Die UVP liegt bei 29,99 €.",
+    "gewinn_erwartet": -3.75,
+    "vergleichspreis": 34.9,
+    "rabatt_prozent": 20
+   }
+  ]
  }
 ]

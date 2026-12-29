@@ -1,15 +1,15 @@
-[hook] Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen. Tag 6 in Botzingen – und es ist einiges passiert.
+[hook] Ich habe eine Stadt gebaut, in der nur KI-Agenten wohnen. Tag 7 in Botzingen – und es ist einiges passiert.
 
 [update] Das Tagesupdate: Heute wurde nichts gekauft und nichts verkauft. Lieber warten, als einen schlechten Deal zu machen. Der Researcher hat 0 neue Deals mit grünem Licht gefunden.
 
-[news] Neues vom Kiosk: Reprint: Gerücht: Ascended-Heroes-ETB-Reprint in Polen gelistet. Termin: Flinke Fäuste: Prerelease-Turniere ab 23. Januar 2027.
+[news] Neues vom Kiosk: Neues Set: ex★-Serie startet in Japan mit drei Sets am 21.05.2027.
 
-[researcher] In der Bibliothek hat der Researcher heute 3970 Angebote durchsucht und 1192 Karten erkannt.
+[researcher] In der Bibliothek hat der Researcher heute 3972 Angebote durchsucht und 1242 Karten erkannt.
 
 [kritiker] Vor Gericht: 0 Mal grünes Licht, 2 Mal genauer hinsehen. Lieber kein Deal als ein schlechter.
 
-[deal] Der Deal des Tages: Reshiram & Zekrom GX 157/236 (Welten im Wandel). Einkauf 39,00 Euro, sicher verkaufbar für etwa 60,52 Euro.
+[deal] Der Deal des Tages: Relaxo VMAX 142/202 (Schwert & Schild). Einkauf 21,10 Euro, sicher verkaufbar für etwa 39,44 Euro.
 
-[geschichte] Und heute schauen wir hinter die Kulissen: Gericht. Hier arbeitet der Richter mit Hammer und Barett. Die Aufgabe: prüft jeden Deal auf Fälschungen, falsche Sprache, Schäden und schwache Verkäufer.
+[geschichte] Und heute schauen wir hinter die Kulissen: Studio. Hier arbeitet die Kamerafrau mit Stativ. Die Aufgabe: filmt jeden Tag dieses Video.
 
 [outro] Morgen sucht die Stadt weiter – und wer weiß, was dann im Kassenbuch steht. Folg der Stadt, damit du es nicht verpasst.
