@@ -1005,6 +1005,93 @@
     "Hast du deinen Arbeitsvertrag schon gelesen und weißt, dass ein Nebengewerbe erlaubt oder zumindest nicht verboten ist (Stufe A)?"
    ],
    "neues_projekt": ""
+  },
+  {
+   "datum": "2026-12-30",
+   "projekt": "",
+   "projekt_titel": "Freier Tag",
+   "thema": "Freier Tag",
+   "frei": true,
+   "ideen": [
+    {
+     "titel": "Pflegegrad-Mappe: Pflegetagebuch, Antrags- und Widerspruchsvorlagen als Sheets/Notion-Paket",
+     "beschreibung": "Angehörige, die gerade einen Pflegegrad beantragen, brauchen ein Pflegetagebuch, eine Checkliste zur Begutachtung (MD), Fristenübersicht und Musterbriefe für den Widerspruch. Das ist ein Life-Admin-Paket für genau diesen Lebensmoment, nicht eine allgemeine Produktivitäts-Vorlage. Laut der Recherche verkaufen sich Life-Admin-Vorlagen auf Etsy und Gumroad am schnellsten, und spezifische Zielgruppen wachsen, während generische Vorlagen zurückgehen. Verdient wird mit Einmalkauf (19–39 €) und einem Upsell-Paket für jedes weitere Jahr. Der Text braucht einen Rechtshinweis und eine Prüfung durch eine Pflegeberatung.",
+     "aufwand": "mittel",
+     "kosten": "ca. 0–100 € (Domain/Shop-Gebühren, evtl. Gegenlesen durch eine Pflegeberaterin)",
+     "wild": false,
+     "gefunden": "https://kupkaike.com/blog/best-selling-notion-templates-etsy-gumroad-2026",
+     "id": "I47"
+    },
+    {
+     "titel": "Behördenbrief-Dolmetscher: Foto vom Amtsbrief → Klartext, Frist, Antwortentwurf",
+     "beschreibung": "Man baut das Tool einmal: Brief fotografieren, die KI erklärt in einfachem Deutsch, was gewollt wird, bis wann, was passiert, wenn man nichts tut, und liefert einen Antwortentwurf. Zielgruppe sind Menschen mit Behörden-Angst, Zugewanderte, Studierende und Kinder, die für ihre Eltern schreiben. Einnahmen: 2–4 € pro Brief, ein Jahrespaket für Familien oder eine Lizenz für Beratungsstellen und Vereine. Der Dienst gibt keine Rechtsberatung und verweist bei Risiko-Briefen (Mahnbescheid, Bußgeld) an Beratungsstellen.",
+     "aufwand": "mittel",
+     "kosten": "ca. 50–300 € Start (Hosting, KI-Kosten pro Brief ca. 1–5 Cent, Datenschutz-Check)",
+     "wild": false,
+     "gefunden": "",
+     "id": "I48"
+    },
+    {
+     "titel": "Förder-Radar für Vereine: Datenbank aller Fördertöpfe pro Landkreis als Jahres-Abo",
+     "beschreibung": "Vereine verschenken Geld, weil Landes-, Kreis-, Stiftungs- und Sparkassen-Töpfe verstreut liegen und ständig neue Fristen haben. Die Stadt sammelt und pflegt die Programme pro Landkreis, filtert sie nach Vereinsart (Sport, Musik, Feuerwehr) und schickt monatlich eine Liste mit Fristen und Antragsvorlagen. Der Vorstand zahlt 5–15 € im Monat oder 99 € im Jahr. Dachverbände und Kreissportbünde können Sammellizenzen kaufen.",
+     "aufwand": "mittel",
+     "kosten": "ca. 0–50 € (Tabelle plus Newsletter-Tool), der Aufwand liegt vor allem in der Recherche",
+     "wild": false,
+     "gefunden": "",
+     "id": "I49"
+    },
+    {
+     "titel": "Praxis-Pakete für Kleinstberufe: Heilpraktiker, Hebammen, Fahrlehrer, Hausmeisterdienste",
+     "beschreibung": "Solo-Selbstständige in Nischenberufen bekommen ein fertiges Paket aus Vertrags- und Einwilligungsvorlagen, Rechnungstexten, Terminerinnerungen und Prompt-Sammlungen für Social Media und E-Mails. Das passt zu den Trends in der Recherche: Berufsspezifische Vorlagen verkaufen sich besser als generische, und die Anbieter bündeln mehrere Produkte zu Paketen. Pro Beruf ein Paket für 29–79 €, dazu ein Jahresupdate für 15 €. Ein Gegenlesen durch eine Fachperson und der Hinweis, dass es keine Rechtsberatung ist, sind Pflicht.",
+     "aufwand": "mittel",
+     "kosten": "ca. 0–150 € je Berufspaket (Rechts-Gegenlesen, Shop-Gebühren)",
+     "wild": false,
+     "gefunden": "https://dylanjahraus.com/digital-products-to-sell-on-etsy-in-2026-6-top-trends-16980-mo/",
+     "id": "I50"
+    },
+    {
+     "titel": "Spaziergang-Krimi: Audio-Rätselrallye, die die KI für jede Kleinstadt automatisch baut",
+     "beschreibung": "Aus öffentlichen Orts- und Kartendaten und der lokalen Geschichte erzeugt die KI einen 60-minütigen Mordfall zum Hören. Man geht ihn zu Fuß durch den Ort, und jede Station ist ein echter Platz, an dem man etwas findet oder beantwortet. Das Format wird einmal gebaut und für hunderte Orte wiederholt. Verkauf: 7–12 € pro Person an Touristen, Familien und Betriebsausflüge. Dazu gibt es Lizenzen für Tourist-Infos, Stadtmarketing und Cafés, die dafür Gutscheine anbieten. Wild ist der Dreh, dass nicht ein Guide für eine Stadt entsteht, sondern eine Fabrik für alle Orte.",
+     "aufwand": "groß",
+     "kosten": "ca. 100–500 € für die erste Stadt (Sprachsynthese, Karten-App oder PDF-Karte, Vor-Ort-Test)",
+     "wild": true,
+     "gefunden": "",
+     "id": "I51"
+    }
+   ],
+   "bewertungen": [
+    {
+     "titel": "Pflegegrad-Mappe: Pflegetagebuch, Antrags- und Widerspruchsvorlagen als Sheets/Notion-Paket",
+     "urteil": "verbessern",
+     "potenzial": 7,
+     "einwand": "Vieles gibt es kostenlos (Verbraucherzentrale, VdK, Pflegekassen), und auf Etsy existieren schon Pflegetagebuch-PDFs. Bei Widerspruchsbriefen besteht außerdem ein Rechtsdienstleistungs-Risiko, wenn der Text nach Einzelfallberatung klingt.",
+     "verbesserung": "Nicht 'alles für Pflege' verkaufen, sondern den Moment 'Begutachtung in 2–4 Wochen': Tagebuch, Gutachter-Vorbereitung, Widerspruch bei zu niedrigem Grad, als druckbares PDF plus Google Sheet (Notion ist für Angehörige zu technisch). Erst eine Landingpage mit Vorverkauf testen, bevor alles gebaut ist. Das Gegenlesen durch eine Pflegeberaterin kostet etwas, wird aber zum Verkaufsargument. Vertrieb über Pflegestützpunkte, Selbsthilfegruppen und Facebook-Gruppen für pflegende Angehörige. Die Texte als allgemeine Muster mit Hinweis formulieren, nicht als Einzelfall-Empfehlung.",
+     "staerke": "Echte Not im richtigen Moment, klare Zahlungsbereitschaft, einmal gebaut und beliebig oft verkauft, ohne laufenden Zeitaufwand für den Besitzer.",
+     "id": "I47"
+    },
+    {
+     "titel": "Behördenbrief-Dolmetscher: Foto vom Amtsbrief → Klartext, Frist, Antwortentwurf",
+     "urteil": "parken",
+     "potenzial": 5,
+     "einwand": "Das kann ChatGPT schon kostenlos, und für 2–4 € pro Brief ist die Zahlungsbereitschaft gering. Dazu kommen sensible Daten (DSGVO, Auftragsverarbeitung) und Haftung bei einer falsch gelesenen Frist.",
+     "verbesserung": "Erst nach einer Pilotphase mit einer Beratungsstelle oder einem Migrantenverein (B2B-Lizenz statt Einzelbrief) wieder aufgreifen. Dann ist der Mehrwert nicht die Übersetzung, sondern eine geprüfte, datenschutzsichere Lösung mit Fristenkalender. Frühestens, wenn rechtliche und Datenschutz-Fragen geklärt sind.",
+     "staerke": "Das Problem ist sehr real: Behörden-Angst betrifft viele, und die Zielgruppe 'Kinder schreiben für Eltern' ist konkret.",
+     "id": "I48"
+    },
+    {
+     "titel": "Förder-Radar für Vereine: Datenbank aller Fördertöpfe pro Landkreis als Jahres-Abo",
+     "urteil": "verbessern",
+     "potenzial": 7,
+     "einwand": "Ehrenamtliche Vorstände zahlen ungern, und veraltete oder falsche Fristen zerstören schnell das Vertrauen. Teilweise gibt es schon kostenlose Quellen (Förderdatenbank des Bundes, Sportbünde).",
+     "verbesserung": "Mit genau einem Landkreis und einer Vereinsart (z. B. Sportvereine) starten und vorab 5–10 Vorstände ansprechen: 'Würdest du 99 €/Jahr zahlen?'. Verkaufsargument ist ein konkreter Fund: 'Wir haben für dich 3 offene Töpfe mit Frist im März gefunden.' Die Recherche und Fristenpflege lassen sich weitgehend von Stadt-Agenten erledigen, jeder Eintrag bekommt Quelle und 'zuletzt geprüft'-Datum. Es passt zu den bisherigen Vereins-Ideen der Stadt und nutzt dieselben Kontakte. Rechenbeispiel: 1000 € Gewinn/Monat entsprechen etwa 120 Jahres-Abos, daher Sammellizenzen über Kreissportbünde anpeilen.",
+     "id": "I49"
+    }
+   ],
+   "kurzfassung": "Heute 5 Ideen für digitale Produkte. Der Kritiker sieht zwei mit Potenzial 7 von 10, jeweils mit 'verbessern': die Pflegegrad-Mappe (Vorlagen für den Moment der Begutachtung, gegengelesen von einer Pflegeberaterin) und den Förder-Radar für Vereine (ein Landkreis, eine Vereinsart, Quelle und Prüfdatum bei jedem Eintrag). Der Förder-Radar passt am besten zu den bisherigen Vereins-Ideen und bringt wiederkehrende Einnahmen, deshalb wird er voraussichtlich das neue Projekt. Der Behördenbrief-Dolmetscher wird geparkt, weil ChatGPT das kostenlos kann und Datenschutz sowie Haftung offen sind. Der Spaziergang-Krimi ist die wilde Idee, aber groß im Aufwand. Das Warum: Bevor etwas gebaut wird, sollte man erst prüfen, ob jemand zahlt, denn das schützt vor Fehlinvestitionen.",
+   "fragen": [
+    "Wärst du bereit, 5–10 Vereinsvorstände aus deinem Umfeld persönlich zu fragen, ob sie etwa 99 € im Jahr für so einen Förder-Radar zahlen würden?"
+   ],
+   "neues_projekt": "P2"
   }
  ],
  "berichte": {
@@ -1059,11 +1146,21 @@
    "kritiker": "parken",
    "kurzfassung": "Die Idee ist als Nebenjob denkbar, passt aber nicht zu deinem Auftrag (Amateurfußball-Erinnerungsprodukte). Sie ersetzt ihn nicht, sondern wäre ein zweites Geschäft. Sie braucht Termine vor Ort tagsüber, eine Gewerbeanmeldung und eine Haftpflichtversicherung. Außerdem gibt es viele kostenlose Angebote von Ehrenamtlichen. Mein Rat: jetzt nicht starten, sondern in der Ideen-Ablage parken.",
    "analysiert": "2026-12-29"
+  },
+  {
+   "id": "P2",
+   "titel": "Pflegegrad-Mappe: Pflegetagebuch, Antrags- und Widerspruchsv",
+   "idee": "Pflegegrad-Mappe: Pflegetagebuch, Antrags- und Widerspruchsvorlagen als Sheets/Notion-Paket\nAngehörige, die gerade einen Pflegegrad beantragen, brauchen ein Pflegetagebuch, eine Checkliste zur Begutachtung (MD), Fristenübersicht und Musterbriefe für den Widerspruch. Das ist ein Life-Admin-Paket für genau diesen Lebensmoment, nicht eine allgemeine Produktivitäts-Vorlage. Laut der Recherche verkaufen sich Life-Admin-Vorlagen auf Etsy und Gumroad am schnellsten, und spezifische Zielgruppen wachsen, während generische Vorlagen zurückgehen. Verdient wird mit Einmalkauf (19–39 €) und einem Upsell-Paket für jedes weitere Jahr. Der Text braucht einen Rechtshinweis und eine Prüfung durch eine Pflegeberatung.\nVerbesserung vom Kritiker: Nicht 'alles für Pflege' verkaufen, sondern den Moment 'Begutachtung in 2–4 Wochen': Tagebuch, Gutachter-Vorbereitung, Widerspruch bei zu niedrigem Grad, als druckbares PDF plus Google Sheet (Notion ist für Angehörige zu technisch). Erst eine Landingpage mit Vorverkauf testen, bevor alles gebaut ist. Das Gegenlesen durch eine Pflegeberaterin kostet etwas, wird aber zum Verkaufsargument. Vertrieb über Pflegestützpunkte, Selbsthilfegruppen und Facebook-Gruppen für pflegende Angehörige. Die Texte als allgemeine Muster mit Hinweis formulieren, nicht als Einzelfall-Empfehlung.\nGefunden hier: https://kupkaike.com/blog/best-selling-notion-templates-etsy-gumroad-2026",
+   "status": "neu",
+   "eingang": "2026-12-30",
+   "konzept": "ideen/projekte/P2.md",
+   "themen_nr": 0,
+   "herkunft": "werkstatt"
   }
  ],
  "briefkasten_issue": 1,
  "zeiger": 9,
- "blick_nr": 6,
+ "blick_nr": 7,
  "parkplatz": [
   {
    "id": "I1",
@@ -1235,9 +1332,36 @@
    "potenzial": null,
    "einwand": "Wer für etwas zahlt, das er erst in zehn Jahren öffnet, ist unklar. Haltbarkeit, Aufbewahrung und der jährliche Serienversand sind für 5–10 Stunden pro Woche zu viel. Dazu kommt das Datenschutzrisiko bei persönlichen Briefen.",
    "wild": true
+  },
+  {
+   "id": "I47",
+   "titel": "Pflegegrad-Mappe: Pflegetagebuch, Antrags- und Widerspruchsvorlagen als Sheets/Notion-Pake",
+   "beschreibung": "Angehörige, die gerade einen Pflegegrad beantragen, brauchen ein Pflegetagebuch, eine Checkliste zur Begutachtung (MD), Fristenübersicht und Musterbriefe für den Widerspruch. Das ist ein Life-Admin-Paket für genau diesen Lebensmoment, nicht eine allgemeine Produktivitäts-Vorlage. Laut der Recherche verkaufen sich Life-Admin-Vorlagen auf Etsy und Gumroad am schnellsten, und spezifische Zielgruppen wachsen, während generische Vorlagen zurückgehen. Verdient wird mit Einmalkauf (19–39 €) und einem U",
+   "datum": "2026-12-30",
+   "potenzial": 7,
+   "einwand": "Vieles gibt es kostenlos (Verbraucherzentrale, VdK, Pflegekassen), und auf Etsy existieren schon Pflegetagebuch-PDFs. Bei Widerspruchsbriefen besteht außerdem ein Rechtsdienstleistungs-Risiko, wenn der Text nach Einzelfallberatung klingt.",
+   "wild": false
+  },
+  {
+   "id": "I48",
+   "titel": "Behördenbrief-Dolmetscher: Foto vom Amtsbrief → Klartext, Frist, Antwortentwurf",
+   "beschreibung": "Man baut das Tool einmal: Brief fotografieren, die KI erklärt in einfachem Deutsch, was gewollt wird, bis wann, was passiert, wenn man nichts tut, und liefert einen Antwortentwurf. Zielgruppe sind Menschen mit Behörden-Angst, Zugewanderte, Studierende und Kinder, die für ihre Eltern schreiben. Einnahmen: 2–4 € pro Brief, ein Jahrespaket für Familien oder eine Lizenz für Beratungsstellen und Vereine. Der Dienst gibt keine Rechtsberatung und verweist bei Risiko-Briefen (Mahnbescheid, Bußgeld) an B",
+   "datum": "2026-12-30",
+   "potenzial": 5,
+   "einwand": "Das kann ChatGPT schon kostenlos, und für 2–4 € pro Brief ist die Zahlungsbereitschaft gering. Dazu kommen sensible Daten (DSGVO, Auftragsverarbeitung) und Haftung bei einer falsch gelesenen Frist.",
+   "wild": false
+  },
+  {
+   "id": "I49",
+   "titel": "Förder-Radar für Vereine: Datenbank aller Fördertöpfe pro Landkreis als Jahres-Abo",
+   "beschreibung": "Vereine verschenken Geld, weil Landes-, Kreis-, Stiftungs- und Sparkassen-Töpfe verstreut liegen und ständig neue Fristen haben. Die Stadt sammelt und pflegt die Programme pro Landkreis, filtert sie nach Vereinsart (Sport, Musik, Feuerwehr) und schickt monatlich eine Liste mit Fristen und Antragsvorlagen. Der Vorstand zahlt 5–15 € im Monat oder 99 € im Jahr. Dachverbände und Kreissportbünde können Sammellizenzen kaufen.",
+   "datum": "2026-12-30",
+   "potenzial": 7,
+   "einwand": "Ehrenamtliche Vorstände zahlen ungern, und veraltete oder falsche Fristen zerstören schnell das Vertrauen. Teilweise gibt es schon kostenlose Quellen (Förderdatenbank des Bundes, Sportbünde).",
+   "wild": false
   }
  ],
- "idee_nr": 46,
+ "idee_nr": 51,
  "briefkasten_id": 8032762563,
  "stimmen": {
   "I5": {

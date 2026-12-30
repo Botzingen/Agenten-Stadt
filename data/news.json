@@ -43,7 +43,11 @@
   "httpswwwsetpullscomblogisascendedheroesgettingareprint": "2026-12-28",
   "httpswwwheuteatsdieseneuenpokemonkartenkommenanfang2027120286017": "2026-12-28",
   "httpswwwcollexstashcomennewspokemonday2027collectionvalentinesboxreleasedate": "2026-12-28",
-  "httpsscreenrantcompokemontcgnewsetsreleasingmay2027": "2026-12-29"
+  "httpsscreenrantcompokemontcgnewsetsreleasingmay2027": "2026-12-29",
+  "httpspokezentrumdepokemonkartennewspokemonvalentinstagkollektionerstekartenenthuellt": "2026-12-30",
+  "httpslostzoneleaguecomnewspokemontcgstandardrotation": "2026-12-30",
+  "httpstcginvestioblogdestinedrivalsoutofprint": "2026-12-30",
+  "httpswwwrestockrapppokemonrestocks": "2026-12-30"
  },
  "archiv": [
   {
@@ -485,6 +489,46 @@
    "auswirkung": "Für Sealed gibt es hier nichts zu kaufen, solange kein EU-Termin feststeht. Wir sollten nur beobachten und kein Geld auf Spekulation binden. Merke: Japanische Sets erscheinen oft Monate vor den englischen Versionen, und das beeinflusst die Preise früh.",
    "wichtig": true,
    "gefunden": "2026-12-29"
+  },
+  {
+   "titel": "Valentinstag-Kollektion: erste Karten enthüllt, nur Nachdrucke",
+   "kurz": "Die ersten Karten der Valentinstag-Kollektion wurden enthüllt. Sie umfasst 30 Karten, davon 10 holografische. Es sind Nachdrucke aus früheren Erweiterungen. Neu sind ein Holofoil-Muster mit Herzen und ein Pikachu-Stempel mit Herzaugen.",
+   "kategorie": "Promo",
+   "datum": "2026-12-29",
+   "quelle": "https://pokezentrum.de/pokemon-karten-news/pokemon-valentinstag-kollektion-erste-karten-enthuellt",
+   "auswirkung": "Die Einzelkarten sind Reprints, deshalb dürften ihre Preise wenig steigen. Auf die Stempel-Variante sollte man nur nach Preisprüfung setzen, nicht vorab.",
+   "wichtig": true,
+   "gefunden": "2026-12-30"
+  },
+  {
+   "titel": "Standard-Rotation 2027 noch nicht offiziell angekündigt",
+   "kurz": "Stand 7. Dezember gibt es keine offizielle Ankündigung der Rotation 2027, weder Datum noch Liste. Die letzten Ankündigungen kamen im Januar, zuletzt am 9. Januar 2026. Gerücht bzw. Erwartung: Die Rotation soll voraussichtlich im April 2027 in Kraft treten. Dabei würde die Regelmarke H entfallen.",
+   "kategorie": "Termin",
+   "datum": "2026-12-22",
+   "quelle": "https://lostzoneleague.com/news/pokemon-tcg-standard-rotation",
+   "auswirkung": "Die Rotation beeinflusst die Nachfrage nach Spielerkarten. Man sollte aber nicht auf Basis der Erwartung kaufen oder verkaufen, sondern die offizielle Meldung abwarten.",
+   "wichtig": true,
+   "gefunden": "2026-12-30"
+  },
+  {
+   "titel": "Destined Rivals: Walmart (US) füllt im Dezember fünfmal nach",
+   "kurz": "Walmart hat im Dezember am 2., 6., 15., 17. und 21. ein Bundle mit 12 Blister-Packs nachgefüllt. Pokémon sagt nie, wann ein Set nicht mehr gedruckt wird. Das Ende der Produktion ist also nicht bestätigt.",
+   "kategorie": "Markt",
+   "datum": "2026-12-27",
+   "quelle": "https://tcginvest.io/blog/destined-rivals-out-of-print",
+   "auswirkung": "Solange nachgefüllt wird, ist ein Preisanstieg durch Knappheit unsicher. Auf ein Ende der Produktion sollte man nicht spekulieren.",
+   "wichtig": false,
+   "gefunden": "2026-12-30"
+  },
+  {
+   "titel": "US-Restocks: 30th-Celebration-UPC und Mega-Forces-Tins wieder verfügbar",
+   "kurz": "Laut Restock-Tracker war am 23.12. die „30th Celebration Ultra-Premium Collection – Night“ wieder verfügbar. Auch Mega-Forces-Tins und Prismatic-Evolutions-ETB tauchten wieder auf. Das gilt für US-Händler, nicht für Deutschland.",
+   "kategorie": "Markt",
+   "datum": "2026-12-23",
+   "quelle": "https://www.restockr.app/pokemon-restocks",
+   "auswirkung": "Sichtbare Nachschübe wirken wie ein Preisdeckel auf US-Sealed. Importpreise für Deutschland sollte man mit den EU-Marktpreisen vergleichen, bevor man etwas einkauft.",
+   "wichtig": false,
+   "gefunden": "2026-12-30"
   }
  ]
 }

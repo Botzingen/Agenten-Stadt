@@ -25,12 +25,7 @@
   "Die beiden Charaktere reagieren aufeinander: Der Kritiker widerspricht dem Researcher oft, der Researcher lässt sich davon nicht entmutigen. Manchmal gibt es ein kurzes Wortgefecht, manchmal einigen sie sich überraschend, und selten gibt der Kritiker zu, dass der Researcher recht hat. Die Stimmung w",
   "Die tägliche Standard-Reihe (Tag X in Botzingen usw., Tageszählung ab Tag 1) läuft jeden Tag normal weiter und wird nie durch ein Format oder einen Plan-Eintrag ersetzt. Formate (Der Stadtrat tagt, Das Siegel-Rätsel) und Ideen aus dem Videoplan sind zusätzliche Uploads, sodass an manchen Tagen zwei "
  ],
- "wuensche": [
-  {
-   "datum": "2026-12-24",
-   "text": "Tag 2 komplett neu machen: Die Stadt hat tatsächlich 3 Karten gekauft, die auch im Lagerbestand liegen: F8649, F7579 und F2354. Das Reel geht auf diese drei Einkäufe ein: Was wurde gekauft, warum, wie sehen die Karten aus. Der Researcher ordnet jede Karte begeistert ein, der Kritiker hinterfragt trocken die Käufe. Nur Fakten aus dem Lagerbestand nennen, keine Preise, Zahlen oder Wertsteigerungen erfinden."
-  }
- ],
+ "wuensche": [],
  "vorschlaege": [
   {
    "id": "V1",
@@ -160,6 +155,12 @@
    "art": "wunsch",
    "format": "Dein Wunsch",
    "titel": ""
+  },
+  {
+   "datum": "2026-12-30",
+   "art": "wunsch",
+   "format": "Dein Wunsch",
+   "titel": ""
   }
  ],
  "antworten": [
@@ -198,13 +199,7 @@
  ],
  "clips": [],
  "tag_eins": "2026-12-23",
- "plan": [
-  {
-   "datum": "2026-12-29",
-   "text": "Jahresrückblick der Stadt: Die besten und schlechtesten Momente der Agenten, mit Teaser auf die Stadtrat-Entscheidung morgen.",
-   "format": ""
-  }
- ],
+ "plan": [],
  "stadt_reset": "2026-12-23",
  "probe_verlauf": [
   {

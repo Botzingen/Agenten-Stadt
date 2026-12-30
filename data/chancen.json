@@ -354,6 +354,23 @@
    "muss_stimmen": "Das Gerücht ist beim Veröffentlichen noch offen. Der Beitrag sagt klar, dass es ein Gerücht ist. Der Besitzer braucht höchstens 30 bis 45 Minuten. Außerdem lässt sich die Vorlage für künftige Reprint- und Set-News wiederverwenden. Die Quelle (setpulls.com) nennt Rebels Eintrag „Dodruk“ (Reprint) mit",
    "naechster_schritt": "Vor dem Schreiben einmal prüfen, ob Pokémon oder große EU-Händler (z. B. Cardmarket-Preisverlauf der ETB) das Gerücht inzwischen bestätigt oder dementiert haben. Wenn nicht, einen kurzen Beitrag als Checkliste in 4 Schritten schreiben: offizielle Liste, Quelle, Zuteilungsware, Preisreaktion. Den Tex",
    "lernpunkt": "Ein Händler handelt bei Reprint-Gerüchten nicht auf Basis eines einzelnen Listings. Er prüft die Quelle und wartet auf die offizielle Bestätigung. Die Quelle erwähnt, dass der ETB-Preis nach der Reprint-News sogar gestiegen ist. Der Markt reagiert auf Gerüchte also nicht zuverlässig in die erwartete"
+  },
+  {
+   "datum": "2026-12-30",
+   "titel": "Bestand gegen Valentinstag-Reprintliste abgleichen",
+   "art": "idee",
+   "news": "Valentinstag-Kollektion: erste Karten enthüllt, nur Nachdrucke",
+   "quelle": "https://pokezentrum.de/pokemon-karten-news/pokemon-valentinstag-kollektion-erste-karten-enthuellt",
+   "was": "Sobald die volle Kartenliste der 30 Karten feststeht, Glumanda 101/100, Bells Hingabe 209/162 und Maho & Tracy 231/236 abgleichen und bei Treffern vor Release verkaufen.",
+   "warum": "Die Kollektion besteht nur aus Nachdrucken früherer Erweiterungen, und Reprints drücken meist die Preise der Originale. Bisher ist unbekannt, ob eine unserer Karten dabei ist. Deshalb erst die Liste prüfen und nicht auf Verdacht verkaufen.",
+   "zeitfenster": "bis zum Release der Kollektion, sobald die vollständige Liste bekannt ist",
+   "kapital_eur": 0.0,
+   "urteil": "PRÜFEN",
+   "risiko": 1,
+   "gegenargument": "Ein Mini-Set mit 30 Karten, von denen nur 10 holografisch sind, enthält fast sicher keine teuren Seltenheiten wie die Illustration Rare 209/162 oder die Special Illustration Rare 231/236. Ein Reprint einer Standardversion drückt den Preis dieser Chase-Varianten kaum. Der Abgleich bringt daher wahrsc",
+   "muss_stimmen": "Die Karte müsste in genau derselben Variante und Seltenheit nachgedruckt werden. Außerdem müsste sie so häufig sein, dass sie das Angebot spürbar erhöht. Das gilt nur für Karten mit niedrigem Preis und Standard-Holo, am ehesten bei Glumanda 101/100 (25 €). Bisher ist keine unserer drei Karten bestät",
+   "naechster_schritt": "Jetzt nichts verkaufen und nichts kaufen. Der Release ist laut Pokezentrum am 15.01.2027. Bisher sind nur etwa 14 der 30 Karten bekannt, und keine davon ist eine unserer drei. Sobald die komplette Liste da ist, gleicht der Besitzer sie in 5 Minuten mit dem Lager ab. Nur bei exakt gleicher Karte und ",
+   "lernpunkt": "Nachdrucke in Mini-Sets und Kollektionen betreffen meist die günstigen Standardversionen, während Chase-Karten und Special Illustration Rares ihren Wert halten. Wer auf Verdacht verkauft, nimmt also oft Gebühren und Porto in Kauf, ohne etwas dadurch zu gewinnen."
   }
  ]
 }

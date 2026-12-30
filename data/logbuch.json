@@ -2980,5 +2980,415 @@
     "rabatt_prozent": 20
    }
   ]
+ },
+ {
+  "datum": "2026-12-30",
+  "zeit": "07:21",
+  "deals": [
+   {
+    "id": "v1|860227155511|0",
+    "titel": "Pokémon Karte Lusardin Full Art 240/236 Welten im Wandel Deutsch",
+    "preis": 5.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-12T10:49:59.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/860227155511?_skw=pokemon+full+art+deutsch&hash=itemc84988b637:g:lAkAAeSw4w9rHSZb",
+    "bild": "https://i.ebayimg.com/images/g/lAkAAeSw4w9rHSZb/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/lAkAAeSw4w9rHSZb/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/I9oAAeSwnqprHSZb/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "leeviolki",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 103,
+    "gesamt": 6.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 10.39,
+    "gewinn_sicher": 2.5,
+    "einstellen_fuer": 10.99,
+    "nicht_unter": 11.5,
+    "vk_rechnung": {
+     "preis": 10.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.86,
+     "porto": 1.8,
+     "netto": 9.13
+    },
+    "vk_rechnung_sicher": {
+     "preis": 10.39,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.79,
+     "porto": 1.8,
+     "netto": 8.6
+    },
+    "gewinn_bei_einstellpreis": 3.03,
+    "rabatt_prozent": 41,
+    "preisquellen": {
+     "avg7": 10.39,
+     "avg30": 10.75,
+     "trend": 10.74
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Lusardin 240/236 (Welten im Wandel)",
+    "karten_id": "sm12-240",
+    "set": "Welten im Wandel",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/sm/sm12/240/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 11.73,
+     "avg7": 10.39,
+     "avg30": 10.75,
+     "trend": 10.74,
+     "low": 4.98,
+     "stand": "2026-12-29"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 10.39,
+    "gewinn_erwartet": 2.5,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Lusardin+240%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Lusardin+240%2F236+Welten+im+Wandel",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-lusardin-240-236-welten-im-wandel/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Lusardin+240%2F236+Welten+im+Wandel&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Lusardin+240%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 59,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 18,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F5511",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Set und Nummer stimmen mit dem Titel überein und der Verkäufer ist stark (100 %, 103 Bewertungen). Die Qualität liegt mit 59 unter der Grenze von 75, deshalb gibt es kein GO. Der Gewinn von ca. 2,50 € ist klein und hängt an einem Cardmarket-Schnitt, der alle Sprachen und Zustände mischt.",
+    "bild_befund": "Das Angebotsbild zeigt Lusardin mit Full-Art-Artwork, das mit der Referenzkarte 240/236 übereinstimmt. Die Sprache ist laut Titel Deutsch. Das Foto ist klein, deshalb sind Zustand und Oberfläche nicht sicher beurteilbar. Vor dem Kauf Zustand und Set-Symbol selbst prüfen.",
+    "grund_billig": "Privatverkäufer räumt vermutlich eine Sammlung aus. Der Preis liegt bei etwa 57 % des 30-Tage-Schnitts und damit nicht im Verdachtsbereich unter 30 %."
+   },
+   {
+    "id": "v1|920217995758|0",
+    "titel": "Pokémon TCG Bissbark Welten im Wandel CEC 248/236 Deutsch Secret Rare",
+    "preis": 3.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-04T14:02:46.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/920217995758?_skw=pokemon+secret+rare+deutsch&hash=itemd6414449ee:g:JRoAAeSw3yxq1K0u",
+    "bild": "https://i.ebayimg.com/images/g/JRoAAeSw3yxq1K0u/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/JRoAAeSw3yxq1K0u/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/ix8AAeSwa~Rq1K0P/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/Kq0AAeSwb0pq1K0P/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/liwAAeSwlVVq1K0P/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "poketobi27",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 417,
+    "gesamt": 4.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 7.86,
+    "gewinn_sicher": 2.35,
+    "einstellen_fuer": 7.99,
+    "nicht_unter": 9.5,
+    "vk_rechnung": {
+     "preis": 7.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.43,
+     "porto": 1.8,
+     "netto": 6.56
+    },
+    "vk_rechnung_sicher": {
+     "preis": 7.86,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.41,
+     "porto": 1.8,
+     "netto": 6.45
+    },
+    "gewinn_bei_einstellpreis": 2.46,
+    "rabatt_prozent": 48,
+    "preisquellen": {
+     "avg7": 8.16,
+     "avg30": 7.86,
+     "trend": 8.01
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Bissbark 248/236 (Welten im Wandel)",
+    "karten_id": "sm12-248",
+    "set": "Welten im Wandel",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/sm/sm12/248/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 6.0,
+     "avg7": 8.16,
+     "avg30": 7.86,
+     "trend": 8.01,
+     "low": 1.99,
+     "stand": "2026-12-29"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 7.86,
+    "gewinn_erwartet": 2.35,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Bissbark+248%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Bissbark+248%2F236+Welten+im+Wandel",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-bissbark-248-236-welten-im-wandel/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Bissbark+248%2F236+Welten+im+Wandel&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Bissbark+248%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 59,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 18,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F5758",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Titel nennt CEC und Nummer 248/236 und passt damit zum erkannten Set Welten im Wandel. Der Verkäufer ist stark (100 %, 417 Bewertungen). Die Qualität liegt mit 59 unter 75, daher kein GO. Die Preisdaten schwanken stark (avg1 6,00 €, avg7 8,16 €, low 1,99 €), der sichere Gewinn von ca. 2,35 € ist also unsicher.",
+    "bild_befund": "",
+    "grund_billig": "Der Preis liegt unter dem Cardmarket-Schnitt, plausibel durch einen Privatverkäufer, der eine Sammlung auflöst. Es gibt keine deutschen eBay-Vergleiche, die den Preis stützen würden."
+   }
+  ],
+  "bericht": [
+   {
+    "karte": "Glurak ex 199/165 (151)",
+    "gefunden": 61,
+    "vergleichbar": 23,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glurak+ex+199%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-glurak-ex-199-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Glurak+ex+199%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 265.0,
+     "avg7": 378.07,
+     "avg30": 314.94,
+     "trend": 331.23,
+     "low": 198.0,
+     "stand": "2026-12-29"
+    },
+    "vergleichspreis": 405.69
+   },
+   {
+    "karte": "Pikachu ex 238/191 (Stürmische Funken)",
+    "gefunden": 70,
+    "vergleichbar": 29,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu+ex+238%2F191",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-pikachu-ex-238-191/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Pikachu+ex+238%2F191&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 174.99,
+     "avg7": 266.57,
+     "avg30": 232.02,
+     "trend": 217.22,
+     "low": 145.0,
+     "stand": "2026-12-29"
+    },
+    "vergleichspreis": 241.5
+   },
+   {
+    "karte": "Mew ex 205/165 (151)",
+    "gefunden": 140,
+    "vergleichbar": 24,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mew+ex+205%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mew-ex-205-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Mew+ex+205%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 43.83,
+     "avg7": 27.0,
+     "avg30": 17.98,
+     "trend": 26.48,
+     "low": 12.0,
+     "stand": "2026-12-29"
+    },
+    "vergleichspreis": 42.0
+   },
+   {
+    "karte": "Entdecken: „pokemon karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 55,
+    "hinweis": "55 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon holo deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 76,
+    "hinweis": "76 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon ex deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 84,
+    "hinweis": "84 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon illustration rare“",
+    "gefunden": 200,
+    "vergleichbar": 128,
+    "hinweis": "128 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 105,
+    "hinweis": "105 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon special illustration rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 95,
+    "hinweis": "95 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon secret rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 144,
+    "hinweis": "144 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon vmax deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 121,
+    "hinweis": "121 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon v karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 99,
+    "hinweis": "99 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon trainer full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 134,
+    "hinweis": "134 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon gold karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 98,
+    "hinweis": "98 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karmesin purpur karte“",
+    "gefunden": 200,
+    "vergleichbar": 67,
+    "hinweis": "67 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon schwert schild karte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon alternate art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karte nm“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon einzelkarte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Aussortiert (Sicherheit)",
+    "gefunden": 509,
+    "vergleichbar": 0,
+    "hinweis": "kein Set erkennbar: 223 · mehrere Versionen im Set: 83 · Sonderset/Nachdruck im Titel: 67 · anderes Set im Titel: 52 · Karte im Set nicht gefunden: 46 · gegradet: 25 · zu gut, um wahr zu sein: 10 · mehrere Sets im Titel: 3"
+   }
+  ],
+  "kritiker": "Claude hat geprüft",
+  "kasse": 164.66,
+  "sealed": [
+   {
+    "id": "S-dd492e6fb4",
+    "karte": "Pokémon Flinke Fäuste (ME07) Top-Trainer-Box",
+    "titel": "Pokémon Flinke Fäuste (ME07) Top-Trainer-Box",
+    "sprache": "de",
+    "haendler": "KeepSeven (Play! Pokémon Partner Store)",
+    "domain": "keepseven.de",
+    "url": "https://keepseven.de/product-category/expansions-pokemon/flinke-fauste-flowing-fists/",
+    "gesamt": 54.99,
+    "uvp": null,
+    "art": "vorbestellung",
+    "hinweis": "Der Shop zeigt 'Pre-Order' und 'Nicht vorrätig'. Eine offizielle UVP für diese Box habe ich nicht gefunden. Der Preis entspricht der UVP der 30-Jahre-Box (54,99 €), das ist nur ein Vergleichswert. Zum",
+    "quelle": "https://keepseven.de/product-category/expansions-pokemon/flinke-fauste-flowing-fists/",
+    "bekannter_haendler": false,
+    "urteil": "PRÜFEN",
+    "strategie": "liegen lassen",
+    "risiko": 4,
+    "begruendung": "⚠️ Unbekannter Shop (keepseven.de) – Fake-Shop-Gefahr, erst prüfen. 54,99 € entspricht der UVP, aber der Shop zeigt 'Nicht vorrätig', ist unbekannt und verlangt vermutlich Vorkasse. Das ist ein Risiko für nur etwa 6,75 € Gewinn bei 75 € Verkaufspreis (rechnerische Obergrenze, nicht realisiert). Preise neuer Sets fallen nach dem Release oft, weil mehr Ware auf den Markt kommt. Ein Unbekannter bekommt kein GO. Vorbestelle erst, wenn der Shop als Händler bestätigt ist und die Ware lieferbar ist, oder wähle einen bekannten Händler wie das Pokémon Center oder Amazon. Prüfe außerdem Rückgabe und Lieferzusage. Verkaufe nicht vorab auf Basis der hohen eBay-Wunschpreise.",
+    "marktpreis": 74.99,
+    "marktpreis_quelle": "Es gibt noch keinen Cardmarket-Marktpreis, nur Vorbestell-Listenpreise: 74,99 € bei shophotep, 79,89 € im Preisvergleich und 79,90 € bei Gate-to-the-Games. Die eBay-Preise von 99–145 € sind Wunschpreise ohne belegte Verkäufe. Die UVP liegt laut tcgcheck bei 54,99 €.",
+    "gewinn_erwartet": 6.75,
+    "vergleichspreis": 74.99,
+    "rabatt_prozent": 27
+   },
+   {
+    "id": "S-57caa7746b",
+    "karte": "Pokémon Top-Trainer-Box Karmesin & Purpur – Maskerade im Zwielicht (9 Booster, Ogerpon-Promo)",
+    "titel": "Pokémon Top-Trainer-Box Karmesin & Purpur – Maskerade im Zwielicht (9 Booster, Ogerpon-Promo)",
+    "sprache": "de",
+    "haendler": "Amazon",
+    "domain": "mydealz.de",
+    "url": "https://www.mydealz.de/magazin/pokemon-top-trainer-box-amazon-einladung-71037",
+    "gesamt": 49.99,
+    "uvp": 49.99,
+    "art": "einladung",
+    "hinweis": "Die Meldung ist etwa 134 Tage alt, der Status ist also unsicher. Ein mydealz-Verweis von vor etwa 57 Tagen nennt für diese Box 52,99 € per Einladung. Auf der Amazon-Seite prüfen, ob 'Einladung anfrage",
+    "quelle": "https://www.mydealz.de/deals/netto-mit-scottie-pokemon-tcg-top-trainer-box-karmesin-purpur-maskerade-im-zwielicht-9-booster-ab-9-november-im-markt-2863194",
+    "bekannter_haendler": false,
+    "urteil": "PRÜFEN",
+    "strategie": "einladung anfragen",
+    "risiko": 4,
+    "begruendung": "⚠️ Unbekannter Shop (mydealz.de) – Fake-Shop-Gefahr, erst prüfen. Eine Einladung kostet nichts, und die Box liegt mit 49,99 € unter dem Marktpreis. Das gilt aber nur, wenn Amazon sie wirklich freigibt, denn die Meldung ist 134 Tage alt. Rechnung beim Flippen: 66 € Verkaufspreis ergeben nach 11 % Gebühren und 5 € Versand etwa 3–7 € Gewinn, also wenig. Die Box eignet sich daher eher zum Halten: Das Set von 2024 hat gesuchte Karten, und der Preis lag in den letzten 30 Tagen stabil bei etwa 71 €. Lerneffekt: UVP-Käufe bei Amazon sind wiederholbar und risikoarm, auch wenn jeder einzelne Gewinn klein ist. Kaufe nur, wenn der Preis bei der Einladung weiter 49,99 € beträgt (nicht die 52,99 € aus der älteren Meldung). Verkaufe nicht unter ca. 62 €. Einladung musst du selbst auf der Amazon-Seite anfragen.",
+    "marktpreis": 70.0,
+    "marktpreis_quelle": "Cardmarket-Trend 72,47 € (7-Tage-Schnitt 69,82 €, 1-Tages-Schnitt 65,71 €), allerdings mit gemischten Sprachen. DE-Vergleich tcgcheck: 71,91 €. Ich rechne vorsichtig mit ca. 70 €.",
+    "gewinn_erwartet": 5.0,
+    "vergleichspreis": 70.0,
+    "rabatt_prozent": 29,
+    "einladung": true
+   }
+  ]
  }
 ]
