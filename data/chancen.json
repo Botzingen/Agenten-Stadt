@@ -371,6 +371,30 @@
    "muss_stimmen": "Die Karte müsste in genau derselben Variante und Seltenheit nachgedruckt werden. Außerdem müsste sie so häufig sein, dass sie das Angebot spürbar erhöht. Das gilt nur für Karten mit niedrigem Preis und Standard-Holo, am ehesten bei Glumanda 101/100 (25 €). Bisher ist keine unserer drei Karten bestät",
    "naechster_schritt": "Jetzt nichts verkaufen und nichts kaufen. Der Release ist laut Pokezentrum am 15.01.2027. Bisher sind nur etwa 14 der 30 Karten bekannt, und keine davon ist eine unserer drei. Sobald die komplette Liste da ist, gleicht der Besitzer sie in 5 Minuten mit dem Lager ab. Nur bei exakt gleicher Karte und ",
    "lernpunkt": "Nachdrucke in Mini-Sets und Kollektionen betreffen meist die günstigen Standardversionen, während Chase-Karten und Special Illustration Rares ihren Wert halten. Wer auf Verdacht verkauft, nimmt also oft Gebühren und Porto in Kauf, ohne etwas dadurch zu gewinnen."
+  },
+  {
+   "datum": "2026-12-31",
+   "titel": "Turtok- und Machamp-Promos nach Kit-Start beobachten",
+   "art": "beobachten",
+   "news": "Flowing Fists: Blastoise- und Machamp-Promos in Build & Battle Kits",
+   "quelle": "https://www.cbr.com/pokemon-brings-back-blastoise-machamp-4-tcg-releases-coming-january-23/",
+   "was": "Das Turtok-Promo (Blastoise) aus dem Build & Battle Kit auf die Merkliste setzen und ab dem Kit-Start die Preise der ersten Tage verfolgen, ohne vorher Kits einzukaufen.",
+   "warum": "Exklusive Promos aus Kits sind oft kurz nach dem Start gefragt, die Preise schwanken aber stark. Wer erst die ersten Tage beobachtet, erkennt, ob ein Preis nur ein Hype-Peak ist, und vermeidet Fehlkäufe. Der Termin 23. Januar stammt aus einer US-Quelle, der deutsche Termin kann abweichen.",
+   "zeitfenster": "ab Kit-Start am 23. Januar 2027, einige Tage beobachten",
+   "kapital_eur": 0.0,
+   "urteil": "GO",
+   "risiko": 1,
+   "gegenargument": "Das Beobachten bringt selbst keinen Gewinn, und Prerelease-Promos werden meist in großer Menge gedruckt, sodass die Preise nach dem ersten Hype oft fallen.",
+   "muss_stimmen": "Die Preise der ersten Tage lassen sich verlässlich verfolgen. Der deutsche Kit-Termin muss bekannt sein, denn der 23. Januar gilt für die US-Pokémon-Stores. Gekauft wird erst, wenn Preis und Angebot klar sind. Die Karte (MEP 121) heißt auf Deutsch vermutlich anders, daher muss der Suchbegriff der Me",
+   "naechster_schritt": "Turtok-Promo auf die Merkliste setzen und zusätzlich Machamp (MEP 122). Bis zum Kit-Start nichts kaufen und keine Kits vorbestellen. Ab dem 23. Januar die Preise der ersten Tage notieren. Den deutschen Termin und die deutsche Kartenbezeichnung vorher prüfen, damit der Suchbegriff passt.",
+   "lernpunkt": "Die News ist offiziell bestätigt: Pokémon.com hat die vier Promos Blastoise, Machamp, Falinks und Persian vorgestellt, und jede Box enthält zufällig eines davon. Weil Kit-Promos in großen Mengen gedruckt werden, fallen ihre Preise oft nach dem Hype. Beobachten kostet nichts, und es zeigt dir, wie so",
+   "merkliste": {
+    "name": "Turtok Promo (Flowing Fists Build & Battle Kit)",
+    "suchbegriff": "Turtok Promo Flinke Fäuste",
+    "muss_enthalten": [
+     "Turtok"
+    ]
+   }
   }
  ]
 }

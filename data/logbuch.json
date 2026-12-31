@@ -3390,5 +3390,628 @@
     "einladung": true
    }
   ]
+ },
+ {
+  "datum": "2026-12-31",
+  "zeit": "07:23",
+  "deals": [
+   {
+    "id": "v1|880032631508|0",
+    "titel": "Seedraking 85/95 HGSS Entfesselt Prime Gold Pokemon TCG Karte",
+    "preis": 19.99,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-10-19T22:26:23.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/880032631508?_skw=pokemon+gold+karte+deutsch&hash=itemcce6084ad4:g:NnIAAeSw6C9q1pjL",
+    "bild": "https://i.ebayimg.com/images/g/NnIAAeSw6C9q1pjL/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/NnIAAeSw6C9q1pjL/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/hacAAeSw8tZq1pjL/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "cool_story",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 9,
+    "gesamt": 21.09,
+    "sprache_erkannt": "unbekannt",
+    "verkauf_sicher": 49.43,
+    "gewinn_sicher": 21.96,
+    "einstellen_fuer": 82.99,
+    "nicht_unter": 29.0,
+    "vk_rechnung": {
+     "preis": 82.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 10.07,
+     "porto": 4.5,
+     "netto": 72.92
+    },
+    "vk_rechnung_sicher": {
+     "preis": 49.43,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 6.38,
+     "porto": 4.5,
+     "netto": 43.05
+    },
+    "gewinn_bei_einstellpreis": 51.83,
+    "rabatt_prozent": 57,
+    "preisquellen": {
+     "avg7": 92.47,
+     "avg30": 49.43,
+     "trend": 72.27
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Seedraking 85/95 (Entfesselt)",
+    "karten_id": "hgss2-85",
+    "set": "Entfesselt",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/hgss/hgss2/85/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 361.83,
+     "avg7": 92.47,
+     "avg30": 49.43,
+     "trend": 72.27,
+     "low": 1.9,
+     "stand": "2026-12-31"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 49.43,
+    "gewinn_erwartet": 21.96,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Seedraking+85%2F95+Entfesselt+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Seedraking+85%2F95+Entfesselt",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-seedraking-85-95-entfesselt/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Seedraking+85%2F95+Entfesselt&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Seedraking+85%2F95+Entfesselt+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 48,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 8,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F1508",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 5,
+    "begruendung": "Qualität 48/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände, Sprache unklar"
+   },
+   {
+    "id": "v1|307360880587|0",
+    "titel": "Pokémon TCG Klarins Abenteuer 236/182 Ewige Rivalen Trainer Full Art Holo DE",
+    "preis": 18.0,
+    "auktion": true,
+    "gebote": 0,
+    "ende": "2027-01-06T16:34:45.000Z",
+    "start": "2026-12-30T16:34:45.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/307360880587?_skw=pokemon+trainer+full+art+deutsch&hash=item479022d7cb:g:j3cAAeSw--xrNTHu",
+    "bild": "https://i.ebayimg.com/images/g/j3cAAeSw--xrNTHu/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/j3cAAeSw--xrNTHu/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/NagAAeSwwkZrNTHn/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/NcIAAeSwAOxrNTHq/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/NYgAAeSwW49rNTHr/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "jobri_871994",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 199,
+    "gesamt": 19.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 32.71,
+    "gewinn_sicher": 9.07,
+    "einstellen_fuer": 34.99,
+    "nicht_unter": 26.5,
+    "vk_rechnung": {
+     "preis": 34.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 4.79,
+     "porto": 4.5,
+     "netto": 30.2
+    },
+    "vk_rechnung_sicher": {
+     "preis": 32.71,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 4.54,
+     "porto": 4.5,
+     "netto": 28.17
+    },
+    "gewinn_bei_einstellpreis": 11.1,
+    "rabatt_prozent": 42,
+    "preisquellen": {
+     "avg7": 36.31,
+     "avg30": 36.68,
+     "trend": 32.71
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Klarins Abenteuer 236/182 (Ewige Rivalen)",
+    "karten_id": "sv10-236",
+    "set": "Ewige Rivalen",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/sv/sv10/236/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 32.0,
+     "avg7": 36.31,
+     "avg30": 36.68,
+     "trend": 32.71,
+     "low": 18.0,
+     "stand": "2026-12-30"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 32.71,
+    "gewinn_erwartet": 9.07,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Klarins+Abenteuer+236%2F182+Ewige+Rivalen+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Klarins+Abenteuer+236%2F182+Ewige+Rivalen",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-klarins-abenteuer-236-182-ewige-rivalen/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Klarins+Abenteuer+236%2F182+Ewige+Rivalen&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Klarins+Abenteuer+236%2F182+Ewige+Rivalen+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 51,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 18,
+     "markt": 12
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F0587",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Qualität 51/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|920135723664|0",
+    "titel": "Pokémon Glumanda 101/100 – Sturmtief – Secret Rare Holo – Deutsch 2008",
+    "preis": 34.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-11-12T17:27:13.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/920135723664?_skw=pokemon+secret+rare+deutsch&hash=itemd63c5cea90:g:jisAAeSwGhBq9faP",
+    "bild": "https://i.ebayimg.com/images/g/jisAAeSwGhBq9faP/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/jisAAeSwGhBq9faP/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/j0UAAeSw5Dxq9fY4/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "maximkupik",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 14,
+    "gesamt": 35.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 50.0,
+    "gewinn_sicher": 8.45,
+    "einstellen_fuer": 52.99,
+    "nicht_unter": 44.5,
+    "vk_rechnung": {
+     "preis": 52.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 6.77,
+     "porto": 4.5,
+     "netto": 46.22
+    },
+    "vk_rechnung_sicher": {
+     "preis": 50.0,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 6.45,
+     "porto": 4.5,
+     "netto": 43.55
+    },
+    "gewinn_bei_einstellpreis": 11.12,
+    "rabatt_prozent": 30,
+    "preisquellen": {
+     "avg7": 50.0,
+     "avg30": 56.47,
+     "trend": 54.35
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Glumanda 101/100 (Sturmtief)",
+    "karten_id": "dp7-101",
+    "set": "Sturmtief",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": null,
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 40.0,
+     "avg7": 50.0,
+     "avg30": 56.47,
+     "trend": 54.35,
+     "low": 17.0,
+     "stand": "2026-12-31"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 50.0,
+    "gewinn_erwartet": 8.45,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glumanda+101%2F100+Sturmtief+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glumanda+101%2F100+Sturmtief",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-glumanda-101-100-sturmtief/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Glumanda+101%2F100+Sturmtief&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Glumanda+101%2F100+Sturmtief+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 50,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 13,
+     "markt": 16
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F3664",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 5,
+    "begruendung": "Qualität 50/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|227683884858|0",
+    "titel": "Pokémon TCG Entei GX 71/73 Deutsch Schimmernde Legenden Basis KP 180 Holo",
+    "preis": 3.69,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-29T21:43:01.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/227683884858?_skw=pokemon+full+art+deutsch&hash=item3503045f3a:g:XnsAAeSw7LprNClN",
+    "bild": "https://i.ebayimg.com/images/g/XnsAAeSw7LprNClN/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/XnsAAeSw7LprNClN/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/YQ0AAeSwQVlrNClN/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "chaosca99",
+    "bewertung_prozent": 0.0,
+    "bewertung_anzahl": 0,
+    "gesamt": 4.79,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 9.72,
+    "gewinn_sicher": 3.21,
+    "einstellen_fuer": 9.99,
+    "nicht_unter": 10.0,
+    "vk_rechnung": {
+     "preis": 9.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.75,
+     "porto": 1.8,
+     "netto": 8.24
+    },
+    "vk_rechnung_sicher": {
+     "preis": 9.72,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 1.72,
+     "porto": 1.8,
+     "netto": 8.0
+    },
+    "gewinn_bei_einstellpreis": 3.45,
+    "rabatt_prozent": 51,
+    "preisquellen": {
+     "avg7": 10.02,
+     "avg30": 9.92,
+     "trend": 9.72
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Entei GX 71/73 (Schimmernde Legenden)",
+    "karten_id": "sm3.5-71",
+    "set": "Schimmernde Legenden",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/sm/sm3.5/71/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 12.25,
+     "avg7": 10.02,
+     "avg30": 9.92,
+     "trend": 9.72,
+     "low": 2.9,
+     "stand": "2026-12-31"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 9.72,
+    "gewinn_erwartet": 3.21,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Entei+GX+71%2F73+Schimmernde+Legenden+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Entei+GX+71%2F73+Schimmernde+Legenden",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-entei-gx-71-73-schimmernde-legenden/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Entei+GX+71%2F73+Schimmernde+Legenden&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Entei+GX+71%2F73+Schimmernde+Legenden+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 50,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 10,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F4858",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 5,
+    "begruendung": "Qualität 50/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|407306976005|0",
+    "titel": "Gladio (CIN 109) Aufziehen der Sturmröte Full Art Trainer 109/111 Deutsch",
+    "preis": 7.49,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-10-21T19:24:38.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/407306976005?_skw=pokemon+trainer+full+art+deutsch&hash=item5ed5633b05:g:WxoAAeSwZxNq2RDI",
+    "bild": "https://i.ebayimg.com/images/g/WxoAAeSwZxNq2RDI/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/WxoAAeSwZxNq2RDI/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/X2cAAeSwv71q2RDK/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "sonnenschein123_2",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 339,
+    "gesamt": 8.59,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 12.98,
+    "gewinn_sicher": 2.31,
+    "einstellen_fuer": 13.99,
+    "nicht_unter": 14.5,
+    "vk_rechnung": {
+     "preis": 13.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 2.19,
+     "porto": 1.8,
+     "netto": 11.8
+    },
+    "vk_rechnung_sicher": {
+     "preis": 12.98,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 2.08,
+     "porto": 1.8,
+     "netto": 10.9
+    },
+    "gewinn_bei_einstellpreis": 3.21,
+    "rabatt_prozent": 34,
+    "preisquellen": {
+     "avg7": 13.79,
+     "avg30": 14.81,
+     "trend": 12.98
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Gladio 109/111 (Aufziehen der Sturmröte)",
+    "karten_id": "sm4-109",
+    "set": "Aufziehen der Sturmröte",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/sm/sm4/109/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 11.5,
+     "avg7": 13.79,
+     "avg30": 14.81,
+     "trend": 12.98,
+     "low": 4.79,
+     "stand": "2026-12-31"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 12.98,
+    "gewinn_erwartet": 2.31,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Gladio+109%2F111+Aufziehen+der+Sturmr%C3%B6te+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Gladio+109%2F111+Aufziehen+der+Sturmr%C3%B6te",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-gladio-109-111-aufziehen-der-sturmr%C3%B6te/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Gladio+109%2F111+Aufziehen+der+Sturmr%C3%B6te&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Gladio+109%2F111+Aufziehen+der+Sturmr%C3%B6te+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 51,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 18,
+     "markt": 12
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F6005",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Qualität 51/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   }
+  ],
+  "bericht": [
+   {
+    "karte": "Glurak ex 199/165 (151)",
+    "gefunden": 60,
+    "vergleichbar": 22,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glurak+ex+199%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-glurak-ex-199-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Glurak+ex+199%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 289.0,
+     "avg7": 384.33,
+     "avg30": 316.94,
+     "trend": 324.2,
+     "low": 198.0,
+     "stand": "2026-12-30"
+    },
+    "vergleichspreis": 406.19
+   },
+   {
+    "karte": "Pikachu ex 238/191 (Stürmische Funken)",
+    "gefunden": 70,
+    "vergleichbar": 29,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu+ex+238%2F191",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-pikachu-ex-238-191/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Pikachu+ex+238%2F191&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 425.0,
+     "avg7": 316.18,
+     "avg30": 238.39,
+     "trend": 253.85,
+     "low": 145.0,
+     "stand": "2026-12-31"
+    },
+    "vergleichspreis": 241.5
+   },
+   {
+    "karte": "Mew ex 205/165 (151)",
+    "gefunden": 137,
+    "vergleichbar": 25,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mew+ex+205%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mew-ex-205-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Mew+ex+205%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 17.54,
+     "avg7": 24.66,
+     "avg30": 18.0,
+     "trend": 26.1,
+     "low": 12.0,
+     "stand": "2026-12-30"
+    },
+    "vergleichspreis": 42.0
+   },
+   {
+    "karte": "Entdecken: „pokemon karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 52,
+    "hinweis": "52 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon holo deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 66,
+    "hinweis": "66 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon ex deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 86,
+    "hinweis": "86 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon illustration rare“",
+    "gefunden": 200,
+    "vergleichbar": 128,
+    "hinweis": "128 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 111,
+    "hinweis": "111 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon special illustration rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 105,
+    "hinweis": "105 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon secret rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 141,
+    "hinweis": "141 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon vmax deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 113,
+    "hinweis": "113 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon v karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 90,
+    "hinweis": "90 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon trainer full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 129,
+    "hinweis": "129 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon gold karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 94,
+    "hinweis": "94 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karmesin purpur karte“",
+    "gefunden": 200,
+    "vergleichbar": 96,
+    "hinweis": "96 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon schwert schild karte“",
+    "gefunden": 200,
+    "vergleichbar": 76,
+    "hinweis": "76 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon alternate art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 29,
+    "hinweis": "29 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karte nm“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon einzelkarte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Aussortiert (Sicherheit)",
+    "gefunden": 642,
+    "vergleichbar": 0,
+    "hinweis": "kein Set erkennbar: 260 · mehrere Versionen im Set: 121 · Sonderset/Nachdruck im Titel: 99 · anderes Set im Titel: 60 · Karte im Set nicht gefunden: 53 · gegradet: 36 · zu gut, um wahr zu sein: 10 · mehrere Sets im Titel: 2 · mehrdeutig: 1"
+   }
+  ],
+  "kritiker": "Claude-Fehler, nur Regelprüfung: Keine JSON-Antwort erhalten",
+  "kasse": 163.77,
+  "sealed": []
  }
 ]

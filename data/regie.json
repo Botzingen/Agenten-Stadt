@@ -16,8 +16,8 @@
    ],
    "status": "aktiv",
    "herkunft": "regisseur",
-   "gesendet": 0,
-   "zuletzt": ""
+   "gesendet": 1,
+   "zuletzt": "2026-12-31"
   }
  ],
  "anweisungen": [
@@ -161,6 +161,14 @@
    "art": "wunsch",
    "format": "Dein Wunsch",
    "titel": ""
+  },
+  {
+   "datum": "2026-12-31",
+   "art": "format",
+   "format": "Der Stadtrat tagt",
+   "titel": "",
+   "format_id": "F1",
+   "folge": 1
   }
  ],
  "antworten": [

@@ -1092,6 +1092,106 @@
     "Wärst du bereit, 5–10 Vereinsvorstände aus deinem Umfeld persönlich zu fragen, ob sie etwa 99 € im Jahr für so einen Förder-Radar zahlen würden?"
    ],
    "neues_projekt": "P2"
+  },
+  {
+   "datum": "2026-12-31",
+   "projekt": "P2",
+   "projekt_titel": "Pflegegrad-Mappe: ehrlich geprüft",
+   "thema": "Erstanalyse P2",
+   "frei": false,
+   "ideen": [],
+   "bewertungen": [],
+   "kurzfassung": "Die Idee stammt von der Werkstatt, nicht vom Besitzer. Sie passt nicht zu seinem Fokus (Fußball-Erinnerungsprodukte). Der Bedarf ist echt, aber der Markt ist mit kostenlosen Pflegetagebüchern und Widerspruchs-Mustern überfüllt. Für das geplante 19–39 € gibt es kaum Zahlungsbereitschaft. Der Widerspruchsteil hat ein Rechtsrisiko (RDG), und die Zielgruppe ist in einer Notlage und besonders sensibel. Empfehlung: nur parken oder höchstens als sehr kleiner Nebentest (Tagebuch und Checkliste ohne Widerspruchsbriefe). Der Fußball-Auftrag hat Vorrang.",
+   "fragen": [
+    "Soll die Werkstatt „Pflegegrad-Mappe: ehrlich geprüft“ (P2) weiterverfolgen? Kritiker: verwerfen, Umsetzbarkeit 2/10"
+   ],
+   "analyse": {
+    "umsetzbarkeit": 2,
+    "grund": "Technisch wäre das Paket mit Claude schnell gebaut (Sheet und PDF). Fachlich fehlt dem Besitzer aber das Pflege- und Sozialrechtswissen, und ein bezahltes Gegenlesen plus Rechtscheck würde das kleine Budget belasten. Hinzu kommt, dass das Thema nicht zu seinem Auftrag passt.",
+    "urteil": "verwerfen",
+    "einwand": "Die Erstanalyse ist im Kern richtig, aber zu milde: 'Parken' oder ein 'kleiner Nebentest' würde Zeit und Geld vom Fußball-Auftrag abziehen, der gerade erst Richtung bekommen hat (30-€-Musterdrucke freigegeben). Außerdem ist die Quelle ein allgemeiner Blogartikel über Notion-Vorlagen und belegt keine Nachfrage für ein Pflegegrad-Paket zu 19–39 €.",
+    "risiko": "Rechtliche und ethische Haftung: Widerspruchsmuster und Begutachtungstipps für Menschen in einer Notlage grenzen an Rechtsdienstleistung (RDG) und können bei Fehlern echten Schaden anrichten, während der Besitzer weder Fachwissen noch Budget für Gegenlesen und Rechtscheck hat.",
+    "bedingung": "Kein eigener Test. Die Idee würde nur dann neu geprüft, wenn der Besitzer sie ausdrücklich selbst will und eine Pflegeberatung als Partner kostenlos mitarbeitet. Bis dahin gilt: Fußball-Test (Musterdrucke, Herrenteams, Einzelversand) zuerst.",
+    "beitrag": ""
+   }
+  },
+  {
+   "datum": "2026-12-31",
+   "projekt": "P0",
+   "projekt_titel": "Amateurfußball – Print on Demand",
+   "thema": "Produkte",
+   "frei": false,
+   "ideen": [
+    {
+     "titel": "Saison-Awards: Spaßpreise statt Spielbericht",
+     "beschreibung": "Das Produkt sind Auszeichnungskarten für Herrenteams, zum Beispiel „Dauerbrenner“, „Kabinen-DJ“, „Goldene Grätsche“ oder „Pechvogel des Jahres“. Der Trainer oder Kapitän bestellt 3–6 Stück für die Saisonabschlussfeier. Pro Karte braucht es nur Name, Kategorie und einen Satz, also keine Spieldaten und kein Foto. Das ist wahrscheinlich das datenärmste Einstiegsprodukt, und es passt zu deiner Richtung „Auszeichnung für den Spieler“. Der Haken: Ob Trainer dafür zahlen, ist unbewiesen. Das klären die Organisatoren-Gespräche, und der Zeitpunkt ist eher Frühjahr oder Sommer.",
+     "aufwand": "klein",
+     "kosten": "Im Test 0 €. Die Druckkosten pro Karte sind noch unbekannt und kommen aus den Anbieteranfragen.",
+     "wild": false,
+     "id": "I52"
+    },
+    {
+     "titel": "Geschenkfertig: Karte im Umschlag mit Anlassbrief",
+     "beschreibung": "Neben der Karte bekommt der Schenkende einen fertigen Geschenkumschlag mit kurzem Glückwunschtext, zum Beispiel „Zum 100. Spiel“. Wer ein Geschenk sucht, will meist nichts mehr basteln. Wir testen, ob Verpackung und Text die Karte wertvoller wirken lassen als die Karte allein. Das Warum: Ein Geschenk, das sofort übergabefertig ankommt, ist leichter zu kaufen und kann einen höheren Preis tragen. Ob Kunden das wirklich so sehen, ist bisher eine Annahme. Der Mockup-Test kann sie prüfen, indem du „nur Karte“ gegen „Karte im Umschlag“ zeigst.",
+     "aufwand": "klein",
+     "kosten": "Im Test 0 € (Mockup). Material und Versandgewicht sind noch zu klären.",
+     "wild": false,
+     "id": "I53"
+    },
+    {
+     "titel": "Alte-Herren-Reunion-Edition: Meistermannschaft von damals",
+     "beschreibung": "Ehemalige Mitspieler einer Herrenmannschaft, etwa einer Meistersaison vor 10 oder 20 Jahren, bekommen zum Jubiläumstreffen ein Set. Jede Karte trägt eine Erinnerung an das Spiel von damals, zum Beispiel das Aufstiegsspiel. Der Anlass ist emotional, und ein Organisator bestellt gleich mehrere Karten. Die Daten stammen aus den Erinnerungen der Beteiligten, nicht von fussball.de. Die Fotos sind das Risiko, weil Rechte und Einwilligungen bei alten Mannschaftsfotos unklar sind. Deshalb zuerst nur Text und Farben.",
+     "aufwand": "mittel",
+     "kosten": "Im Test 0 €. Die Kosten für Sets hängen von den Druckpreisen ab, die noch fehlen.",
+     "wild": false,
+     "id": "I54"
+    },
+    {
+     "titel": "Wimpeltausch 2.0: Kapitänskarte beim Rückspiel",
+     "beschreibung": "Im Fußball gibt es die Tradition, vor dem Spiel Wimpel zu tauschen. Wir übertragen sie auf Amateur-Herrenteams: Vor dem Rückspiel überreicht jeder Kapitän dem gegnerischen Kapitän eine Karte mit Spielbericht des Hinspiels (Datum, Ort, Ergebnis, ein Satz). Das ergibt ein Ritual, ein Foto für Social Media und einen Sammelreiz, weil man die Karten der Liga zusammentragen will. Der Funke ist, dass zwei Teams gleichzeitig kaufen und jede Saison neu bestellt wird. Es ist zu groß für den Start, denn es braucht Absprachen mit Gegnern und Vereinen, und Wappen bleiben tabu. Zuerst reicht ein Testlauf mit einem befreundeten Team.",
+     "aufwand": "groß",
+     "kosten": "Im Test 0 € als Gespräch mit einem Kapitän. Die Kosten für Karten pro Spiel sind unbekannt.",
+     "wild": true,
+     "id": "I55"
+    }
+   ],
+   "bewertungen": [
+    {
+     "titel": "Saison-Awards: Spaßpreise statt Spielbericht",
+     "urteil": "verbessern",
+     "einwand": "Datenarm und passend zur Richtung „Auszeichnung“, aber ob Trainer oder Kassenwart dafür zahlen, ist unbewiesen. Die Saison endet erst im Frühjahr oder Sommer, und Spaßpreise mit Namen sind keine „Erinnerung an ein echtes Spiel“. Dadurch fällt unsere mögliche Marktlücke, der echte Spielbericht, weg. Ein Pechvogel-Preis kann außerdem Mitspieler bloßstellen.",
+     "verbessern": "Nicht als Einstiegsprodukt, sondern als Zusatz zur Meilenstein-Karte testen. Zuerst nur in den Organisatoren-Gesprächen fragen: „Würdet ihr so etwas zusätzlich zum Pokal vergeben, und was gebt ihr bisher aus?“ Dafür 2–3 Beispielkategorien auf einem Mockup zeigen. Nur positive oder neutrale Kategorien (Dauerbrenner, Kapitän, Mr. Zuverlässig) und keine bloßstellenden, damit niemand verletzt wird. Eine Bestellung gibt es erst nach Stufe B. Die ersten Karten sind digital und ohne Foto. Aktueller Stand: Das Einstiegsprodukt bleibt die Meilenstein-Karte, weil Käufer dort Privatpersonen sind und der Anlass jederzeit eintreten kann, nicht nur zum Saisonende.",
+     "id": "I52"
+    },
+    {
+     "titel": "Geschenkfertig: Karte im Umschlag mit Anlassbrief",
+     "urteil": "verbessern",
+     "einwand": "Der Gedanke ist gut: Wer schenkt, will nichts mehr basteln. Aber ein eigener Umschlag bedeutet Material, Handarbeit und Versandgewicht, und bei einem Print-on-Demand-Anbieter geht das oft gar nicht. Ob Kunden mehr zahlen, ist eine Annahme.",
+     "verbessern": "Zuerst nur digital testen: Im Mockup-Test „nur Karte“ gegen „Karte mit Glückwunschtext auf einer Grußkarte“ zeigen und fragen, welche sie verschenken würden. Prüfen, ob ein Druckanbieter Grußkarten mit Umschlag oder eine Klappkarte anbietet. Dann wäre die Verpackung Teil des Drucks, ohne Handarbeit von dir. Den Glückwunschtext mit Claude vorschlagen lassen, das kostet keine Zeit. Verpackung nur ins Konzept aufnehmen, wenn sie weniger als einige Minuten pro Karte kostet. Das kommt aus deiner Zeitmessung.",
+     "id": "I53"
+    },
+    {
+     "titel": "Alte-Herren-Reunion-Edition: Meistermannschaft von damals",
+     "urteil": "parken",
+     "einwand": "Der Anlass ist emotional, aber die Idee ist zu früh: Die Erinnerungen vieler Personen müssen gesammelt werden, Daten und Fotos von Dritten bringen Datenschutzaufwand, und die Treffen finden selten statt. Das Wiederholungspotenzial ist gering, und für 5–10 Stunden pro Woche ist der Abstimmungsaufwand mit mehreren Beteiligten hoch.",
+     "verbessern": "Auf den Ideen-Parkplatz. Der gute Kern: Ein Organisator bestellt mehrere Karten auf einmal, das ist der Mannschafts-Set-Gedanke, der schon im Ausbau steht. Wenn die ersten Einzelkarten laufen, kann man einen Reunion-Anlass als einmaligen Sonderfall testen, mit einer Mannschaft aus dem eigenen Umfeld, nur Text und Farben, ohne Fotos.",
+     "id": "I54"
+    },
+    {
+     "titel": "Wimpeltausch 2.0: Kapitänskarte beim Rückspiel",
+     "urteil": "parken",
+     "einwand": "Charmantes Ritual, aber zu groß für den Start. Es braucht zwei Vereine, Absprachen, Vereinsentscheidungen und wahrscheinlich Wappen, und der Käufer wäre ein Verein oder Kapitän mit knapper Kasse. Spieldaten des Gegners werden hier auch Teil der Karte, was datenschutzrechtlich schwieriger ist als bei eigenen Spielern.",
+     "verbessern": "Parken. Der gute Kern ist der Sammelreiz und das Foto bei der Übergabe als natürliche Werbung. Das lässt sich später als Gegner-Karte testen, die im Konzept bereits als späterer Test steht. Zuerst genügt ein Gespräch mit einem befreundeten Kapitän, ohne Aufwand und ohne Kosten: „Würdest du das machen?“ Mehr nicht, solange keine Einzelverkäufe laufen.",
+     "id": "I55"
+    }
+   ],
+   "kurzfassung": "Das stärkste Einstiegsprodukt bleibt die Meilenstein-Karte mit echtem Spielbericht auf der Rückseite, als Geschenk für erwachsene Herrenspieler. Saison-Auszeichnungen für Teams (nur positive Kategorien) prüfen wir zunächst nur in Gesprächen mit Trainern. Eine geschenkfertige Klappkarte testen wir digital im Mockup-Test, ohne Handarbeit. Die Reunion-Edition und der Wimpeltausch sind geparkt. Verkauft wird erst nach Stufe A und B.",
+   "fragen": [
+    "Soll die Meilenstein-Karte bis zu den ersten Verkäufen das einzige Einstiegsprodukt bleiben, während Saison-Auszeichnungen und Sets nur in Gesprächen geprüft werden?",
+    "Soll die geschenkfertige Klappkarte (Karte mit Glückwunschtext) im Mockup-Test gegen die einfache Karte antreten?",
+    "Kennst du in deinem Umfeld mindestens einen Trainer oder Kapitän eines Herrenteams, den du für ein kurzes Gespräch über Auszeichnungen ansprechen würdest?"
+   ],
+   "neues_projekt": ""
   }
  ],
  "berichte": {
@@ -1124,8 +1224,8 @@
    "haupt": true,
    "status": "aktiv",
    "konzept": "ideen/konzept.md",
-   "themen_nr": 8,
-   "zuletzt": "2026-12-29",
+   "themen_nr": 9,
+   "zuletzt": "2026-12-31",
    "richtung": [
     {
      "datum": "2026-12-23",
@@ -1149,17 +1249,21 @@
   },
   {
    "id": "P2",
-   "titel": "Pflegegrad-Mappe: Pflegetagebuch, Antrags- und Widerspruchsv",
+   "titel": "Pflegegrad-Mappe: ehrlich geprüft",
    "idee": "Pflegegrad-Mappe: Pflegetagebuch, Antrags- und Widerspruchsvorlagen als Sheets/Notion-Paket\nAngehörige, die gerade einen Pflegegrad beantragen, brauchen ein Pflegetagebuch, eine Checkliste zur Begutachtung (MD), Fristenübersicht und Musterbriefe für den Widerspruch. Das ist ein Life-Admin-Paket für genau diesen Lebensmoment, nicht eine allgemeine Produktivitäts-Vorlage. Laut der Recherche verkaufen sich Life-Admin-Vorlagen auf Etsy und Gumroad am schnellsten, und spezifische Zielgruppen wachsen, während generische Vorlagen zurückgehen. Verdient wird mit Einmalkauf (19–39 €) und einem Upsell-Paket für jedes weitere Jahr. Der Text braucht einen Rechtshinweis und eine Prüfung durch eine Pflegeberatung.\nVerbesserung vom Kritiker: Nicht 'alles für Pflege' verkaufen, sondern den Moment 'Begutachtung in 2–4 Wochen': Tagebuch, Gutachter-Vorbereitung, Widerspruch bei zu niedrigem Grad, als druckbares PDF plus Google Sheet (Notion ist für Angehörige zu technisch). Erst eine Landingpage mit Vorverkauf testen, bevor alles gebaut ist. Das Gegenlesen durch eine Pflegeberaterin kostet etwas, wird aber zum Verkaufsargument. Vertrieb über Pflegestützpunkte, Selbsthilfegruppen und Facebook-Gruppen für pflegende Angehörige. Die Texte als allgemeine Muster mit Hinweis formulieren, nicht als Einzelfall-Empfehlung.\nGefunden hier: https://kupkaike.com/blog/best-selling-notion-templates-etsy-gumroad-2026",
-   "status": "neu",
+   "status": "aktiv",
    "eingang": "2026-12-30",
    "konzept": "ideen/projekte/P2.md",
    "themen_nr": 0,
-   "herkunft": "werkstatt"
+   "herkunft": "werkstatt",
+   "umsetzbarkeit": 2,
+   "kritiker": "verwerfen",
+   "kurzfassung": "Die Idee stammt von der Werkstatt, nicht vom Besitzer. Sie passt nicht zu seinem Fokus (Fußball-Erinnerungsprodukte). Der Bedarf ist echt, aber der Markt ist mit kostenlosen Pflegetagebüchern und Widerspruchs-Mustern überfüllt. Für das geplante 19–39 € gibt es kaum Zahlungsbereitschaft. Der Widerspruchsteil hat ein Rechtsrisiko (RDG), und die Zielgruppe ist in einer Notlage und besonders sensibel. Empfehlung: nur parken oder höchstens als sehr kleiner Nebentest (Tagebuch und Checkliste ohne Widerspruchsbriefe). Der Fußball-Auftrag hat Vorrang.",
+   "analysiert": "2026-12-31"
   }
  ],
  "briefkasten_issue": 1,
- "zeiger": 9,
+ "zeiger": 10,
  "blick_nr": 7,
  "parkplatz": [
   {
@@ -1359,9 +1463,27 @@
    "potenzial": 7,
    "einwand": "Ehrenamtliche Vorstände zahlen ungern, und veraltete oder falsche Fristen zerstören schnell das Vertrauen. Teilweise gibt es schon kostenlose Quellen (Förderdatenbank des Bundes, Sportbünde).",
    "wild": false
+  },
+  {
+   "id": "I54",
+   "titel": "Alte-Herren-Reunion-Edition: Meistermannschaft von damals",
+   "beschreibung": "Ehemalige Mitspieler einer Herrenmannschaft, etwa einer Meistersaison vor 10 oder 20 Jahren, bekommen zum Jubiläumstreffen ein Set. Jede Karte trägt eine Erinnerung an das Spiel von damals, zum Beispiel das Aufstiegsspiel. Der Anlass ist emotional, und ein Organisator bestellt gleich mehrere Karten. Die Daten stammen aus den Erinnerungen der Beteiligten, nicht von fussball.de. Die Fotos sind das Risiko, weil Rechte und Einwilligungen bei alten Mannschaftsfotos unklar sind. Deshalb zuerst nur Tex",
+   "datum": "2026-12-31",
+   "potenzial": null,
+   "einwand": "Der Anlass ist emotional, aber die Idee ist zu früh: Die Erinnerungen vieler Personen müssen gesammelt werden, Daten und Fotos von Dritten bringen Datenschutzaufwand, und die Treffen finden selten statt. Das Wiederholungspotenzial ist gerin",
+   "wild": false
+  },
+  {
+   "id": "I55",
+   "titel": "Wimpeltausch 2.0: Kapitänskarte beim Rückspiel",
+   "beschreibung": "Im Fußball gibt es die Tradition, vor dem Spiel Wimpel zu tauschen. Wir übertragen sie auf Amateur-Herrenteams: Vor dem Rückspiel überreicht jeder Kapitän dem gegnerischen Kapitän eine Karte mit Spielbericht des Hinspiels (Datum, Ort, Ergebnis, ein Satz). Das ergibt ein Ritual, ein Foto für Social Media und einen Sammelreiz, weil man die Karten der Liga zusammentragen will. Der Funke ist, dass zwei Teams gleichzeitig kaufen und jede Saison neu bestellt wird. Es ist zu groß für den Start, denn es",
+   "datum": "2026-12-31",
+   "potenzial": null,
+   "einwand": "Charmantes Ritual, aber zu groß für den Start. Es braucht zwei Vereine, Absprachen, Vereinsentscheidungen und wahrscheinlich Wappen, und der Käufer wäre ein Verein oder Kapitän mit knapper Kasse. Spieldaten des Gegners werden hier auch Teil",
+   "wild": true
   }
  ],
- "idee_nr": 51,
+ "idee_nr": 55,
  "briefkasten_id": 8032762563,
  "stimmen": {
   "I5": {

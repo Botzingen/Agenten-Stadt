@@ -47,7 +47,10 @@
   "httpspokezentrumdepokemonkartennewspokemonvalentinstagkollektionerstekartenenthuellt": "2026-12-30",
   "httpslostzoneleaguecomnewspokemontcgstandardrotation": "2026-12-30",
   "httpstcginvestioblogdestinedrivalsoutofprint": "2026-12-30",
-  "httpswwwrestockrapppokemonrestocks": "2026-12-30"
+  "httpswwwrestockrapppokemonrestocks": "2026-12-30",
+  "httpswwwpikawizcomguidespsamegahyperraregrading": "2026-12-31",
+  "httpspccgradingcomenblogpokemonvalentinesbox2027releasedatepricecards": "2026-12-31",
+  "httpswwwcbrcompokemonbringsbackblastoisemachamp4tcgreleasescomingjanuary23": "2026-12-31"
  },
  "archiv": [
   {
@@ -529,6 +532,36 @@
    "auswirkung": "Sichtbare Nachschübe wirken wie ein Preisdeckel auf US-Sealed. Importpreise für Deutschland sollte man mit den EU-Marktpreisen vergleichen, bevor man etwas einkauft.",
    "wichtig": false,
    "gefunden": "2026-12-30"
+  },
+  {
+   "titel": "PSA und Beckett graden englische Gold-Mega-Hyper-Rares nicht mehr",
+   "kurz": "PSA nimmt seit dem 25. November 2026 keine englischen Mega Hyper Rares mehr zum Grading an. Beckett und TAG haben ebenfalls gestoppt, CGC vergibt nur noch „Authentic“. Grund laut PSA: Ein Produktionsfehler kann die Goldfolie mit der Zeit verblassen oder fleckig werden lassen. Die Meldung ist älter als ein paar Tage, aber noch relevant.",
+   "kategorie": "Markt",
+   "datum": "2026-12-15",
+   "quelle": "https://www.pikawiz.com/guides/psa-mega-hyper-rare-grading",
+   "auswirkung": "Keine englischen Gold-Megas zum Grading kaufen oder einschicken: Der Wert nach dem Grading ist unsicher, und bereits gegradete PSA-10-Karten sind laut einer Quelle im Preis gesprungen (um bis zu 827 %). Solche Preisspitzen nicht hinterherkaufen.",
+   "wichtig": true,
+   "gefunden": "2026-12-31"
+  },
+  {
+   "titel": "Valentine's Box: Vorverkaufspreise weit über UVP, DE-Termin unklar",
+   "kurz": "Der Vorverkaufspreis stieg laut tcginvest von rund 55 $ (10.12.) auf rund 99 $ (20.12.). Im Laden soll die Box ab 15. Januar etwa 15 $ kosten. Für Deutschland steht bisher nur „Q1 2027“ ohne Preis.",
+   "kategorie": "Markt",
+   "datum": "2026-12-30",
+   "quelle": "https://pcc-grading.com/en/blog/pokemon-valentines-box-2027-release-date-price-cards/",
+   "auswirkung": "Bei deutlich überhöhten Vorverkaufspreisen nicht einsteigen: Die Karten sind laut Pokézentrum Nachdrucke, und der DE-Preis und -Termin sind noch offen. Erst nach dem Release und bei klarer Lage kaufen.",
+   "wichtig": true,
+   "gefunden": "2026-12-31"
+  },
+  {
+   "titel": "Flowing Fists: Blastoise- und Machamp-Promos in Build & Battle Kits",
+   "kurz": "Flowing Fists erscheint am 6. Februar, die Build & Battle Kits gibt es schon ab dem 23. Januar 2027. Dort liegen exklusive Promos für Blastoise und Machamp, außerdem für Falinks und Persian.",
+   "kategorie": "Promo",
+   "datum": "2026-12-31",
+   "quelle": "https://www.cbr.com/pokemon-brings-back-blastoise-machamp-4-tcg-releases-coming-january-23/",
+   "auswirkung": "Promos aus Kits sind oft kurz nach dem Start gefragt, aber die Preise schwanken stark. Erst die Preise der ersten Tage beobachten, bevor Sealed-Kits eingekauft werden.",
+   "wichtig": false,
+   "gefunden": "2026-12-31"
   }
  ]
 }
