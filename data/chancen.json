@@ -395,6 +395,31 @@
      "Turtok"
     ]
    }
+  },
+  {
+   "datum": "2027-01-01",
+   "titel": "Mega Rayquaza Premium Collection: DE-Termin und UVP abwarten",
+   "art": "beobachten",
+   "news": "Mega Rayquaza ex Premium Tournament Collection am 12. Februar",
+   "quelle": "https://playvault.ae/pages/tcg-release-calendar-2026",
+   "was": "Die Mega Rayquaza ex Premium Tournament Collection auf die Merkliste setzen und erst kaufen, wenn ein offizieller DE-Termin und eine UVP vorliegen.",
+   "warum": "Der Termin stammt nur von Playvault und ist nicht offiziell belegt. Einen DE-Termin gibt es noch nicht, und ohne UVP lässt sich die Marge nach Gebühren nicht berechnen. Wer jetzt beobachtet, statt blind vorzubestellen, vermeidet einen möglichen Fehlkauf. Vorbestellen lohnt sich erst, wenn Preis und Termin bestätigt sind und der Marktpreis auf Cardmarket über UVP plus Gebühren liegt.",
+   "zeitfenster": "bis zur offiziellen Ankündigung, spätestens bis Release am 12. Februar 2027 (unb",
+   "kapital_eur": 0.0,
+   "urteil": "PRÜFEN",
+   "risiko": 2,
+   "gegenargument": "Premium Tournament Collections mit Dragon-Shield-Zubehör sind eher Spieler- und Sammlerprodukte mit großer Auflage, daher ist die Flip-Marge nach Cardmarket-/Versandgebühren wahrscheinlich dünn, und der Hype ist zum Release schnell vorbei.",
+   "muss_stimmen": "Die Box muss in DE zur UVP (ca. 50–60 € wären zu erwarten, aber nicht bestätigt) erhältlich sein und in den ersten Wochen deutlich über UVP plus Gebühren und Versand gehandelt werden. Dafür dürfen keine Nachdrucke oder Massenlieferungen den Preis drücken. Die Nachfrage muss vor allem von der Vollbil",
+   "naechster_schritt": "Nichts kaufen und kein Geld binden. Die Merkliste behalten. Den DE-Termin und die UVP bei Pokémon.com/DE und großen Händlern prüfen. Danach die Preisentwicklung der Einzelkarte MEP 118 auf Cardmarket und die Box-Preise in den ersten 1–2 Wochen nach Release beobachten. Nur wenn die Marge nach allen K",
+   "lernpunkt": "Der Termin ist besser belegt, als der Scout schreibt: Mehrere Quellen nennen den 12.02.2027 als Release auf pokemon.com/bei Distributoren. Preis und DE-Termin fehlen aber weiter, und eine Meldung allein ergibt noch keine Marge.",
+   "merkliste": {
+    "name": "Mega Rayquaza ex Premium Tournament Collection",
+    "suchbegriff": "Mega Rayquaza ex Premium Tournament Collection",
+    "muss_enthalten": [
+     "Rayquaza",
+     "Premium"
+    ]
+   }
   }
  ]
 }

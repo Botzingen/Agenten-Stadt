@@ -17,3 +17,5 @@ datum,posten,betrag_eur,details
 2026-12-29,Claude API,0.9793,"10 Aufrufe, 317983 Input-/31292 Output-Tokens, 15 Websuchen"
 2026-12-30,Claude API,0.8055,"9 Aufrufe, 271439 Input-/23705 Output-Tokens, 13 Websuchen"
 2026-12-31,Claude API,0.8828,"10 Aufrufe, 290258 Input-/29017 Output-Tokens, 13 Websuchen"
+2027-01-01,Claude API,0.6084,"8 Aufrufe, 192421 Input-/22782 Output-Tokens, 9 Websuchen"
+2027-01-01,GitHub (kostenlos),0.0,monatlich

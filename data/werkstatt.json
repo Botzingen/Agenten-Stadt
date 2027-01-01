@@ -1192,6 +1192,83 @@
     "Kennst du in deinem Umfeld mindestens einen Trainer oder Kapitän eines Herrenteams, den du für ein kurzes Gespräch über Auszeichnungen ansprechen würdest?"
    ],
    "neues_projekt": ""
+  },
+  {
+   "datum": "2027-01-01",
+   "projekt": "P1",
+   "projekt_titel": "Handy-Sprechstunde: ehrlich geprüft, später",
+   "thema": "Recherche",
+   "frei": false,
+   "ideen": [
+    {
+     "titel": "Aushang-Test: Warteliste statt Angebot",
+     "beschreibung": "Hänge in 2–3 Cafés, beim Bäcker oder in einem Seniorentreff einen Zettel aus: „Handyhilfe für Eltern und Großeltern – Warteliste, Start bei 10 Anmeldungen“. Du nimmst kein Geld und hast noch kein Angebot. Du zählst nur Anrufe und Einträge. Warum das sinnvoll ist: Du siehst, ob echte Fremde reagieren, und nicht nur höfliche Bekannte. Diese Zahl ist ein besserer Nachfragebeleg als jede Umfrage im Freundeskreis.",
+     "aufwand": "klein",
+     "kosten": "Schätzung: 5–15 € für Druck; dazu eine Mailadresse oder Rufnummer nur für den Test",
+     "wild": false,
+     "id": "I56"
+    },
+    {
+     "titel": "Preisleiter-Umfrage bei Angehörigen im Vereinsumfeld",
+     "beschreibung": "Nutze die Kontakte, die du für den Fußball-Test aufbaust: Frag 10 Partner, Eltern oder erwachsene Geschwister von Herrenspielern drei Dinge. Gibt es jemanden, dem sie helfen müssten? Würden sie 10, 20 oder 30 € für 45 Minuten zahlen? Würden sie es verschenken? Du fragst also erwachsene Kinder, die wirklich die Käufer wären. Das kostet fast nichts extra und ersetzt die schwache Bekannten-Runde aus dem Mini-Test.",
+     "aufwand": "klein",
+     "kosten": "0 €; nur Zeit, etwa 1–2 Std. (Schätzung)",
+     "wild": false,
+     "id": "I57"
+    },
+    {
+     "titel": "Handout statt Hausbesuch: Printprodukt für die kostenlosen Lotsen",
+     "beschreibung": "Die kostenlosen Digitallotsen sind nicht nur Konkurrenz, sie könnten auch Kunden sein. Teste, ob Ehrenamtsgruppen oder Seniorentreffs eine gedruckte Anleitung wie „WhatsApp in 10 Schritten“ in größerer Stückzahl wollen. Das passt zu deinem Print-on-Demand-Ansatz und braucht weder Termine vor Ort noch Banking-Kontakt. Es ist auch kaum mit Haftungsrisiko verbunden. Offen ist, ob Ehrenamtliche überhaupt Geld ausgeben. Das zeigen 5 kurze Anfragen per Mail.",
+     "aufwand": "mittel",
+     "kosten": "Schätzung: 0 € für die Anfragen; ein Musterdruck etwa 5–10 €, Anbieter noch ungeprüft",
+     "wild": false,
+     "id": "I58"
+    },
+    {
+     "titel": "Oma-Post: Spieltagsbrief für Großeltern ohne Smartphone",
+     "beschreibung": "Verbinde beide Ideen: Viele Großeltern und Eltern sehen Spiele nie und bekommen auch keine Grafiken aufs Handy. Für sie gibt es eine gedruckte Spielerkarte mit Spielbericht (Datum, Ort, Ergebnis, Tore) per Post, bestellt und bezahlt von Partnerin, Sohn oder Tochter. Als Abo pro Saison entstünde ein wiederkehrender Umsatz, und du brauchst keine Videos oder QR-Codes. Ein Funke steckt darin, weil Senioren ohne Handy so Teil des Fußballs werden. Für den Start nur Herrenteams, Jugend erst mit Einwilligung der Eltern. Für heute ist das wohl zu groß, aber als Test mit 1 Team und 3 Karten per Einzelversand machbar.",
+     "aufwand": "groß",
+     "kosten": "Schätzung: Karte plus Porto einige Euro pro Stück, Druckanbieter noch ungeprüft",
+     "wild": true,
+     "id": "I59"
+    }
+   ],
+   "bewertungen": [
+    {
+     "titel": "Aushang-Test: Warteliste statt Angebot",
+     "urteil": "parken",
+     "einwand": "Der Test ist billig und ehrlicher als eine Bekannten-Runde. Er gehört aber zur geparkten Sprechstunde und kostet Zeit und Aufmerksamkeit, solange der Fußball-Test gerade erst läuft. Zusätzlich brauchst du die Erlaubnis der Cafés, eine eigene Kontaktadresse und einen kurzen Datenschutzhinweis für die Listeneinträge.",
+     "verbesserung": "Erst nach dem Fußball-Test starten, und nur wenn du es ausdrücklich willst. Schreib offen „Interessentenliste, Angebot noch in Planung“, damit niemand getäuscht wird. Nutze keine private Nummer, nur eine Test-Mailadresse. Lege vorab fest, was als Erfolg zählt (z. B. 10 Anmeldungen von Fremden in 4 Wochen). Wer sich einträgt, sagt aber noch nicht, dass er zahlt. Darum wäre der nächste Schritt eine unverbindliche Vorbestellung.",
+     "id": "I56"
+    },
+    {
+     "titel": "Preisleiter-Umfrage bei Angehörigen im Vereinsumfeld",
+     "urteil": "verbessern",
+     "einwand": "Die Idee ist nahezu kostenlos und fragt die richtigen Käufer, nämlich erwachsene Kinder. Hypothetische Fragen wie „Würdest du 20 € zahlen?“ werden aber meist zu freundlich beantwortet. Außerdem darf die Umfrage den Fußball-Test nicht verwässern.",
+     "verbesserung": "Frag nach tatsächlichem Verhalten statt nach Absichten: „Wann hast du zuletzt Eltern oder Großeltern bei Handy oder Banking geholfen? Hast du dafür schon jemanden bezahlt? Was?“ Die Preisleiter (10/20/30 €) kommt erst danach. Halte es bei 10 Gesprächen und höchstens 1–2 Std. Ergebnis und Zahl der Befragten notierst du ehrlich, auch bei einem „Nein“. Mach es erst, wenn der erste Fußball-Schritt läuft, und nicht in derselben Nachricht wie die Fußball-Bestellung.",
+     "id": "I57"
+    },
+    {
+     "titel": "Handout statt Hausbesuch: Printprodukt für die kostenlosen Lotsen",
+     "urteil": "parken",
+     "einwand": "Ehrenamtsgruppen haben selten Budget, und kostenlose Anleitungen gibt es meines Wissens bereits von Verbänden und Verbraucherstellen (nicht geprüft). Der Umsatz pro Stück wäre klein, die Margen im Print-on-Demand-Geschäft ebenfalls. Das Haftungsrisiko ist aber tatsächlich gering.",
+     "verbesserung": "Später ansehen, wenn der Print-Ablauf durch den Fußball-Test steht. Prüfe dann zuerst, welche kostenlosen Handouts es schon gibt. Dann schickst du 5 Anfragen und fragst gezielt, ob jemand etwas Gedrucktes kaufen würde und zu welchem Preis. Vermutlich lohnt sich eher ein Geschenk-Handout für Angehörige als ein Verkauf an Vereine.",
+     "id": "I58"
+    },
+    {
+     "titel": "Oma-Post: Spieltagsbrief für Großeltern ohne Smartphone",
+     "urteil": "verbessern",
+     "einwand": "Das ist die einzige Idee, die direkt zum Fußball-Auftrag und zu deiner Richtung „Geschenk und Auszeichnung“ passt. Dass viele Großeltern kein Smartphone haben, ist bisher nur eine Annahme. Ein Saison-Abo ist für den Anfang zu groß, weil Porto und Versandaufwand jeden Monat anfallen. Außerdem kennst du noch nicht die Druckpreise.",
+     "id": "I59"
+    }
+   ],
+   "kurzfassung": "Die Handy-Sprechstunde bleibt geparkt: Belastbare Zahlen zur Zahlungsbereitschaft der Kinder gibt es nicht, dafür viel kostenlose Konkurrenz. Die Rechnung ist korrigiert: Nach Getränken bleiben pro Termin nur etwa 10–15 € (Schätzung), für 1.000 € Gewinn wären 70–100 Termine im Monat nötig. Wenn du später testen willst, dann mit Gesprächen mit 10 Angehörigen und einer Aushang-Warteliste, ohne Geld zu nehmen. Die Idee „Oma-Post“ (gedruckte Spielerkarte für Großeltern) gehört eher zum Fußball-Auftrag.",
+   "fragen": [
+    "Soll die Handy-Sprechstunde bis nach dem ersten Fußball-Schritt geparkt bleiben?",
+    "Soll die Idee „Oma-Post“ (gedruckte Spielerkarte per Post für Großeltern, Test mit 1 Herrenteam und 3 Karten) in den Fußball-Auftrag übernommen werden?",
+    "Darf ich, sobald der erste Fußball-Schritt läuft, den Fragebogen für 10 Gespräche mit Angehörigen vorbereiten?"
+   ],
+   "neues_projekt": ""
   }
  ],
  "berichte": {
@@ -1240,12 +1317,13 @@
    "status": "aktiv",
    "eingang": "2026-12-28",
    "konzept": "ideen/projekte/P1.md",
-   "themen_nr": 0,
+   "themen_nr": 1,
    "herkunft": "werkstatt",
    "umsetzbarkeit": 3,
    "kritiker": "parken",
-   "kurzfassung": "Die Idee ist als Nebenjob denkbar, passt aber nicht zu deinem Auftrag (Amateurfußball-Erinnerungsprodukte). Sie ersetzt ihn nicht, sondern wäre ein zweites Geschäft. Sie braucht Termine vor Ort tagsüber, eine Gewerbeanmeldung und eine Haftpflichtversicherung. Außerdem gibt es viele kostenlose Angebote von Ehrenamtlichen. Mein Rat: jetzt nicht starten, sondern in der Ideen-Ablage parken.",
-   "analysiert": "2026-12-29"
+   "kurzfassung": "Die Handy-Sprechstunde bleibt geparkt: Belastbare Zahlen zur Zahlungsbereitschaft der Kinder gibt es nicht, dafür viel kostenlose Konkurrenz. Die Rechnung ist korrigiert: Nach Getränken bleiben pro Termin nur etwa 10–15 € (Schätzung), für 1.000 € Gewinn wären 70–100 Termine im Monat nötig. Wenn du später testen willst, dann mit Gesprächen mit 10 Angehörigen und einer Aushang-Warteliste, ohne Geld zu nehmen. Die Idee „Oma-Post“ (gedruckte Spielerkarte für Großeltern) gehört eher zum Fußball-Auftrag.",
+   "analysiert": "2026-12-29",
+   "zuletzt": "2027-01-01"
   },
   {
    "id": "P2",
@@ -1263,7 +1341,7 @@
   }
  ],
  "briefkasten_issue": 1,
- "zeiger": 10,
+ "zeiger": 11,
  "blick_nr": 7,
  "parkplatz": [
   {
@@ -1481,9 +1559,27 @@
    "potenzial": null,
    "einwand": "Charmantes Ritual, aber zu groß für den Start. Es braucht zwei Vereine, Absprachen, Vereinsentscheidungen und wahrscheinlich Wappen, und der Käufer wäre ein Verein oder Kapitän mit knapper Kasse. Spieldaten des Gegners werden hier auch Teil",
    "wild": true
+  },
+  {
+   "id": "I56",
+   "titel": "Aushang-Test: Warteliste statt Angebot",
+   "beschreibung": "Hänge in 2–3 Cafés, beim Bäcker oder in einem Seniorentreff einen Zettel aus: „Handyhilfe für Eltern und Großeltern – Warteliste, Start bei 10 Anmeldungen“. Du nimmst kein Geld und hast noch kein Angebot. Du zählst nur Anrufe und Einträge. Warum das sinnvoll ist: Du siehst, ob echte Fremde reagieren, und nicht nur höfliche Bekannte. Diese Zahl ist ein besserer Nachfragebeleg als jede Umfrage im Freundeskreis.",
+   "datum": "2027-01-01",
+   "potenzial": null,
+   "einwand": "Der Test ist billig und ehrlicher als eine Bekannten-Runde. Er gehört aber zur geparkten Sprechstunde und kostet Zeit und Aufmerksamkeit, solange der Fußball-Test gerade erst läuft. Zusätzlich brauchst du die Erlaubnis der Cafés, eine eigen",
+   "wild": false
+  },
+  {
+   "id": "I58",
+   "titel": "Handout statt Hausbesuch: Printprodukt für die kostenlosen Lotsen",
+   "beschreibung": "Die kostenlosen Digitallotsen sind nicht nur Konkurrenz, sie könnten auch Kunden sein. Teste, ob Ehrenamtsgruppen oder Seniorentreffs eine gedruckte Anleitung wie „WhatsApp in 10 Schritten“ in größerer Stückzahl wollen. Das passt zu deinem Print-on-Demand-Ansatz und braucht weder Termine vor Ort noch Banking-Kontakt. Es ist auch kaum mit Haftungsrisiko verbunden. Offen ist, ob Ehrenamtliche überhaupt Geld ausgeben. Das zeigen 5 kurze Anfragen per Mail.",
+   "datum": "2027-01-01",
+   "potenzial": null,
+   "einwand": "Ehrenamtsgruppen haben selten Budget, und kostenlose Anleitungen gibt es meines Wissens bereits von Verbänden und Verbraucherstellen (nicht geprüft). Der Umsatz pro Stück wäre klein, die Margen im Print-on-Demand-Geschäft ebenfalls. Das Haf",
+   "wild": false
   }
  ],
- "idee_nr": 55,
+ "idee_nr": 59,
  "briefkasten_id": 8032762563,
  "stimmen": {
   "I5": {

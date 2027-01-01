@@ -8,9 +8,9 @@
  "abschlag_korrektur": 1.5,
  "zaehler": {
   "go": 0,
-  "pruefen": 7,
-  "verpasst": 20,
-  "laeufe": 2
+  "pruefen": 0,
+  "verpasst": 0,
+  "laeufe": 0
  },
  "feedback": [
   {
@@ -62,7 +62,7 @@
   }
  ],
  "letzter_bericht": {
-  "datum": "2026-12-29",
+  "datum": "2027-01-01",
   "gewichte": {
    "erkennung": 0.98,
    "preisbasis": 1.3,
@@ -72,17 +72,20 @@
   "abschlag": 1.5,
   "feedback_n": 6,
   "faktoren": {
-   "30th": 1.014,
-   "me01": 1.164,
+   "30th": 1.022,
+   "me01": 1.173,
    "me06": 1.43,
-   "me04": 1.164,
-   "me02": 1.144,
+   "me04": 1.173,
+   "me02": 1.155,
    "sv04": 1.349,
-   "swsh7": 1.893,
-   "sv01": 0.92,
-   "me02.5": 1.164,
+   "swsh7": 1.102,
+   "sv01": 0.927,
+   "me02.5": 1.173,
    "me05": 1.027,
-   "swsh5": 1.893
+   "swsh5": 1.858,
+   "swsh12.5": 1.214,
+   "sv03": 1.347,
+   "swsh8": 0.85
   }
  }
 }
