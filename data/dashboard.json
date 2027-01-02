@@ -1,82 +1,262 @@
 {
  "stadt": "Botzingen",
- "stand": "01.01.2027 07:24",
+ "stand": "02.01.2027 07:11",
  "deals": [
   {
-   "id": "v1|168903559328|0",
-   "titel": "Nintendo Pokémon TCG Pikachu 112/111 Holo Aufstieg der Rivalen Secret Rare DE",
-   "preis": 39.99,
+   "id": "v1|138045252443|0",
+   "titel": "►Smettbo VMAX ►Secret Rare ►Flammende Finsternis ►Holo ►Deutsch #190/189",
+   "preis": 9.0,
    "auktion": false,
    "gebote": 0,
    "ende": "",
-   "start": "2026-12-04T03:28:49.000Z",
-   "versand": 6.19,
-   "url": "https://www.ebay.de/itm/168903559328?_skw=pokemon+secret+rare+deutsch&hash=item27536fc8a0:g:rB0AAeSwtF1rEjFy",
-   "bild": "https://i.ebayimg.com/images/g/rB0AAeSwtF1rEjFy/s-l225.jpg",
+   "start": "2027-01-01T14:54:30.000Z",
+   "versand": 1.1,
+   "url": "https://www.ebay.de/itm/138045252443?_skw=pokemon+secret+rare+deutsch&hash=item202423635b:g:JyAAAeSwsxhrN738",
+   "bild": "https://i.ebayimg.com/images/g/JyAAAeSwsxhrN738/s-l225.jpg",
    "bilder": [
-    "https://i.ebayimg.com/images/g/rB0AAeSwtF1rEjFy/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/li8AAeSwiNBrEjFd/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/mfAAAeSwjiBrEjFd/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/n4UAAeSw66xrEjFd/s-l225.jpg"
+    "https://i.ebayimg.com/images/g/JyAAAeSwsxhrN738/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/TUsAAeSw575rN733/s-l225.jpg"
    ],
    "zustand": "Nicht bewertet",
-   "verkaeufer": "kueh_9953",
+   "verkaeufer": "cardano_de",
    "bewertung_prozent": 100.0,
-   "bewertung_anzahl": 11,
-   "gesamt": 46.18,
+   "bewertung_anzahl": 83,
+   "gesamt": 10.1,
    "sprache_erkannt": "de",
-   "verkauf_sicher": 85.97,
-   "gewinn_sicher": 29.39,
-   "einstellen_fuer": 89.99,
-   "nicht_unter": 57.0,
+   "verkauf_sicher": 18.08,
+   "gewinn_sicher": 5.34,
+   "einstellen_fuer": 19.99,
+   "nicht_unter": 16.0,
    "vk_rechnung": {
-    "preis": 89.99,
-    "versand_kaeufer": 4.5,
-    "gebuehren": 10.84,
-    "porto": 4.5,
-    "netto": 79.15
+    "preis": 19.99,
+    "versand_kaeufer": 1.8,
+    "gebuehren": 2.85,
+    "porto": 1.8,
+    "netto": 17.14
    },
    "vk_rechnung_sicher": {
-    "preis": 85.97,
-    "versand_kaeufer": 4.5,
-    "gebuehren": 10.4,
-    "porto": 4.5,
-    "netto": 75.57
+    "preis": 18.08,
+    "versand_kaeufer": 1.8,
+    "gebuehren": 2.64,
+    "porto": 1.8,
+    "netto": 15.44
    },
-   "gewinn_bei_einstellpreis": 32.97,
-   "rabatt_prozent": 46,
+   "gewinn_bei_einstellpreis": 7.04,
+   "rabatt_prozent": 44,
    "preisquellen": {
-    "avg7": 95.3,
-    "avg30": 92.16,
-    "trend": 85.97
+    "avg7": 18.92,
+    "avg30": 19.57,
+    "trend": 18.08
    },
    "warnungen": [
     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
    ],
-   "karte": "Pikachu 112/111 (Aufstieg der Rivalen)",
-   "karten_id": "pl2-112",
-   "set": "Aufstieg der Rivalen",
+   "karte": "Smettbo VMAX 190/189 (Flammende Finsternis)",
+   "karten_id": "swsh3-190",
+   "set": "Flammende Finsternis",
    "set_bestaetigt": true,
    "erkannt_ueber": "titel",
-   "bild_referenz": null,
+   "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh3/190/high.webp",
    "quelle_researcher": "Entdeckt",
    "cardmarket": {
-    "avg1": 36.0,
-    "avg7": 95.3,
-    "avg30": 92.16,
-    "trend": 85.97,
-    "low": 10.0,
-    "stand": "2026-12-31"
+    "avg1": 24.89,
+    "avg7": 18.92,
+    "avg30": 19.57,
+    "trend": 18.08,
+    "low": 5.0,
+    "stand": "2027-01-01"
    },
    "vergleich_ebay": null,
-   "vergleichspreis": 85.97,
-   "gewinn_erwartet": 29.39,
+   "vergleichspreis": 18.08,
+   "gewinn_erwartet": 5.34,
    "links": {
-    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+112%2F111+Aufstieg+der+Rivalen+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu+112%2F111+Aufstieg+der+Rivalen",
-    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-pikachu-112-111-aufstieg-der-rivalen/k0",
-    "Vinted": "https://www.vinted.de/catalog?search_text=Pikachu+112%2F111+Aufstieg+der+Rivalen&price_to=50",
-    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+112%2F111+Aufstieg+der+Rivalen+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Smettbo+VMAX+190%2F189+Flammende+Finsternis+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Smettbo+VMAX+190%2F189+Flammende+Finsternis",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-smettbo-vmax-190-189-flammende-finsternis/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Smettbo+VMAX+190%2F189+Flammende+Finsternis&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Smettbo+VMAX+190%2F189+Flammende+Finsternis+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+   },
+   "vergleich_anzahl": 0,
+   "qualitaet": 53,
+   "qualitaet_punkte": {
+    "erkennung": 30,
+    "preisbasis": 0,
+    "angebot": 16,
+    "markt": 16
+   },
+   "qualitaet_schwach": "Preisbasis",
+   "code": "F2443",
+   "urteil_score": "PRÜFEN",
+   "urteil": "PRÜFEN",
+   "risiko": 3,
+   "begruendung": "Qualität 53/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+  },
+  {
+   "id": "v1|940060206522|0",
+   "titel": "Pokémon Karte Plinfa Secret Rare | Welten im Wandel 239/236 | Deutsch Fullart",
+   "preis": 33.0,
+   "auktion": false,
+   "gebote": 0,
+   "ende": "",
+   "start": "2026-11-02T16:47:42.000Z",
+   "versand": 0.0,
+   "url": "https://www.ebay.de/itm/940060206522?_skw=pokemon+secret+rare+deutsch&hash=itemdadff465ba:g:rEgAAeSwNoxq6L5Q&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKTlPM1qyvyYy%2FIoYnbqnLn7FMZVD%2FcxLNWYX8ifasBXMV0nUMMxxFEV4kNXpguVqrk9ueBEx6jpzjOsn3PnlYmlEkojLu069zkOYqJtAi9olt%2FHGKFL9zKBh%2BskSWo%2F4WdWeqEweLX1e4GDwmzEiXlsHp%2BodXJql38mFs0Vru38ip34ZjrmZ9Y9aqaRybSJZA84%2BpTXgXVtHBmiQbDpNZNLQDLzPg1PH4aAZEFNJr1DtStbcLAYXCYJ4D5UdrUkqEn%2F8Omsh%2Bvx2ZGICKCBax353E4hwQgOw%2BtC%2FPfSwvZa%2BKD4yhpoRVv89Q9CJAm02U%3D",
+   "bild": "https://i.ebayimg.com/images/g/rEgAAeSwNoxq6L5Q/s-l225.jpg",
+   "bilder": [
+    "https://i.ebayimg.com/images/g/rEgAAeSwNoxq6L5Q/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/rTgAAeSwLKBq6L5V/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/rDMAAeSw~O9q6L5g/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/rEUAAeSwT3lq6L5t/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/rRsAAeSwc5Jq6L5y/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/qr0AAeSwKFNq6L6B/s-l225.jpg"
+   ],
+   "zustand": "Nicht bewertet",
+   "verkaeufer": "crusherbn",
+   "bewertung_prozent": 97.6,
+   "bewertung_anzahl": 361,
+   "gesamt": 33.0,
+   "sprache_erkannt": "de",
+   "verkauf_sicher": 42.77,
+   "gewinn_sicher": 4.12,
+   "einstellen_fuer": 45.99,
+   "nicht_unter": 42.0,
+   "vk_rechnung": {
+    "preis": 45.99,
+    "versand_kaeufer": 4.5,
+    "gebuehren": 6.0,
+    "porto": 4.5,
+    "netto": 39.99
+   },
+   "vk_rechnung_sicher": {
+    "preis": 42.77,
+    "versand_kaeufer": 4.5,
+    "gebuehren": 5.65,
+    "porto": 4.5,
+    "netto": 37.12
+   },
+   "gewinn_bei_einstellpreis": 6.99,
+   "rabatt_prozent": 23,
+   "preisquellen": {
+    "avg7": 47.86,
+    "avg30": 43.29,
+    "trend": 42.77
+   },
+   "warnungen": [
+    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   ],
+   "karte": "Plinfa 239/236 (Welten im Wandel)",
+   "karten_id": "sm12-239",
+   "set": "Welten im Wandel",
+   "set_bestaetigt": true,
+   "erkannt_ueber": "titel",
+   "bild_referenz": "https://assets.tcgdex.net/de/sm/sm12/239/high.webp",
+   "quelle_researcher": "Entdeckt",
+   "cardmarket": {
+    "avg1": 59.33,
+    "avg7": 47.86,
+    "avg30": 43.29,
+    "trend": 42.77,
+    "low": 10.0,
+    "stand": "2027-01-01"
+   },
+   "vergleich_ebay": null,
+   "vergleichspreis": 42.77,
+   "gewinn_erwartet": 4.12,
+   "links": {
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Plinfa+239%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Plinfa+239%2F236+Welten+im+Wandel",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-plinfa-239-236-welten-im-wandel/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Plinfa+239%2F236+Welten+im+Wandel&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Plinfa+239%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+   },
+   "vergleich_anzahl": 0,
+   "qualitaet": 50,
+   "qualitaet_punkte": {
+    "erkennung": 30,
+    "preisbasis": 0,
+    "angebot": 10,
+    "markt": 20
+   },
+   "qualitaet_schwach": "Preisbasis",
+   "code": "F6522",
+   "urteil_score": "PRÜFEN",
+   "urteil": "PRÜFEN",
+   "risiko": 5,
+   "begruendung": "Qualität 50/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+  },
+  {
+   "id": "v1|307350746655|0",
+   "titel": "Pokémon TCG Mega-Absol EX 180/132 – Mega-Entwicklung Holo Deutsch Ultra Rare",
+   "preis": 40.0,
+   "auktion": false,
+   "gebote": 0,
+   "ende": "",
+   "start": "2026-12-24T06:54:51.000Z",
+   "versand": 1.8,
+   "url": "https://www.ebay.de/itm/307350746655?_skw=pokemon+special+illustration+rare+deutsch&hash=item478f88361f:g:PM8AAeSwsJdrLMGq",
+   "bild": "https://i.ebayimg.com/images/g/PM8AAeSwsJdrLMGq/s-l225.jpg",
+   "bilder": [
+    "https://i.ebayimg.com/images/g/PM8AAeSwsJdrLMGq/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/PiIAAeSwK8JrLMGq/s-l225.jpg"
+   ],
+   "zustand": "Nicht bewertet",
+   "verkaeufer": "batistamarcel",
+   "bewertung_prozent": 98.8,
+   "bewertung_anzahl": 424,
+   "gesamt": 41.8,
+   "sprache_erkannt": "de",
+   "verkauf_sicher": 51.38,
+   "gewinn_sicher": 2.98,
+   "einstellen_fuer": 60.99,
+   "nicht_unter": 52.0,
+   "vk_rechnung": {
+    "preis": 60.99,
+    "versand_kaeufer": 4.5,
+    "gebuehren": 7.65,
+    "porto": 4.5,
+    "netto": 53.34
+   },
+   "vk_rechnung_sicher": {
+    "preis": 51.38,
+    "versand_kaeufer": 4.5,
+    "gebuehren": 6.6,
+    "porto": 4.5,
+    "netto": 44.78
+   },
+   "gewinn_bei_einstellpreis": 11.54,
+   "rabatt_prozent": 19,
+   "preisquellen": {
+    "avg7": 65.77,
+    "avg30": 54.98,
+    "trend": 51.38
+   },
+   "warnungen": [
+    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   ],
+   "karte": "Mega-Absol-ex 180/132 (Mega-Entwicklung)",
+   "karten_id": "me01-180",
+   "set": "Mega-Entwicklung",
+   "set_bestaetigt": true,
+   "erkannt_ueber": "titel",
+   "bild_referenz": "https://assets.tcgdex.net/de/me/me01/180/high.webp",
+   "quelle_researcher": "Entdeckt",
+   "cardmarket": {
+    "avg1": 78.55,
+    "avg7": 65.77,
+    "avg30": 54.98,
+    "trend": 51.38,
+    "low": 39.89,
+    "stand": "2027-01-01"
+   },
+   "vergleich_ebay": null,
+   "vergleichspreis": 51.38,
+   "gewinn_erwartet": 2.98,
+   "links": {
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mega-Absol-ex+180%2F132+Mega-Entwicklung+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Absol-ex+180%2F132+Mega-Entwicklung",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mega-absol-ex-180-132-mega-entwicklung/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Mega-Absol-ex+180%2F132+Mega-Entwicklung&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mega-Absol-ex+180%2F132+Mega-Entwicklung+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
    },
    "vergleich_anzahl": 0,
    "qualitaet": 50,
@@ -87,85 +267,85 @@
     "markt": 16
    },
    "qualitaet_schwach": "Preisbasis",
-   "code": "F9328",
+   "code": "F6655",
    "urteil_score": "PRÜFEN",
    "urteil": "PRÜFEN",
-   "risiko": 5,
-   "begruendung": "Qualität 50/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   "risiko": 3,
+   "begruendung": "Qualität 50/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
   },
   {
-   "id": "v1|366899261260|0",
-   "titel": "Pokémon Karte Lugia LEGENDE (HeartGold SoulSilver 113/123) Holo Deutsch",
-   "preis": 45.99,
+   "id": "v1|147752728429|0",
+   "titel": "Pokémon TCG Glurak VSTAR Strahlende Sterne 174/172 Secret Rare Holo DE",
+   "preis": 36.61,
    "auktion": false,
    "gebote": 0,
    "ende": "",
-   "start": "2026-12-22T19:14:35.000Z",
-   "versand": 3.95,
-   "url": "https://www.ebay.de/itm/366899261260?_skw=pokemon+gold+karte+deutsch&hash=item556ce66f4c:g:I5IAAeSw0ghrKswF",
-   "bild": "https://i.ebayimg.com/images/g/I5IAAeSw0ghrKswF/s-l225.jpg",
+   "start": "2027-01-01T15:05:51.000Z",
+   "versand": 5.45,
+   "url": "https://www.ebay.de/itm/147752728429?_skw=pokemon+secret+rare+deutsch&hash=item2266bfb76d:g:768AAeSwn~prN8CM",
+   "bild": "https://i.ebayimg.com/images/g/768AAeSwn~prN8CM/s-l225.jpg",
    "bilder": [
-    "https://i.ebayimg.com/images/g/I5IAAeSw0ghrKswF/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/fjoAAeSwAkxrKswF/s-l225.jpg"
+    "https://i.ebayimg.com/images/g/768AAeSwn~prN8CM/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/TNMAAeSwPbZrN8CH/s-l225.jpg"
    ],
    "zustand": "Nicht bewertet",
-   "verkaeufer": "macks-cards",
+   "verkaeufer": "elan4979",
    "bewertung_prozent": 100.0,
-   "bewertung_anzahl": 28,
-   "gesamt": 49.94,
+   "bewertung_anzahl": 14,
+   "gesamt": 42.06,
    "sprache_erkannt": "de",
-   "verkauf_sicher": 76.39,
-   "gewinn_sicher": 17.1,
-   "einstellen_fuer": 78.99,
-   "nicht_unter": 61.0,
+   "verkauf_sicher": 50.58,
+   "gewinn_sicher": 2.01,
+   "einstellen_fuer": 59.99,
+   "nicht_unter": 52.5,
    "vk_rechnung": {
-    "preis": 78.99,
+    "preis": 59.99,
     "versand_kaeufer": 4.5,
-    "gebuehren": 9.63,
+    "gebuehren": 7.54,
     "porto": 4.5,
-    "netto": 69.36
+    "netto": 52.45
    },
    "vk_rechnung_sicher": {
-    "preis": 76.39,
+    "preis": 50.58,
     "versand_kaeufer": 4.5,
-    "gebuehren": 9.35,
+    "gebuehren": 6.51,
     "porto": 4.5,
-    "netto": 67.04
+    "netto": 44.07
    },
-   "gewinn_bei_einstellpreis": 19.42,
-   "rabatt_prozent": 35,
+   "gewinn_bei_einstellpreis": 10.39,
+   "rabatt_prozent": 17,
    "preisquellen": {
-    "avg7": 87.85,
-    "avg30": 76.39,
-    "trend": 80.72
+    "avg7": 75.26,
+    "avg30": 50.58,
+    "trend": 67.54
    },
    "warnungen": [
     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
    ],
-   "karte": "Lugia LEGENDE 113/123 (HeartGold SoulSilver)",
-   "karten_id": "hgss1-113",
-   "set": "HeartGold SoulSilver",
+   "karte": "Glurak VSTAR 174/172 (Strahlende Sterne)",
+   "karten_id": "swsh9-174",
+   "set": "Strahlende Sterne",
    "set_bestaetigt": true,
    "erkannt_ueber": "titel",
-   "bild_referenz": "https://assets.tcgdex.net/de/hgss/hgss1/113/high.webp",
+   "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh9/174/high.webp",
    "quelle_researcher": "Entdeckt",
    "cardmarket": {
-    "avg1": 20.0,
-    "avg7": 87.85,
-    "avg30": 76.39,
-    "trend": 80.72,
-    "low": 14.0,
-    "stand": "2026-12-31"
+    "avg1": 38.62,
+    "avg7": 75.26,
+    "avg30": 50.58,
+    "trend": 67.54,
+    "low": 14.75,
+    "stand": "2027-01-01"
    },
    "vergleich_ebay": null,
-   "vergleichspreis": 76.39,
-   "gewinn_erwartet": 17.1,
+   "vergleichspreis": 50.58,
+   "gewinn_erwartet": 2.01,
    "links": {
-    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Lugia+LEGENDE+113%2F123+HeartGold+SoulSilver+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Lugia+LEGENDE+113%2F123+HeartGold+SoulSilver",
-    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-lugia-legende-113-123-heartgold-soulsilver/k0",
-    "Vinted": "https://www.vinted.de/catalog?search_text=Lugia+LEGENDE+113%2F123+HeartGold+SoulSilver&price_to=50",
-    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Lugia+LEGENDE+113%2F123+HeartGold+SoulSilver+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+VSTAR+174%2F172+Strahlende+Sterne+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glurak+VSTAR+174%2F172+Strahlende+Sterne",
+    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-glurak-vstar-174-172-strahlende-sterne/k0",
+    "Vinted": "https://www.vinted.de/catalog?search_text=Glurak+VSTAR+174%2F172+Strahlende+Sterne&price_to=50",
+    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Glurak+VSTAR+174%2F172+Strahlende+Sterne+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
    },
    "vergleich_anzahl": 0,
    "qualitaet": 54,
@@ -176,288 +356,18 @@
     "markt": 20
    },
    "qualitaet_schwach": "Preisbasis",
-   "code": "F1260",
-   "urteil_score": "PRÜFEN",
-   "urteil": "PRÜFEN",
-   "risiko": 3,
-   "begruendung": "Qualität 54/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-  },
-  {
-   "id": "v1|377750798570|0",
-   "titel": "Pokémon TCG Palkia GX 132/131 Sm-Forbidden Light Secret Rare Holo Deutsch KP 180",
-   "preis": 40.0,
-   "auktion": false,
-   "gebote": 0,
-   "ende": "",
-   "start": "2026-12-20T21:23:44.000Z",
-   "versand": 1.8,
-   "url": "https://www.ebay.de/itm/377750798570?_skw=pokemon+secret+rare+deutsch&hash=item57f3b3c0ea:g:5KoAAeSwe0FrKEcJ",
-   "bild": "https://i.ebayimg.com/images/g/5KoAAeSwe0FrKEcJ/s-l225.jpg",
-   "bilder": [
-    "https://i.ebayimg.com/images/g/5KoAAeSwe0FrKEcJ/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/gG8AAeSwcxdrKEci/s-l225.jpg"
-   ],
-   "zustand": "Nicht bewertet",
-   "verkaeufer": "sako-8724",
-   "bewertung_prozent": 100.0,
-   "bewertung_anzahl": 69,
-   "gesamt": 41.8,
-   "sprache_erkannt": "de",
-   "verkauf_sicher": 58.84,
-   "gewinn_sicher": 9.62,
-   "einstellen_fuer": 75.99,
-   "nicht_unter": 52.0,
-   "vk_rechnung": {
-    "preis": 75.99,
-    "versand_kaeufer": 4.5,
-    "gebuehren": 9.3,
-    "porto": 4.5,
-    "netto": 66.69
-   },
-   "vk_rechnung_sicher": {
-    "preis": 58.84,
-    "versand_kaeufer": 4.5,
-    "gebuehren": 7.42,
-    "porto": 4.5,
-    "netto": 51.42
-   },
-   "gewinn_bei_einstellpreis": 24.89,
-   "rabatt_prozent": 29,
-   "preisquellen": {
-    "avg7": 113.09,
-    "avg30": 58.84,
-    "trend": 92.33
-   },
-   "warnungen": [
-    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-   ],
-   "karte": "Palkia GX 132/131 (Grauen Der Lichtfinsternis)",
-   "karten_id": "sm6-132",
-   "set": "Grauen Der Lichtfinsternis",
-   "set_bestaetigt": true,
-   "erkannt_ueber": "titel",
-   "bild_referenz": "https://assets.tcgdex.net/de/sm/sm6/132/high.webp",
-   "quelle_researcher": "Entdeckt",
-   "cardmarket": {
-    "avg1": 24.98,
-    "avg7": 113.09,
-    "avg30": 58.84,
-    "trend": 92.33,
-    "low": 14.99,
-    "stand": "2026-12-31"
-   },
-   "vergleich_ebay": null,
-   "vergleichspreis": 58.84,
-   "gewinn_erwartet": 9.62,
-   "links": {
-    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Palkia+GX+132%2F131+Grauen+Der+Lichtfinsternis+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Palkia+GX+132%2F131+Grauen+Der+Lichtfinsternis",
-    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-palkia-gx-132-131-grauen-der-lichtfinsternis/k0",
-    "Vinted": "https://www.vinted.de/catalog?search_text=Palkia+GX+132%2F131+Grauen+Der+Lichtfinsternis&price_to=50",
-    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Palkia+GX+132%2F131+Grauen+Der+Lichtfinsternis+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
-   },
-   "vergleich_anzahl": 0,
-   "qualitaet": 57,
-   "qualitaet_punkte": {
-    "erkennung": 30,
-    "preisbasis": 0,
-    "angebot": 16,
-    "markt": 20
-   },
-   "qualitaet_schwach": "Preisbasis",
-   "code": "F8570",
-   "urteil_score": "PRÜFEN",
-   "urteil": "PRÜFEN",
-   "risiko": 3,
-   "begruendung": "Qualität 57/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-  },
-  {
-   "id": "v1|327209380889|0",
-   "titel": "Pokémon Fließender-Angriff-Wulaosu VMAX 170/163 ",
-   "preis": 30.0,
-   "auktion": false,
-   "gebote": 0,
-   "ende": "",
-   "start": "2026-06-12T10:56:22.000Z",
-   "versand": 1.1,
-   "url": "https://www.ebay.de/itm/327209380889?_skw=pokemon+alternate+art+deutsch&hash=item4c2f32ec19:g:qGQAAeSwag5qK-Vf",
-   "bild": "https://i.ebayimg.com/images/g/qGQAAeSwag5qK-Vf/s-l225.jpg",
-   "bilder": [
-    "https://i.ebayimg.com/images/g/qGQAAeSwag5qK-Vf/s-l225.jpg"
-   ],
-   "zustand": "Nicht bewertet",
-   "verkaeufer": "sportline_e320qp",
-   "bewertung_prozent": 100.0,
-   "bewertung_anzahl": 204,
-   "gesamt": 31.1,
-   "sprache_erkannt": "unbekannt",
-   "verkauf_sicher": 47.83,
-   "gewinn_sicher": 10.52,
-   "einstellen_fuer": 65.99,
-   "nicht_unter": 40.0,
-   "vk_rechnung": {
-    "preis": 65.99,
-    "versand_kaeufer": 4.5,
-    "gebuehren": 8.2,
-    "porto": 4.5,
-    "netto": 57.79
-   },
-   "vk_rechnung_sicher": {
-    "preis": 47.83,
-    "versand_kaeufer": 4.5,
-    "gebuehren": 6.21,
-    "porto": 4.5,
-    "netto": 41.62
-   },
-   "gewinn_bei_einstellpreis": 26.69,
-   "rabatt_prozent": 35,
-   "preisquellen": {
-    "avg7": 63.52,
-    "avg30": 68.23,
-    "trend": 57.54,
-    "ebay_angebote_mit_abschlag": 47.83,
-    "abschlag_prozent": 25.5
-   },
-   "warnungen": [
-    "Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen",
-    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-   ],
-   "karte": "Fließender-Angriff-Wulaosu VMAX 170/163 (Kampfstile)",
-   "karten_id": "swsh5-170",
-   "set": "Kampfstile",
-   "set_bestaetigt": false,
-   "erkannt_ueber": "titel",
-   "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh5/170/high.webp",
-   "quelle_researcher": "Entdeckt",
-   "cardmarket": {
-    "avg1": 72.99,
-    "avg7": 63.52,
-    "avg30": 68.23,
-    "trend": 57.54,
-    "low": 13.0,
-    "stand": "2026-12-31"
-   },
-   "vergleich_ebay": 64.2,
-   "vergleichspreis": 47.83,
-   "gewinn_erwartet": 10.52,
-   "links": {
-    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Flie%C3%9Fender-Angriff-Wulaosu+VMAX+170%2F163+Kampfstile+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Flie%C3%9Fender-Angriff-Wulaosu+VMAX+170%2F163+Kampfstile",
-    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-flie%C3%9Fender-angriff-wulaosu-vmax-170-163-kampfstile/k0",
-    "Vinted": "https://www.vinted.de/catalog?search_text=Flie%C3%9Fender-Angriff-Wulaosu+VMAX+170%2F163+Kampfstile&price_to=50",
-    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Flie%C3%9Fender-Angriff-Wulaosu+VMAX+170%2F163+Kampfstile+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
-   },
-   "vergleich_anzahl": 3,
-   "qualitaet": 52,
-   "qualitaet_punkte": {
-    "erkennung": 12,
-    "preisbasis": 18,
-    "angebot": 13,
-    "markt": 12
-   },
-   "qualitaet_schwach": "Kartenerkennung",
-   "code": "F0889",
+   "code": "F8429",
    "urteil_score": "PRÜFEN",
    "urteil": "PRÜFEN",
    "risiko": 5,
-   "begruendung": "Qualität 52/100, Set steht nicht im Titel – Set-Symbol und Nummer auf dem Bild mit der Referenzkarte vergleichen, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände, Sprache unklar"
-  },
-  {
-   "id": "v1|407446024796|0",
-   "titel": "Lektrobal Gold (CRE 222) Schaurige Herrschaft 222/198 Pokemon Karte Deutsch",
-   "preis": 6.99,
-   "auktion": false,
-   "gebote": 0,
-   "ende": "",
-   "start": "2026-12-20T15:26:16.000Z",
-   "versand": 1.1,
-   "url": "https://www.ebay.de/itm/407446024796?_skw=pokemon+secret+rare+deutsch&hash=item5eddacf25c:g:dFsAAeSwDJlrJ-8-",
-   "bild": "https://i.ebayimg.com/images/g/dFsAAeSwDJlrJ-8-/s-l225.jpg",
-   "bilder": [
-    "https://i.ebayimg.com/images/g/dFsAAeSwDJlrJ-8-/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/dSkAAeSwqTFrJ-8-/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/cyIAAeSwvFhrJ-8-/s-l225.jpg"
-   ],
-   "zustand": "Nicht bewertet",
-   "verkaeufer": "sonnenschein123_2",
-   "bewertung_prozent": 100.0,
-   "bewertung_anzahl": 340,
-   "gesamt": 8.09,
-   "sprache_erkannt": "de",
-   "verkauf_sicher": 13.47,
-   "gewinn_sicher": 3.25,
-   "einstellen_fuer": 13.99,
-   "nicht_unter": 14.0,
-   "vk_rechnung": {
-    "preis": 13.99,
-    "versand_kaeufer": 1.8,
-    "gebuehren": 2.19,
-    "porto": 1.8,
-    "netto": 11.8
-   },
-   "vk_rechnung_sicher": {
-    "preis": 13.47,
-    "versand_kaeufer": 1.8,
-    "gebuehren": 2.13,
-    "porto": 1.8,
-    "netto": 11.34
-   },
-   "gewinn_bei_einstellpreis": 3.71,
-   "rabatt_prozent": 40,
-   "preisquellen": {
-    "avg7": 13.47,
-    "avg30": 15.21,
-    "trend": 13.68
-   },
-   "warnungen": [
-    "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
-   ],
-   "karte": "Lektrobal 222/198 (Schaurige Herrschaft)",
-   "karten_id": "swsh6-222",
-   "set": "Schaurige Herrschaft",
-   "set_bestaetigt": true,
-   "erkannt_ueber": "titel",
-   "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh6/222/high.webp",
-   "quelle_researcher": "Entdeckt",
-   "cardmarket": {
-    "avg1": 14.1,
-    "avg7": 13.47,
-    "avg30": 15.21,
-    "trend": 13.68,
-    "low": 7.85,
-    "stand": "2026-12-31"
-   },
-   "vergleich_ebay": null,
-   "vergleichspreis": 13.47,
-   "gewinn_erwartet": 3.25,
-   "links": {
-    "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Lektrobal+222%2F198+Schaurige+Herrschaft+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
-    "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Lektrobal+222%2F198+Schaurige+Herrschaft",
-    "Kleinanzeigen": "https://www.kleinanzeigen.de/s-lektrobal-222-198-schaurige-herrschaft/k0",
-    "Vinted": "https://www.vinted.de/catalog?search_text=Lektrobal+222%2F198+Schaurige+Herrschaft&price_to=50",
-    "eBay": "https://www.ebay.de/sch/i.html?_nkw=Lektrobal+222%2F198+Schaurige+Herrschaft+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
-   },
-   "vergleich_anzahl": 0,
-   "qualitaet": 51,
-   "qualitaet_punkte": {
-    "erkennung": 30,
-    "preisbasis": 0,
-    "angebot": 18,
-    "markt": 12
-   },
-   "qualitaet_schwach": "Preisbasis",
-   "code": "F4796",
-   "urteil_score": "PRÜFEN",
-   "urteil": "PRÜFEN",
-   "risiko": 3,
-   "begruendung": "Qualität 51/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   "begruendung": "Qualität 54/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
   }
  ],
  "bericht": [
   {
    "karte": "Glurak ex 199/165 (151)",
-   "gefunden": 62,
-   "vergleichbar": 23,
+   "gefunden": 68,
+   "vergleichbar": 24,
    "links": {
     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glurak+ex+199%2F165",
@@ -469,16 +379,16 @@
     "avg1": 301.75,
     "avg7": 306.37,
     "avg30": 316.57,
-    "trend": 321.49,
+    "trend": 344.84,
     "low": 150.0,
-    "stand": "2026-12-31"
+    "stand": "2027-01-01"
    },
-   "vergleichspreis": 405.69
+   "vergleichspreis": 405.19
   },
   {
    "karte": "Pikachu ex 238/191 (Stürmische Funken)",
    "gefunden": 72,
-   "vergleichbar": 30,
+   "vergleichbar": 29,
    "links": {
     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu+ex+238%2F191",
@@ -490,16 +400,16 @@
     "avg1": 425.0,
     "avg7": 316.18,
     "avg30": 238.39,
-    "trend": 253.85,
+    "trend": 242.75,
     "low": 145.0,
-    "stand": "2026-12-31"
+    "stand": "2027-01-01"
    },
-   "vergleichspreis": 241.5
+   "vergleichspreis": 246.8
   },
   {
    "karte": "Mew ex 205/165 (151)",
-   "gefunden": 140,
-   "vergleichbar": 27,
+   "gefunden": 142,
+   "vergleichbar": 28,
    "links": {
     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mew+ex+205%2F165",
@@ -511,11 +421,11 @@
     "avg1": 18.0,
     "avg7": 26.68,
     "avg30": 18.07,
-    "trend": 25.66,
-    "low": 14.95,
-    "stand": "2026-12-31"
+    "trend": 31.31,
+    "low": 12.0,
+    "stand": "2027-01-01"
    },
-   "vergleichspreis": 42.0
+   "vergleichspreis": 41.14
   },
   {
    "karte": "Entdecken: „pokemon karte deutsch“",
@@ -526,86 +436,86 @@
   {
    "karte": "Entdecken: „pokemon holo deutsch“",
    "gefunden": 200,
-   "vergleichbar": 66,
-   "hinweis": "66 Karten erkannt"
+   "vergleichbar": 53,
+   "hinweis": "53 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon ex deutsch“",
    "gefunden": 200,
-   "vergleichbar": 89,
-   "hinweis": "89 Karten erkannt"
+   "vergleichbar": 84,
+   "hinweis": "84 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon illustration rare“",
    "gefunden": 200,
-   "vergleichbar": 129,
-   "hinweis": "129 Karten erkannt"
+   "vergleichbar": 125,
+   "hinweis": "125 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon full art deutsch“",
-   "gefunden": 200,
-   "vergleichbar": 112,
-   "hinweis": "112 Karten erkannt"
-  },
-  {
-   "karte": "Entdecken: „pokemon special illustration rare deutsch“",
-   "gefunden": 200,
-   "vergleichbar": 111,
-   "hinweis": "111 Karten erkannt"
-  },
-  {
-   "karte": "Entdecken: „pokemon secret rare deutsch“",
-   "gefunden": 200,
-   "vergleichbar": 127,
-   "hinweis": "127 Karten erkannt"
-  },
-  {
-   "karte": "Entdecken: „pokemon vmax deutsch“",
    "gefunden": 200,
    "vergleichbar": 101,
    "hinweis": "101 Karten erkannt"
   },
   {
+   "karte": "Entdecken: „pokemon special illustration rare deutsch“",
+   "gefunden": 200,
+   "vergleichbar": 103,
+   "hinweis": "103 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon secret rare deutsch“",
+   "gefunden": 200,
+   "vergleichbar": 136,
+   "hinweis": "136 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon vmax deutsch“",
+   "gefunden": 200,
+   "vergleichbar": 111,
+   "hinweis": "111 Karten erkannt"
+  },
+  {
    "karte": "Entdecken: „pokemon v karte deutsch“",
+   "gefunden": 200,
+   "vergleichbar": 98,
+   "hinweis": "98 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon trainer full art deutsch“",
+   "gefunden": 200,
+   "vergleichbar": 126,
+   "hinweis": "126 Karten erkannt"
+  },
+  {
+   "karte": "Entdecken: „pokemon gold karte deutsch“",
    "gefunden": 200,
    "vergleichbar": 89,
    "hinweis": "89 Karten erkannt"
   },
   {
-   "karte": "Entdecken: „pokemon trainer full art deutsch“",
-   "gefunden": 200,
-   "vergleichbar": 132,
-   "hinweis": "132 Karten erkannt"
-  },
-  {
-   "karte": "Entdecken: „pokemon gold karte deutsch“",
-   "gefunden": 200,
-   "vergleichbar": 91,
-   "hinweis": "91 Karten erkannt"
-  },
-  {
    "karte": "Entdecken: „pokemon karmesin purpur karte“",
    "gefunden": 200,
-   "vergleichbar": 92,
-   "hinweis": "92 Karten erkannt"
+   "vergleichbar": 85,
+   "hinweis": "85 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon schwert schild karte“",
    "gefunden": 200,
-   "vergleichbar": 74,
-   "hinweis": "74 Karten erkannt"
+   "vergleichbar": 79,
+   "hinweis": "79 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon alternate art deutsch“",
    "gefunden": 200,
-   "vergleichbar": 82,
-   "hinweis": "82 Karten erkannt"
+   "vergleichbar": 93,
+   "hinweis": "93 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon karte nm“",
    "gefunden": 200,
-   "vergleichbar": 0,
-   "hinweis": "0 Karten erkannt"
+   "vergleichbar": 1,
+   "hinweis": "1 Karten erkannt"
   },
   {
    "karte": "Entdecken: „pokemon einzelkarte“",
@@ -615,14 +525,30 @@
   },
   {
    "karte": "Aussortiert (Sicherheit)",
-   "gefunden": 703,
+   "gefunden": 726,
    "vergleichbar": 0,
-   "hinweis": "kein Set erkennbar: 263 · mehrere Versionen im Set: 134 · Sonderset/Nachdruck im Titel: 102 · gegradet: 82 · anderes Set im Titel: 58 · Karte im Set nicht gefunden: 45 · zu gut, um wahr zu sein: 14 · mehrdeutig: 3 · mehrere Sets im Titel: 2"
+   "hinweis": "kein Set erkennbar: 257 · mehrere Versionen im Set: 129 · Sonderset/Nachdruck im Titel: 110 · gegradet: 95 · anderes Set im Titel: 65 · Karte im Set nicht gefunden: 52 · zu gut, um wahr zu sein: 15 · mehrere Sets im Titel: 3"
   }
  ],
  "jagd": {
   "auktionen": [],
-  "cardmarket": [],
+  "cardmarket": [
+   {
+    "karte": "Mew VMAX 114/264 (Fusionsangriff)",
+    "karten_id": "swsh8-114",
+    "cm_einkauf_ca": 8.73,
+    "cm_versand": 1.65,
+    "max_einkauf": 9.0,
+    "ebay_median": 17.99,
+    "ebay_angebote": 6,
+    "verkauf_sicher": 16.19,
+    "gewinn_ca": 3.38,
+    "einstellen_fuer": 17.99,
+    "link_cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mew+VMAX+Fusionsangriff",
+    "set_bestaetigt": true,
+    "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh8/114/high.webp"
+   }
+  ],
   "verpasst": [
    {
     "karte": "Lohgock VMAX TG15/TG30 (Silberne Sturmwinde Trainer-Galerie)",
@@ -636,17 +562,6 @@
     "bild": "https://i.ebayimg.com/images/g/JI4AAOSwhBJljcRx/s-l225.jpg"
    },
    {
-    "karte": "Nachtara V TG22/TG30 (Strahlende Sterne Trainer-Galerie)",
-    "titel": "Pokémon Karte Nachtara V TG22/TG30 Strahlende Sterne - Deutsch - TCG Played",
-    "score": 37,
-    "grund": "Preisbasis",
-    "grund_text": "zu wenige oder schwankende Vergleichspreise",
-    "gewinn": 12.85,
-    "preis": 35.99,
-    "url": "https://www.ebay.de/itm/801049946461?_skw=pokemon+v+karte+deutsch&hash=itemba824c295d:g:NC8AAeSw0rxrIqlj",
-    "bild": "https://i.ebayimg.com/images/g/NC8AAeSw0rxrIqlj/s-l225.jpg"
-   },
-   {
     "karte": "Feelinara VMAX TG15/TG30 (Strahlende Sterne Trainer-Galerie)",
     "titel": "Pokémon TCG Feelinara VMAX TG15/TG30 Strahlende Sterne TG Holo Deutsch 310 KP",
     "score": 36,
@@ -656,9 +571,68 @@
     "preis": 34.0,
     "url": "https://www.ebay.de/itm/147730621114?_skw=pokemon+vmax+deutsch&hash=item22656e62ba:g:HQAAAeSwkPtrIURW",
     "bild": "https://i.ebayimg.com/images/g/HQAAAeSwkPtrIURW/s-l225.jpg"
+   },
+   {
+    "karte": "Pokémon-Center-Dame 185/185 (Farbenschock)",
+    "titel": "Pokémon TCG Pokémon-Center-Dame Trainer Full Art Holo Deutsch 185/185 2020",
+    "score": 36,
+    "grund": "Preisbasis",
+    "grund_text": "zu wenige oder schwankende Vergleichspreise",
+    "gewinn": 2.13,
+    "preis": 16.8,
+    "url": "https://www.ebay.de/itm/820435412796?_skw=pokemon+trainer+full+art+deutsch&hash=itembf05c2e73c:g:S3oAAeSw375rErFb",
+    "bild": "https://i.ebayimg.com/images/g/S3oAAeSw375rErFb/s-l225.jpg"
    }
   ],
   "schnell": [
+   {
+    "zeit": "2027-01-01T20:43:25.557780+00:00",
+    "karte": "Fukano 106/103 (Delta-Herrschaft)",
+    "preis": 5.99,
+    "gewinn": 2.24,
+    "url": "https://www.ebay.de/itm/267888381536?_skw=pokemon+holo+deutsch&hash=item3e5f644e60:g:-cwAAeSw1m1rOAeT",
+    "urteil": "PRÜFEN"
+   },
+   {
+    "zeit": "2027-01-01T20:43:25.557780+00:00",
+    "karte": "Pinsir 168/167 (Maskerade im Zwielicht)",
+    "preis": 5.1,
+    "gewinn": 4.72,
+    "url": "https://www.ebay.de/itm/407471059785?_skw=pokemon+holo+deutsch&hash=item5edf2af349:g:0qwAAeSwmcprOAg8",
+    "urteil": "PRÜFEN"
+   },
+   {
+    "zeit": "2027-01-01T18:10:54.318306+00:00",
+    "karte": "Raikou 16/132 (Rätselhafte Wunder)",
+    "preis": 5.1,
+    "gewinn": 3.21,
+    "url": "https://www.ebay.de/itm/227688115677?_skw=pokemon+holo+deutsch&hash=item350344eddd:g:EHYAAeSwQMtrN9tE",
+    "urteil": "PRÜFEN"
+   },
+   {
+    "zeit": "2027-01-01T18:10:54.318306+00:00",
+    "karte": "Garados 6/102 (Grundset)",
+    "preis": 9.1,
+    "gewinn": 4.74,
+    "url": "https://www.ebay.de/itm/227688003427?_skw=pokemon+holo+deutsch&hash=item3503433763:g:XJgAAeSwpClrN8sj",
+    "urteil": "PRÜFEN"
+   },
+   {
+    "zeit": "2027-01-01T18:10:54.318306+00:00",
+    "karte": "Team Magmas Stolloss 7/95 (EX Team Magma vs Team Aqua)",
+    "preis": 19.1,
+    "gewinn": 10.14,
+    "url": "https://www.ebay.de/itm/407470381146?_skw=pokemon+holo+deutsch&hash=item5edf20985a:g:T40AAeSwTwlrN68s",
+    "urteil": "PRÜFEN"
+   },
+   {
+    "zeit": "2027-01-01T17:21:38.731867+00:00",
+    "karte": "Magcargo 17/144 (Skyridge)",
+    "preis": 35.6,
+    "gewinn": 7.09,
+    "url": "https://www.ebay.de/itm/117589969211?_skw=pokemon+holo+deutsch&hash=item1b60e8893b:g:V7wAAeSwPKtrN9ty",
+    "urteil": "PRÜFEN"
+   },
    {
     "zeit": "2026-12-31T14:30:33.227531+00:00",
     "karte": "Vulnona 012/102 (Grundset)",
@@ -730,57 +704,9 @@
     "gewinn": 5.33,
     "url": "https://www.ebay.de/itm/900203602517?_skw=pokemon+holo+deutsch&hash=itemd19850e255:g:GQ4AAeSw9VlrMhir",
     "urteil": "GO"
-   },
-   {
-    "zeit": "2026-12-28T08:47:27.707972+00:00",
-    "karte": "Flamara 3/64 (Dschungel)",
-    "preis": 21.0,
-    "gewinn": 9.01,
-    "url": "https://www.ebay.de/itm/267884357094?_skw=pokemon+holo+deutsch&hash=item3e5f26e5e6:g:aKkAAeSwa61rMhXd",
-    "urteil": "PRÜFEN"
-   },
-   {
-    "zeit": "2026-12-27T22:10:45.747523+00:00",
-    "karte": "Arbok 176/162 (Gewalten der Zeit)",
-    "preis": 14.5,
-    "gewinn": 3.36,
-    "url": "https://www.ebay.de/itm/960357755992?_skw=pokemon+holo+deutsch&hash=itemdf99c86c58:g:i7IAAeSw4oBrMYp3",
-    "urteil": "PRÜFEN"
-   },
-   {
-    "zeit": "2026-12-27T22:10:45.747523+00:00",
-    "karte": "Rayquaza 138/185 (Farbenschock)",
-    "preis": 12.5,
-    "gewinn": 14.18,
-    "url": "https://www.ebay.de/itm/960357702468?_skw=pokemon+holo+deutsch&hash=itemdf99c79b44:g:JvcAAeSw8fNrMYNp",
-    "urteil": "PRÜFEN"
-   },
-   {
-    "zeit": "2026-12-27T19:41:48.216016+00:00",
-    "karte": "Quajutsu-TURBO 41/122 (TURBOfieber)",
-    "preis": 10.6,
-    "gewinn": 2.66,
-    "url": "https://www.ebay.de/itm/198895917684?_skw=pokemon+holo+deutsch&hash=item2e4f1eda74:g:~ZQAAeSwljdrMWQ7",
-    "urteil": "PRÜFEN"
-   },
-   {
-    "zeit": "2026-12-27T17:41:18.653058+00:00",
-    "karte": "Gengar-ex 154/128 (30 Jahre)",
-    "preis": 26.1,
-    "gewinn": 13.62,
-    "url": "https://www.ebay.de/itm/227680384409?_skw=pokemon+holo+deutsch&hash=item3502cef599:g:clcAAeSwHq1rMUsC",
-    "urteil": "GO"
-   },
-   {
-    "zeit": "2026-12-27T15:44:14.274528+00:00",
-    "karte": "Genesect-EX 11/101 (Plasma-Blaster)",
-    "preis": 8.0,
-    "gewinn": 4.01,
-    "url": "https://www.ebay.de/itm/257919979128?_skw=pokemon+holo+deutsch&hash=item3c0d3a8e78:g:wfAAAeSwzLRrMSoa",
-    "urteil": "PRÜFEN"
    }
   ],
-  "lernbericht": "🧠 **Was der Researcher seit 29.12. gelernt hat**\n📊 3 Läufe · 0× GO · 12× PRÜFEN · 28× knapp verpasst\n🔧 **Was sich ändert:**\n• Drachenwandel: deutsch ≈ 100 % vom Cardmarket-Schnitt (6 Messungen) – deutsch sogar teurer, Cardmarket wird nicht erhöht, vorher 100 %\n• Fusionsangriff: deutsch ≈ 85 % vom Cardmarket-Schnitt (4 Messungen)\n• Kampfstile: deutsch ≈ 100 % vom Cardmarket-Schnitt (3 Messungen) – deutsch sogar teurer, Cardmarket wird nicht erhöht, vorher 100 %",
+  "lernbericht": "",
   "feedback_link": "https://github.com/Botzingen/Agenten-Stadt/issues/2"
  },
  "kritiker": "Claude-Fehler, nur Regelprüfung: Keine JSON-Antwort erhalten",
@@ -791,13 +717,13 @@
   "kosten": 4.7,
   "gewinn": -79.19,
   "einnahmen": 0.0,
-  "stadtkosten_gesamt": 7.64,
-  "stadtkosten_monat": 0.61,
+  "stadtkosten_gesamt": 8.37,
+  "stadtkosten_monat": 1.34,
   "stadtkosten_posten": {
-   "Claude API": 0.61,
+   "Claude API": 1.34,
    "GitHub (kostenlos)": 0.0
   },
-  "kasse": 163.17,
+  "kasse": 162.44,
   "karten_im_lager": 3,
   "lager": [
    {
@@ -863,7 +789,7 @@
   ],
   "sealed_bestand": [],
   "sealed_einkauf": 0,
-  "stadtkosten_heute": 0.6084,
+  "stadtkosten_heute": 0.7287,
   "rueckfragen": {
    "eingetragen": [],
    "unklar": [],
@@ -892,30 +818,30 @@
   },
   "prognose": {
    "monat": "Februar 2027",
-   "tage_daten": 10,
-   "gute_deals_pro_tag": 2.8,
-   "erwartete_kaeufe": 19.6,
-   "gewinn_pro_deal": 8.52,
-   "kapitalbedarf": 421.92,
+   "tage_daten": 11,
+   "gute_deals_pro_tag": 2.91,
+   "erwartete_kaeufe": 20.4,
+   "gewinn_pro_deal": 7.9,
+   "kapitalbedarf": 464.36,
    "kaufquote": 0.25,
    "szenarien": {
     "vorsichtig": {
-     "gewinn_handel": 58.42,
-     "stadtkosten": 25.69,
-     "ergebnis": 32.74,
-     "kasse_ende": 195.91
+     "gewinn_handel": 56.33,
+     "stadtkosten": 25.58,
+     "ergebnis": 30.75,
+     "kasse_ende": 193.19
     },
     "wie bisher": {
-     "gewinn_handel": 116.85,
-     "stadtkosten": 21.4,
-     "ergebnis": 95.44,
-     "kasse_ende": 258.61
+     "gewinn_handel": 112.66,
+     "stadtkosten": 21.31,
+     "ergebnis": 91.35,
+     "kasse_ende": 253.79
     },
     "gut": {
-     "gewinn_handel": 163.58,
-     "stadtkosten": 21.4,
-     "ergebnis": 142.18,
-     "kasse_ende": 305.35
+     "gewinn_handel": 157.72,
+     "stadtkosten": 21.31,
+     "ergebnis": 136.41,
+     "kasse_ende": 298.85
     }
    },
    "annahmen": [
@@ -923,8 +849,8 @@
     "Von jedem erwarteten Gewinn kommen 70 % wirklich an (Preise schwanken, nicht alles verkauft sich sofort)"
    ],
    "warnungen": [
-    "Erst 10 Tage Daten – die Prognose ist noch sehr unsicher.",
-    "Für alle erwarteten Käufe bräuchtest du ca. 422 €, in der Kasse sind 163 €."
+    "Erst 11 Tage Daten – die Prognose ist noch sehr unsicher.",
+    "Für alle erwarteten Käufe bräuchtest du ca. 464 €, in der Kasse sind 162 €."
    ]
   },
   "ziel": {
@@ -936,14 +862,14 @@
     "kanal": 0.0,
     "ideen": 0.0,
     "sonstiges": 0.0,
-    "stadtkosten": 0.61,
+    "stadtkosten": 1.34,
     "verkaeufe": 0,
-    "gesamt": -0.61
+    "gesamt": -1.34
    },
    "prozent": 0,
-   "fehlt": 1000.61,
-   "rest_tage": 31,
-   "pro_tag_noetig": 32.28,
+   "fehlt": 1001.34,
+   "rest_tage": 30,
+   "pro_tag_noetig": 33.38,
    "erreicht_diesen_monat": false,
    "neu_erreicht": null,
    "geschafft": [],
@@ -958,17 +884,17 @@
     },
     {
      "monat": "2027-01",
-     "ergebnis": -0.61
+     "ergebnis": -1.34
     }
    ],
    "prognose": {
     "monat": "Februar 2027",
-    "ergebnis": 95.44,
-    "prozent": 10
+    "ergebnis": 91.35,
+    "prozent": 9
    }
   }
  },
- "briefing": "🏛️ **Tagesbriefing aus Botzingen**\n🔎 Researcher: 3 Karten beobachtet, 5 neue Deals gefunden\n⚖️ Kritiker: 0× GO · 5× PRÜFEN · 0× NOGO\n🔨 Auktionen: 0 mit Luft bis zum Maximalgebot · 🛒 Cardmarket-Liste: 0 Karten · ⚡ Schnellsuche seit gestern: 2 Treffer\n🤏 Knapp verpasst: Lohgock VMAX TG15/TG30 (Silberne Sturmwinde Trainer-Galerie) (41/100, schwach: Preisbasis) · Nachtara V TG22/TG30 (Strahlende Sterne Trainer-Galerie) (37/100, schwach: Preisbasis) · Feelinara VMAX TG15/TG30 (Strahlende Sterne Trainer-Galerie) (36/100, schwach: Preisbasis)\n🧠 Lernbericht des Researchers – Details unten\n👍👎 Feedback zu den Vorschlägen (Codes stehen dabei): https://github.com/Botzingen/Agenten-Stadt/issues/2\n💶 Kasse: 163.17 € (Startkapital 250.00 €) · Lager: 3 Karten\n🧾 Ausgaben der Stadt: heute 0.61 € · diesen Monat 0.61 €\n📰 Kiosk: 1 neue Pokémon-News\n🔭 **Chancen aus den News:** Mega Rayquaza Premium Collection: DE-Termin und UVP abwarten (PRÜFEN) – Details unten\n🎯 Ziel 1000 €/Monat: ░░░░░░░░░░ 0 % · -0.61 € (Flipping 0.00 · Kanal 0.00 · Ideen 0.00 · Kosten −0.61) · fehlen 1000.61 € in 31 Tagen · Prognose Februar 2027: 10 %\n🔮 Prognose Februar 2027: Ergebnis ca. +95.44 € (Spanne +32.74 bis +142.18 €), Stadtkosten ca. 21.40 € ⚠️\n🏦 **Finanzchef fragt: Hast du gekauft?** K4 Pokémon Mega-Entwicklung – Flinke Fäuste (ME07) Booster Display, 36 Booster (DE) (149.00 €) → antworten: https://github.com/Botzingen/Agenten-Stadt/issues/3\n📈 Möglicher Gewinn der guten Deals: ~69.88 €\n💡 Ideenwerkstatt: Tag 19: P1 Handy-Sprechstunde: ehrlich geprüft, später · Recherche – 4 Ideen, 2 geparkt, 0 verworfen\n⏳ Ein Ideenbericht wartet noch auf deine Antwort: https://github.com/Botzingen/Agenten-Stadt/issues/5\n🗺️ Stadtansicht: https://botzingen.github.io/Agenten-Stadt/\n👉 Dein Go: Deal öffnen und selbst kaufen. Gekauft? Ins Kassenbuch eintragen.",
+ "briefing": "🏛️ **Tagesbriefing aus Botzingen**\n🔎 Researcher: 3 Karten beobachtet, 4 neue Deals gefunden\n⚖️ Kritiker: 0× GO · 4× PRÜFEN · 0× NOGO\n🔨 Auktionen: 0 mit Luft bis zum Maximalgebot · 🛒 Cardmarket-Liste: 1 Karten · ⚡ Schnellsuche seit gestern: 6 Treffer\n🤏 Knapp verpasst: Lohgock VMAX TG15/TG30 (Silberne Sturmwinde Trainer-Galerie) (41/100, schwach: Preisbasis) · Feelinara VMAX TG15/TG30 (Strahlende Sterne Trainer-Galerie) (36/100, schwach: Preisbasis) · Pokémon-Center-Dame 185/185 (Farbenschock) (36/100, schwach: Preisbasis)\n👍👎 Feedback zu den Vorschlägen (Codes stehen dabei): https://github.com/Botzingen/Agenten-Stadt/issues/2\n💶 Kasse: 162.44 € (Startkapital 250.00 €) · Lager: 3 Karten\n🧾 Ausgaben der Stadt: heute 0.73 € · diesen Monat 1.34 €\n📰 Kiosk: 3 neue Pokémon-News – wichtig: Valentinstag-Kollektion: Deutscher Termin 15. Januar 2027\n🔭 **Chancen aus den News:** Delta-Reign-ETB: Cardmarket-EU-Preis prüfen (PRÜFEN) – Details unten\n🎯 Ziel 1000 €/Monat: ░░░░░░░░░░ 0 % · -1.34 € (Flipping 0.00 · Kanal 0.00 · Ideen 0.00 · Kosten −1.34) · fehlen 1001.34 € in 30 Tagen · Prognose Februar 2027: 9 %\n🔮 Prognose Februar 2027: Ergebnis ca. +91.35 € (Spanne +30.75 bis +136.41 €), Stadtkosten ca. 21.31 € ⚠️\n📦 Markthalle: 1 Sealed-Angebote geprüft, 1 interessant (davon 1 Amazon-Einladung)\n🏦 **Finanzchef fragt: Hast du gekauft?** K4 Pokémon Mega-Entwicklung – Flinke Fäuste (ME07) Booster Display, 36 Booster (DE) (149.00 €) → antworten: https://github.com/Botzingen/Agenten-Stadt/issues/3\n📈 Möglicher Gewinn der guten Deals: ~14.45 €\n💡 Ideenwerkstatt: Tag 20: Freier Tag – 5 Ideen, 2 geparkt, 2 verworfen\n⏳ Ein Ideenbericht wartet noch auf deine Antwort: https://github.com/Botzingen/Agenten-Stadt/issues/5\n🗺️ Stadtansicht: https://botzingen.github.io/Agenten-Stadt/\n👉 Dein Go: Deal öffnen und selbst kaufen. Gekauft? Ins Kassenbuch eintragen.",
  "lernrunde": "",
  "regeln": "# Regeln des Kritikers\n\nDiese Datei ist das Gedächtnis der Stadt. Der Kritiker liest sie bei jeder Prüfung.\nJeden Sonntag schlägt die Lernrunde neue Regeln vor (im Discord und in `data/regel_vorschlaege.md`).\nWas du davon übernehmen willst, schreibst du einfach hier unten dazu.\n\n## Grundregeln\n- Sicherheit vor Gewinn: Im Zweifel lieber \"PRÜFEN\" oder \"NOGO\".\n- Verkäufer mit weniger als 98 % positiver Bewertung oder unter 20 Bewertungen sind ein Risiko.\n- Titel mit \"beschädigt\", \"damaged\", \"Knick\", \"played\", \"Kratzer\" sind kein Flip, außer zum Restaurieren.\n- Wenn die Sprache im Titel nicht klar ist, nicht als sicher einstufen.\n- Ein extrem niedriger Preis (unter 30 % des Vergleichspreises) ist eher verdächtig als ein Schnäppchen.\n- Fremdsprachige Karten, die als deutsch verkauft werden, sind ein Warnsignal.\n\n## Gelernte Regeln\n(hier kommen deine übernommenen Regeln hin)\n",
  "merkliste": [
@@ -1298,24 +1224,17 @@
    ],
    "videoplan": [
     {
-     "datum": "2027-01-01",
-     "wochentag": "Fr",
-     "art": "Pilot",
-     "was": "Pilot: Die Wette der Woche",
-     "tag": 10
-    },
-    {
      "datum": "2027-01-02",
      "wochentag": "Sa",
      "art": "Pilot",
-     "was": "Pilot: Der Fall aus der Kartenkiste",
+     "was": "Pilot: Die Wette der Woche",
      "tag": 11
     },
     {
      "datum": "2027-01-03",
      "wochentag": "So",
-     "art": "Standard",
-     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "art": "Pilot",
+     "was": "Pilot: Der Fall aus der Kartenkiste",
      "tag": 12
     },
     {
@@ -1345,6 +1264,13 @@
      "art": "Reihe",
      "was": "Der Stadtrat tagt – Folge 2 von 8",
      "tag": 16
+    },
+    {
+     "datum": "2027-01-08",
+     "wochentag": "Fr",
+     "art": "Standard",
+     "was": "Tagesvideo: was heute in der Stadt passiert",
+     "tag": 17
     }
    ],
    "tag_eins": "2026-12-23",
@@ -1374,90 +1300,92 @@
   "neue_vorschlaege": 0
  },
  "news": {
-  "status": "1 neue Meldungen",
+  "status": "3 neue Meldungen",
   "meldungen": [
    {
-    "titel": "Mega Rayquaza ex Premium Tournament Collection am 12. Februar",
-    "kurz": "Playvault listet die Mega Rayquaza ex Premium Tournament Collection mit 8 Boosterpacks und Promokarten für den 12. Februar 2027, samt Dragon-Shield-Sleeves und Deckbox. Einen offiziellen Beleg für den Termin habe ich nicht gefunden, und einen DE-Termin gibt es noch nicht.",
-    "kategorie": "Neues Set",
-    "datum": "2027-02-12",
-    "quelle": "https://playvault.ae/pages/tcg-release-calendar-2026",
-    "auswirkung": "Premium-Collections mit Promos sind oft kurz nach Release knapp. Vorbestellpreise mit UVP vergleichen und nur kaufen, wenn die Marge nach Gebühren stimmt.",
+    "titel": "Valentinstag-Kollektion: Deutscher Termin 15. Januar 2027",
+    "kurz": "JPGames nennt für die „Pokémon-Kollektion: Valentinstag“ den 15. Januar 2027. Das Miniset hat 30 Karten, alles Nachdrucke, und zehn davon bekommen den neuen „Heart Holofoil“-Effekt. Enthalten sind 20 Mini-Boosterpacks mit je einer garantierten Holo-Karte.",
+    "kategorie": "Termin",
+    "datum": "2027-01-01",
+    "quelle": "https://jpgames.de/2027/01/ein-herz-fuer-pokemon-neues-valentinstag-sets-bietet-einen-besonderen-effekt/",
+    "auswirkung": "Der Termin ist in zwei Wochen. Weil es nur Nachdrucke sind, ist der Einzelkartenwert begrenzt. Ein Sealed-Kauf lohnt sich nur zum UVP. Erst den DE-Vorverkauf und den Preis prüfen, nicht auf Hype-Preise aus den USA hereinfallen.",
+    "wichtig": true,
+    "gefunden": "2027-01-02"
+   },
+   {
+    "titel": "Sealed-Preise ziehen nach Weihnachten an (US-Daten)",
+    "kurz": "Laut Chase Society lagen am 28. Dezember 31 von 34 beobachteten Sealed-Produkten höher als in der Vorwoche. Die Delta-Reign-ETB kam im Schnitt auf 81 $ nach 63 $ vor Weihnachten. Die ETB war schon zweimal über 80 $ und fiel binnen einer Woche jeweils wieder unter 75 $.",
+    "kategorie": "Markt",
+    "datum": "2027-01-01",
+    "quelle": "https://pregradecards.com/blog/this-week-in-the-hobby-january-1-2027",
+    "auswirkung": "Das ist ein möglicher Kurzzeit-Peak, kein bestätigter Trend. Erst kaufen oder verkaufen, wenn die Cardmarket-EU-Preise das bestätigen. Die Daten sind US-Preise in Dollar.",
+    "wichtig": true,
+    "gefunden": "2027-01-02"
+   },
+   {
+    "titel": "Pokémon Day 2027 Collection: Vorverkauf bei 29,95 $",
+    "kurz": "Der TCGplayer-Vorverkaufspreis liegt bei 29,95 $, der UVP bei 14,99 $. Die Vorjahres-Box wird aktuell für 37,09 $ gehandelt, also das 2,5-Fache des UVP. Die gestempelte Pikachu-Promo des Vorjahres ging im ersten Monat einzeln für 2,41 bis 4,45 $ weg.",
+    "kategorie": "Markt",
+    "datum": "2027-01-02",
+    "quelle": "https://nerdsnack.com/pokemon-day-2027",
+    "auswirkung": "Sealed nur zum UVP einkaufen. Die Einzelkarte ist günstig und brachte im Vorjahr wenig. Der Blog schreibt, die Vorjahres-Box sei ein Einzelfall im Jubiläumsjahr gewesen, also nicht fest mit einer Wiederholung rechnen.",
     "wichtig": false,
-    "gefunden": "2027-01-01"
+    "gefunden": "2027-01-02"
    }
   ],
   "chancen_info": {
-   "status": "1 Chancen aus den News, 1 halten der Kritik stand",
+   "status": "2 Chancen aus den News, 1 halten der Kritik stand",
    "chancen": [
     {
-     "datum": "2027-01-01",
-     "titel": "Mega Rayquaza Premium Collection: DE-Termin und UVP abwarten",
+     "datum": "2027-01-02",
+     "titel": "Valentinstag-Kollektion: DE-Preis bis 15.1. verfolgen",
      "art": "beobachten",
-     "news": "Mega Rayquaza ex Premium Tournament Collection am 12. Februar",
-     "quelle": "https://playvault.ae/pages/tcg-release-calendar-2026",
-     "was": "Die Mega Rayquaza ex Premium Tournament Collection auf die Merkliste setzen und erst kaufen, wenn ein offizieller DE-Termin und eine UVP vorliegen.",
-     "warum": "Der Termin stammt nur von Playvault und ist nicht offiziell belegt. Einen DE-Termin gibt es noch nicht, und ohne UVP lässt sich die Marge nach Gebühren nicht berechnen. Wer jetzt beobachtet, statt blind vorzubestellen, vermeidet einen möglichen Fehlkauf. Vorbestellen lohnt sich erst, wenn Preis und Termin bestätigt sind und der Marktpreis auf Cardmarket über UVP plus Gebühren liegt.",
-     "zeitfenster": "bis zur offiziellen Ankündigung, spätestens bis Release am 12. Februar 2027 (unb",
+     "news": "Valentinstag-Kollektion: Deutscher Termin 15. Januar 2027",
+     "quelle": "https://jpgames.de/2027/01/ein-herz-fuer-pokemon-neues-valentinstag-sets-bietet-einen-besonderen-effekt/",
+     "was": "Die Valentinstag-Kollektion auf die Merkliste setzen und den DE-Vorverkaufspreis gegen den UVP prüfen. Nur zum UVP kaufen, nicht bei Aufschlägen.",
+     "warum": "Es sind nur Nachdrucke, deshalb ist der Einzelkartenwert begrenzt. Ein Gewinn ist höchstens beim Sealed-Produkt oder bei den zehn Heart-Holofoil-Karten denkbar. Preise nach dem Release zeigen, ob sich Flippen lohnt.",
+     "zeitfenster": "bis Release am 15.01.2027",
+     "kapital_eur": 0.0,
+     "urteil": "NOGO",
+     "risiko": 3,
+     "gegenargument": "Das Produkt ist ein Massenartikel für Kinder mit Nachdrucken. Der US-Vorverkaufshype ist schon zusammengebrochen: Laut tcginvest.io waren es am 20.12. noch 99 $ im Vorverkauf und ab Release 15 $ im Laden (UVP 14,99 $).",
+     "muss_stimmen": "Die Box müsste in Deutschland knapp und nicht nachproduziert sein. Dann müssten die zehn Heart-Holofoil-Karten oder die Box nach dem Release dauerhaft deutlich über dem UVP liegen. Bisher gibt es dafür keinen Beleg.",
+     "naechster_schritt": "Nichts kaufen und keine Zeit investieren. Am 15.1. einmal die Cardmarket-Preise der zehn Holo-Karten ansehen, falls du es lernen willst. Eine Merkliste lohnt sich nur, wenn sie dich nichts kostet.",
+     "lernpunkt": "Der Termin stimmt (DE-Shops nennen den 15.01.2027, ein Shop listet 23,99 €). Ein sicherer Termin sagt aber nichts über Gewinn: Bei Nachdruck-Minisets sind Vorverkaufspreise oft reiner Hype und fallen zum Release.",
+     "merkliste": {
+      "name": "Pokémon-Kollektion: Valentinstag",
+      "suchbegriff": "Pokémon Kollektion Valentinstag",
+      "muss_enthalten": [
+       "Valentinstag"
+      ]
+     }
+    },
+    {
+     "datum": "2027-01-02",
+     "titel": "Delta-Reign-ETB: Cardmarket-EU-Preis prüfen",
+     "art": "beobachten",
+     "news": "Sealed-Preise ziehen nach Weihnachten an (US-Daten)",
+     "quelle": "https://pregradecards.com/blog/this-week-in-the-hobby-january-1-2027",
+     "was": "Die Delta-Reign-ETB auf die Merkliste setzen und den Cardmarket-EU-Preis verfolgen. Nur handeln, wenn die EU-Preise den US-Anstieg bestätigen.",
+     "warum": "Die US-ETB war schon zweimal über 80 $ und fiel binnen einer Woche wieder unter 75 $. Das spricht für einen möglichen Kurzzeit-Peak und nicht für einen Trend. Wer erst EU-Daten abwartet, vermeidet einen Kauf auf dem Hoch.",
+     "zeitfenster": "2–4 Wochen",
      "kapital_eur": 0.0,
      "urteil": "PRÜFEN",
-     "risiko": 2,
-     "gegenargument": "Premium Tournament Collections mit Dragon-Shield-Zubehör sind eher Spieler- und Sammlerprodukte mit großer Auflage, daher ist die Flip-Marge nach Cardmarket-/Versandgebühren wahrscheinlich dünn, und der Hype ist zum Release schnell vorbei.",
-     "muss_stimmen": "Die Box muss in DE zur UVP (ca. 50–60 € wären zu erwarten, aber nicht bestätigt) erhältlich sein und in den ersten Wochen deutlich über UVP plus Gebühren und Versand gehandelt werden. Dafür dürfen keine Nachdrucke oder Massenlieferungen den Preis drücken. Die Nachfrage muss vor allem von der Vollbil",
-     "naechster_schritt": "Nichts kaufen und kein Geld binden. Die Merkliste behalten. Den DE-Termin und die UVP bei Pokémon.com/DE und großen Händlern prüfen. Danach die Preisentwicklung der Einzelkarte MEP 118 auf Cardmarket und die Box-Preise in den ersten 1–2 Wochen nach Release beobachten. Nur wenn die Marge nach allen K",
-     "lernpunkt": "Der Termin ist besser belegt, als der Scout schreibt: Mehrere Quellen nennen den 12.02.2027 als Release auf pokemon.com/bei Distributoren. Preis und DE-Termin fehlen aber weiter, und eine Meldung allein ergibt noch keine Marge.",
+     "risiko": 3,
+     "gegenargument": "Der US-Anstieg ist in Europa nicht zu sehen: Der Cardmarket-Trend liegt bei 67,58 € und der 7-Tage-Schnitt bei 68,40 €, also fast gleich wie der 30-Tage-Schnitt von 67,17 €.",
+     "muss_stimmen": "Der Cardmarket-Trend müsste in den nächsten 2–4 Wochen klar steigen. Außerdem müsste sich eine deutsche oder englische ETB deutlich unter dem Trend kaufen lassen, und nach 5 % Gebühren und Versand müsste noch ein echter Gewinn bleiben.",
+     "naechster_schritt": "Nichts kaufen. In 7 und 14 Tagen Trend, 7-Tage- und 30-Tage-Schnitt notieren. Die günstigsten Angebote (ab 47,50 €) kommen teils von italienischen Verkäufern. Sprache und Zustand prüfen, bevor du sie als Kaufpreis rechnest. Eine ETB würde etwa 30–40 % der Kasse von 163 € binden, das ist für den klei",
+     "lernpunkt": "US-Sealed-Preise sind in Dollar und schwanken stark. Die US-Quellen zeigen +23,5 % in 7 Tagen, aber −2,8 % in 30 Tagen. Das sieht nach einem Ausschlag aus, nicht nach einem Trend, und der Preis in Europa ist das, was zählt.",
      "merkliste": {
-      "name": "Mega Rayquaza ex Premium Tournament Collection",
-      "suchbegriff": "Mega Rayquaza ex Premium Tournament Collection",
+      "name": "Delta Reign Elite Trainer Box",
+      "suchbegriff": "Delta Reign Elite Trainer Box",
       "muss_enthalten": [
-       "Rayquaza",
-       "Premium"
+       "Delta Reign"
       ]
      }
     }
    ],
    "archiv": [
-    {
-     "datum": "2026-12-22",
-     "titel": "Feste Ankauf-Checkliste: Fake-Check plus Preisquellen",
-     "art": "idee",
-     "news": "Fälschungs-Ratgeber: 8 Tests für Einzelkarten und Slabs",
-     "quelle": "https://elbenwald.com/blogs/gaming/how-to-spot-fake-pokemon-cards",
-     "was": "Aus dem Elbenwald-Ratgeber (8 Tests) und dem Preisvergleich Cardmarket/eBay eine kurze Pflicht-Checkliste für jeden Ankauf erstellen und als Content-Beitrag aufbereiten.",
-     "warum": "Ein vermiedener Fake-Kauf spart mehr, als ein Schnäppchen bringt, und macht Gewinne wiederholbar. Der neue eBay Price Guide ist eine zusätzliche Preisquelle, ersetzt aber nicht den Vergleich mit Cardmarket. Der Besitzer lernt dabei die Prüfschritte.",
-     "zeitfenster": "sofort, vor dem nächsten Ankauf",
-     "kapital_eur": 0.0,
-     "urteil": "GO",
-     "risiko": 1,
-     "gegenargument": "Eine Checkliste bringt allein keinen Gewinn, und ein Content-Beitrag zu Fake-Karten ist wenig besonders, weil es viele ähnliche Ratgeber gibt. Der Aufwand lohnt sich nur, wenn die Liste kurz bleibt und für den eigenen Ankauf gedacht ist. Die eBay-Price-Guide-Meldung konnte ich im Web nicht bestätige",
-     "muss_stimmen": "",
-     "naechster_schritt": "",
-     "lernpunkt": ""
-    },
-    {
-     "datum": "2026-12-22",
-     "titel": "Katapuldra-ex bis zur Rotation beobachten",
-     "art": "beobachten",
-     "news": "Standard-Rotation 2027: Termin noch nicht offiziell",
-     "quelle": "https://pokezentrum.de/pokemon-karten-news/diese-pokemon-karten-sind-nach-der-standardformat-rotation-2027-verboten/",
-     "was": "Katapuldra-ex (Regelzeichen H) auf die Merkliste setzen und den deutschen Preisverlauf bis zur Rotation verfolgen.",
-     "warum": "Karten, die rotieren, verlieren oft an Nachfrage. Der Preisverlauf zeigt, wann die Stadt Rotationsverlierer meiden sollte und ob sich nach der Rotation ein günstiger Einstieg ergibt. Gekauft wird vorerst nichts, weil der Termin offen ist.",
-     "zeitfenster": "bis zur Rotation, voraussichtlich April 2027",
-     "kapital_eur": 0.0,
-     "urteil": "GO",
-     "risiko": 1,
-     "gegenargument": "Eine Merkliste bringt für sich keinen Gewinn, und der Suchbegriff „Katapuldra ex“ mischt günstige Standardkarten mit teuren Special Illustration Rares, sodass der Preisverlauf verfälscht wird.",
-     "muss_stimmen": "Die Rotation 2027 trifft das Zeichen H, und der Preisverlauf lässt sich pro Karte (Set und Nummer) sauber verfolgen. Beides ist nur Prognose, denn offiziell angekündigt ist noch nichts. Mehrere Quellen erwarten die Ankündigung im Januar und die Rotation im April, ein Datum gibt es aber nicht. Ein Re",
-     "naechster_schritt": "Merkliste anlegen, aber nach einer konkreten Version (Set und Kartennummer, z. B. die normale Rare und die SIR getrennt). Den Cardmarket-Preis wöchentlich notieren. Nichts kaufen. Nach der offiziellen Ankündigung im Januar prüfen, ob ein Reprint existiert.",
-     "lernpunkt": "Beobachten kostet nichts und liefert Daten. Eine Rotation ist erst nach der offiziellen Ankündigung ein Fakt, und Reprints können Rotationsverlierer retten.",
-     "merkliste": {
-      "name": "Katapuldra ex (Rotation 2027)",
-      "suchbegriff": "Katapuldra ex",
-      "muss_enthalten": [
-       "Katapuldra"
-      ]
-     }
-    },
     {
      "datum": "2026-12-22",
      "titel": "Content: Was die Rotation 2027 für Preise bedeutet",
@@ -1672,37 +1600,107 @@
        "Premium"
       ]
      }
+    },
+    {
+     "datum": "2027-01-02",
+     "titel": "Valentinstag-Kollektion: DE-Preis bis 15.1. verfolgen",
+     "art": "beobachten",
+     "news": "Valentinstag-Kollektion: Deutscher Termin 15. Januar 2027",
+     "quelle": "https://jpgames.de/2027/01/ein-herz-fuer-pokemon-neues-valentinstag-sets-bietet-einen-besonderen-effekt/",
+     "was": "Die Valentinstag-Kollektion auf die Merkliste setzen und den DE-Vorverkaufspreis gegen den UVP prüfen. Nur zum UVP kaufen, nicht bei Aufschlägen.",
+     "warum": "Es sind nur Nachdrucke, deshalb ist der Einzelkartenwert begrenzt. Ein Gewinn ist höchstens beim Sealed-Produkt oder bei den zehn Heart-Holofoil-Karten denkbar. Preise nach dem Release zeigen, ob sich Flippen lohnt.",
+     "zeitfenster": "bis Release am 15.01.2027",
+     "kapital_eur": 0.0,
+     "urteil": "NOGO",
+     "risiko": 3,
+     "gegenargument": "Das Produkt ist ein Massenartikel für Kinder mit Nachdrucken. Der US-Vorverkaufshype ist schon zusammengebrochen: Laut tcginvest.io waren es am 20.12. noch 99 $ im Vorverkauf und ab Release 15 $ im Laden (UVP 14,99 $).",
+     "muss_stimmen": "Die Box müsste in Deutschland knapp und nicht nachproduziert sein. Dann müssten die zehn Heart-Holofoil-Karten oder die Box nach dem Release dauerhaft deutlich über dem UVP liegen. Bisher gibt es dafür keinen Beleg.",
+     "naechster_schritt": "Nichts kaufen und keine Zeit investieren. Am 15.1. einmal die Cardmarket-Preise der zehn Holo-Karten ansehen, falls du es lernen willst. Eine Merkliste lohnt sich nur, wenn sie dich nichts kostet.",
+     "lernpunkt": "Der Termin stimmt (DE-Shops nennen den 15.01.2027, ein Shop listet 23,99 €). Ein sicherer Termin sagt aber nichts über Gewinn: Bei Nachdruck-Minisets sind Vorverkaufspreise oft reiner Hype und fallen zum Release.",
+     "merkliste": {
+      "name": "Pokémon-Kollektion: Valentinstag",
+      "suchbegriff": "Pokémon Kollektion Valentinstag",
+      "muss_enthalten": [
+       "Valentinstag"
+      ]
+     }
+    },
+    {
+     "datum": "2027-01-02",
+     "titel": "Delta-Reign-ETB: Cardmarket-EU-Preis prüfen",
+     "art": "beobachten",
+     "news": "Sealed-Preise ziehen nach Weihnachten an (US-Daten)",
+     "quelle": "https://pregradecards.com/blog/this-week-in-the-hobby-january-1-2027",
+     "was": "Die Delta-Reign-ETB auf die Merkliste setzen und den Cardmarket-EU-Preis verfolgen. Nur handeln, wenn die EU-Preise den US-Anstieg bestätigen.",
+     "warum": "Die US-ETB war schon zweimal über 80 $ und fiel binnen einer Woche wieder unter 75 $. Das spricht für einen möglichen Kurzzeit-Peak und nicht für einen Trend. Wer erst EU-Daten abwartet, vermeidet einen Kauf auf dem Hoch.",
+     "zeitfenster": "2–4 Wochen",
+     "kapital_eur": 0.0,
+     "urteil": "PRÜFEN",
+     "risiko": 3,
+     "gegenargument": "Der US-Anstieg ist in Europa nicht zu sehen: Der Cardmarket-Trend liegt bei 67,58 € und der 7-Tage-Schnitt bei 68,40 €, also fast gleich wie der 30-Tage-Schnitt von 67,17 €.",
+     "muss_stimmen": "Der Cardmarket-Trend müsste in den nächsten 2–4 Wochen klar steigen. Außerdem müsste sich eine deutsche oder englische ETB deutlich unter dem Trend kaufen lassen, und nach 5 % Gebühren und Versand müsste noch ein echter Gewinn bleiben.",
+     "naechster_schritt": "Nichts kaufen. In 7 und 14 Tagen Trend, 7-Tage- und 30-Tage-Schnitt notieren. Die günstigsten Angebote (ab 47,50 €) kommen teils von italienischen Verkäufern. Sprache und Zustand prüfen, bevor du sie als Kaufpreis rechnest. Eine ETB würde etwa 30–40 % der Kasse von 163 € binden, das ist für den klei",
+     "lernpunkt": "US-Sealed-Preise sind in Dollar und schwanken stark. Die US-Quellen zeigen +23,5 % in 7 Tagen, aber −2,8 % in 30 Tagen. Das sieht nach einem Ausschlag aus, nicht nach einem Trend, und der Preis in Europa ist das, was zählt.",
+     "merkliste": {
+      "name": "Delta Reign Elite Trainer Box",
+      "suchbegriff": "Delta Reign Elite Trainer Box",
+      "muss_enthalten": [
+       "Delta Reign"
+      ]
+     }
     }
    ]
   }
  },
  "sealed": {
-  "angebote": [],
-  "status": "0 neue Angebote gefunden",
+  "angebote": [
+   {
+    "id": "S-204ce92329",
+    "karte": "Pokémon Top-Trainer-Box 30 Jahre (Amazon, auf Einladung)",
+    "titel": "Pokémon Top-Trainer-Box 30 Jahre (Amazon, auf Einladung)",
+    "sprache": "de",
+    "haendler": "Amazon.de",
+    "domain": "netzwelt.de",
+    "url": "https://www.netzwelt.de/schnaeppchen/258801-nur-einladung-pokmon-jubilaeumsbox-30-geburtstag-amazon-5299-euro.html",
+    "gesamt": 52.99,
+    "uvp": 52.99,
+    "art": "einladung",
+    "hinweis": "Bei Amazon kann man die Box für 52,99 € anfragen, aber nur mit Einladung. Der Artikel ist über 100 Tage alt. Ein mydealz-Hinweis von vor etwa 18 Tagen meldet, dass die Einladungen für diese Box raus s",
+    "quelle": "https://www.netzwelt.de/schnaeppchen/258801-nur-einladung-pokmon-jubilaeumsbox-30-geburtstag-amazon-5299-euro.html",
+    "bekannter_haendler": false,
+    "urteil": "PRÜFEN",
+    "strategie": "einladung anfragen",
+    "risiko": 4,
+    "begruendung": "⚠️ Unbekannter Shop (netzwelt.de) – Fake-Shop-Gefahr, erst prüfen. Die Einladung anzufragen kostet nichts und birgt kein Risiko. Amazon.de ist zwar nicht als 'bekannter Händler' markiert, aber ein etablierter Verkäufer. Rechnung: 107 € × 0,89 = 95,2 € abzüglich 5 € Versand und 52,99 € Einkauf ergibt ca. 37 € Gewinn. Das gilt aber nur, falls wir überhaupt eine Einladung bekommen. Laut mydealz-Hinweis sind die Einladungen schon vor ca. 18 Tagen rausgegangen, und der Artikel ist über 100 Tage alt. Die Chance ist also gering, und wir sollten nicht damit planen. Einladung musst du selbst auf der Amazon-Seite anfragen.",
+    "marktpreis": 107.0,
+    "marktpreis_quelle": "Cardmarket-Trendpreis für die DE/Standard-Top-Trainer-Box 30 Jahre, ca. 107 € (tcgjournal.de, Stand Dez. 2026; opasladen.de, Stand Dez. 2026: ~107 €). Ein Cardmarket-Händler listet sie aktuell für 110 €. Die Pokémon-Center-Version ist ein anderes Produkt und liegt bei ~247 € bis über 400 €.",
+    "gewinn_erwartet": 37.2,
+    "vergleichspreis": 107.0,
+    "rabatt_prozent": 50,
+    "einladung": true
+   }
+  ],
+  "status": "1 neue Angebote gefunden",
   "termine": [
    {
     "datum": "2027-01-15",
-    "was": "Release der Valentinstag-Box in DE und EN. Am gleichen Tag erscheint in China das Set Soaring Above the Rest."
-   },
-   {
-    "datum": "2027-01-23",
-    "was": "Die Prerelease-Turniere zu Flinke Fäuste starten."
+    "was": "Pokémon Valentine's Box (DE/EN). Laut Man of Games Release am 15.01. Eine offizielle UVP ist laut Pokitrio nicht bestätigt. Ein Schweizer Händler nennt CHF 26,90 (DE). Das ist keine UVP und in Schweizer Franken. Nicht einkaufen, bevor die UVP offiziell ist."
    },
    {
     "datum": "2027-01-29",
-    "was": "Release der Pokémon Day 2027 Collection und der Mini Tins Wundervolle Gewässer in DE und EN."
+    "was": "Pokémon Day 2027 Kollektion und Mini Tin „Wundervolle Gewässer“ (DE/EN). Gate-to-the-games listet beides als Vorverkauf. Preise standen nicht im Suchergebnis."
    },
    {
     "datum": "2027-02-06",
-    "was": "Release von Flinke Fäuste (ME07) in DE und EN. Die Angaben zum Datum schwanken leicht zwischen 05.02. und 06.02. Die UVP der Top-Trainer-Box liegt bei 54,99 €. Die Pokémon-Center-Top-Trainer-Box hat eine UVP von 61,99 €. Das Display kostet im Pokémon Center 165,99 € (UVP 179,99 €, Limit 2) und liegt damit über deinem Höchstpreis von 150 €. Ich habe es deshalb nicht als Angebot aufgenommen. Das 18er Display hat eine UVP von 89,82 €, ein Angebot dazu habe ich nicht gefunden. Zur Top-Trainer-Box habe ich bisher keine Vorbestellung zur UVP gefunden. Ein Shop verlangt 74,99 €, das liegt klar über der UVP und ist kein Deal. Ein weiterer Shop listet sie für 10.000 € als Platzhalter. Beides solltest du ignorieren. Tipp: Setze einen Preisalarm bei TCGCHECK und prüfe täglich Amazon-Einladungen und das Pokémon Center."
+    "was": "Mega-Entwicklung – Flinke Fäuste (DE/EN) erscheint. Laut TCGCheck liegt die UVP der Top-Trainer-Box bei 54,99 € und die der Pokémon-Center-TTB bei 61,99 €. Bisher fand ich keine Vorbestellung bei einem seriösen Händler zur UVP. Die gefundenen Vorbestellungen liegen deutlich darüber: 74,99 € bei Hotep (Shop mit Funko-Schwerpunkt) und ca. 96–145 € bei eBay-Händlern und Privatverkäufern. Die kaufe ich nicht zur Aufnahme. Tipp: Preisalarme bei TCGCheck setzen und Amazon-Einladungen beim Release-Start prüfen."
+   },
+   {
+    "datum": "2027-02-12",
+    "was": "Heroic Charge Tins, 3 Varianten (DE/EN), laut Man of Games"
    },
    {
     "datum": "2027-02-19",
-    "was": "Release von MEGA x MEGA Parade (Booster und Display) in Japan."
-   },
-   {
-    "datum": "2027-02-27",
-    "was": "Pokémon Day, die Jahres-Collection erscheint etwa vier Wochen vorher."
+    "was": "Japanisches Set „MEGA x MEGA Parade“ (Booster, Display), laut Man of Games. Vorbestellungen in Deutschland habe ich heute nicht geprüft."
    }
   ],
   "verlauf": [
@@ -1858,116 +1856,10 @@
  },
  "werkstatt": {
   "projekt": "Amateurfußball – Print on Demand",
-  "status": "Tag 19: P1 Handy-Sprechstunde: ehrlich geprüft, später · Recherche – 4 Ideen, 2 geparkt, 0 verworfen",
+  "status": "Tag 20: Freier Tag – 5 Ideen, 2 geparkt, 2 verworfen",
   "konzept": "# Konzept: Erinnerungskarten für den Amateurfußball\n\n## Kurzfassung\nStärkstes Einstiegsprodukt ist die **Meilenstein-Karte**: eine Karte für einen Anlass (Debüt, erstes Tor, Hattrick, 100. Spiel, Abschied), gedacht als Geschenk für erwachsene Herrenspieler. Vorn sieht sie aus wie eine Sammelkarte, hinten steht ein kleiner **echter Spielbericht**. Das ist unsere mögliche Marktlücke, bisher nur eine Hypothese. Auszeichnungs-Karten für Trainer und Teams sowie eine Geschenkvariante testen wir zunächst nur als Zusatz, in Gesprächen und per Mockup. Gedruckt wird per Print on Demand, ohne Lager. Bis die rechtlichen Stufen A und B geklärt sind, wird nichts verkauft. Ein vermiedener Fehler bringt die Stadt dem Ziel näher als jede Karte.\n\n## Produkt\n**Warum die Meilenstein-Karte zuerst?** Käufer sind Privatpersonen, der Anlass kann jederzeit eintreten (nicht nur zum Saisonende), und pro Karte genügen wenige Daten. So lässt sich schnell und billig lernen.\n\n**1. Einstieg: Meilenstein-Karte (eine Karte, ein Anlass)**\n- **Vorderseite:** Name, Anlass, optional ein Foto (nur Herren, Regeln siehe Recht), frei wählbare Vereinsfarben, ohne Wappen. Das Layout ist neutral, wir ahmen keinen bekannten Hersteller nach.\n- **Rückseite:** Spielbericht mit Datum, Ort, Ergebnis, Toren und einem kurzen Text zum Moment.\n- **Zwei Stufen:** kostenloser digitaler Entwurf mit Wasserzeichen, danach die gedruckte Karte. Gezählt wird, wer vom Entwurf zur gedruckten Karte wechselt.\n- Spielernoten aus Prematch bleiben eine Idee. Ohne schriftliche Antwort des Betreibers verwenden wir keine Noten.\n\n**2. Variante im Mockup-Test: geschenkfertig**\n- Wir zeigen „nur Karte“ gegen „Karte als Klappkarte/Grußkarte mit Glückwunschtext“. Den Text liefert Claude.\n- Wir basteln keine Umschläge von Hand. Zuerst prüfen wir, ob ein Druckanbieter Klappkarten oder Grußkarten mit Umschlag anbietet. Dann wäre die Verpackung Teil des Drucks.\n- Sie kommt nur ins Angebot, wenn sie deine Zeit kaum erhöht und Kunden sie bevorzugen. Dass sie einen höheren Preis trägt, ist bisher eine Annahme.\n\n**3. Zusatz, nur als Gespräch: Saison-Auszeichnungen**\n- Karten wie „Dauerbrenner“, „Kapitän“ oder „Mr. Zuverlässig“, bestellt von Trainer oder Kapitän für die Saisonabschlussfeier. Es braucht nur Name, Kategorie und einen Satz.\n- Nur positive oder neutrale Kategorien, nichts, was Mitspieler bloßstellt.\n- Ob Teams dafür zahlen, ist unbewiesen. Die Frage kommt in die Organisatoren-Gespräche. Ein echter Test passt eher ins Frühjahr oder in den Sommer. Es ist kein Einstiegsprodukt, weil dabei der echte Spielbericht wegfällt.\n\n**4. Ausbau (erst nach ersten Einzelverkäufen)**\nMannschafts-Kartenset mit Kader, Trainer und Rollen, zunächst nur Herren. Ob Sets mehr Umsatz pro Bestellung bringen, muss der Test zeigen. Eine Gegner-Karte bleibt ein späterer Test, nur mit erwachsenen Gegnern.\n\n## Zielgruppe\n- **Zahlende Käufer:** Partner, Freunde, Familie und Mitspieler von Herrenspielern, die ein Geschenk suchen. Das ist der Startpunkt.\n- **Mögliche Entscheider für Auszeichnungen und Sets:** Trainer, Kapitäne, Kassenwarte. Ob sie zahlen, ist eine Vermutung. Sie haben meist schon Pokale und knappe Kassen.\n- Start mit einem kleinen, persönlich bekannten Umfeld.\n\n## Preise & Kosten\n- Preise legen wir erst fest, wenn die echten Stückkosten feststehen. Gewinn pro Karte = Verkaufspreis minus Druck, Versand, Gebühren und Steuern. Daraus rechnen wir aus, wie viele Verkäufe das Stadtziel (1000 € Gewinn im Monat) braucht.\n- **Mindestpreis vorab:** Ab welchem Preis lohnt sich eine Karte nach allen Kosten und deiner Zeit? Wir stoppen die Minuten pro Karte.\n- **Preisanker:** Laut Websuche kosten Konkurrenzprodukte (Foto-Sammelkarten, Karriere-Poster) etwa 12–17 €. Das ist ungeprüft, bitte auf den Webseiten selbst nachsehen. Der Marktpreis ersetzt den Mindestpreis nicht.\n- **Anbieter:** Wir fragen 2–3 Druckanbieter nach Druck- und Versandkosten pro Karte, Klappkarten, Datenschutz und Qualität. Bei Einzelstücken entscheidet der Versand oft über die Marge.\n- **Budget:** etwa 30 € für 2–3 Musterdrucke (Schätzung, Anbieter ungeprüft). Die Erstberatung braucht ein eigenes Budget, ihre Kosten sind unbekannt.\n- Zuerst nur Einzelkarten mit Einzelversand.\n\n## Umsetzung\n**Stufe 1 (ohne Programmieren):**\n- Ein Online-Formular mit Tabelle. Felder: Anlass, Vorname, Datum, Ort, Ergebnis, Tore, „Was ist passiert? 1–2 Stichworte“, E-Mail, optionaler Foto-Upload mit den Pflichtangaben aus Recht.\n- Claude macht aus den Stichworten 2–3 Textvorschläge, der Besteller wählt einen.\n- Eine Vorlage pro Anlass (Vorder- und Rückseite). Die ersten 5–10 Karten tippst du von Hand und notierst, wo es hakt.\n- **Musterdrucke** nur mit eigenen oder erfundenen Daten und eigenem Foto oder schriftlichem OK der abgebildeten Person. Gedruckt wird die Variante mit Rückseite.\n- Vor jedem Tool prüfen: Wo liegen die Daten (Anbieter, Serverstandort, Auftragsverarbeitung)?\n\n**Stufe 2 (erst nach ersten Bestellungen):** Ist die Zeit pro Karte zu hoch, prüfen wir eine Serienfunktion (z. B. Canva Bulk Create, meines Wissens kostenpflichtig, bitte aktuell nachsehen).\n\n## Recht\n*Orientierung, keine Rechtsberatung. Bitte fachlich prüfen lassen.*\n\n| Farbe | Inhalt |\n|---|---|\n| **Grün mit Auflagen** | Name und Spieldaten erwachsener Spieler, die der Besteller liefert. Auflagen: Datenschutzerklärung, Impressum, Löschung nach dem Auftrag. |\n| **Gelb** | Fotos von Herren, Vereinsfarben, Spielernoten aus Prematch (Bedingungen erst lesen), der Sammelkarten-Look (kein Nachahmen bekannter Hersteller). |\n| **Rot** | Jugendliche, Wappen ohne schriftliche Zustimmung, Daten von fussball.de, DFB- und Liga-Logos. |\n\n**Foto-Regeln (nur Herren):**\n- Das Formular fragt: „Wer hat das Foto gemacht?“ Zugelassen sind Selfies, Fotos von Freunden mit OK und Vereinsfotos mit Freigabe.\n- Nur eine Person im Bild, kein Zuschneiden im Test.\n- Ein Haken beweist nichts. Ist der Besteller nicht der Abgebildete, bitten wir den Spieler per Kurzmail um sein OK. Das widerspricht dem Überraschungsgeschenk, die Erstberatung klärt, wie streng es sein muss.\n- Fotos löschen wir nach dem Auftrag, soweit möglich.\n\n**Nebengewerbe in zwei Stufen:**\n- **Stufe A (vor Musterdrucken, Aushang und jedem Test im Freundeskreis):** Arbeitsvertrag lesen. Ist eine Nebentätigkeit anzeigepflichtig oder verboten? Im Zweifel den Arbeitgeber fragen.\n- **Stufe B (vor dem ersten bezahlten Verkauf):** Gewerbeamt, Kleinunternehmerregelung (Grenzen offiziell nachlesen), Impressum, Datenschutzerklärung, Widerrufsrecht bei personalisierter Ware (vermutlich Ausnahme, prüfen lassen). Claude schreibt eine Fragenliste für **eine** Erstberatung. Frage 2–3 Stellen nach Erstgespräch und Preis, dann entscheidest du, ob du zahlst.\n- **Bis Stufe B erledigt ist, wird nichts verkauft, auch nicht an Bekannte.** Auf dem Aushang stehen keine Preise und kein Bestelllink.\n\nVereinswappen nur mit schriftlicher Zustimmung. In Claude geben wir nur Stichworte ein, möglichst keine Details über Dritte.\n\n## Marketing\nDer Anlass steht im Mittelpunkt, nicht das Produkt. Alle Tests vor Stufe B sind ohne Verkauf.\n\n- **Konkurrenztabelle (0 €):** Anbieter, Preis, Format, Versand, „echter Anlass ja/nein“, mit Datum und Link. Erste Beobachtung: My Rookie Card, MyHeroCollection, Stadionkunst und MyMagicMemory bieten Karten oder Poster, einen echten Anlass mit Datum, Ort und Ergebnis habe ich nicht gefunden (kein Beweis). FuPa und Fotografen sind ungeprüft.\n- **Signalleiter (vorab schriftlich):** Schwach = Lob oder Strich. Mittel = jemand fragt von sich aus nach Preis oder Termin. Stark = jemand zahlt nach Stufe B real mehr als deinen Mindestpreis. Schwellen und Abbruchregel legst du selbst fest.\n\n**Tests:**\n1. **Mockup-Test (nach Stufe A):** 5–10 Leuten Mockups mit erfundenen Daten zeigen: nur Vorderseite, mit Rückseite, und als Klappkarte mit Glückwunsch. Frage: „Welche würdest du verschenken?“ Das ist ein schwaches Signal.\n2. **Aushang „Wand der ersten Tore“:** A4 mit 2–3 Beispielkarten (erfundene Daten, ohne Wappen), Frage „Wann war dein erstes Tor?“ und Strichliste „verschenken/bekommen: Ja/Nein“. Vorher OK von Wirt oder Vorstand und Stufe A.\n3. **Wirkungstest mit einer echten Karte:** Ein erwachsener Mitspieler stimmt vorher offen zu. Du beobachtest, ob er sie zeigt und andere fragen. Du zahlst selbst, daher kein Zahlungsbeweis.\n4. **Gespräche mit 2–3 Trainern oder Organisatoren (ohne Verkauf):** Was gebt ihr bisher aus? Wer entscheidet? Würdet ihr zusätzlich zum Pokal Karten wie „Dauerbrenner“ vergeben? Dazu 2–3 positive Beispielkategorien auf einem Mockup.\n5. **Prematch-Anfrage:** Erst Bedingungen und Datenschutz lesen, dann ehrlich anfragen, ob Noten für Auszeichnungen nutzbar sind.\n6. **Mannschaftschat (erst nach Stufe B):** „Wann war dein erstes Tor im Verein?“ Wer antwortet, bekommt einen kostenlosen digitalen Entwurf. Niemand wird ungefragt angeschrieben.\n\nSocial-Media-Grafiken kommen später.\n\n## Nächster Test\n1. **Stufe A:** Arbeitsvertrag lesen (0 €).\n2. **Konkurrenztabelle** anlegen, im Team nach Prematch fragen (0 €).\n3. **Erfolgsregel schreiben:** Signalleiter, Schwellen, Abbruchregel, Mindestpreis (0 €).\n4. **Anfragen** (0 €): Erstberatung bei 2–3 Stellen, Druckanbieter (inkl. Klappkarte), Prematch.\n5. **Mockups** bauen (inkl. Klappkarten-Variante) und 5–10 Leuten zeigen, danach der Aushang.\n6. **Vorlage „Erstes Tor“ und Formular**, dann 2–3 Musterdrucke (ca. 30 €, Schätzung). Eine Karte geht an den einverstandenen Mitspieler.\n7. **Nach Stufe B:** Aufruf im Herren-Chat, 5–10 Karten von Hand, Minuten pro Karte notieren.\n\n## Offene Punkte\n- Kosten der Erstberatung, eigenes Budget dafür.\n- Echte Druck- und Versandkosten, danach Preisrahmen und Mindestpreis.\n- Bieten Druckanbieter Klappkarten mit Umschlag an, und zu welchem Preis?\n- Konkurrenzpreise selbst prüfen, FuPa untersuchen.\n- Anbieter- und Formular-Tool (Datenstandort, Kosten).\n- Arbeitsvertrag, Gewerbeanmeldung, Kleinunternehmerregelung, Widerrufsrecht.\n- Spieler-OK bei Fremdbestellung: Wie streng?\n- Prematch: Antwort abwarten, sonst keine Noten.\n- Aushang: Zustimmung von Wirt oder Vorstand.\n- Ist die Rückseite mit Spielbericht ein Kaufgrund? Mockup-Test und später Zahltest zeigen es.\n- Zahlen Teams für Auszeichnungen? Das zeigen die Gespräche.\n- Datenschutz-, Widerrufs- und Löschtexte fachlich prüfen lassen (Kosten unbekannt).\n",
   "entscheidungen": "# Deine Entscheidungen\n\nHier sammelt die Werkstatt deine Antworten auf die Berichte. Sie gelten für alle weiteren Ideen.\nDu kannst hier auch selbst etwas dazuschreiben.\n\n\n## 2026-12-22 – Deine Bewertungen\n- 👎 nicht weiterverfolgen: I5 „Gutschein 'Dein erstes Tor': Weihnachtstest ohne Anlass“\n\n## 2026-12-23 – Deine Bewertungen\n- 👎 nicht weiterverfolgen: I15 „QR-Karte: Das Tor als Video hinter der Karte“ – Gibt es nicht im Amatuerbereich\n\n## 2026-12-23 – Deine Bewertungen\n- 👎 nicht weiterverfolgen: I14 „Sprachnachricht statt Textfeld: \"Erzähl den Moment\"“ – ne nicht gut wird keiner machen von kollegen\n\n## 2026-12-23 – Deine Bewertungen\n- 👎 nicht weiterverfolgen: I13 „Einwilligung als Tor zum Foto-Upload“\n\n## 2026-12-23 – Deine Bewertungen\n- 👍 mehr davon: I1 „Content: Warum Vorbestellpreise oft Hype-Preise sind“ – Content immer gut und auch eine gute content idee, abeer gerne auch bald dann andere Themen\n\n## 2026-12-23 – Deine Bewertungen\n- 👍 mehr davon: I12 „Ein-Link-Bestellung: Formular, Tabelle, Vorlage“ – foto soll doch direkt mit einbezihbar sein aber nur herren berich\n\n## 2026-12-23 – Deine Bewertungen\n- 🧭 Richtung für P0 „Amateurfußball – Print on Demand“: Sollte Vereine und Spieler sein, dann kreativ als geschenke oder als auszeichnungen für den spieler. Eventuell auch bezogen von spielernoten von Prematch der App\n\n## 2026-12-23 – Antwort auf Bericht #4\nFragen:\n1. Sollen die ersten Testkarten komplett ohne Foto laufen (nur Text, Daten und Vereinsfarben)?\n2. Sollen wir den ersten Test auf Erwachsenen- und Herrenteams beschränken und Jugendliche erst danach angehen, damit der Elternaufwand und das Datenschutzrisiko zu Beginn entfallen?\n3. Soll der erste Test nur mit erwachsenen Spielern (ohne Jugendliche) starten, um die Einwilligung der Eltern zunächst auszuklammern?\n4. Soll der Test zuerst nur mit Einzelversand an die Käufer laufen und Sammelversand an den Trainer erst später dazukommen?\n5. Bist du bereit, für 2–3 Musterdrucke etwa 30 € (Schätzung, Anbieter noch ungeprüft) auszugeben?\nDeine Antwort:\n> 1 nein, 2 ja, 3 ja, 4 ja, 5 ja\n> \n> Meinung: Geht schon in die Richtige Richtung.\n",
   "tage": [
-   {
-    "datum": "2026-12-28",
-    "projekt": "",
-    "projekt_titel": "Freier Tag",
-    "thema": "Freier Tag",
-    "frei": true,
-    "ideen": [
-     {
-      "titel": "Kaputt-Kurier: Annahmestelle für Reparaturfälle im Ort",
-      "beschreibung": "Repair-Cafés sind überlaufen. In einem Interview heißt es, die Nachfrage sei schon jetzt viel größer als das Angebot. Der Kaputt-Kurier ist eine feste Abgabestelle, zum Beispiel in einem Café, einem Kiosk oder einem Vereinsheim. Er sammelt defekte Toaster, Staubsauger, Fahrräder und Lampen ein und macht die Fehleraufnahme per Foto und Checkliste. Dann bringt er die Geräte zum nächsten Repair-Café-Termin oder zu einer Partnerwerkstatt und liefert sie zurück. Verdient wird mit einer Abhol- und Bringgebühr (z. B. 5–8 €) und einer Vermittlungsprovision von den Werkstätten.",
-      "aufwand": "mittel",
-      "kosten": "Unter 300 €: Regal, Etiketten, Aushänge, einfache Annahmetabelle. Dazu kommen Absprachen mit 2–3 Werkstätten und einem Repair-Café.",
-      "wild": false,
-      "gefunden": "https://berliner-abendblatt.de/aktuelles/interview-der-woche/reparieren-macht-nachhaltig-gluecklich-id351852",
-      "id": "I38"
-     },
-     {
-      "titel": "Handy-Sprechstunde im Stammcafé (Technikhilfe für Senioren, bezahlt von den Kindern)",
-      "beschreibung": "Einmal pro Woche gibt es in einem Café oder einer Bäckerei eine feste Sprechstunde von 45 Minuten pro Person. Dort geht es um WhatsApp, Online-Banking, Fotos sichern, Arzttermine und Behörden-Apps. Gebucht und bezahlt wird per Telefon oder Gutschein, oft von den erwachsenen Kindern, die in einer anderen Stadt wohnen. Verdient wird mit einem Festpreis pro Termin und Zehnerkarten. Das Café profitiert von zusätzlichem Umsatz und zahlt dafür keine Miete. Digitale Senioren- und Angehörigenhilfe gilt laut Quelle als lokal und mit wenig Kapital startbar.",
-      "aufwand": "klein",
-      "kosten": "Fast null: Flyer und Aushang, Gutscheinkarten, ein Getränk für den Café-Partner.",
-      "wild": false,
-      "gefunden": "https://www.mystartups.de/geschaeftsideen/",
-      "id": "I39"
-     },
-     {
-      "titel": "Flohmarkt-Stellvertreter: Wir verkaufen für dich",
-      "beschreibung": "Viele Leute haben Kisten voller Sachen, aber keine Lust, sonntags sechs Stunden am Stand zu stehen. Der Stellvertreter holt die Ware ab, fotografiert, preist und listet sie auf. Dazu kommen ein Stand auf dem lokalen Flohmarkt und ein Tischkonzept mit Nummernzettel pro Kunde. Verdient wird mit 30–40 % Provision auf jeden Verkauf und einer Pauschale für die Abholung. Für den Kunden gibt es am Ende eine Abrechnung. Nicht verkauft wird gespendet.",
-      "aufwand": "mittel",
-      "kosten": "Ca. 100–200 €: Standgebühr, Klapptische, Preisschilder, Transportmöglichkeit.",
-      "wild": false,
-      "gefunden": "",
-      "id": "I40"
-     },
-     {
-      "titel": "Lokal-Quiz-Abo für Vereinsheime und Kneipen",
-      "beschreibung": "Vereinsheime und Dorfkneipen haben schwache Wochentage. Das Quiz-Abo liefert fertige Quizabende mit lokalen Fragen: Ortsgeschichte, Vereinslegenden, Straßennamen, Bilder- und Hörrunden, Auswertungsbögen und Moderationsskript. Mit KI-Hilfe entsteht jede Woche ein neues Paket pro Ort. Der Wirt zahlt ein monatliches Abo, optional kommt ein Moderator gegen Aufpreis. Zusätzlich lassen sich lokale Sponsoren für eine Runde gewinnen.",
-      "aufwand": "klein",
-      "kosten": "Unter 100 €: Druckkosten, Vorlagen, ein Probe-Abend für den ersten Wirt gratis.",
-      "wild": false,
-      "gefunden": "",
-      "id": "I41"
-     },
-     {
-      "titel": "Streuobst-Börse: Wir ernten, was bei euch vergammelt",
-      "beschreibung": "Überall fallen Äpfel, Birnen und Zwetschgen ungenutzt ins Gras, weil Besitzer alt oder nie da sind. Du vermittelst Baumbesitzer und Pflücker, organisierst Erntetage und mietest für ein Wochenende eine mobile Saftpresse. Die Besitzer bekommen einen Teil des Saftes, die Helfer bekommen Kisten, den Rest verkaufst du als Lokalsaft mit Baumbesitzer-Etikett. Verdient wird mit Saftverkauf, einer Pressgebühr für Fremdobst und Erntetag-Tickets für Familien.",
-      "aufwand": "mittel",
-      "kosten": "ca. 500–1.500 €: Pressen-Miete, Flaschen, Kisten, Etiketten, Haftpflicht. Eventuell Lebensmittelrecht klären.",
-      "wild": true,
-      "gefunden": "",
-      "id": "I42"
-     }
-    ],
-    "bewertungen": [
-     {
-      "titel": "Kaputt-Kurier: Annahmestelle für Reparaturfälle im Ort",
-      "urteil": "parken",
-      "potenzial": 4,
-      "einwand": "Die Logistik (Abholen, Bringen, Rückgabe) frisst bei 5–8 € Gebühr die Marge, und Haftung für fremde Geräte (Schäden, Brandgefahr bei Elektro) ist ein echtes Risiko. Repair-Cafés sind ehrenamtlich und haben wenig Interesse, Provision zu zahlen, die Nachfrage bringt also nicht automatisch Zahlungsbereitschaft.",
-      "verbesserung": "Erst klein testen: nur eine Annahmestelle, nur Kleingeräte, nur Vermittlung an eine bezahlte Werkstatt, ohne eigenen Transport. Vorher 10 Leute fragen, ob sie 8 € zahlen würden. Haftung und Elektroprüfung klären, bevor irgendetwas angenommen wird.",
-      "staerke": "Echter Schmerz (Reparatur gewünscht, Angebot fehlt) und ein klarer Nachhaltigkeitstrend.",
-      "id": "I38"
-     },
-     {
-      "titel": "Handy-Sprechstunde im Stammcafé (Technikhilfe für Senioren, bezahlt von den Kindern)",
-      "urteil": "behalten",
-      "potenzial": 7,
-      "einwand": "Das Geschäft ist zeitgebunden: Jede Stunde ist Arbeit des Besitzers, es skaliert nur über weitere Helfer. Es braucht Vertrauen (Banking, Passwörter), also klare Regeln und Datenschutz.",
-      "verbesserung": "Als Test starten: 1 Café, 2 Termine pro Woche, 15–25 € pro Termin, Zehnerkarte und Geschenk-Gutschein für die Kinder (Zielgruppe Käufer: Angehörige). Feste Regel: keine Passwörter notieren, nie fremde Überweisungen auslösen. Später: Schulungs-Handout für Senioren als Zusatzprodukt und Helfer (Studenten) anlernen. Passt in 5–10 Std./Woche.",
-      "staerke": "Klare Nachfrage, null Startkosten, zahlender Dritter (Kinder) und das Café hat selbst einen Vorteil; schon am ersten Termin lässt sich der Verdienst prüfen.",
-      "id": "I39"
-     },
-     {
-      "titel": "Flohmarkt-Stellvertreter: Wir verkaufen für dich",
-      "urteil": "verbessern",
-      "potenzial": 5,
-      "einwand": "Viel Handarbeit pro Euro: Bei Flohmarktware (oft 2–10 € pro Stück) bleibt auch bei 35 % Provision wenig übrig, und der Stundenlohn ist schlecht. Dazu kommen Lager, Abrechnung und Streit über Preise.",
-      "verbesserung": "Nur wertvollere Sachen annehmen (Mindestwert z. B. 30 €, etwa Markenkleidung, Kinderausstattung, Werkzeug, Sammlerstücke) und online listen statt Flohmarktstand; Mindestprovision pro Stück. Erst 3 Pilotkunden aus dem Bekanntenkreis. Auch Sammler-Kartenbestände passen thematisch zur Stadt. Schriftliche Abrechnungs- und Eigentumsregeln, damit keine Hehlerware landet.",
-      "staerke": "Echter Komfortwunsch: Leute zahlen gern für Bequemlichkeit, und Online-Verkauf passt zu bestehenden Fähigkeiten der Stadt (Flipping).",
-      "id": "I40"
-     },
-     {
-      "titel": "Lokal-Quiz-Abo für Vereinsheime und Kneipen",
-      "urteil": "behalten",
-      "potenzial": 7,
-      "einwand": "Wirte sind preissensibel und ein Abo muss sich in vollen Wochentagen zeigen; die Fragen müssen wirklich lokal und fehlerfrei sein. Pro Ort ist eigener Aufwand nötig, das drückt die Skalierung.",
-      "verbesserung": "Mit einem Wirt einen kostenlosen Probeabend machen und die Gäste zählen (Wochentag mit/ohne Quiz vergleichen). Dann Preis 29–49 €/Monat. Aus einem Ortspaket lassen sich Vorlagen ableiten (Struktur gleich, Inhalt lokal), Sponsorenrunden bringen Zusatzumsatz. Fakten immer gegenprüfen, damit nichts Falsches steht. Passt gut zu Vereinswissen und Fußball-Themen der Stadt.",
-      "staerke": "Wiederkehrender Umsatz, sehr geringe Kosten, KI spart genau dort Zeit, wo der Aufwand liegt, und der Nutzen für den Wirt ist messbar (Gäste an schwachen Tagen).",
-      "id": "I41"
-     },
-     {
-      "titel": "Streuobst-Börse: Wir ernten, was bei euch vergammelt",
-      "urteil": "parken",
-      "potenzial": 3,
-      "einwand": "Saisonal (nur wenige Wochen im Jahr), mit Lebensmittelrecht, Haftpflicht und Pressenmiete verbunden und bei 500–1.500 € Einsatz ein Risiko für das kleine Budget. Mit 5–10 Std./Woche kaum zu stemmen, und gerade jetzt ist keine Saison.",
-      "verbesserung": "Im Spätsommer nur die Vermittlung testen (Baumbesitzer ↔ Pflücker, kostenlose Plattform), ohne Saft und ohne Presse. Erst wenn Nachfrage da ist, mit einer bestehenden Mosterei kooperieren, die gegen Gebühr presst und abfüllt.",
-      "staerke": "Emotional starkes, lokales Thema mit hohem Sympathiewert und guter Geschichte für Content.",
-      "id": "I42"
-     }
-    ],
-    "kurzfassung": "Heute gab es fünf lokale Offline-Ideen. Der Kritiker bewertet die Handy-Sprechstunde im Stammcafé (Technikhilfe für Senioren, bezahlt von den Kindern) und das Lokal-Quiz-Abo für Vereinsheime und Kneipen mit je 7 von 10 als stärkste Ideen, weil sie kaum Startkosten haben und sich schon am ersten Termin prüfen lassen. Der Flohmarkt-Stellvertreter soll verbessert werden, etwa mit Mindestwert und Online-Verkauf, Kaputt-Kurier und Streuobst-Börse sind wegen Haftung, Logistik und Saison geparkt. Zu bedenken: Die Sprechstunde ist reine Zeitarbeit, das Quiz-Abo dagegen wiederkehrender Umsatz und passt zum Vereinsthema der Stadt.",
-    "fragen": [
-     "Möchtest du dich bei einer lokalen Idee persönlich vor Ort zeigen, zum Beispiel als Helfer in der Handy-Sprechstunde (Ja), oder soll es lieber etwas sein, das du von zu Hause aus vorbereiten kannst, wie das Quiz-Abo (Nein)?"
-    ],
-    "neues_projekt": "P1"
-   },
    {
     "datum": "2026-12-29",
     "projekt": "P1",
@@ -2330,6 +2222,110 @@
      "Darf ich, sobald der erste Fußball-Schritt läuft, den Fragebogen für 10 Gespräche mit Angehörigen vorbereiten?"
     ],
     "neues_projekt": ""
+   },
+   {
+    "datum": "2027-01-02",
+    "projekt": "",
+    "projekt_titel": "Freier Tag",
+    "thema": "Freier Tag",
+    "frei": true,
+    "ideen": [
+     {
+      "titel": "Trauerhallen-Bühne: Leerstehende Friedhofshallen als Lesungs- und Mini-Konzertsaal vermitteln",
+      "beschreibung": "Kommunale Trauerhallen stehen die meiste Woche leer. Weil sie kaum genutzt werden, steigen die Gebühren, und Trauerfeiern wandern ab. Branchenvertreter sagen selbst, dass dort auch Lesungen und kleine Konzerte stattfinden könnten. Wir bauen eine Buchungs- und Vermittlungsstelle mit Technik-Checkliste, Akustik-Hinweisen und Genehmigungsvorlagen. Sie richtet sich an Kommunen und Bestatter als Hallenbetreiber und an Kleinkünstler, Vorlesegruppen und Chöre als Mieter. Verdient wird mit einer Vermittlungsprovision pro Buchung und einem Einrichtungs-Paket für die Halle.",
+      "aufwand": "mittel",
+      "kosten": "Gering: Landingpage, Buchungsformular und Vorlagen, etwa 200–500 € Startkosten. Dazu Zeit für Gespräche mit 3–5 Pilot-Gemeinden.",
+      "wild": false,
+      "gefunden": "https://www.bundesverband-bestattungsbedarf.de/beitraege/details/friedhoefe-umdenken",
+      "id": "I60"
+     },
+     {
+      "titel": "Oma-Catering fürs Vereinsheim: Rentnerinnen kochen für Turniere und Trainingsabende",
+      "beschreibung": "Das Miet-Oma-Modell gibt es in Japan und den USA schon als Stundenjob für ältere Frauen. Wir verbinden es mit dem Amateurfußball: Rentnerinnen kochen und backen für Jugendturniere, Saisonabschlüsse und Spieltags-Kantinen. Vereine buchen ein Paket mit Menü, Menge und Preis pro Kopf über ein einfaches Formular. Die Köchinnen verdienen pro Stunde oder pro Portion, wir behalten einen Anteil von etwa 15 %. Das ist auch eine Lösung für Vereine, denen die Helfer für den Kuchenverkauf fehlen.",
+      "aufwand": "mittel",
+      "kosten": "Gering bis mittel: Hygiene-Belehrung für die Köchinnen, Haftpflicht-Klärung und Preiskalkulation. Etwa 300–800 € Startkosten.",
+      "wild": false,
+      "gefunden": "https://www.nau.ch/news/good-news/arbeit-fur-altere-frauen-japan-bietet-grossmutter-leihe-an-67026580",
+      "id": "I61"
+     },
+     {
+      "titel": "Gassi-Kurier: Hundebesitzer erledigen Retouren und Mini-Lieferungen auf ihrer Runde",
+      "beschreibung": "Hundespaziergänger laufen ohnehin täglich 2–3 Mal durchs Viertel. Unsere Plattform verbindet sie mit Nachbarn, die Retouren zum Paketshop bringen, Schlüssel übergeben oder ein Päckchen zur Apotheke schicken müssen. Eine Karte zeigt, wer auf welcher Route mit wie viel Zeit unterwegs ist. Der Kurier bekommt etwa 2–4 € pro Stopp, wir nehmen eine Servicegebühr. Das Angebot richtet sich an Berufstätige und Ältere mit Gehschwierigkeiten.",
+      "aufwand": "mittel",
+      "kosten": "Gering: Formular und Karte als No-Code-Tool, Haftungsklärung und Paketshop-Absprache. Etwa 100–400 €.",
+      "wild": true,
+      "gefunden": "",
+      "id": "I62"
+     },
+     {
+      "titel": "Regen-Pauschale: Wetter-Absicherung für Vereinsfeste und Hallenturniere",
+      "beschreibung": "Sommerfest, Jugendturnier und Flohmarkt fallen bei Starkregen oder Platzsperrung aus, und die Vereinskasse trägt den Schaden. Wir verbinden Wetterdaten mit einer Pauschal-Absicherung. Fällt am Tag X die gemessene Regenmenge über den vereinbarten Wert, zahlt ein Versicherungspartner automatisch die Pauschale. Wir sind Vermittler und verdienen eine Provision, die Prämie liegt bei etwa 3–6 % der Absicherungssumme. Die Zielgruppe sind Vereine, Schulfördervereine und Dorffest-Organisatoren.",
+      "aufwand": "groß",
+      "kosten": "Mittel bis hoch: Es braucht einen Versicherungs- oder Rückversicherungspartner und Vermittler-Zulassung (§ 34d GewO). Dazu kommen Wetterdaten-Schnittstelle und Preismodell, etwa 1.500–4.000 €.",
+      "wild": true,
+      "gefunden": "",
+      "id": "I63"
+     },
+     {
+      "titel": "Gedenkkarte im Sammelkarten-Stil für verstorbene Vereinsurgesteine",
+      "beschreibung": "Für langjährige Spieler, Trainer und Platzwarte entsteht eine Erinnerungskarte im Stil einer Fußballkarte, mit Foto, Vereinsjahren, Toren und Lieblingsanekdote. Sie liegt bei der Trauerfeier aus, als Beileger zur Traueranzeige oder im Vereinsheim. Wir verkaufen sie an Familien und Vereine als Paket mit 50–100 Karten. Bestatter können sie als Zusatzleistung vermitteln und bekommen dafür eine Provision. Die Karte ist ein ruhiges, würdevolles Produkt und braucht keine Foto-Upload-Aktion von Teammitgliedern, weil die Familie das Material liefert.",
+      "aufwand": "klein",
+      "kosten": "Gering: Vorlage, Druck in Kleinauflage und Absprache mit 2–3 Bestattern, etwa 150–400 €.",
+      "wild": true,
+      "gefunden": "",
+      "id": "I64"
+     }
+    ],
+    "bewertungen": [
+     {
+      "titel": "Trauerhallen-Bühne: Leerstehende Friedhofshallen als Lesungs- und Mini-Konzertsaal vermitteln",
+      "urteil": "parken",
+      "potenzial": 3,
+      "einwand": "Kommunen entscheiden langsam, Friedhofsträger haben Pietätsbedenken und Genehmigungen sind zäh. Das Ganze ist ein Zwei-Seiten-Markt mit kleinen Provisionen pro Buchung, und wer zahlt, ist unklar. Für 5–10 Std./Woche ist es kaum zu stemmen.",
+      "verbesserung": "Nicht als Plattform starten. Erst eine einzige Pilot-Gemeinde ansprechen und ein einziges Testkonzert oder eine Lesung veranstalten. Nur wenn Kommune und Publikum mitspielen, weiterdenken.",
+      "staerke": "Ungenutzter Raum und Kulturvereine ohne Spielstätte sind ein echtes Problem, und die Hallenbetreiber haben selbst Interesse an Auslastung.",
+      "id": "I60"
+     },
+     {
+      "titel": "Oma-Catering fürs Vereinsheim: Rentnerinnen kochen für Turniere und Trainingsabende",
+      "urteil": "verbessern",
+      "potenzial": 5,
+      "einwand": "Hygiene-, Haftungs- und Steuerfragen (private Köchinnen, Lebensmittelverkauf) sind der eigentliche Haken. Mit 15 % Anteil bleiben bei Kuchen und Eintopf nur Centbeträge, und Koordination kostet Zeit.",
+      "verbesserung": "Eng starten: nur Kuchen- und Gebäckpakete für Vereinsfeste und Jugendturniere, die Vereine selbst abholen. Das ist rechtlich leichter (Vereinsfeste haben oft Sonderregeln) und spart Logistik. Vorher bei 5 Vereinen per Umfrage fragen, ob sie pro Event wirklich etwa 100–200 € zahlen würden. Statt 15 % lieber eine feste Vermittlungspauschale pro Auftrag.",
+      "staerke": "Der Helfermangel beim Kuchenverkauf im Verein ist real und wiederkehrend, und das Fußball-Umfeld ist schon Kernzielgruppe der Stadt.",
+      "id": "I61"
+     },
+     {
+      "titel": "Gassi-Kurier: Hundebesitzer erledigen Retouren und Mini-Lieferungen auf ihrer Runde",
+      "urteil": "verwerfen",
+      "potenzial": 2,
+      "einwand": "2–4 € pro Stopp minus Servicegebühr ist zu wenig, um damit Gewinn zu machen. Haftung für Pakete und Schlüssel ist heikel, und Plattformen mit Angebot und Nachfrage pro Straße kommen lokal kaum in Gang. Paketshops und Abholstationen sind schon da.",
+      "verbesserung": "Keine. Wer es trotzdem testen will, soll es als Nachbarschaftsaktion in einem einzigen Hausflur ausprobieren.",
+      "staerke": "Die Idee nutzt Wege, die ohnehin gegangen werden, und das ist ein hübscher Gedanke.",
+      "id": "I62"
+     },
+     {
+      "titel": "Regen-Pauschale: Wetter-Absicherung für Vereinsfeste und Hallenturniere",
+      "urteil": "verwerfen",
+      "potenzial": 2,
+      "einwand": "Versicherungsvermittlung braucht eine Zulassung (§ 34d GewO) und einen Partner, und die Kosten sind hoch. Die Provision auf kleine Vereinsprämien (3–6 % von vielleicht 1.000 €) ist winzig. Außerdem liegt das Risiko bei Wetterbasis-Unterschieden und schlecht kalkulierbaren Schäden.",
+      "verbesserung": "Nicht selbst vermitteln. Stattdessen kostenlos oder günstig eine Regenplan-Checkliste für Vereinsfeste (Ausweichhalle, Zelt, Absagefristen) als Content erstellen.",
+      "staerke": "Der Schmerz ist echt: Vereine tragen das Wetterrisiko oft ganz allein.",
+      "id": "I63"
+     },
+     {
+      "titel": "Gedenkkarte im Sammelkarten-Stil für verstorbene Vereinsurgesteine",
+      "urteil": "parken",
+      "potenzial": 4,
+      "einwand": "Das Thema ist sehr sensibel, und ein Fehlgriff bei Ton oder Bildrechten schadet dem Ruf der ganzen Kartenmarke. Die Zahl der Fälle pro Verein ist klein, und ein Verkaufsgespräch im Trauerfall ist unangenehm und schwer planbar.",
+      "verbesserung": "Erst wenn das Kernprodukt (Spielerkarten) läuft. Dann eine einzige Testkarte für einen bereits befreundeten Verein anbieten, auf Anfrage der Familie und ohne aktive Werbung. Bestatter-Kontakt erst danach. Bilder und Texte immer von der Familie freigeben lassen.",
+      "staerke": "Emotionaler Wert und Nutzung der vorhandenen Kartenvorlage: Sie kostet fast nichts extra und lässt sich später als würdevolle Zusatzleistung anbieten.",
+      "id": "I64"
+     }
+    ],
+    "kurzfassung": "Heute gab es fünf ungewöhnliche Kombinationen. Die stärkste ist der Oma-Catering-Ansatz fürs Vereinsheim (Kritiker: Potenzial 5/10, „verbessern“) und wird morgen als Projekt recherchiert. Er wäre sinnvoll nur in einer engen Version: Kuchen- und Gebäckpakete für Vereinsfeste, Selbstabholung, feste Vermittlungspauschale statt 15 %, vorher bei etwa 5 Vereinen abfragen, ob sie 100–200 € pro Event zahlen würden. Die Gedenkkarte und die Trauerhallen-Bühne sind geparkt, Gassi-Kurier und Regen-Pauschale (Zulassung nach § 34d, winzige Provision) sind verworfen. Lerneffekt: Eine Idee lohnt sich erst, wenn jemand bereit ist, dafür zu zahlen, und die Rechtsfragen (Hygiene, Haftung, Versicherung) klein bleiben.",
+    "fragen": [],
+    "neues_projekt": ""
    }
   ],
   "parkplatz": [
@@ -2566,6 +2562,33 @@
     "potenzial": null,
     "einwand": "Ehrenamtsgruppen haben selten Budget, und kostenlose Anleitungen gibt es meines Wissens bereits von Verbänden und Verbraucherstellen (nicht geprüft). Der Umsatz pro Stück wäre klein, die Margen im Print-on-Demand-Geschäft ebenfalls. Das Haf",
     "wild": false
+   },
+   {
+    "id": "I60",
+    "titel": "Trauerhallen-Bühne: Leerstehende Friedhofshallen als Lesungs- und Mini-Konzertsaal vermitt",
+    "beschreibung": "Kommunale Trauerhallen stehen die meiste Woche leer. Weil sie kaum genutzt werden, steigen die Gebühren, und Trauerfeiern wandern ab. Branchenvertreter sagen selbst, dass dort auch Lesungen und kleine Konzerte stattfinden könnten. Wir bauen eine Buchungs- und Vermittlungsstelle mit Technik-Checkliste, Akustik-Hinweisen und Genehmigungsvorlagen. Sie richtet sich an Kommunen und Bestatter als Hallenbetreiber und an Kleinkünstler, Vorlesegruppen und Chöre als Mieter. Verdient wird mit einer Vermitt",
+    "datum": "2027-01-02",
+    "potenzial": 3,
+    "einwand": "Kommunen entscheiden langsam, Friedhofsträger haben Pietätsbedenken und Genehmigungen sind zäh. Das Ganze ist ein Zwei-Seiten-Markt mit kleinen Provisionen pro Buchung, und wer zahlt, ist unklar. Für 5–10 Std./Woche ist es kaum zu stemmen.",
+    "wild": false
+   },
+   {
+    "id": "I61",
+    "titel": "Oma-Catering fürs Vereinsheim: Rentnerinnen kochen für Turniere und Trainingsabende",
+    "beschreibung": "Das Miet-Oma-Modell gibt es in Japan und den USA schon als Stundenjob für ältere Frauen. Wir verbinden es mit dem Amateurfußball: Rentnerinnen kochen und backen für Jugendturniere, Saisonabschlüsse und Spieltags-Kantinen. Vereine buchen ein Paket mit Menü, Menge und Preis pro Kopf über ein einfaches Formular. Die Köchinnen verdienen pro Stunde oder pro Portion, wir behalten einen Anteil von etwa 15 %. Das ist auch eine Lösung für Vereine, denen die Helfer für den Kuchenverkauf fehlen.",
+    "datum": "2027-01-02",
+    "potenzial": 5,
+    "einwand": "Hygiene-, Haftungs- und Steuerfragen (private Köchinnen, Lebensmittelverkauf) sind der eigentliche Haken. Mit 15 % Anteil bleiben bei Kuchen und Eintopf nur Centbeträge, und Koordination kostet Zeit.",
+    "wild": false
+   },
+   {
+    "id": "I64",
+    "titel": "Gedenkkarte im Sammelkarten-Stil für verstorbene Vereinsurgesteine",
+    "beschreibung": "Für langjährige Spieler, Trainer und Platzwarte entsteht eine Erinnerungskarte im Stil einer Fußballkarte, mit Foto, Vereinsjahren, Toren und Lieblingsanekdote. Sie liegt bei der Trauerfeier aus, als Beileger zur Traueranzeige oder im Vereinsheim. Wir verkaufen sie an Familien und Vereine als Paket mit 50–100 Karten. Bestatter können sie als Zusatzleistung vermitteln und bekommen dafür eine Provision. Die Karte ist ein ruhiges, würdevolles Produkt und braucht keine Foto-Upload-Aktion von Teammit",
+    "datum": "2027-01-02",
+    "potenzial": 4,
+    "einwand": "Das Thema ist sehr sensibel, und ein Fehlgriff bei Ton oder Bildrechten schadet dem Ruf der ganzen Kartenmarke. Die Zahl der Fälle pro Verein ist klein, und ein Verkaufsgespräch im Trauerfall ist unangenehm und schwer planbar.",
+    "wild": true
    }
   ],
   "stimmen": {
@@ -2726,6 +2749,13 @@
    "go": 0,
    "gewinn": 69.88,
    "kasse": 163.17
+  },
+  {
+   "datum": "2027-01-02",
+   "deals": 4,
+   "go": 0,
+   "gewinn": 14.45,
+   "kasse": 162.44
   }
  ],
  "github": {

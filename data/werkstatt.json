@@ -1269,6 +1269,110 @@
     "Darf ich, sobald der erste Fußball-Schritt läuft, den Fragebogen für 10 Gespräche mit Angehörigen vorbereiten?"
    ],
    "neues_projekt": ""
+  },
+  {
+   "datum": "2027-01-02",
+   "projekt": "",
+   "projekt_titel": "Freier Tag",
+   "thema": "Freier Tag",
+   "frei": true,
+   "ideen": [
+    {
+     "titel": "Trauerhallen-Bühne: Leerstehende Friedhofshallen als Lesungs- und Mini-Konzertsaal vermitteln",
+     "beschreibung": "Kommunale Trauerhallen stehen die meiste Woche leer. Weil sie kaum genutzt werden, steigen die Gebühren, und Trauerfeiern wandern ab. Branchenvertreter sagen selbst, dass dort auch Lesungen und kleine Konzerte stattfinden könnten. Wir bauen eine Buchungs- und Vermittlungsstelle mit Technik-Checkliste, Akustik-Hinweisen und Genehmigungsvorlagen. Sie richtet sich an Kommunen und Bestatter als Hallenbetreiber und an Kleinkünstler, Vorlesegruppen und Chöre als Mieter. Verdient wird mit einer Vermittlungsprovision pro Buchung und einem Einrichtungs-Paket für die Halle.",
+     "aufwand": "mittel",
+     "kosten": "Gering: Landingpage, Buchungsformular und Vorlagen, etwa 200–500 € Startkosten. Dazu Zeit für Gespräche mit 3–5 Pilot-Gemeinden.",
+     "wild": false,
+     "gefunden": "https://www.bundesverband-bestattungsbedarf.de/beitraege/details/friedhoefe-umdenken",
+     "id": "I60"
+    },
+    {
+     "titel": "Oma-Catering fürs Vereinsheim: Rentnerinnen kochen für Turniere und Trainingsabende",
+     "beschreibung": "Das Miet-Oma-Modell gibt es in Japan und den USA schon als Stundenjob für ältere Frauen. Wir verbinden es mit dem Amateurfußball: Rentnerinnen kochen und backen für Jugendturniere, Saisonabschlüsse und Spieltags-Kantinen. Vereine buchen ein Paket mit Menü, Menge und Preis pro Kopf über ein einfaches Formular. Die Köchinnen verdienen pro Stunde oder pro Portion, wir behalten einen Anteil von etwa 15 %. Das ist auch eine Lösung für Vereine, denen die Helfer für den Kuchenverkauf fehlen.",
+     "aufwand": "mittel",
+     "kosten": "Gering bis mittel: Hygiene-Belehrung für die Köchinnen, Haftpflicht-Klärung und Preiskalkulation. Etwa 300–800 € Startkosten.",
+     "wild": false,
+     "gefunden": "https://www.nau.ch/news/good-news/arbeit-fur-altere-frauen-japan-bietet-grossmutter-leihe-an-67026580",
+     "id": "I61"
+    },
+    {
+     "titel": "Gassi-Kurier: Hundebesitzer erledigen Retouren und Mini-Lieferungen auf ihrer Runde",
+     "beschreibung": "Hundespaziergänger laufen ohnehin täglich 2–3 Mal durchs Viertel. Unsere Plattform verbindet sie mit Nachbarn, die Retouren zum Paketshop bringen, Schlüssel übergeben oder ein Päckchen zur Apotheke schicken müssen. Eine Karte zeigt, wer auf welcher Route mit wie viel Zeit unterwegs ist. Der Kurier bekommt etwa 2–4 € pro Stopp, wir nehmen eine Servicegebühr. Das Angebot richtet sich an Berufstätige und Ältere mit Gehschwierigkeiten.",
+     "aufwand": "mittel",
+     "kosten": "Gering: Formular und Karte als No-Code-Tool, Haftungsklärung und Paketshop-Absprache. Etwa 100–400 €.",
+     "wild": true,
+     "gefunden": "",
+     "id": "I62"
+    },
+    {
+     "titel": "Regen-Pauschale: Wetter-Absicherung für Vereinsfeste und Hallenturniere",
+     "beschreibung": "Sommerfest, Jugendturnier und Flohmarkt fallen bei Starkregen oder Platzsperrung aus, und die Vereinskasse trägt den Schaden. Wir verbinden Wetterdaten mit einer Pauschal-Absicherung. Fällt am Tag X die gemessene Regenmenge über den vereinbarten Wert, zahlt ein Versicherungspartner automatisch die Pauschale. Wir sind Vermittler und verdienen eine Provision, die Prämie liegt bei etwa 3–6 % der Absicherungssumme. Die Zielgruppe sind Vereine, Schulfördervereine und Dorffest-Organisatoren.",
+     "aufwand": "groß",
+     "kosten": "Mittel bis hoch: Es braucht einen Versicherungs- oder Rückversicherungspartner und Vermittler-Zulassung (§ 34d GewO). Dazu kommen Wetterdaten-Schnittstelle und Preismodell, etwa 1.500–4.000 €.",
+     "wild": true,
+     "gefunden": "",
+     "id": "I63"
+    },
+    {
+     "titel": "Gedenkkarte im Sammelkarten-Stil für verstorbene Vereinsurgesteine",
+     "beschreibung": "Für langjährige Spieler, Trainer und Platzwarte entsteht eine Erinnerungskarte im Stil einer Fußballkarte, mit Foto, Vereinsjahren, Toren und Lieblingsanekdote. Sie liegt bei der Trauerfeier aus, als Beileger zur Traueranzeige oder im Vereinsheim. Wir verkaufen sie an Familien und Vereine als Paket mit 50–100 Karten. Bestatter können sie als Zusatzleistung vermitteln und bekommen dafür eine Provision. Die Karte ist ein ruhiges, würdevolles Produkt und braucht keine Foto-Upload-Aktion von Teammitgliedern, weil die Familie das Material liefert.",
+     "aufwand": "klein",
+     "kosten": "Gering: Vorlage, Druck in Kleinauflage und Absprache mit 2–3 Bestattern, etwa 150–400 €.",
+     "wild": true,
+     "gefunden": "",
+     "id": "I64"
+    }
+   ],
+   "bewertungen": [
+    {
+     "titel": "Trauerhallen-Bühne: Leerstehende Friedhofshallen als Lesungs- und Mini-Konzertsaal vermitteln",
+     "urteil": "parken",
+     "potenzial": 3,
+     "einwand": "Kommunen entscheiden langsam, Friedhofsträger haben Pietätsbedenken und Genehmigungen sind zäh. Das Ganze ist ein Zwei-Seiten-Markt mit kleinen Provisionen pro Buchung, und wer zahlt, ist unklar. Für 5–10 Std./Woche ist es kaum zu stemmen.",
+     "verbesserung": "Nicht als Plattform starten. Erst eine einzige Pilot-Gemeinde ansprechen und ein einziges Testkonzert oder eine Lesung veranstalten. Nur wenn Kommune und Publikum mitspielen, weiterdenken.",
+     "staerke": "Ungenutzter Raum und Kulturvereine ohne Spielstätte sind ein echtes Problem, und die Hallenbetreiber haben selbst Interesse an Auslastung.",
+     "id": "I60"
+    },
+    {
+     "titel": "Oma-Catering fürs Vereinsheim: Rentnerinnen kochen für Turniere und Trainingsabende",
+     "urteil": "verbessern",
+     "potenzial": 5,
+     "einwand": "Hygiene-, Haftungs- und Steuerfragen (private Köchinnen, Lebensmittelverkauf) sind der eigentliche Haken. Mit 15 % Anteil bleiben bei Kuchen und Eintopf nur Centbeträge, und Koordination kostet Zeit.",
+     "verbesserung": "Eng starten: nur Kuchen- und Gebäckpakete für Vereinsfeste und Jugendturniere, die Vereine selbst abholen. Das ist rechtlich leichter (Vereinsfeste haben oft Sonderregeln) und spart Logistik. Vorher bei 5 Vereinen per Umfrage fragen, ob sie pro Event wirklich etwa 100–200 € zahlen würden. Statt 15 % lieber eine feste Vermittlungspauschale pro Auftrag.",
+     "staerke": "Der Helfermangel beim Kuchenverkauf im Verein ist real und wiederkehrend, und das Fußball-Umfeld ist schon Kernzielgruppe der Stadt.",
+     "id": "I61"
+    },
+    {
+     "titel": "Gassi-Kurier: Hundebesitzer erledigen Retouren und Mini-Lieferungen auf ihrer Runde",
+     "urteil": "verwerfen",
+     "potenzial": 2,
+     "einwand": "2–4 € pro Stopp minus Servicegebühr ist zu wenig, um damit Gewinn zu machen. Haftung für Pakete und Schlüssel ist heikel, und Plattformen mit Angebot und Nachfrage pro Straße kommen lokal kaum in Gang. Paketshops und Abholstationen sind schon da.",
+     "verbesserung": "Keine. Wer es trotzdem testen will, soll es als Nachbarschaftsaktion in einem einzigen Hausflur ausprobieren.",
+     "staerke": "Die Idee nutzt Wege, die ohnehin gegangen werden, und das ist ein hübscher Gedanke.",
+     "id": "I62"
+    },
+    {
+     "titel": "Regen-Pauschale: Wetter-Absicherung für Vereinsfeste und Hallenturniere",
+     "urteil": "verwerfen",
+     "potenzial": 2,
+     "einwand": "Versicherungsvermittlung braucht eine Zulassung (§ 34d GewO) und einen Partner, und die Kosten sind hoch. Die Provision auf kleine Vereinsprämien (3–6 % von vielleicht 1.000 €) ist winzig. Außerdem liegt das Risiko bei Wetterbasis-Unterschieden und schlecht kalkulierbaren Schäden.",
+     "verbesserung": "Nicht selbst vermitteln. Stattdessen kostenlos oder günstig eine Regenplan-Checkliste für Vereinsfeste (Ausweichhalle, Zelt, Absagefristen) als Content erstellen.",
+     "staerke": "Der Schmerz ist echt: Vereine tragen das Wetterrisiko oft ganz allein.",
+     "id": "I63"
+    },
+    {
+     "titel": "Gedenkkarte im Sammelkarten-Stil für verstorbene Vereinsurgesteine",
+     "urteil": "parken",
+     "potenzial": 4,
+     "einwand": "Das Thema ist sehr sensibel, und ein Fehlgriff bei Ton oder Bildrechten schadet dem Ruf der ganzen Kartenmarke. Die Zahl der Fälle pro Verein ist klein, und ein Verkaufsgespräch im Trauerfall ist unangenehm und schwer planbar.",
+     "verbesserung": "Erst wenn das Kernprodukt (Spielerkarten) läuft. Dann eine einzige Testkarte für einen bereits befreundeten Verein anbieten, auf Anfrage der Familie und ohne aktive Werbung. Bestatter-Kontakt erst danach. Bilder und Texte immer von der Familie freigeben lassen.",
+     "staerke": "Emotionaler Wert und Nutzung der vorhandenen Kartenvorlage: Sie kostet fast nichts extra und lässt sich später als würdevolle Zusatzleistung anbieten.",
+     "id": "I64"
+    }
+   ],
+   "kurzfassung": "Heute gab es fünf ungewöhnliche Kombinationen. Die stärkste ist der Oma-Catering-Ansatz fürs Vereinsheim (Kritiker: Potenzial 5/10, „verbessern“) und wird morgen als Projekt recherchiert. Er wäre sinnvoll nur in einer engen Version: Kuchen- und Gebäckpakete für Vereinsfeste, Selbstabholung, feste Vermittlungspauschale statt 15 %, vorher bei etwa 5 Vereinen abfragen, ob sie 100–200 € pro Event zahlen würden. Die Gedenkkarte und die Trauerhallen-Bühne sind geparkt, Gassi-Kurier und Regen-Pauschale (Zulassung nach § 34d, winzige Provision) sind verworfen. Lerneffekt: Eine Idee lohnt sich erst, wenn jemand bereit ist, dafür zu zahlen, und die Rechtsfragen (Hygiene, Haftung, Versicherung) klein bleiben.",
+   "fragen": [],
+   "neues_projekt": ""
   }
  ],
  "berichte": {
@@ -1342,7 +1446,7 @@
  ],
  "briefkasten_issue": 1,
  "zeiger": 11,
- "blick_nr": 7,
+ "blick_nr": 8,
  "parkplatz": [
   {
    "id": "I1",
@@ -1577,9 +1681,36 @@
    "potenzial": null,
    "einwand": "Ehrenamtsgruppen haben selten Budget, und kostenlose Anleitungen gibt es meines Wissens bereits von Verbänden und Verbraucherstellen (nicht geprüft). Der Umsatz pro Stück wäre klein, die Margen im Print-on-Demand-Geschäft ebenfalls. Das Haf",
    "wild": false
+  },
+  {
+   "id": "I60",
+   "titel": "Trauerhallen-Bühne: Leerstehende Friedhofshallen als Lesungs- und Mini-Konzertsaal vermitt",
+   "beschreibung": "Kommunale Trauerhallen stehen die meiste Woche leer. Weil sie kaum genutzt werden, steigen die Gebühren, und Trauerfeiern wandern ab. Branchenvertreter sagen selbst, dass dort auch Lesungen und kleine Konzerte stattfinden könnten. Wir bauen eine Buchungs- und Vermittlungsstelle mit Technik-Checkliste, Akustik-Hinweisen und Genehmigungsvorlagen. Sie richtet sich an Kommunen und Bestatter als Hallenbetreiber und an Kleinkünstler, Vorlesegruppen und Chöre als Mieter. Verdient wird mit einer Vermitt",
+   "datum": "2027-01-02",
+   "potenzial": 3,
+   "einwand": "Kommunen entscheiden langsam, Friedhofsträger haben Pietätsbedenken und Genehmigungen sind zäh. Das Ganze ist ein Zwei-Seiten-Markt mit kleinen Provisionen pro Buchung, und wer zahlt, ist unklar. Für 5–10 Std./Woche ist es kaum zu stemmen.",
+   "wild": false
+  },
+  {
+   "id": "I61",
+   "titel": "Oma-Catering fürs Vereinsheim: Rentnerinnen kochen für Turniere und Trainingsabende",
+   "beschreibung": "Das Miet-Oma-Modell gibt es in Japan und den USA schon als Stundenjob für ältere Frauen. Wir verbinden es mit dem Amateurfußball: Rentnerinnen kochen und backen für Jugendturniere, Saisonabschlüsse und Spieltags-Kantinen. Vereine buchen ein Paket mit Menü, Menge und Preis pro Kopf über ein einfaches Formular. Die Köchinnen verdienen pro Stunde oder pro Portion, wir behalten einen Anteil von etwa 15 %. Das ist auch eine Lösung für Vereine, denen die Helfer für den Kuchenverkauf fehlen.",
+   "datum": "2027-01-02",
+   "potenzial": 5,
+   "einwand": "Hygiene-, Haftungs- und Steuerfragen (private Köchinnen, Lebensmittelverkauf) sind der eigentliche Haken. Mit 15 % Anteil bleiben bei Kuchen und Eintopf nur Centbeträge, und Koordination kostet Zeit.",
+   "wild": false
+  },
+  {
+   "id": "I64",
+   "titel": "Gedenkkarte im Sammelkarten-Stil für verstorbene Vereinsurgesteine",
+   "beschreibung": "Für langjährige Spieler, Trainer und Platzwarte entsteht eine Erinnerungskarte im Stil einer Fußballkarte, mit Foto, Vereinsjahren, Toren und Lieblingsanekdote. Sie liegt bei der Trauerfeier aus, als Beileger zur Traueranzeige oder im Vereinsheim. Wir verkaufen sie an Familien und Vereine als Paket mit 50–100 Karten. Bestatter können sie als Zusatzleistung vermitteln und bekommen dafür eine Provision. Die Karte ist ein ruhiges, würdevolles Produkt und braucht keine Foto-Upload-Aktion von Teammit",
+   "datum": "2027-01-02",
+   "potenzial": 4,
+   "einwand": "Das Thema ist sehr sensibel, und ein Fehlgriff bei Ton oder Bildrechten schadet dem Ruf der ganzen Kartenmarke. Die Zahl der Fälle pro Verein ist klein, und ein Verkaufsgespräch im Trauerfall ist unangenehm und schwer planbar.",
+   "wild": true
   }
  ],
- "idee_nr": 59,
+ "idee_nr": 64,
  "briefkasten_id": 8032762563,
  "stimmen": {
   "I5": {

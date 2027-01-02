@@ -4639,5 +4639,567 @@
   "kritiker": "Claude-Fehler, nur Regelprüfung: Keine JSON-Antwort erhalten",
   "kasse": 163.17,
   "sealed": []
+ },
+ {
+  "datum": "2027-01-02",
+  "zeit": "07:11",
+  "deals": [
+   {
+    "id": "v1|138045252443|0",
+    "titel": "►Smettbo VMAX ►Secret Rare ►Flammende Finsternis ►Holo ►Deutsch #190/189",
+    "preis": 9.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2027-01-01T14:54:30.000Z",
+    "versand": 1.1,
+    "url": "https://www.ebay.de/itm/138045252443?_skw=pokemon+secret+rare+deutsch&hash=item202423635b:g:JyAAAeSwsxhrN738",
+    "bild": "https://i.ebayimg.com/images/g/JyAAAeSwsxhrN738/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/JyAAAeSwsxhrN738/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/TUsAAeSw575rN733/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "cardano_de",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 83,
+    "gesamt": 10.1,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 18.08,
+    "gewinn_sicher": 5.34,
+    "einstellen_fuer": 19.99,
+    "nicht_unter": 16.0,
+    "vk_rechnung": {
+     "preis": 19.99,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 2.85,
+     "porto": 1.8,
+     "netto": 17.14
+    },
+    "vk_rechnung_sicher": {
+     "preis": 18.08,
+     "versand_kaeufer": 1.8,
+     "gebuehren": 2.64,
+     "porto": 1.8,
+     "netto": 15.44
+    },
+    "gewinn_bei_einstellpreis": 7.04,
+    "rabatt_prozent": 44,
+    "preisquellen": {
+     "avg7": 18.92,
+     "avg30": 19.57,
+     "trend": 18.08
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Smettbo VMAX 190/189 (Flammende Finsternis)",
+    "karten_id": "swsh3-190",
+    "set": "Flammende Finsternis",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh3/190/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 24.89,
+     "avg7": 18.92,
+     "avg30": 19.57,
+     "trend": 18.08,
+     "low": 5.0,
+     "stand": "2027-01-01"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 18.08,
+    "gewinn_erwartet": 5.34,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Smettbo+VMAX+190%2F189+Flammende+Finsternis+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Smettbo+VMAX+190%2F189+Flammende+Finsternis",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-smettbo-vmax-190-189-flammende-finsternis/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Smettbo+VMAX+190%2F189+Flammende+Finsternis&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Smettbo+VMAX+190%2F189+Flammende+Finsternis+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 53,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 16,
+     "markt": 16
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F2443",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Qualität 53/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|940060206522|0",
+    "titel": "Pokémon Karte Plinfa Secret Rare | Welten im Wandel 239/236 | Deutsch Fullart",
+    "preis": 33.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-11-02T16:47:42.000Z",
+    "versand": 0.0,
+    "url": "https://www.ebay.de/itm/940060206522?_skw=pokemon+secret+rare+deutsch&hash=itemdadff465ba:g:rEgAAeSwNoxq6L5Q&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKTlPM1qyvyYy%2FIoYnbqnLn7FMZVD%2FcxLNWYX8ifasBXMV0nUMMxxFEV4kNXpguVqrk9ueBEx6jpzjOsn3PnlYmlEkojLu069zkOYqJtAi9olt%2FHGKFL9zKBh%2BskSWo%2F4WdWeqEweLX1e4GDwmzEiXlsHp%2BodXJql38mFs0Vru38ip34ZjrmZ9Y9aqaRybSJZA84%2BpTXgXVtHBmiQbDpNZNLQDLzPg1PH4aAZEFNJr1DtStbcLAYXCYJ4D5UdrUkqEn%2F8Omsh%2Bvx2ZGICKCBax353E4hwQgOw%2BtC%2FPfSwvZa%2BKD4yhpoRVv89Q9CJAm02U%3D",
+    "bild": "https://i.ebayimg.com/images/g/rEgAAeSwNoxq6L5Q/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/rEgAAeSwNoxq6L5Q/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/rTgAAeSwLKBq6L5V/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/rDMAAeSw~O9q6L5g/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/rEUAAeSwT3lq6L5t/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/rRsAAeSwc5Jq6L5y/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/qr0AAeSwKFNq6L6B/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "crusherbn",
+    "bewertung_prozent": 97.6,
+    "bewertung_anzahl": 361,
+    "gesamt": 33.0,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 42.77,
+    "gewinn_sicher": 4.12,
+    "einstellen_fuer": 45.99,
+    "nicht_unter": 42.0,
+    "vk_rechnung": {
+     "preis": 45.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 6.0,
+     "porto": 4.5,
+     "netto": 39.99
+    },
+    "vk_rechnung_sicher": {
+     "preis": 42.77,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 5.65,
+     "porto": 4.5,
+     "netto": 37.12
+    },
+    "gewinn_bei_einstellpreis": 6.99,
+    "rabatt_prozent": 23,
+    "preisquellen": {
+     "avg7": 47.86,
+     "avg30": 43.29,
+     "trend": 42.77
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Plinfa 239/236 (Welten im Wandel)",
+    "karten_id": "sm12-239",
+    "set": "Welten im Wandel",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/sm/sm12/239/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 59.33,
+     "avg7": 47.86,
+     "avg30": 43.29,
+     "trend": 42.77,
+     "low": 10.0,
+     "stand": "2027-01-01"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 42.77,
+    "gewinn_erwartet": 4.12,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Plinfa+239%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Plinfa+239%2F236+Welten+im+Wandel",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-plinfa-239-236-welten-im-wandel/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Plinfa+239%2F236+Welten+im+Wandel&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Plinfa+239%2F236+Welten+im+Wandel+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 50,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 10,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F6522",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 5,
+    "begruendung": "Qualität 50/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|307350746655|0",
+    "titel": "Pokémon TCG Mega-Absol EX 180/132 – Mega-Entwicklung Holo Deutsch Ultra Rare",
+    "preis": 40.0,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2026-12-24T06:54:51.000Z",
+    "versand": 1.8,
+    "url": "https://www.ebay.de/itm/307350746655?_skw=pokemon+special+illustration+rare+deutsch&hash=item478f88361f:g:PM8AAeSwsJdrLMGq",
+    "bild": "https://i.ebayimg.com/images/g/PM8AAeSwsJdrLMGq/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/PM8AAeSwsJdrLMGq/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/PiIAAeSwK8JrLMGq/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "batistamarcel",
+    "bewertung_prozent": 98.8,
+    "bewertung_anzahl": 424,
+    "gesamt": 41.8,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 51.38,
+    "gewinn_sicher": 2.98,
+    "einstellen_fuer": 60.99,
+    "nicht_unter": 52.0,
+    "vk_rechnung": {
+     "preis": 60.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 7.65,
+     "porto": 4.5,
+     "netto": 53.34
+    },
+    "vk_rechnung_sicher": {
+     "preis": 51.38,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 6.6,
+     "porto": 4.5,
+     "netto": 44.78
+    },
+    "gewinn_bei_einstellpreis": 11.54,
+    "rabatt_prozent": 19,
+    "preisquellen": {
+     "avg7": 65.77,
+     "avg30": 54.98,
+     "trend": 51.38
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Mega-Absol-ex 180/132 (Mega-Entwicklung)",
+    "karten_id": "me01-180",
+    "set": "Mega-Entwicklung",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/me/me01/180/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 78.55,
+     "avg7": 65.77,
+     "avg30": 54.98,
+     "trend": 51.38,
+     "low": 39.89,
+     "stand": "2027-01-01"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 51.38,
+    "gewinn_erwartet": 2.98,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mega-Absol-ex+180%2F132+Mega-Entwicklung+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Absol-ex+180%2F132+Mega-Entwicklung",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mega-absol-ex-180-132-mega-entwicklung/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Mega-Absol-ex+180%2F132+Mega-Entwicklung&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mega-Absol-ex+180%2F132+Mega-Entwicklung+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 50,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 13,
+     "markt": 16
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F6655",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 3,
+    "begruendung": "Qualität 50/100, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   },
+   {
+    "id": "v1|147752728429|0",
+    "titel": "Pokémon TCG Glurak VSTAR Strahlende Sterne 174/172 Secret Rare Holo DE",
+    "preis": 36.61,
+    "auktion": false,
+    "gebote": 0,
+    "ende": "",
+    "start": "2027-01-01T15:05:51.000Z",
+    "versand": 5.45,
+    "url": "https://www.ebay.de/itm/147752728429?_skw=pokemon+secret+rare+deutsch&hash=item2266bfb76d:g:768AAeSwn~prN8CM",
+    "bild": "https://i.ebayimg.com/images/g/768AAeSwn~prN8CM/s-l225.jpg",
+    "bilder": [
+     "https://i.ebayimg.com/images/g/768AAeSwn~prN8CM/s-l225.jpg",
+     "https://i.ebayimg.com/images/g/TNMAAeSwPbZrN8CH/s-l225.jpg"
+    ],
+    "zustand": "Nicht bewertet",
+    "verkaeufer": "elan4979",
+    "bewertung_prozent": 100.0,
+    "bewertung_anzahl": 14,
+    "gesamt": 42.06,
+    "sprache_erkannt": "de",
+    "verkauf_sicher": 50.58,
+    "gewinn_sicher": 2.01,
+    "einstellen_fuer": 59.99,
+    "nicht_unter": 52.5,
+    "vk_rechnung": {
+     "preis": 59.99,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 7.54,
+     "porto": 4.5,
+     "netto": 52.45
+    },
+    "vk_rechnung_sicher": {
+     "preis": 50.58,
+     "versand_kaeufer": 4.5,
+     "gebuehren": 6.51,
+     "porto": 4.5,
+     "netto": 44.07
+    },
+    "gewinn_bei_einstellpreis": 10.39,
+    "rabatt_prozent": 17,
+    "preisquellen": {
+     "avg7": 75.26,
+     "avg30": 50.58,
+     "trend": 67.54
+    },
+    "warnungen": [
+     "Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+    ],
+    "karte": "Glurak VSTAR 174/172 (Strahlende Sterne)",
+    "karten_id": "swsh9-174",
+    "set": "Strahlende Sterne",
+    "set_bestaetigt": true,
+    "erkannt_ueber": "titel",
+    "bild_referenz": "https://assets.tcgdex.net/de/swsh/swsh9/174/high.webp",
+    "quelle_researcher": "Entdeckt",
+    "cardmarket": {
+     "avg1": 38.62,
+     "avg7": 75.26,
+     "avg30": 50.58,
+     "trend": 67.54,
+     "low": 14.75,
+     "stand": "2027-01-01"
+    },
+    "vergleich_ebay": null,
+    "vergleichspreis": 50.58,
+    "gewinn_erwartet": 2.01,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+VSTAR+174%2F172+Strahlende+Sterne+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glurak+VSTAR+174%2F172+Strahlende+Sterne",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-glurak-vstar-174-172-strahlende-sterne/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Glurak+VSTAR+174%2F172+Strahlende+Sterne&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Glurak+VSTAR+174%2F172+Strahlende+Sterne+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "vergleich_anzahl": 0,
+    "qualitaet": 54,
+    "qualitaet_punkte": {
+     "erkennung": 30,
+     "preisbasis": 0,
+     "angebot": 13,
+     "markt": 20
+    },
+    "qualitaet_schwach": "Preisbasis",
+    "code": "F8429",
+    "urteil_score": "PRÜFEN",
+    "urteil": "PRÜFEN",
+    "risiko": 5,
+    "begruendung": "Qualität 54/100, schwacher Verkäufer, Wenige deutsche eBay-Vergleiche – Cardmarket mischt alle Sprachen/Zustände"
+   }
+  ],
+  "bericht": [
+   {
+    "karte": "Glurak ex 199/165 (151)",
+    "gefunden": 68,
+    "vergleichbar": 24,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Glurak+ex+199%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-glurak-ex-199-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Glurak+ex+199%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Glurak+ex+199%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 301.75,
+     "avg7": 306.37,
+     "avg30": 316.57,
+     "trend": 344.84,
+     "low": 150.0,
+     "stand": "2027-01-01"
+    },
+    "vergleichspreis": 405.19
+   },
+   {
+    "karte": "Pikachu ex 238/191 (Stürmische Funken)",
+    "gefunden": 72,
+    "vergleichbar": 29,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu+ex+238%2F191",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-pikachu-ex-238-191/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Pikachu+ex+238%2F191&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Pikachu+ex+238%2F191+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 425.0,
+     "avg7": 316.18,
+     "avg30": 238.39,
+     "trend": 242.75,
+     "low": 145.0,
+     "stand": "2027-01-01"
+    },
+    "vergleichspreis": 246.8
+   },
+   {
+    "karte": "Mew ex 205/165 (151)",
+    "gefunden": 142,
+    "vergleichbar": 28,
+    "links": {
+     "eBay verkauft": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_Sold=1&LH_Complete=1",
+     "Cardmarket": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mew+ex+205%2F165",
+     "Kleinanzeigen": "https://www.kleinanzeigen.de/s-mew-ex-205-165/k0",
+     "Vinted": "https://www.vinted.de/catalog?search_text=Mew+ex+205%2F165&price_to=50",
+     "eBay": "https://www.ebay.de/sch/i.html?_nkw=Mew+ex+205%2F165+-psa+-bgs+-cgc+-sgc+-pca+-gsg+-graded+-gegradet+-lot+-konvolut&LH_BIN=1&_udhi=50"
+    },
+    "cardmarket": {
+     "avg1": 18.0,
+     "avg7": 26.68,
+     "avg30": 18.07,
+     "trend": 31.31,
+     "low": 12.0,
+     "stand": "2027-01-01"
+    },
+    "vergleichspreis": 41.14
+   },
+   {
+    "karte": "Entdecken: „pokemon karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 47,
+    "hinweis": "47 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon holo deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 53,
+    "hinweis": "53 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon ex deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 84,
+    "hinweis": "84 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon illustration rare“",
+    "gefunden": 200,
+    "vergleichbar": 125,
+    "hinweis": "125 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 101,
+    "hinweis": "101 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon special illustration rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 103,
+    "hinweis": "103 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon secret rare deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 136,
+    "hinweis": "136 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon vmax deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 111,
+    "hinweis": "111 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon v karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 98,
+    "hinweis": "98 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon trainer full art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 126,
+    "hinweis": "126 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon gold karte deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 89,
+    "hinweis": "89 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karmesin purpur karte“",
+    "gefunden": 200,
+    "vergleichbar": 85,
+    "hinweis": "85 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon schwert schild karte“",
+    "gefunden": 200,
+    "vergleichbar": 79,
+    "hinweis": "79 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon alternate art deutsch“",
+    "gefunden": 200,
+    "vergleichbar": 93,
+    "hinweis": "93 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon karte nm“",
+    "gefunden": 200,
+    "vergleichbar": 1,
+    "hinweis": "1 Karten erkannt"
+   },
+   {
+    "karte": "Entdecken: „pokemon einzelkarte“",
+    "gefunden": 200,
+    "vergleichbar": 0,
+    "hinweis": "0 Karten erkannt"
+   },
+   {
+    "karte": "Aussortiert (Sicherheit)",
+    "gefunden": 726,
+    "vergleichbar": 0,
+    "hinweis": "kein Set erkennbar: 257 · mehrere Versionen im Set: 129 · Sonderset/Nachdruck im Titel: 110 · gegradet: 95 · anderes Set im Titel: 65 · Karte im Set nicht gefunden: 52 · zu gut, um wahr zu sein: 15 · mehrere Sets im Titel: 3"
+   }
+  ],
+  "kritiker": "Claude-Fehler, nur Regelprüfung: Keine JSON-Antwort erhalten",
+  "kasse": 162.44,
+  "sealed": [
+   {
+    "id": "S-204ce92329",
+    "karte": "Pokémon Top-Trainer-Box 30 Jahre (Amazon, auf Einladung)",
+    "titel": "Pokémon Top-Trainer-Box 30 Jahre (Amazon, auf Einladung)",
+    "sprache": "de",
+    "haendler": "Amazon.de",
+    "domain": "netzwelt.de",
+    "url": "https://www.netzwelt.de/schnaeppchen/258801-nur-einladung-pokmon-jubilaeumsbox-30-geburtstag-amazon-5299-euro.html",
+    "gesamt": 52.99,
+    "uvp": 52.99,
+    "art": "einladung",
+    "hinweis": "Bei Amazon kann man die Box für 52,99 € anfragen, aber nur mit Einladung. Der Artikel ist über 100 Tage alt. Ein mydealz-Hinweis von vor etwa 18 Tagen meldet, dass die Einladungen für diese Box raus s",
+    "quelle": "https://www.netzwelt.de/schnaeppchen/258801-nur-einladung-pokmon-jubilaeumsbox-30-geburtstag-amazon-5299-euro.html",
+    "bekannter_haendler": false,
+    "urteil": "PRÜFEN",
+    "strategie": "einladung anfragen",
+    "risiko": 4,
+    "begruendung": "⚠️ Unbekannter Shop (netzwelt.de) – Fake-Shop-Gefahr, erst prüfen. Die Einladung anzufragen kostet nichts und birgt kein Risiko. Amazon.de ist zwar nicht als 'bekannter Händler' markiert, aber ein etablierter Verkäufer. Rechnung: 107 € × 0,89 = 95,2 € abzüglich 5 € Versand und 52,99 € Einkauf ergibt ca. 37 € Gewinn. Das gilt aber nur, falls wir überhaupt eine Einladung bekommen. Laut mydealz-Hinweis sind die Einladungen schon vor ca. 18 Tagen rausgegangen, und der Artikel ist über 100 Tage alt. Die Chance ist also gering, und wir sollten nicht damit planen. Einladung musst du selbst auf der Amazon-Seite anfragen.",
+    "marktpreis": 107.0,
+    "marktpreis_quelle": "Cardmarket-Trendpreis für die DE/Standard-Top-Trainer-Box 30 Jahre, ca. 107 € (tcgjournal.de, Stand Dez. 2026; opasladen.de, Stand Dez. 2026: ~107 €). Ein Cardmarket-Händler listet sie aktuell für 110 €. Die Pokémon-Center-Version ist ein anderes Produkt und liegt bei ~247 € bis über 400 €.",
+    "gewinn_erwartet": 37.2,
+    "vergleichspreis": 107.0,
+    "rabatt_prozent": 50,
+    "einladung": true
+   }
+  ]
  }
 ]

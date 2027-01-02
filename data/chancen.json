@@ -420,6 +420,54 @@
      "Premium"
     ]
    }
+  },
+  {
+   "datum": "2027-01-02",
+   "titel": "Valentinstag-Kollektion: DE-Preis bis 15.1. verfolgen",
+   "art": "beobachten",
+   "news": "Valentinstag-Kollektion: Deutscher Termin 15. Januar 2027",
+   "quelle": "https://jpgames.de/2027/01/ein-herz-fuer-pokemon-neues-valentinstag-sets-bietet-einen-besonderen-effekt/",
+   "was": "Die Valentinstag-Kollektion auf die Merkliste setzen und den DE-Vorverkaufspreis gegen den UVP prüfen. Nur zum UVP kaufen, nicht bei Aufschlägen.",
+   "warum": "Es sind nur Nachdrucke, deshalb ist der Einzelkartenwert begrenzt. Ein Gewinn ist höchstens beim Sealed-Produkt oder bei den zehn Heart-Holofoil-Karten denkbar. Preise nach dem Release zeigen, ob sich Flippen lohnt.",
+   "zeitfenster": "bis Release am 15.01.2027",
+   "kapital_eur": 0.0,
+   "urteil": "NOGO",
+   "risiko": 3,
+   "gegenargument": "Das Produkt ist ein Massenartikel für Kinder mit Nachdrucken. Der US-Vorverkaufshype ist schon zusammengebrochen: Laut tcginvest.io waren es am 20.12. noch 99 $ im Vorverkauf und ab Release 15 $ im Laden (UVP 14,99 $).",
+   "muss_stimmen": "Die Box müsste in Deutschland knapp und nicht nachproduziert sein. Dann müssten die zehn Heart-Holofoil-Karten oder die Box nach dem Release dauerhaft deutlich über dem UVP liegen. Bisher gibt es dafür keinen Beleg.",
+   "naechster_schritt": "Nichts kaufen und keine Zeit investieren. Am 15.1. einmal die Cardmarket-Preise der zehn Holo-Karten ansehen, falls du es lernen willst. Eine Merkliste lohnt sich nur, wenn sie dich nichts kostet.",
+   "lernpunkt": "Der Termin stimmt (DE-Shops nennen den 15.01.2027, ein Shop listet 23,99 €). Ein sicherer Termin sagt aber nichts über Gewinn: Bei Nachdruck-Minisets sind Vorverkaufspreise oft reiner Hype und fallen zum Release.",
+   "merkliste": {
+    "name": "Pokémon-Kollektion: Valentinstag",
+    "suchbegriff": "Pokémon Kollektion Valentinstag",
+    "muss_enthalten": [
+     "Valentinstag"
+    ]
+   }
+  },
+  {
+   "datum": "2027-01-02",
+   "titel": "Delta-Reign-ETB: Cardmarket-EU-Preis prüfen",
+   "art": "beobachten",
+   "news": "Sealed-Preise ziehen nach Weihnachten an (US-Daten)",
+   "quelle": "https://pregradecards.com/blog/this-week-in-the-hobby-january-1-2027",
+   "was": "Die Delta-Reign-ETB auf die Merkliste setzen und den Cardmarket-EU-Preis verfolgen. Nur handeln, wenn die EU-Preise den US-Anstieg bestätigen.",
+   "warum": "Die US-ETB war schon zweimal über 80 $ und fiel binnen einer Woche wieder unter 75 $. Das spricht für einen möglichen Kurzzeit-Peak und nicht für einen Trend. Wer erst EU-Daten abwartet, vermeidet einen Kauf auf dem Hoch.",
+   "zeitfenster": "2–4 Wochen",
+   "kapital_eur": 0.0,
+   "urteil": "PRÜFEN",
+   "risiko": 3,
+   "gegenargument": "Der US-Anstieg ist in Europa nicht zu sehen: Der Cardmarket-Trend liegt bei 67,58 € und der 7-Tage-Schnitt bei 68,40 €, also fast gleich wie der 30-Tage-Schnitt von 67,17 €.",
+   "muss_stimmen": "Der Cardmarket-Trend müsste in den nächsten 2–4 Wochen klar steigen. Außerdem müsste sich eine deutsche oder englische ETB deutlich unter dem Trend kaufen lassen, und nach 5 % Gebühren und Versand müsste noch ein echter Gewinn bleiben.",
+   "naechster_schritt": "Nichts kaufen. In 7 und 14 Tagen Trend, 7-Tage- und 30-Tage-Schnitt notieren. Die günstigsten Angebote (ab 47,50 €) kommen teils von italienischen Verkäufern. Sprache und Zustand prüfen, bevor du sie als Kaufpreis rechnest. Eine ETB würde etwa 30–40 % der Kasse von 163 € binden, das ist für den klei",
+   "lernpunkt": "US-Sealed-Preise sind in Dollar und schwanken stark. Die US-Quellen zeigen +23,5 % in 7 Tagen, aber −2,8 % in 30 Tagen. Das sieht nach einem Ausschlag aus, nicht nach einem Trend, und der Preis in Europa ist das, was zählt.",
+   "merkliste": {
+    "name": "Delta Reign Elite Trainer Box",
+    "suchbegriff": "Delta Reign Elite Trainer Box",
+    "muss_enthalten": [
+     "Delta Reign"
+    ]
+   }
   }
  ]
 }
